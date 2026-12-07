@@ -2,7 +2,7 @@
 type: comparison
 name: narrative-pattern-comparison
 created: "2026-06-01"
-updated: "2026-10-21"
+updated: "2026-12-07"
 ---
 
 # 叙事模式横向对比表
@@ -221,3 +221,22 @@ updated: "2026-10-21"
 | [[03-paper-notes/2026-S&P-Descriptors_of_Exposure__Undermining_Tor_Anonymity_Through_Exploiting_Descriptor_Flood\|Descriptors of Exposure]] | 缓存计量偏差 → 进程/服务资源 | 论文从组件内存异常推导服务影响，夹杂实测与估计。可借鉴按组件、服务与网络层组织结果，再用审稿疑问核对中间推断。 |
 | [[03-paper-notes/2026-FMANO-Toward_Unified_Network_Traffic_Monitoring_Using_SIR\|SIR]] | 多语言语义差异 → 统一状态 | 先把语言差异写成可检查的状态行为，再用每个前端的一个代表机制说明如何统一表达。资源表提供工程比较的输入，部署收益由后续平台实测回答。 |
 | [[03-paper-notes/2026-TDSC-Trustworthy_Traffic_Analysis_via_Large_Language_Models\|MPA-LLM]] | 共享模型受分辨率差异影响 → 阶段解耦 | 文章从多尺度重构过渡到多任务架构。主比较、去阶段消融、联合训练和跨拓扑是四个不同证据，不能用一个平均赢家概括。 |
+
+## 2026-12-07　论文叙事
+
+| 论文 | 从问题到证据的写法 |
+| --- | --- |
+| [[03-paper-notes/2026-CCS-Brewing_Under_Pressure__More_Realistic_Tor_Flow_Correlation_Considering_Low_FPRs\|ESPRESSO]] | 先呈现语料代表性与低基率之间的矛盾，接着用真实/转换配对校核和多个环境比较解释旧基线何时改变排序，最后给出低 FPR 和基率曲线。 |
+| [[03-paper-notes/2026-CCS-Evaluating_Practical_Enumeration_and_Blocking_Attacks_on_the_Snowflake_Circumvention_System\|Snowflake 韧性测量]] | 用两项广泛认为成立的防护假设提出可测问题，再以纵向观测和仿真回答不同层面，并把证据回接到代理池韧性与防护。 |
+| [[03-paper-notes/2026-CCS-Frequency-Domain_Mixing_Data_Augmentation_for_Malicious_Traffic_Detection\|Frequency-Domain Mixing]] | 先分析原有增强的分布假设，再用可控组合切分和真实日期切分补上证据，最后把 F1 改善放回低 FPR 与 ID 代价中解释。 |
+| [[03-paper-notes/2026-CCS-Large-Scale_Measurement_and_Real-World_Mitigation_of_Web_Browser_Fingerprinting_in_the_Wild\|Firefox 指纹防护测量]] | 以大规模实测修正小样本直觉，从单项熵转向组合后的移除实验，再把测量结果对应到实际发布与兼容性。 |
+| [[03-paper-notes/2026-CCS-PhantomChannel__A_Parasitic_Covert_Channel_via_a_Parsing-Boundary_Blind_Spot_in_BLE_Link-Layer_Traffic\|PhantomChannel]] | 文章用看似正常的解码结果与无线观察之间的反差界定问题，再用多实现和多状态试验限制可迁移范围，最后把观察偏差落到保护措施。 |
+| [[03-paper-notes/2026-CCS-RT-MD__Host-Centric_Real-Time_Detection_of_Multi-Domain_DNS_Data_Exfiltration\|RT-MD]] | 告警归属问题先决定聚合单位，再用状态预算解释检测器实现。跨域语料对照、吞吐和校园部署分别回应不同设计目标。 |
+| [[03-paper-notes/2026-CCS-Recovering_Process_Variables_from_Industrial_Network_Traffic_via_Search-Based_Optimization\|PVParser]] | 从格式和过程语义间的缺口出发，用双来源数据把问题转成可验证的匹配。周期证据、字段证据与消融按层展开。 |
+| [[03-paper-notes/2026-CCS-When_Tracking_Learns__Learning-Based_Browser_Fingerprinting_Under_Anti-Fingerprinting_Defenses\|LearnedFP]] | 先指出把防护评价等同于单次输出扰动的缺口，再通过真实回访、规模变化和受控防护实验逐级回答学习式识别仍能看到什么。 |
+| [[03-paper-notes/2026-CCS-sPAR__(Somewhat)Practical_Anonymous_Router\|sPAR]] | 从理论构造距实用的三个具体缺口切入，再让架构约束对应安全定义与运行模块。性能表将原型和有条件投影同排，保留当前实测瓶颈。 |
+| [[03-paper-notes/2026-TDSC-AURORA-ETC__Lifelong_Encrypted_Traffic_Classification_Through_Self-Supervised_Pretraining_and_AutoML-Guided_Adaptation\|AURORA-ETC]] | 从长期性能随部署后分布变化而下滑的曲线提出问题，再依次测试纵向保留、更新成本、阶段个案和回放敏感性。部署约束在机制选择和代价表中均有对应。 |
+| [[03-paper-notes/2026-TIFS-IPv6_Address_Correlation_Attacks_on_Encrypted_Traffic_via_Self-Supervised_Contrastive_Learning\|6Falcon]] | 由地址轮换仍可能留下行为一致性引出研究，用标注减少、跨期留出和字段模拟三组实验分别说明标签效益、泛化和防护条件。 |
+| [[03-paper-notes/2026-TIFS-OceanWhisper__A_Covert_Communication_Scheme_for_Time-Varying_Underwater_Acoustic_Channels\|OceanWhisper]] | 文章先把阵列与海况失配落到估计模型，继而围绕接收端和监听端的不同目标分别设计指标。端到端结果和模块消融可独立解释。 |
+| [[03-paper-notes/2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffic_Classification\|FlowETC]] | 文章先用开放环境的静态门限问题界定应用需求，再把行为建模与决策分章。评估从完整方法成绩转向决策代价、特征消融与锚点部署，以同一项误差取舍贯穿不同实验。 |
+| [[03-paper-notes/2026-TON-Learning_Invariant_Website_Fingerprints_Across_Heterogeneous_Encrypted_Proxy_Environments\|X-EPRINT]] | 用同站点跨环境变化引出目标信息可用性，方法和实验沿两条路径同步展开。少量目标样本、目标环境识别和源环境多样性各有独立实验。 |

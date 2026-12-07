@@ -1,11 +1,30 @@
 <!-- evidence-audit:generated:start -->
 # 研究审核队列
 
-试点：`tor-over-proxy-low-fpr-detection`；生成日期：2026-11-20
+试点：`tor-over-proxy-low-fpr-detection`；生成日期：2026-12-07
 
 | 优先级 | 位置 | 待处理事项 |
 |---|---|---|
 | — | — | 当前没有待处理事项 |
+
+## v2 候选证据
+
+| 证据 | 命题 | 初判方向 | 状态 |
+| --- | --- | --- | --- |
+| EV-20261207-0709 | CLM-0709 | supports | pending_review |
+| EV-20261207-0710 | CLM-0710 | supports | pending_review |
+| EV-20261207-0703 | CLM-0703 | supports | pending_review |
+| EV-20261207-0706 | CLM-0706 | supports | pending_review |
+| EV-20261207-0711 | CLM-0711 | supports | pending_review |
+| EV-20261207-0704 | CLM-0704 | supports | pending_review |
+| EV-20261207-0712 | CLM-0712 | supports | pending_review |
+| EV-20261207-0713 | CLM-0713 | supports | pending_review |
+| EV-20261207-0707 | CLM-0707 | supports | pending_review |
+| EV-20261207-0702 | CLM-0702 | supports | pending_review |
+| EV-20261207-0714 | CLM-0714 | supports | pending_review |
+| EV-20261207-0708 | CLM-0708 | supports | pending_review |
+| EV-20261207-0701 | CLM-0701 | supports | pending_review |
+| EV-20261207-0705 | CLM-0705 | supports | pending_review |
 
 处理规则：先修复来源和定位问题，再审核证据方向；未经审核的记录不得进入正式共识。
 <!-- evidence-audit:generated:end -->

@@ -130,3 +130,11 @@ DHOR 的类别目标、DHBCorr 的双点匹配及单流代理内 Tor 存在性�
 
 [[03-paper-notes/2026-S&P-CenRL__A_Framework_for_Performing_Intelligent_Censorship_Measurements|CenRL]] 的预算相同但候选范围不同，提供难例抽样与固定评估队列应分开的例子。[[03-paper-notes/2026-FMANO-Toward_Unified_Network_Traffic_Monitoring_Using_SIR|SIR]] 的多输入流顺序和窗口标记表明，报告实际检测时延时需给出观测截止、晚到处理及超时弃权的定义。两项研究均为相邻方法，具体对应见 [[03-paper-notes/2026-COSINT-北邮时金桥|COSINT 汇报]] 第 14 节。
 <!-- evidence-governance:archive:end -->
+
+## 2026-12-07　待审核证据
+
+ESPRESSO 的双侧配对证据用于关联评估。解释单流 Tor-over-Proxy 冻结阈值时应使用单流背景。
+
+| 论文 | 证据与适用范围 | 状态 |
+| --- | --- | --- |
+| [[03-paper-notes/2026-CCS-Brewing_Under_Pressure__More_Realistic_Tor_Flow_Correlation_Considering_Low_FPRs\|ESPRESSO]] | `EV-20261207-0709` · ESPRESSO 在 GTTCorr-All 的 ROC 上于候选对 FPR 10⁻⁵ 处报告 TPR 0.660（阈值协议）和 0.880（MLP 协议），该测试入口侧为转换轨迹。 | pending_review |

@@ -2,23 +2,23 @@
 
 [中文说明](./README.zh-CN.md)
 
-An Obsidian-based knowledge base for systematic literature review in **network traffic classification**, **encrypted traffic analysis**, and **traffic foundation models**. Contains 355 structured paper notes from top-tier venues (CCS, S&P, USENIX, NDSS, SIGCOMM, INFOCOM, AAAI, NeurIPS, TIFS, TSC, WWW, KDD, etc.), with bibliographic years from 2008 to 2027.
+An Obsidian-based knowledge base for systematic literature review in **network traffic classification**, **encrypted traffic analysis**, and **traffic foundation models**. Contains 369 structured paper notes from top-tier venues (CCS, S&P, USENIX, NDSS, SIGCOMM, INFOCOM, AAAI, NeurIPS, TIFS, TSC, WWW, KDD, etc.), with bibliographic years from 2008 to 2027.
 
 ---
 
 ## Highlights
 
-- **355 structured paper notes** with bilingual (Chinese/English) frontmatter, methodology analysis, and evidence tracking
-- **142 deep-analyzed papers** (L3/L4 level) with formula derivations, ablation studies, and cross-paper connections
-- **44 knowledge pages**: 13 concepts, 10 methods, 9 tasks, 5 surveys, 5 comparison tables, 2 active evidence indexes
+- **369 structured paper notes** with bilingual (Chinese/English) frontmatter, methodology analysis, and evidence tracking
+- **156 deep-analyzed papers** (L3/L4 level) with formula derivations, ablation studies, and cross-paper connections
+- **45 knowledge pages**: 14 concepts, 10 methods, 9 tasks, 5 surveys, 5 comparison tables, 2 active evidence indexes
 - **7 active research fronts** tracking convergent/divergent research questions with evidence chains and Auto Research guidance
 - **Cross-paper innovation workflow** linking evidence, assumptions, gaps, counterevidence, testable hypotheses, and research prioritization
 - **Evidence review** records sources, study conditions, author-reported results, and signed cross-paper relations
-- **101 public method or data artifacts**
-- **Bibliography**: 373 BibTeX entries and 356 structured JSON records. All 355 registered papers have a linked citation record
+- **105 public method or data artifacts**
+- **Bibliography**: 387 BibTeX entries and 370 structured JSON records. All 369 registered papers have a linked citation record
 - **Research map** linking papers by topic, method, and venue
 - **Personal research tracking** with isolated paper notes and research trajectory page (strictly separated from main KB)
-- **Key figure gallery** with 559 figures archived locally and selected previews in the public repo (see `10-outputs/key-figures/`)
+- **Key figure gallery** with 571 figures archived locally and selected previews in the public repo (see `10-outputs/key-figures/`)
 
 ## Directory Structure
 
@@ -28,8 +28,8 @@ Traffic_Papers/
 │   └── PDFs/              # Archive location for paper and talk sources
 ├── 01-mineru-output/       # MinerU raw API output (gitignored, regenerable)
 ├── 02-parsed-markdown/     # MinerU text for archived sources
-├── 03-paper-notes/         # Structured paper notes (355 active records) ★
-├── 04-concepts/            # Concept pages (13 files) ★
+├── 03-paper-notes/         # Structured paper notes (369 active records) ★
+├── 04-concepts/            # Concept pages (14 files) ★
 ├── 05-methods/             # Method pages (10 files) ★
 ├── 06-tasks/               # Task pages (9 files) ★
 ├── 07-surveys/             # Survey pages (5 files) ★
@@ -43,7 +43,7 @@ Traffic_Papers/
 │   └── my-paper-registry.md   # Personal paper registry
 ├── 12-research-fronts/     # Research front tracking (7 fronts + index + template) ★
 ├── 00-dashboard/           # Reading queue, research map, open questions
-├── bibliography.json       # Structured citation metadata (356 records)
+├── bibliography.json       # Structured citation metadata (370 records)
 ├── bibliography.bib        # LaTeX-ready BibTeX file (ready to copy)
 ├── scripts/                # MinerU batch parsing + bibliography generation
 └── templates/              # Note templates
@@ -63,6 +63,13 @@ Traffic_Papers/
 
 | Paper | Venue | Topic |
 |-------|-------|-------|
+| [FlowETC](03-paper-notes/2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffic_Classification.md) | TON 2026 | Flow behavior and open-world rejection |
+| [AURORA-ETC](03-paper-notes/2026-TDSC-AURORA-ETC__Lifelong_Encrypted_Traffic_Classification_Through_Self-Supervised_Pretraining_and_AutoML-Guided_Adaptation.md) | TDSC 2026 | Longitudinal adaptation under encrypted-traffic drift |
+| [RT-MD](03-paper-notes/2026-CCS-RT-MD__Host-Centric_Real-Time_Detection_of_Multi-Domain_DNS_Data_Exfiltration.md) | CCS 2026 | Host-level DNS data exfiltration detection |
+| [X-EPRINT](03-paper-notes/2026-TON-Learning_Invariant_Website_Fingerprints_Across_Heterogeneous_Encrypted_Proxy_Environments.md) | TON 2026 | Domain shifts across encrypted proxies |
+| [Frequency-Domain Mixing](03-paper-notes/2026-CCS-Frequency-Domain_Mixing_Data_Augmentation_for_Malicious_Traffic_Detection.md) | CCS 2026 | Frequency-domain data augmentation and OOD detection |
+| [ESPRESSO](03-paper-notes/2026-CCS-Brewing_Under_Pressure__More_Realistic_Tor_Flow_Correlation_Considering_Low_FPRs.md) | CCS 2026 | Low-FPR Tor flow correlation evaluation |
+| [Firefox 指纹防护测量](03-paper-notes/2026-CCS-Large-Scale_Measurement_and_Real-World_Mitigation_of_Web_Browser_Fingerprinting_in_the_Wild.md) | CCS 2026 | Population-scale browser fingerprinting mitigation |
 | SoK: Decoding the Enigma | S&P 2025 | Systematic evaluation of 12 traffic classifiers |
 | The Sweet Danger of Sugar | SIGCOMM 2025 | Debunking representation learning claims |
 | MM4flow | CCS 2025 | Multi-modal pre-trained model |
@@ -108,7 +115,7 @@ This is an **Obsidian vault**. To use:
 - **PDF Parsing**: [MinerU](https://github.com/opendatalab/MinerU) API for converting PDFs to structured Markdown
 - **Note Generation**: Claude Code (AI-assisted structured note generation)
 - **Knowledge Management**: Obsidian with Dataview plugin
-- **Bibliography**: `bibliography.bib` contains 373 entries, and `bibliography.json` contains 356 structured records. Existing BibTeX-only entries are preserved during incremental updates.
+- **Bibliography**: `bibliography.bib` contains 387 entries, and `bibliography.json` contains 370 structured records. Existing BibTeX-only entries are preserved during incremental updates.
 - **Automated Workflow**: One-command paper ingestion pipeline (dedup → parse → note → knowledge layer update → bibliography → README/AGENTS sync)
 - **Dedup Method**: Five-round joint matching (filename + title + abstract + DOI + author/year/venue)
 

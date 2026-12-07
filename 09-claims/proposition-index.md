@@ -51,10 +51,24 @@ created: "2026-11-18"
 
 ## 待签审命题
 
-本批 v2 记录已处置。COSINT 两条命题的签审范围为报告所载结果，原实验的完整配置缺口见 [[2026-COSINT-北邮时金桥]]。
+2026-11-18 批次的 v2 记录已处置。COSINT 两条命题的签审范围为报告所载结果，原实验的完整配置缺口见 [[2026-COSINT-北邮时金桥]]。
 
 | 命题 ID | 待复核命题及适用条件 | 关联前沿 |
 | --- | --- | --- |
+| CLM-0701 | FlowETC 在 Appsniffer 原始侧流量 Table V 的 F1 为 0.9242，去掉包大小分布或流复用特征分别为 0.9150 和 0.9196。 | [[representation-vs-shallow]] |
+| CLM-0702 | 在 AURORA-ETC Table III 的共享表征纵向对照中，ISCX-VPN 和 ISCX-Tor 于 W24 的 macro-F1 分别为 93.8% 和 89.5%。 | [[pretraining-necessity]]、[[representation-vs-shallow]] |
+| CLM-0703 | 在频域混合论文 D2 的 LSTM 试验中，相较 NoAug，增强提高 F1（0.3865 至 0.9182）并提高实测 FPR（0.0006 至 0.0045）。 | [[representation-vs-shallow]] |
+| CLM-0704 | RT-MD 在 GraphTunnel 混合背景、目标 FPR 0.001 的校准条件下，Table 2 报告主机级 TPR 0.9474 与实测 FPR 0.0007。 | — |
+| CLM-0705 | X-EPRINT 在 CE-450×6 的目标环境完全留出实验中报告平均 F1 0.783，较该实验最强对照高 16.2%。 | [[wf-attack-defense-limit]] |
+| CLM-0706 | 按 Firefox 发布遥测和 Fingerprint Pro 模型，Firefox 143 对应防护把截面唯一客户端比例从约 75% 降至 46%。 | — |
+| CLM-0707 | sPAR Table 5 在当前 TFHE 后端对 20/100 客户端测得每轮 251.7/6087.9 秒，13.1/318.9 秒为换用 GPU 自举算子的投影值。 | — |
+| CLM-0708 | OceanWhisper 在 Table III 的 Rayleigh 仿真消融中报告索引认证使替换检测率由 0.503 增为 1.000，替换评价使用 300 次独立试次。 | — |
+| CLM-0709 | ESPRESSO 在 GTTCorr-All 的 ROC 上于候选对 FPR 10⁻⁵ 处报告 TPR 0.660（阈值协议）和 0.880（MLP 协议），该测试入口侧为转换轨迹。 | [[tor-over-proxy-low-fpr-detection]] |
+| CLM-0710 | Snowflake 论文在 2025 年 5–6 月 48 天有界测量中累计观测到超过 21,000 个代理 IP，涉及近 1,000 个 AS。 | — |
+| CLM-0711 | PhantomChannel 的观测差异在事先控制底层发射的受控试验中得到评估，Table 2 按实现和模式分别覆盖五个 BLE 对端。 | — |
+| CLM-0712 | PVParser Table 4 在明文 SWaT/WADI、35 分钟训练窗及 historian 确认规则下，字段 F1 分别为 0.9859 和 0.9630。 | — |
+| CLM-0713 | LearnedFP 在 Fig. 4 的匹配跨期对照及 1,022 设备图库上报告 Top-1 12.59%，DRAWNAPART 为 4.44%。 | — |
+| CLM-0714 | 6Falcon 在 D1 取 100 个标注 IPv6 地址适配、D5 测试时报告地址对 Recall 0.9134、F1 0.9201，真值依赖既有可标注子集。 | [[pretraining-necessity]] |
 
 ## COSINT 报告签审前状态
 

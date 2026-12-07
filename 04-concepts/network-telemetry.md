@@ -2,7 +2,7 @@
 type: concept
 name: network-telemetry
 created: "2026-11-18"
-updated: "2026-11-18"
+updated: "2026-12-07"
 ---
 
 # 网络流式遥测
@@ -29,3 +29,8 @@ updated: "2026-11-18"
 | [[03-paper-notes/2026-FMANO-Toward_Unified_Network_Traffic_Monitoring_Using_SIR\|SIR]] | 计数与窗口 | 寄存器计数是静态结构，资源还与活跃键、计时方式和平台有关。跨输入只保证各流内部有序。 |
 | [[03-paper-notes/2026-S&P-CenRL__A_Framework_for_Performing_Intelligent_Censorship_Measurements\|CenRL]] | 主动测量预算 | 反馈影响选择哪些网站被观察，应把固定队列的总体估计与主动发现曲线分开。 |
 | [[03-paper-notes/2026-TDSC-Trustworthy_Traffic_Analysis_via_Large_Language_Models\|MPA-LLM]] | 聚合矩阵与逐流观察 | OD 时间窗口与单流标签是不同观测单位。按可见比例、模型成本与异常标签来源度量矩阵重构。 |
+
+## 2026-12-07　新入库论文
+
+- [[03-paper-notes/2026-CCS-RT-MD__Host-Centric_Real-Time_Detection_of_Multi-Domain_DNS_Data_Exfiltration|RT-MD]]（CCS 2026）。RT-MD 在 GraphTunnel 混合背景、目标 FPR 0.001 的校准条件下，Table 2 报告主机级 TPR 0.9474 与实测 FPR 0.0007。 PDF 第 10 页，§5.3，Table 2。候选 `EV-20261207-0704`。
+- [[03-paper-notes/2026-CCS-Recovering_Process_Variables_from_Industrial_Network_Traffic_via_Search-Based_Optimization|PVParser]]（CCS 2026）。PVParser Table 4 在明文 SWaT/WADI、35 分钟训练窗及 historian 确认规则下，字段 F1 分别为 0.9859 和 0.9630。 PDF 第 11 页，§4.2，Table 4。候选 `EV-20261207-0712`。

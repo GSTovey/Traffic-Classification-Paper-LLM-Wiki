@@ -11,7 +11,7 @@ tags:
   - deep-learning
   - network-security
 created: "2026-05-27"
-updated: "2026-10-21"
+updated: "2026-12-07"
 ---
 
 # Traffic Classification
@@ -227,3 +227,7 @@ Traffic Classification（流量分类）是指将网络流量按照应用类型�
 | --- | --- |
 | [[03-paper-notes/2025-arXiv-Versatile_yet_Efficient_Network_Traffic_Analysis__Offloading_Network_Foundation_Model_to_SmartNIC\|Nepco]] | 前 5 包局部卷积预训练模型部署在 BlueField-3。按新流到达率统计完成流数和平均/P99 分析时延。 |
 | [[03-paper-notes/2026-TDSC-CryptoFormer__Multi-Currency_Traffic_Classification_Via_Two-Stage_Transformer_Architecture\|CryptoFormer]] | 短会话的内容/行为融合，作者在混合明密文的多币种基准上报告 macro F1 95.02%。 |
+
+## 2026-12-07　新入库论文
+
+- [[03-paper-notes/2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffic_Classification|FlowETC]]（TON 2026）。FlowETC 在 Appsniffer 原始侧流量 Table V 的 F1 为 0.9242，去掉包大小分布或流复用特征分别为 0.9150 和 0.9196。 PDF 第 12 页，§V-D，Table V。候选 `EV-20261207-0701`。

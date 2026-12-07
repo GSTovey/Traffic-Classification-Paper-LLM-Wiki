@@ -2,20 +2,20 @@
 
 [English](./README.md)
 
-基于 Obsidian 的**网络流量分类**、**加密流量分析**和**流量基础模型**研究论文知识库。收录 355 篇来自顶级会议/期刊（CCS、S&P、USENIX、NDSS、SIGCOMM、INFOCOM、AAAI、NeurIPS、TIFS、TSC、WWW、KDD 等）的结构化论文笔记，卷期题录年份为 2008–2027 年。
+基于 Obsidian 的**网络流量分类**、**加密流量分析**和**流量基础模型**研究论文知识库。收录 369 篇来自顶级会议/期刊（CCS、S&P、USENIX、NDSS、SIGCOMM、INFOCOM、AAAI、NeurIPS、TIFS、TSC、WWW、KDD 等）的结构化论文笔记，卷期题录年份为 2008–2027 年。
 
 ---
 
 ## 亮点
 
-- **355 篇结构化论文笔记**，中英双语 frontmatter，含方法分析与证据追踪
-- **142 篇深度分析论文**（L3/L4 级），含公式推导、消融实验、跨论文关联
-- **44 个知识页面**（13 概念页、10 方法页、9 任务页、5 综述页、5 对比表及 2 证据索引）
+- **369 篇结构化论文笔记**，中英双语 frontmatter，含方法分析与证据追踪
+- **156 篇深度分析论文**（L3/L4 级），含公式推导、消融实验、跨论文关联
+- **45 个知识页面**（14 概念页、10 方法页、9 任务页、5 综述页、5 对比表及 2 证据索引）
 - **7 个活跃研究前沿**，追踪收敛/分歧研究问题，含证据链和 Auto Research 指引
 - **跨论文创新点挖掘流程**，串联证据、共同假设、研究空白、反证、可证伪假设和研究排序
 - **分层核验证据**，记录来源、实验条件、作者报告值及已签审的跨论文关系
-- **101 个已确认公开的方法或数据产物**
-- **参考文献库**含 373 条 BibTeX 和 356 条结构化 JSON 记录，已覆盖 355 篇注册论文，另保留历史引文
+- **105 个已确认公开的方法或数据产物**
+- **参考文献库**含 387 条 BibTeX 和 370 条结构化 JSON 记录，已覆盖 369 篇注册论文，另保留历史引文
 - **研究地图**按主题、方法和会议交叉索引
 
 ## 目录结构
@@ -26,8 +26,8 @@ Traffic_Papers/
 │   └── PDFs/              # 标准论文与报告原文的归档位置
 ├── 01-mineru-output/       # MinerU 原始解析结果（已 gitignore，可重新生成）
 ├── 02-parsed-markdown/     # MinerU 解析后的 Markdown
-├── 03-paper-notes/         # 结构化论文笔记（355 篇）★
-├── 04-concepts/            # 概念页（13 个）★
+├── 03-paper-notes/         # 结构化论文笔记（369 篇）★
+├── 04-concepts/            # 概念页（14 个）★
 ├── 05-methods/             # 方法页（10 个）★
 ├── 06-tasks/               # 任务页（9 个）★
 ├── 07-surveys/             # 综述页（5 个）★
@@ -36,7 +36,7 @@ Traffic_Papers/
 ├── 10-outputs/             # 草稿、报告、复现笔记（已 gitignore）
 ├── 12-research-fronts/     # 研究前沿追踪（7 个前沿 + 索引 + 模板）★
 ├── 00-dashboard/           # 阅读队列、研究地图、开放问题
-├── bibliography.json       # 结构化引文元数据（356 条）
+├── bibliography.json       # 结构化引文元数据（370 条）
 ├── bibliography.bib        # LaTeX 可用 BibTeX 文件（可直接复制）
 ├── scripts/                # MinerU 批量解析 + 参考文献生成脚本
 └── templates/              # 笔记模板
@@ -57,6 +57,13 @@ Traffic_Papers/
 
 | 论文 | 会议 | 主题 |
 |------|------|------|
+| [FlowETC](03-paper-notes/2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffic_Classification.md) | TON 2026 | 开放世界流级加密应用识别 |
+| [AURORA-ETC](03-paper-notes/2026-TDSC-AURORA-ETC__Lifelong_Encrypted_Traffic_Classification_Through_Self-Supervised_Pretraining_and_AutoML-Guided_Adaptation.md) | TDSC 2026 | 漂移条件下的终身加密流量分类 |
+| [RT-MD](03-paper-notes/2026-CCS-RT-MD__Host-Centric_Real-Time_Detection_of_Multi-Domain_DNS_Data_Exfiltration.md) | CCS 2026 | 可见 DNS 查询的主机级数据外泄检测 |
+| [X-EPRINT](03-paper-notes/2026-TON-Learning_Invariant_Website_Fingerprints_Across_Heterogeneous_Encrypted_Proxy_Environments.md) | TON 2026 | 跨浏览器和代理的网站访问识别及隐私评估 |
+| [Frequency-Domain Mixing](03-paper-notes/2026-CCS-Frequency-Domain_Mixing_Data_Augmentation_for_Malicious_Traffic_Detection.md) | CCS 2026 | 跨分布恶意流量二分类 |
+| [ESPRESSO](03-paper-notes/2026-CCS-Brewing_Under_Pressure__More_Realistic_Tor_Flow_Correlation_Considering_Low_FPRs.md) | CCS 2026 | Tor 双侧流关联隐私风险评估 |
+| [Firefox 指纹防护测量](03-paper-notes/2026-CCS-Large-Scale_Measurement_and_Real-World_Mitigation_of_Web_Browser_Fingerprinting_in_the_Wild.md) | CCS 2026 | 浏览器指纹唯一性测量与防护评估 |
 | SoK: Decoding the Enigma | S&P 2025 | 12 种流量分类器系统化评估 |
 | The Sweet Danger of Sugar | SIGCOMM 2025 | 颠覆表征学习现有结论 |
 | MM4flow | CCS 2025 | 多模态预训练流量模型 |
@@ -88,7 +95,7 @@ Traffic_Papers/
 - **PDF 解析**：[MinerU](https://github.com/opendatalab/MinerU) API 将 PDF 转为结构化 Markdown
 - **笔记生成**：Claude Code（AI 辅助结构化笔记生成）
 - **知识管理**：Obsidian + Dataview 插件
-- **参考文献库**：`bibliography.bib` 有 373 条，`bibliography.json` 有 356 条；增量更新保留已有 BibTeX 条目，避免覆盖历史未同步项。
+- **参考文献库**：`bibliography.bib` 有 387 条，`bibliography.json` 有 370 条；增量更新保留已有 BibTeX 条目，避免覆盖历史未同步项。
 - **自动化工作流**：一键入库管道（去重 → 解析 → 笔记生成 → 知识层全量更新 → 参考文献更新 → README/AGENTS 同步）
 - **去重方法**：五轮联合匹配（文件名 + 标题 + 摘要 + DOI + 作者/年份/venue）
 

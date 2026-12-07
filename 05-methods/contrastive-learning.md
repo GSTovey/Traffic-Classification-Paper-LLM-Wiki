@@ -4,7 +4,7 @@ name: "Contrastive Learning"
 aliases: ["对比学习", "Contrastive Representation Learning"]
 tags: ["representation learning", "self-supervised learning", "few-shot learning", "robust detection", "encrypted traffic analysis"]
 created: "2026-05-27"
-updated: "2026-09-19"
+updated: "2026-12-07"
 ---
 
 # Contrastive Learning
@@ -135,3 +135,7 @@ Contrastive Learning（对比学习）是一种表示学习范式，其核心思
 ### 2026-11-18　与报告的关联
 
 HAD 的训练距离、DHOR 的有监督嵌入邻域、DHBCorr 的匹配距离服务不同输出。可先测试表示对正常负类尾部的影响，再检验给定表示时判定规则的增益。来源见 [[03-paper-notes/2026-TIFS-HAD__Hierarchical_Adversarial_Defense_for_Network_Intrusion_Detection|HAD]] §IV-C、§VII 及 [[03-paper-notes/2026-COSINT-北邮时金桥|COSINT 汇报]] 第 23–25、44–45 页。
+
+## 2026-12-07　新入库论文
+
+- [[03-paper-notes/2026-TIFS-IPv6_Address_Correlation_Attacks_on_Encrypted_Traffic_via_Self-Supervised_Contrastive_Learning|6Falcon]]（TIFS 2026）。6Falcon 在 D1 取 100 个标注 IPv6 地址适配、D5 测试时报告地址对 Recall 0.9134、F1 0.9201，真值依赖既有可标注子集。 PDF 第 9–10 页，§VI-A–B，Tables V–VI。候选 `EV-20261207-0714`。

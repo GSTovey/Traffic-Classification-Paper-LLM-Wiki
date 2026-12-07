@@ -8,7 +8,7 @@ tags:
   - traffic-classification
   - representation-learning
 created: "2026-05-27"
-updated: "2026-09-19"
+updated: "2026-12-07"
 ---
 
 # Self-Supervised Learning（自监督学习）
@@ -190,3 +190,8 @@ updated: "2026-09-19"
 | 论文或报告 | 关联与适用条件 |
 | --- | --- |
 | [[03-paper-notes/2025-NIPS-Self-Supervised_Learning_of_Graph_Representations_for_Network_Intrusion_Detection\|GraphIDS]] | 正常流训练，掩码作用于注意力连边。模型选择和阈值使用带标签的验证集（§4.3–4.5）。 |
+
+## 2026-12-07　新入库论文
+
+- [[03-paper-notes/2026-TDSC-AURORA-ETC__Lifelong_Encrypted_Traffic_Classification_Through_Self-Supervised_Pretraining_and_AutoML-Guided_Adaptation|AURORA-ETC]]（TDSC 2026）。在 AURORA-ETC Table III 的共享表征纵向对照中，ISCX-VPN 和 ISCX-Tor 于 W24 的 macro-F1 分别为 93.8% 和 89.5%。 PDF 第 13 页，§VI-A，Table III。候选 `EV-20261207-0702`。
+- [[03-paper-notes/2026-TIFS-IPv6_Address_Correlation_Attacks_on_Encrypted_Traffic_via_Self-Supervised_Contrastive_Learning|6Falcon]]（TIFS 2026）。6Falcon 在 D1 取 100 个标注 IPv6 地址适配、D5 测试时报告地址对 Recall 0.9134、F1 0.9201，真值依赖既有可标注子集。 PDF 第 9–10 页，§VI-A–B，Tables V–VI。候选 `EV-20261207-0714`。

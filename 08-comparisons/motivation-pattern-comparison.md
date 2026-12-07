@@ -2,7 +2,7 @@
 type: comparison
 name: motivation-pattern-comparison
 created: "2026-06-01"
-updated: "2026-10-21"
+updated: "2026-12-07"
 ---
 
 # 研究动机模式横向对比表
@@ -172,3 +172,22 @@ updated: "2026-10-21"
 | [[03-paper-notes/2026-S&P-Descriptors_of_Exposure__Undermining_Tor_Anonymity_Through_Exploiting_Descriptor_Flood\|Descriptors of Exposure]] | 2026 | 匿名网络可用性 | 实现与协议相互作用 | 缓存计量偏差 → 进程/服务资源 | 逻辑状态与物理存储 | 资源压力可超出缓存逻辑占用预期 | 组件测量与分配器比较 | 网络层外推需权重和配置 |
 | [[03-paper-notes/2026-FMANO-Toward_Unified_Network_Traffic_Monitoring_Using_SIR\|SIR]] | 2026 | 流式监测 | 表达与部署差异 | 多语言语义差异 → 统一状态 | 工程与语义 | 有键寄存器自动机可承载代表查询 | 回放语义及编译结构核算 | 五例，硬件吞吐另验 |
 | [[03-paper-notes/2026-TDSC-Trustworthy_Traffic_Analysis_via_Large_Language_Models\|MPA-LLM]] | 2026 | 网络流量矩阵 | 多尺度干扰 | 共享模型受分辨率差异影响 → 阶段解耦 | 架构容量及多任务 | 阶段独立参数和任务条件改善部分任务 | 等数据前作及消融与任务共享 | 跨任务与域存在反例 |
+
+## 2026-12-07　论文动机
+
+| 论文 | 作者如何界定缺口 |
+| --- | --- |
+| [[03-paper-notes/2026-CCS-Brewing_Under_Pressure__More_Realistic_Tor_Flow_Correlation_Considering_Low_FPRs\|ESPRESSO]] | 受控语料中的密集、重复访问可能掩盖真实 Tor 流量在时间、稀疏程度与候选池上的差异。§4 与 §6 先拆清轨迹来源和配对条件，再用独立 CellFlow 对照转换近似，并把低 FPR 与稀有正对纳入实验定义。 |
+| [[03-paper-notes/2026-CCS-Evaluating_Practical_Enumeration_and_Blocking_Attacks_on_the_Snowflake_Circumvention_System\|Snowflake 韧性测量]] | 动态代理池规模很大，同一地址是否仍在网取决于周转时间，因此历史可见记录与即时封锁影响对应不同量。§3–5 把累计覆盖、仍可用代理和会合可用性写成可分开度量的研究问题。 |
+| [[03-paper-notes/2026-CCS-Frequency-Domain_Mixing_Data_Augmentation_for_Malicious_Traffic_Detection\|Frequency-Domain Mixing]] | 采集环境与工具组合有限时，训练流的统计结构覆盖面不足，普通抖动或置换也可能改变原有业务形态。论文在 §3–4 将问题写成怎样选择可扰动的频域成分，同时控制标签相关结构的变化。 |
+| [[03-paper-notes/2026-CCS-Large-Scale_Measurement_and_Real-World_Mitigation_of_Web_Browser_Fingerprinting_in_the_Wild\|Firefox 指纹防护测量]] | 小型自选样本容易高估唯一性，单项特征的高熵也未必转化为组合指纹的边际贡献。§3 由此转向同一人群的样本规模敏感性、OS 分层和去除测量对照，并以群组集中度补充 singleton 比例。 |
+| [[03-paper-notes/2026-CCS-PhantomChannel__A_Parasitic_Covert_Channel_via_a_Parsing-Boundary_Blind_Spot_in_BLE_Link-Layer_Traffic\|PhantomChannel]] | 按规范解码得到的分组是无线观测的一种截取。若检测器仅核对解码字段和普通连接状态，它看到的信息可能少于射频观测。§3、§6 把问题落到这两类观测在不同 BLE 状态下的可比性。 |
+| [[03-paper-notes/2026-CCS-RT-MD__Host-Centric_Real-Time_Detection_of_Multi-Domain_DNS_Data_Exfiltration\|RT-MD]] | 以域为中心的检测单位很难表达同一主机跨域累积的行为，长窗口又会增加响应时间。§3–4 让检测单位与处置对象对齐，并用有界状态避免每个被访问域都成为独立长期状态。 |
+| [[03-paper-notes/2026-CCS-Recovering_Process_Variables_from_Industrial_Network_Traffic_via_Search-Based_Optimization\|PVParser]] | 协议格式推断可以分出字段，实际告警和工艺诊断更关心字段对应哪个过程变量。§2–4 因此加入独立 historian 记录，并分别对照周期发现与变量恢复，以免把任意周期通信当成过程数据真值。 |
+| [[03-paper-notes/2026-CCS-When_Tracking_Learns__Learning-Based_Browser_Fingerprinting_Under_Anti-Fingerprinting_Defenses\|LearnedFP]] | 浏览器输出变化并不自动消除设备特征，多次观测可能保留统计相似性。§3、§5–6 把是否仍可重识别放在匹配图库、可用观测和间隔可比的条件下评估。 |
+| [[03-paper-notes/2026-CCS-sPAR__(Somewhat)Practical_Anonymous_Router\|sPAR]] | Shi–Wu 的 NIAR 给出单路由器模型，但旧设置依赖某一置换，重复多轮会暴露同一顺序或需要重新初始化。§2 把重复多轮、无可信基础设施、可实现密码原语三个要求合成同一系统问题。 |
+| [[03-paper-notes/2026-TDSC-AURORA-ETC__Lifelong_Encrypted_Traffic_Classification_Through_Self-Supervised_Pretraining_and_AutoML-Guided_Adaptation\|AURORA-ETC]] | 固定模型无法持续跟随应用和协议变化，周期性全量更新又会耗费算力和标签并遗忘历史类别。§III–IV 将是否更新、更新多大以及更新后如何交付拆成独立决策。 |
+| [[03-paper-notes/2026-TIFS-IPv6_Address_Correlation_Attacks_on_Encrypted_Traffic_via_Self-Supervised_Contrastive_Learning\|6Falcon]] | 地址标识变化能减少地址本身的追踪，流量行为变化的速度与地址轮换可能不同。§III–VI 将跨期可识别性与标注成本合成问题，并用少样本与持久标注可得性区分任务设定。 |
+| [[03-paper-notes/2026-TIFS-OceanWhisper__A_Covert_Communication_Scheme_for_Time-Varying_Underwater_Acoustic_Channels\|OceanWhisper]] | 时变水下传播同时带来多径和多普勒扩展，固定编码与网格化估计在复杂场景会产生失配。§II–IV 将问题拆成接收端估计误差、码块可靠性、监听侧判断与消息认证。 |
+| [[03-paper-notes/2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffic_Classification\|FlowETC]] | 一条流的大小均值可能相近，方向分布、包大小峰和复用行为仍可区分应用。开放部署中的未知应用比例会变化。论文据此把表征的信息量与接受/拒绝决策拆成两个可独立检验的问题。§I、§IV。 |
+| [[03-paper-notes/2026-TON-Learning_Invariant_Website_Fingerprints_Across_Heterogeneous_Encrypted_Proxy_Environments\|X-EPRINT]] | 同一网站在不同浏览器和加密代理组合中会产生不同的连接行为，故原有同环境成绩不足以衡量隐私风险。§II 用目标环境可识别性定义两个任务，避免把少量目标标注和严格域外留出混写为一项泛化能力。 |

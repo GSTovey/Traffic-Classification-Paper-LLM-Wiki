@@ -158,3 +158,13 @@ related_methods:
 | 2025 | [[03-paper-notes/2025-NIPS-Self-Supervised_Learning_of_Graph_Representations_for_Network_Intrusion_Detection\|GraphIDS]] | 条件支持及反例 | T-MAE、SimpleAE 和外部基线表随 v2、v3 变化 | §4.6 表 3 | EV-20261118-GRAPH-CAL · pending_review |
 | 2026 | [[03-paper-notes/2026-TON-Post-Sketch_Machine_Learning_for_Accurate_Flow-Size_Estimation_Across_Sketch_Structures\|PS-ML]] | 相邻任务 | 查询状态能否提供可用差异取决于计数碰撞，目标为流大小 | §VII-C/D 图 6、8–9 | EV-20261118-PSML-READ · pending_review |
 <!-- evidence-governance:archive:end -->
+
+## 2026-12-07　待审核证据
+
+三个研究的证据范围分别是行为特征消融、匹配表示后的适配和 OOD 训练增强。跨论文比较需先统一观测字段、目标样本访问、时间折和负类。
+
+| 论文 | 证据与适用范围 | 状态 |
+| --- | --- | --- |
+| [[03-paper-notes/2026-CCS-Frequency-Domain_Mixing_Data_Augmentation_for_Malicious_Traffic_Detection\|Frequency-Domain Mixing]] | `EV-20261207-0703` · 在频域混合论文 D2 的 LSTM 试验中，相较 NoAug，增强提高 F1（0.3865 至 0.9182）并提高实测 FPR（0.0006 至 0.0045）。 | pending_review |
+| [[03-paper-notes/2026-TDSC-AURORA-ETC__Lifelong_Encrypted_Traffic_Classification_Through_Self-Supervised_Pretraining_and_AutoML-Guided_Adaptation\|AURORA-ETC]] | `EV-20261207-0702` · 在 AURORA-ETC Table III 的共享表征纵向对照中，ISCX-VPN 和 ISCX-Tor 于 W24 的 macro-F1 分别为 93.8% 和 89.5%。 | pending_review |
+| [[03-paper-notes/2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffic_Classification\|FlowETC]] | `EV-20261207-0701` · FlowETC 在 Appsniffer 原始侧流量 Table V 的 F1 为 0.9242，去掉包大小分布或流复用特征分别为 0.9150 和 0.9196。 | pending_review |

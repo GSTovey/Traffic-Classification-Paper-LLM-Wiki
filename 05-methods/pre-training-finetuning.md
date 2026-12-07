@@ -10,7 +10,7 @@ tags:
   - foundation-model
   - traffic-analysis
 created: "2026-05-27"
-updated: "2026-09-19"
+updated: "2026-12-07"
 ---
 
 # Pre-training and Fine-tuning（预训练-微调范式）
@@ -166,3 +166,7 @@ Pre-training and Fine-tuning（预训练-微调范式）是一种两阶段学习
 | 论文或报告 | 关联与适用条件 |
 | --- | --- |
 | [[03-paper-notes/2025-arXiv-Versatile_yet_Efficient_Network_Traffic_Analysis__Offloading_Network_Foundation_Model_to_SmartNIC\|Nepco]] | 以较早且不同来源的数据做 MLM，再对各任务微调。前缀、字段遮蔽与硬件成本需与性能同报。 |
+
+## 2026-12-07　新入库论文
+
+- [[03-paper-notes/2026-TDSC-AURORA-ETC__Lifelong_Encrypted_Traffic_Classification_Through_Self-Supervised_Pretraining_and_AutoML-Guided_Adaptation|AURORA-ETC]]（TDSC 2026）。在 AURORA-ETC Table III 的共享表征纵向对照中，ISCX-VPN 和 ISCX-Tor 于 W24 的 macro-F1 分别为 93.8% 和 89.5%。 PDF 第 13 页，§VI-A，Table III。候选 `EV-20261207-0702`。

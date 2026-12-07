@@ -4,7 +4,7 @@ name: website-fingerprinting-defense
 aliases: [网站指纹防御, Website Fingerprinting Defenses]
 tags: [website-fingerprinting, anonymity, evaluation]
 created: "2026-11-19"
-updated: "2026-11-19"
+updated: "2026-12-07"
 ---
 
 # 网站指纹防御
@@ -43,3 +43,8 @@ updated: "2026-11-19"
 ## 7. 研究中的使用方式
 
 比较网站指纹防御时，同时引用其识别指标与开销，记录训练、校准、测试和背景的分母。比较跨域性能时先检查样本与观察单位是否共享。
+
+## 2026-12-07　新入库论文
+
+- [[03-paper-notes/2026-CCS-Large-Scale_Measurement_and_Real-World_Mitigation_of_Web_Browser_Fingerprinting_in_the_Wild|Firefox 指纹防护测量]]（CCS 2026）。按 Firefox 发布遥测和 Fingerprint Pro 模型，Firefox 143 对应防护把截面唯一客户端比例从约 75% 降至 46%。 PDF 第 9 页，§4.2，Fig. 4。候选 `EV-20261207-0706`。
+- [[03-paper-notes/2026-CCS-When_Tracking_Learns__Learning-Based_Browser_Fingerprinting_Under_Anti-Fingerprinting_Defenses|LearnedFP]]（CCS 2026）。LearnedFP 在 Fig. 4 的匹配跨期对照及 1,022 设备图库上报告 Top-1 12.59%，DRAWNAPART 为 4.44%。 DRAWNAPART 4.44%。候选 `EV-20261207-0713`。

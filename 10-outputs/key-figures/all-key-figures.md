@@ -1,7 +1,7 @@
 ---
 title: Key Framework & Architecture Figures
-generated: 2026-11-18
-paper_count: 344
+generated: 2026-12-07
+paper_count: 349
 ---
 
 # Key Framework & Architecture Figures
@@ -3091,5 +3091,51 @@ paper_count: 344
 
 **Fig. 5** — Fig. 5. Confirmatory system comparison on the same 2,300-flow evaluation set. (a) Macro-F1 under a shared proxy gate. (b) Native end-to-end macro-F1. The plotted NESTTOR result uses proxy-conditioned inner thresholds. Applying $\tau _ { Q } = 0 . 4 8 5$ and $\tau _ { T } = 0 . 2 2 5$ uniformly gives 99.41% macro-F1 and 0.70% Pure Proxy FPR; Table III compares both rules.
 ![2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traffic_with_Factorized_Decisions Fig. 5](images/2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traffic_with_Factorized_Decis__Fig__5__db0a66a61910812e.jpg)
+
+---
+
+## 2026-CCS-Frequency-Domain_Mixing_Data_Augmentation_for_Malicious_Traffic_Detection
+[[03-paper-notes/2026-CCS-Frequency-Domain_Mixing_Data_Augmentation_for_Malicious_Traffic_Detection|Frequency-Domain Mixing]]
+
+**Figure 6** · Figure 6: Results of the ablation study. For better visualization, the FPR axis may start from negative values.
+![Figure 6](images/2026-CCS-Frequency-Domain_Mixing_Data_Augmentation_for_Malicious_Traffic_Detecti__Figure_6__bc76b42f2b794594.jpg)
+
+---
+
+## 2026-CCS-Large-Scale_Measurement_and_Real-World_Mitigation_of_Web_Browser_Fingerprinting_in_the_Wild
+[[03-paper-notes/2026-CCS-Large-Scale_Measurement_and_Real-World_Mitigation_of_Web_Browser_Fingerprinting_in_the_Wild|Firefox 指纹防护测量]]
+
+**Figure 4** · Firefox 防护阶段的唯一性与 Simpson 群组指数，来自原文 Fig. 4。
+![Figure 4](images/2026-CCS-Large-Scale_Measurement_and_Real-World_Mitigation_of_Web_Browser_Finger__Figure__f5fc2ea4c913c453.jpg)
+
+---
+
+## 2026-CCS-RT-MD__Host-Centric_Real-Time_Detection_of_Multi-Domain_DNS_Data_Exfiltration
+[[03-paper-notes/2026-CCS-RT-MD__Host-Centric_Real-Time_Detection_of_Multi-Domain_DNS_Data_Exfiltration|RT-MD]]
+
+**Figure 2** · Figure 2: Overview of RT-MD. When a host sends a DNS query, (1) We extract the subdomain and attribution domain. (2) If th attribution domain is allowlisted, continue the query. (3) Otherwise, we retrieve or create an ITM for this host. (4) The Bloom filter in the ITM maintains whether or not the query name has already been queried by this host to avoid over-counting. (5) We quantify the amount of potentially exfiltrated information diferently for conventional and RDNS queries. (6) The quantified amount of information is added to the counter. (7) We update the domain tracker to track top-� suspicious domains. (8-9) We generate an alert containing the host, counter, and top-� suspicious domains if the average exfiltrating rate �/� exceeds �.
+![Figure 2](images/2026-CCS-RT-MD__Host-Centric_Real-Time_Detection_of_Multi-Domain_DNS_Data_Exfilt__Figure_2__17d75e3d3ee3a33b.jpg)
+
+---
+
+## 2026-CCS-sPAR__(Somewhat)Practical_Anonymous_Router
+[[03-paper-notes/2026-CCS-sPAR__(Somewhat)Practical_Anonymous_Router|sPAR]]
+
+**Figure 2(a)** · sPAR 匿名广播的单路由抽象。
+![Figure 2(a)](images/2026-CCS-sPAR___Somewhat_Practical_Anonymous_Router__Figure__08030a9d9e68cc3d.jpg)
+
+**Figure 2(d)** · 比较背景中的 DC-net 点对点模型。
+![Figure 2(d)](images/2026-CCS-sPAR___Somewhat_Practical_Anonymous_Router__Figure__ccd2aa1703174c08.jpg)
+
+---
+
+## 2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffic_Classification
+[[03-paper-notes/2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffic_Classification|FlowETC]]
+
+**Fig. 1** · Fig. 1. The end-to-end classification pipeline from feature modeling to adaptive decision.
+![Fig. 1](images/2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffi__Fig__1__e554ab50ef43126f.jpg)
+
+**Fig. 2** · Fig. 2. Illustration of the construction process in Step 3, where packet-size distribution features are transformed into vectors.
+![Fig. 2](images/2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffi__Fig__2__fcfb0a3099789d17.jpg)
 
 ---

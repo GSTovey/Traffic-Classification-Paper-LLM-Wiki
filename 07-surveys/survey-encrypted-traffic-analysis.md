@@ -3,7 +3,7 @@ type: survey
 topic: "Encrypted Traffic Analysis（加密流量分析综述）"
 status: evolving
 created: "2026-05-27"
-updated: "2026-10-21"
+updated: "2026-12-07"
 ---
 
 # Encrypted Traffic Analysis（加密流量分析综述）
@@ -514,3 +514,13 @@ TrafficMoE (2026) 提出了解耦-过滤-聚合（DFA）范式，首次将稀疏
 | [[03-paper-notes/2026-S&P-SaTor__Exploring_Satellite_Routing_in_Tor_to_Reduce_Latency\|SaTor]] | 卫星/地面 RTT 实测校准与部署仿真。给时序特征提供异构路径变量，未直接评估分类或关联。 |
 | [[03-paper-notes/2026-TDSC-CryptoFormer__Multi-Currency_Traffic_Classification_Via_Two-Stage_Transformer_Architecture\|CryptoFormer]] | 短会话的内容/行为融合，作者在混合明密文的多币种基准上报告 macro F1 95.02%。 |
 | [[03-paper-notes/2026-COSINT-北邮时金桥\|COSINT 汇报]] | DHOR 第 18–31 页涉及背景尾部和拒判，关联 HAD 的正常性漂移与 GraphIDS 的阈值条件。DHBCorr 第 46–51 页按候选对测量，关联 SaTor 的 RTT 变量及 Nepco、PS-ML 的成本分解。 |
+
+## 2026-12-07　新入库论文
+
+- [[03-paper-notes/2026-CCS-Brewing_Under_Pressure__More_Realistic_Tor_Flow_Correlation_Considering_Low_FPRs|ESPRESSO]]（CCS 2026）。ESPRESSO 在 GTTCorr-All 的 ROC 上于候选对 FPR 10⁻⁵ 处报告 TPR 0.660（阈值协议）和 0.880（MLP 协议），该测试入口侧为转换轨迹。 PDF 第 9 页，§7.2，Fig. 7(a)。候选 `EV-20261207-0709`。
+- [[03-paper-notes/2026-CCS-Evaluating_Practical_Enumeration_and_Blocking_Attacks_on_the_Snowflake_Circumvention_System|Snowflake 韧性测量]]（CCS 2026）。Snowflake 论文在 2025 年 5–6 月 48 天有界测量中累计观测到超过 21,000 个代理 IP，涉及近 1,000 个 AS。 000 个 AS。候选 `EV-20261207-0710`。
+- [[03-paper-notes/2026-CCS-Recovering_Process_Variables_from_Industrial_Network_Traffic_via_Search-Based_Optimization|PVParser]]（CCS 2026）。PVParser Table 4 在明文 SWaT/WADI、35 分钟训练窗及 historian 确认规则下，字段 F1 分别为 0.9859 和 0.9630。 PDF 第 11 页，§4.2，Table 4。候选 `EV-20261207-0712`。
+- [[03-paper-notes/2026-CCS-sPAR__(Somewhat)Practical_Anonymous_Router|sPAR]]（CCS 2026）。sPAR Table 5 在当前 TFHE 后端对 20/100 客户端测得每轮 251.7/6087.9 秒，13.1/318.9 秒为换用 GPU 自举算子的投影值。 PDF 第 12 页，§5.1，Table 5。候选 `EV-20261207-0707`。
+- [[03-paper-notes/2026-TDSC-AURORA-ETC__Lifelong_Encrypted_Traffic_Classification_Through_Self-Supervised_Pretraining_and_AutoML-Guided_Adaptation|AURORA-ETC]]（TDSC 2026）。在 AURORA-ETC Table III 的共享表征纵向对照中，ISCX-VPN 和 ISCX-Tor 于 W24 的 macro-F1 分别为 93.8% 和 89.5%。 PDF 第 13 页，§VI-A，Table III。候选 `EV-20261207-0702`。
+- [[03-paper-notes/2026-TIFS-IPv6_Address_Correlation_Attacks_on_Encrypted_Traffic_via_Self-Supervised_Contrastive_Learning|6Falcon]]（TIFS 2026）。6Falcon 在 D1 取 100 个标注 IPv6 地址适配、D5 测试时报告地址对 Recall 0.9134、F1 0.9201，真值依赖既有可标注子集。 PDF 第 9–10 页，§VI-A–B，Tables V–VI。候选 `EV-20261207-0714`。
+- [[03-paper-notes/2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffic_Classification|FlowETC]]（TON 2026）。FlowETC 在 Appsniffer 原始侧流量 Table V 的 F1 为 0.9242，去掉包大小分布或流复用特征分别为 0.9150 和 0.9196。 PDF 第 12 页，§V-D，Table V。候选 `EV-20261207-0701`。

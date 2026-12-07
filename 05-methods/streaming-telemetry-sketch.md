@@ -2,7 +2,7 @@
 type: method
 name: streaming-telemetry-sketch
 created: "2026-11-18"
-updated: "2026-11-18"
+updated: "2026-12-07"
 ---
 
 # 流量遥测的有界摘要
@@ -27,3 +27,7 @@ Sketch 把大量事件合并到有限状态中，由后续查询恢复计数、�
 | 新增论文 | 联动点 | 证据口径与可迁移结论 |
 | --- | --- | --- |
 | [[03-paper-notes/2026-FMANO-Toward_Unified_Network_Traffic_Monitoring_Using_SIR\|SIR]] | 结构性资源预算 | 当查询由多输入和多键构成时，同时保留逻辑寄存器规模、每键实例状态、队列容量及窗口协同成本。 |
+
+## 2026-12-07　新入库论文
+
+- [[03-paper-notes/2026-CCS-RT-MD__Host-Centric_Real-Time_Detection_of_Multi-Domain_DNS_Data_Exfiltration|RT-MD]]（CCS 2026）。RT-MD 在 GraphTunnel 混合背景、目标 FPR 0.001 的校准条件下，Table 2 报告主机级 TPR 0.9474 与实测 FPR 0.0007。 PDF 第 10 页，§5.3，Table 2。候选 `EV-20261207-0704`。

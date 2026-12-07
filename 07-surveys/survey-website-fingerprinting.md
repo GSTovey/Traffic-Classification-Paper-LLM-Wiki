@@ -3,7 +3,7 @@ type: survey
 topic: "Website Fingerprinting"
 status: evolving
 created: "2026-05-27"
-updated: "2026-09-19"
+updated: "2026-12-07"
 ---
 
 # 网站指纹识别综述 (Survey: Website Fingerprinting)
@@ -409,3 +409,9 @@ updated: "2026-09-19"
 - [[2026-USENIX-Towards_Practical_Few-shot_Multi-tab_Website_Fingerprinting]]（USENIX Security 2026）：L3 笔记已完成；方法、实验、局限和证据边界见单篇笔记。
 
 **使用边界**：上述入口用于定位论文和方法，不把单篇作者声称直接当作领域共识；数值结果须回到对应 MinerU 原文核对。
+
+## 2026-12-07　新入库论文
+
+- [[03-paper-notes/2026-CCS-Large-Scale_Measurement_and_Real-World_Mitigation_of_Web_Browser_Fingerprinting_in_the_Wild|Firefox 指纹防护测量]]（CCS 2026）。按 Firefox 发布遥测和 Fingerprint Pro 模型，Firefox 143 对应防护把截面唯一客户端比例从约 75% 降至 46%。 PDF 第 9 页，§4.2，Fig. 4。候选 `EV-20261207-0706`。
+- [[03-paper-notes/2026-CCS-When_Tracking_Learns__Learning-Based_Browser_Fingerprinting_Under_Anti-Fingerprinting_Defenses|LearnedFP]]（CCS 2026）。LearnedFP 在 Fig. 4 的匹配跨期对照及 1,022 设备图库上报告 Top-1 12.59%，DRAWNAPART 为 4.44%。 DRAWNAPART 4.44%。候选 `EV-20261207-0713`。
+- [[03-paper-notes/2026-TON-Learning_Invariant_Website_Fingerprints_Across_Heterogeneous_Encrypted_Proxy_Environments|X-EPRINT]]（TON 2026）。X-EPRINT 在 CE-450×6 的目标环境完全留出实验中报告平均 F1 0.783，较该实验最强对照高 16.2%。 PDF 第 13 页，§V-D，Table VI。候选 `EV-20261207-0705`。

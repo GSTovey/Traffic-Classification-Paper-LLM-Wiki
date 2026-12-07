@@ -14,7 +14,7 @@ tags:
   - network-security
   - privacy
 created: "2026-06-15"
-updated: "2026-10-21"
+updated: "2026-12-07"
 ---
 
 # Anonymous Traffic Identification（匿名流量识别）
@@ -141,3 +141,10 @@ updated: "2026-10-21"
 | 新增论文 | 联动点 | 证据口径与可迁移结论 |
 | --- | --- | --- |
 | [[03-paper-notes/2026-S&P-Descriptors_of_Exposure__Undermining_Tor_Anonymity_Through_Exploiting_Descriptor_Flood\|Descriptors of Exposure]] | 服务层观测缺失 | 跟踪服务可用性时区分组件实测与网络覆盖估计，按共识选择权重理解样本缺失。与 SaTor 的 RTT 分层并列解释。 |
+
+## 2026-12-07　新入库论文
+
+- [[03-paper-notes/2026-CCS-Brewing_Under_Pressure__More_Realistic_Tor_Flow_Correlation_Considering_Low_FPRs|ESPRESSO]]（CCS 2026）。ESPRESSO 在 GTTCorr-All 的 ROC 上于候选对 FPR 10⁻⁵ 处报告 TPR 0.660（阈值协议）和 0.880（MLP 协议），该测试入口侧为转换轨迹。 PDF 第 9 页，§7.2，Fig. 7(a)。候选 `EV-20261207-0709`。
+- [[03-paper-notes/2026-CCS-Evaluating_Practical_Enumeration_and_Blocking_Attacks_on_the_Snowflake_Circumvention_System|Snowflake 韧性测量]]（CCS 2026）。Snowflake 论文在 2025 年 5–6 月 48 天有界测量中累计观测到超过 21,000 个代理 IP，涉及近 1,000 个 AS。 000 个 AS。候选 `EV-20261207-0710`。
+- [[03-paper-notes/2026-CCS-sPAR__(Somewhat)Practical_Anonymous_Router|sPAR]]（CCS 2026）。sPAR Table 5 在当前 TFHE 后端对 20/100 客户端测得每轮 251.7/6087.9 秒，13.1/318.9 秒为换用 GPU 自举算子的投影值。 PDF 第 12 页，§5.1，Table 5。候选 `EV-20261207-0707`。
+- [[03-paper-notes/2026-TIFS-IPv6_Address_Correlation_Attacks_on_Encrypted_Traffic_via_Self-Supervised_Contrastive_Learning|6Falcon]]（TIFS 2026）。6Falcon 在 D1 取 100 个标注 IPv6 地址适配、D5 测试时报告地址对 Recall 0.9134、F1 0.9201，真值依赖既有可标注子集。 PDF 第 9–10 页，§VI-A–B，Tables V–VI。候选 `EV-20261207-0714`。

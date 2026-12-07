@@ -147,3 +147,11 @@ related_methods:
 | 2026 | Drift-Aware Adaptive Website Fingerprinting | TDSC | 扩展/待核验 | 摘要报告的方法、条件和结果需与正文评估协议对齐 |
 | 2026 | Fooling Multi-Tab Browsing: Few-Shot Website Fingerprinting Attacks and Lightweight Obfuscation Defenses | TDSC | 扩展/待核验 | 摘要报告的方法、条件和结果需与正文评估协议对齐 |
 <!-- evidence-governance:archive:end -->
+
+## 2026-12-07　待审核证据
+
+X-EPRINT 补充代理和浏览器差异下的网站识别证据。原文目标环境的样本权限及阈值划分需要随结果引用。
+
+| 论文 | 证据与适用范围 | 状态 |
+| --- | --- | --- |
+| [[03-paper-notes/2026-TON-Learning_Invariant_Website_Fingerprints_Across_Heterogeneous_Encrypted_Proxy_Environments\|X-EPRINT]] | `EV-20261207-0705` · X-EPRINT 在 CE-450×6 的目标环境完全留出实验中报告平均 F1 0.783，较该实验最强对照高 16.2%。 | pending_review |

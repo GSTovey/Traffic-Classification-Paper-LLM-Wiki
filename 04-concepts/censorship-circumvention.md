@@ -15,7 +15,7 @@ tags:
   - traffic-analysis
   - tunnel-detection
 created: "2026-06-21"
-updated: "2026-09-19"
+updated: "2026-12-07"
 ---
 
 # Censorship Circumvention（审查规避）
@@ -143,3 +143,8 @@ Censorship Circumvention（审查规避）是指绕过国家级互联网审查�
 | 新增论文 | 联动点 | 证据口径与可迁移结论 |
 | --- | --- | --- |
 | [[03-paper-notes/2026-S&P-CenRL__A_Framework_for_Performing_Intelligent_Censorship_Measurements\|CenRL]] | 观察范围与选择策略 | 真实测量中 Top–10K 的自适应选点和仅前 2,000 名的静态对照使用相同测量次数。发现量比较需写清候选域与观测点。 |
+
+## 2026-12-07　新入库论文
+
+- [[03-paper-notes/2026-CCS-Evaluating_Practical_Enumeration_and_Blocking_Attacks_on_the_Snowflake_Circumvention_System|Snowflake 韧性测量]]（CCS 2026）。Snowflake 论文在 2025 年 5–6 月 48 天有界测量中累计观测到超过 21,000 个代理 IP，涉及近 1,000 个 AS。 000 个 AS。候选 `EV-20261207-0710`。
+- [[03-paper-notes/2026-CCS-sPAR__(Somewhat)Practical_Anonymous_Router|sPAR]]（CCS 2026）。sPAR Table 5 在当前 TFHE 后端对 20/100 客户端测得每轮 251.7/6087.9 秒，13.1/318.9 秒为换用 GPU 自举算子的投影值。 PDF 第 12 页，§5.1，Table 5。候选 `EV-20261207-0707`。

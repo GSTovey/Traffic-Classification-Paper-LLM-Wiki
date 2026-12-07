@@ -2,7 +2,7 @@
 type: comparison
 name: method-comparison-table
 created: "2026-05-27"
-updated: "2026-10-21"
+updated: "2026-12-07"
 ---
 
 # Method Comparison Table
@@ -344,3 +344,22 @@ updated: "2026-10-21"
 | [[03-paper-notes/2026-S&P-Descriptors_of_Exposure__Undermining_Tor_Anonymity_Through_Exploiting_Descriptor_Flood\|Descriptors of Exposure]] | 逻辑缓存、RSS、服务成功率和共识权重各自回答不同问题。测量与模型的区别直接影响网络层外推。§2.4、§6、附录 C.4。 |
 | [[03-paper-notes/2026-FMANO-Toward_Unified_Network_Traffic_Monitoring_Using_SIR\|SIR]] | 窗口标记、输入顺序与资源计数皆为显式条件。静态寄存器统计不能替代并发状态和设备吞吐。PDF 第 4–6 页。 |
 | [[03-paper-notes/2026-TDSC-Trustworthy_Traffic_Analysis_via_Large_Language_Models\|MPA-LLM]] | 统一接口与联合训练是两个实验设定。取消阶段参数的损失大小以及联合任务收益均随域和任务而变。§III-C/G、§IV-E/H。 |
+
+## 2026-12-07　论文方法与评估
+
+| 论文 | 任务 | 方法类别 | 输入 | 作者报告与范围 | 产物可用性 |
+| --- | --- | --- | --- | --- | --- |
+| [[03-paper-notes/2026-CCS-Brewing_Under_Pressure__More_Realistic_Tor_Flow_Correlation_Considering_Low_FPRs\|ESPRESSO]] | Tor 双侧流关联隐私风险评估 | 相关轨迹基准与密度感知序列表示 | 双侧 Tor cell 方向与时间表征，以及用于实验配对的参考真值。 | ESPRESSO 在 GTTCorr-All 的 ROC 上于候选对 FPR 10⁻⁵ 处报告 TPR 0.660（阈值协议）和 0.880（MLP 协议），该测试入口侧为转换轨迹。 | unknown |
+| [[03-paper-notes/2026-CCS-Evaluating_Practical_Enumeration_and_Blocking_Attacks_on_the_Snowflake_Circumvention_System\|Snowflake 韧性测量]] | 审查规避基础设施的隐私和可达性评估 | 有界线上测量、仿真与防护权衡 | 有界测量下的代理可见性汇总与仿真中的周转、会话和会合统计。 | Snowflake 论文在 2025 年 5–6 月 48 天有界测量中累计观测到超过 21,000 个代理 IP，涉及近 1,000 个 AS。 | unknown |
+| [[03-paper-notes/2026-CCS-Frequency-Domain_Mixing_Data_Augmentation_for_Malicious_Traffic_Detection\|Frequency-Domain Mixing]] | 跨分布恶意流量二分类 | 频域混合与跨类线性增强 | 包长序列。部分底层检测器额外使用方向和包间隔，依模型配置。 | 在频域混合论文 D2 的 LSTM 试验中，相较 NoAug，增强提高 F1（0.3865 至 0.9182）并提高实测 FPR（0.0006 至 0.0045）。 | 题录所载地址返回 404 |
+| [[03-paper-notes/2026-CCS-Large-Scale_Measurement_and_Real-World_Mitigation_of_Web_Browser_Fingerprinting_in_the_Wild\|Firefox 指纹防护测量]] | 浏览器指纹唯一性测量与防护评估 | 人群遥测、去除单项信号与兼容性验证 | 133 项特征对应的 708 项浏览器测量，评估按三个商业指纹服务的模型计算。 | 按 Firefox 发布遥测和 Fingerprint Pro 模型，Firefox 143 对应防护把截面唯一客户端比例从约 75% 降至 46%。 | 可访问 |
+| [[03-paper-notes/2026-CCS-PhantomChannel__A_Parasitic_Covert_Channel_via_a_Parsing-Boundary_Blind_Spot_in_BLE_Link-Layer_Traffic\|PhantomChannel]] | BLE 物理发射与解码日志的监测差异评估 | 跨层观察一致性与兼容性验证 | 作者受控实验的无线发射和对应的解析器输出；威胁模型要求事先控制发射端底层固件或射频。 | PhantomChannel 的观测差异在事先控制底层发射的受控试验中得到评估，Table 2 按实现和模式分别覆盖五个 BLE 对端。 | unknown |
+| [[03-paper-notes/2026-CCS-RT-MD__Host-Centric_Real-Time_Detection_of_Multi-Domain_DNS_Data_Exfiltration\|RT-MD]] | 可见 DNS 查询的主机级数据外泄检测 | 主机聚合与概率式计数 | DNS 查询名、查询时间和用于归并客户端的主机标识。 | RT-MD 在 GraphTunnel 混合背景、目标 FPR 0.001 的校准条件下，Table 2 报告主机级 TPR 0.9474 与实测 FPR 0.0007。 | 可访问 |
+| [[03-paper-notes/2026-CCS-Recovering_Process_Variables_from_Industrial_Network_Traffic_via_Search-Based_Optimization\|PVParser]] | 工控明文流量的过程变量暴露测量 | 周期性分析与历史记录约束推断 | 已采工业流量、过程变量时序记录与参考架构/控制周期信息。 | PVParser Table 4 在明文 SWaT/WADI、35 分钟训练窗及 historian 确认规则下，字段 F1 分别为 0.9859 和 0.9630。 | unknown |
+| [[03-paper-notes/2026-CCS-When_Tracking_Learns__Learning-Based_Browser_Fingerprinting_Under_Anti-Fingerprinting_Defenses\|LearnedFP]] | 隐私防护下的浏览器设备重识别评估 | 重复观测下的隐私剩余信号测量 | 浏览器渲染观察、访问轮次和匹配身份参考，实验另测试 Web Audio。 | LearnedFP 在 Fig. 4 的匹配跨期对照及 1,022 设备图库上报告 Top-1 12.59%，DRAWNAPART 为 4.44%。 | unknown |
+| [[03-paper-notes/2026-CCS-sPAR__(Somewhat)Practical_Anonymous_Router\|sPAR]] | 单不可信路由的匿名批处理通信 | 同态加密与多方初始化 | 客户端加密消息、该轮随机性与一次性多方初始化生成的上下文。 | sPAR Table 5 在当前 TFHE 后端对 20/100 客户端测得每轮 251.7/6087.9 秒，13.1/318.9 秒为换用 GPU 自举算子的投影值。 | 可访问 |
+| [[03-paper-notes/2026-TDSC-AURORA-ETC__Lifelong_Encrypted_Traffic_Classification_Through_Self-Supervised_Pretraining_and_AutoML-Guided_Adaptation\|AURORA-ETC]] | 漂移条件下的终身加密流量分类 | 共享表征与分级适配 | 包大小、方向、到达间隔组成的双向流序列。中等漂移更新可查验少量标签，并使用弱标签和历史回放。 | 在 AURORA-ETC Table III 的共享表征纵向对照中，ISCX-VPN 和 ISCX-Tor 于 W24 的 macro-F1 分别为 93.8% 和 89.5%。 | 题录所载地址返回 404 |
+| [[03-paper-notes/2026-TIFS-IPv6_Address_Correlation_Attacks_on_Encrypted_Traffic_via_Self-Supervised_Contrastive_Learning\|6Falcon]] | IPv6 地址轮换的隐私与可关联性评价 | 跨期行为表征与标签效率分析 | TLS 加密流量的可观测行为，按临时地址或跨期样本归并。明文 HTTP 与 TLS 会话标识承担真值构造角色。 | 6Falcon 在 D1 取 100 个标注 IPv6 地址适配、D5 测试时报告地址对 Recall 0.9134、F1 0.9201，真值依赖既有可标注子集。 | unknown |
+| [[03-paper-notes/2026-TIFS-OceanWhisper__A_Covert_Communication_Scheme_for_Time-Varying_Underwater_Acoustic_Channels\|OceanWhisper]] | 水声信道通信可靠性与可观测性评估 | 时延–多普勒估计与信道条件编码 | 水听器阵列的时变观测、测量衰落条件和信道状态估计。 | OceanWhisper 在 Table III 的 Rayleigh 仿真消融中报告索引认证使替换检测率由 0.503 增为 1.000，替换评价使用 300 次独立试次。 | unknown |
+| [[03-paper-notes/2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffic_Classification\|FlowETC]] | 开放世界流级加密应用识别 | 行为表征与类条件决策 | 包方向、大小与到达时序形成的流统计，还使用流复用相关的历史行为。 | FlowETC 在 Appsniffer 原始侧流量 Table V 的 F1 为 0.9242，去掉包大小分布或流复用特征分别为 0.9150 和 0.9196。 | unknown |
+| [[03-paper-notes/2026-TON-Learning_Invariant_Website_Fingerprints_Across_Heterogeneous_Encrypted_Proxy_Environments\|X-EPRINT]] | 跨浏览器和代理的网站访问识别及隐私评估 | 目标条件区分的迁移与域泛化 | 加密流的可观测形态及辅助连接归属，训练支持按浏览器和代理环境分组。 | X-EPRINT 在 CE-450×6 的目标环境完全留出实验中报告平均 F1 0.783，较该实验最强对照高 16.2%。 | 可访问 |

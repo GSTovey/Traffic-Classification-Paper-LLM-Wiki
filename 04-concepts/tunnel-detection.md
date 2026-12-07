@@ -12,7 +12,7 @@ tags:
   - traffic-fingerprinting
   - network-security
 created: "2026-05-27"
-updated: "2026-10-21"
+updated: "2026-12-07"
 ---
 
 # Encrypted Tunnel Detection（加密隧道检测）
@@ -187,3 +187,9 @@ updated: "2026-10-21"
 | 2026 | Feign East, Strike West! Constructing Covert Channel on TLS 1.3 | TIFS | [[2026-TIFS-Feign_East_Strike_West_Constructing_Covert_Channel_on_TLS_1.3]] | DOI: 10.1109/TIFS.2026.3725552；摘要/正文候选证据待审核 |
 | 2026 | InvisiTunnel: Causality-Preserving Covert Communication over DoH through Request Substitution | TIFS | [[2026-TIFS-InvisiTunnel__Causality-Preserving_Covert_Communication_over_DoH_through_Request_Substitution]] | DOI: 10.1109/TIFS.2026.3744608；摘要/正文候选证据待审核 |
 | 2026 | Stego-Vector Driven Simultaneous Covert Channels in Streaming Applications | TIFS | [[2026-TIFS-Stego-Vector_Driven_Simultaneous_Covert_Channels_in_Streaming_Applications]] | DOI: 10.1109/TIFS.2026.3705932；摘要/正文候选证据待审核 |
+
+## 2026-12-07　新入库论文
+
+- [[03-paper-notes/2026-CCS-PhantomChannel__A_Parasitic_Covert_Channel_via_a_Parsing-Boundary_Blind_Spot_in_BLE_Link-Layer_Traffic|PhantomChannel]]（CCS 2026）。PhantomChannel 的观测差异在事先控制底层发射的受控试验中得到评估，Table 2 按实现和模式分别覆盖五个 BLE 对端。 PDF 第 9 页，§6.1–6.2，Tables 1–2。候选 `EV-20261207-0711`。
+- [[03-paper-notes/2026-CCS-RT-MD__Host-Centric_Real-Time_Detection_of_Multi-Domain_DNS_Data_Exfiltration|RT-MD]]（CCS 2026）。RT-MD 在 GraphTunnel 混合背景、目标 FPR 0.001 的校准条件下，Table 2 报告主机级 TPR 0.9474 与实测 FPR 0.0007。 PDF 第 10 页，§5.3，Table 2。候选 `EV-20261207-0704`。
+- [[03-paper-notes/2026-TIFS-OceanWhisper__A_Covert_Communication_Scheme_for_Time-Varying_Underwater_Acoustic_Channels|OceanWhisper]]（TIFS 2026）。OceanWhisper 在 Table III 的 Rayleigh 仿真消融中报告索引认证使替换检测率由 0.503 增为 1.000，替换评价使用 300 次独立试次。 PDF 第 12 页，§V-A，Table III。候选 `EV-20261207-0708`。

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-18T11:10:12.788561",
+  "generated": "2026-12-07",
   "papers": {
     "2008-ICC-Detection_of_Encrypted_Tunnels_Across_Network_Boundaries": {
       "processed_at": "2026-06-15T15:29:33.632597",
@@ -7771,6 +7771,108 @@
           "score": 9,
           "dest_name": "2026-TON-SEDMS__Space-Efficient_Dynamic_Metric_Selection_for_Streaming_Telemetry__Fig__2__4ae85aec85e9385d.jpg",
           "dest_rel": "images/2026-TON-SEDMS__Space-Efficient_Dynamic_Metric_Selection_for_Streaming_Telemetry__Fig__2__4ae85aec85e9385d.jpg"
+        }
+      ]
+    },
+    "2026-CCS-Frequency-Domain_Mixing_Data_Augmentation_for_Malicious_Traffic_Detection": {
+      "processed_at": "2026-12-07T17:21:59.539703",
+      "figures": [
+        {
+          "img_path": "images/bc76b42f2b7945943f97bbb4ca3d9cc48a6f91c00488c74aa193d6e45600505b.jpg",
+          "figure_label": "Figure 6",
+          "caption": [
+            "Figure 6: Results of the ablation study. For better visualization, the FPR axis may start from negative values."
+          ],
+          "sub_type": null,
+          "score": 0,
+          "dest_name": "2026-CCS-Frequency-Domain_Mixing_Data_Augmentation_for_Malicious_Traffic_Detecti__Figure_6__bc76b42f2b794594.jpg",
+          "dest_rel": "images/2026-CCS-Frequency-Domain_Mixing_Data_Augmentation_for_Malicious_Traffic_Detecti__Figure_6__bc76b42f2b794594.jpg"
+        }
+      ]
+    },
+    "2026-CCS-Large-Scale_Measurement_and_Real-World_Mitigation_of_Web_Browser_Fingerprinting_in_the_Wild": {
+      "processed_at": "2026-12-07T17:21:59.540934",
+      "figures": [
+        {
+          "img_path": "images/f5fc2ea4c913c453d87d088cfa5b94a45d6ec4d66c5763b0193cdd9a74c10c61.jpg",
+          "figure_label": "Figure 4",
+          "caption": [
+            "Firefox 防护阶段的唯一性与 Simpson 群组指数，来自原文 Fig. 4。"
+          ],
+          "sub_type": null,
+          "score": 0,
+          "dest_name": "2026-CCS-Large-Scale_Measurement_and_Real-World_Mitigation_of_Web_Browser_Finger__Figure__f5fc2ea4c913c453.jpg",
+          "dest_rel": "images/2026-CCS-Large-Scale_Measurement_and_Real-World_Mitigation_of_Web_Browser_Finger__Figure__f5fc2ea4c913c453.jpg"
+        }
+      ]
+    },
+    "2026-CCS-RT-MD__Host-Centric_Real-Time_Detection_of_Multi-Domain_DNS_Data_Exfiltration": {
+      "processed_at": "2026-12-07T17:21:59.542353",
+      "figures": [
+        {
+          "img_path": "images/17d75e3d3ee3a33beb7d1f43b01355a1847a6a3480a418318948be7020113849.jpg",
+          "figure_label": "Figure 2",
+          "caption": [
+            "Figure 2: Overview of RT-MD. When a host sends a DNS query, (1) We extract the subdomain and attribution domain. (2) If th attribution domain is allowlisted, continue the query. (3) Otherwise, we retrieve or create an ITM for this host. (4) The Bloom filter in the ITM maintains whether or not the query name has already been queried by this host to avoid over-counting. (5) We quantify the amount of potentially exfiltrated information diferently for conventional and RDNS queries. (6) The quantified amount of information is added to the counter. (7) We update the domain tracker to track top-� suspicious domains. (8-9) We generate an alert containing the host, counter, and top-� suspicious domains if the average exfiltrating rate �/� exceeds �."
+          ],
+          "sub_type": null,
+          "score": 12,
+          "dest_name": "2026-CCS-RT-MD__Host-Centric_Real-Time_Detection_of_Multi-Domain_DNS_Data_Exfilt__Figure_2__17d75e3d3ee3a33b.jpg",
+          "dest_rel": "images/2026-CCS-RT-MD__Host-Centric_Real-Time_Detection_of_Multi-Domain_DNS_Data_Exfilt__Figure_2__17d75e3d3ee3a33b.jpg"
+        }
+      ]
+    },
+    "2026-CCS-sPAR__(Somewhat)Practical_Anonymous_Router": {
+      "processed_at": "2026-12-07T17:21:59.544308",
+      "figures": [
+        {
+          "img_path": "images/08030a9d9e68cc3df7e800c2b476a141c0d4dde9c7cc66afb265e1110a109ac4.jpg",
+          "figure_label": "Figure 2(a)",
+          "caption": [
+            "sPAR 匿名广播的单路由抽象。"
+          ],
+          "sub_type": null,
+          "score": 10,
+          "dest_name": "2026-CCS-sPAR___Somewhat_Practical_Anonymous_Router__Figure__08030a9d9e68cc3d.jpg",
+          "dest_rel": "images/2026-CCS-sPAR___Somewhat_Practical_Anonymous_Router__Figure__08030a9d9e68cc3d.jpg"
+        },
+        {
+          "img_path": "images/ccd2aa1703174c083975ec695b1af551ae9ae04d44a7dbcbafa0e6f9c855d6e5.jpg",
+          "figure_label": "Figure 2(d)",
+          "caption": [
+            "比较背景中的 DC-net 点对点模型。"
+          ],
+          "sub_type": null,
+          "score": 10,
+          "dest_name": "2026-CCS-sPAR___Somewhat_Practical_Anonymous_Router__Figure__ccd2aa1703174c08.jpg",
+          "dest_rel": "images/2026-CCS-sPAR___Somewhat_Practical_Anonymous_Router__Figure__ccd2aa1703174c08.jpg"
+        }
+      ]
+    },
+    "2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffic_Classification": {
+      "processed_at": "2026-12-07T17:21:59.549271",
+      "figures": [
+        {
+          "img_path": "images/e554ab50ef43126fae704f45e90fe7e46da98e46894d6ebad2e78187fa5ebda5.jpg",
+          "figure_label": "Fig. 1",
+          "caption": [
+            "Fig. 1. The end-to-end classification pipeline from feature modeling to adaptive decision."
+          ],
+          "sub_type": null,
+          "score": 12,
+          "dest_name": "2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffi__Fig__1__e554ab50ef43126f.jpg",
+          "dest_rel": "images/2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffi__Fig__1__e554ab50ef43126f.jpg"
+        },
+        {
+          "img_path": "images/fcfb0a3099789d17716e1ac1449e87e96ecb3b0453cf8c28a455bff8d63c05dc.jpg",
+          "figure_label": "Fig. 2",
+          "caption": [
+            "Fig. 2. Illustration of the construction process in Step 3, where packet-size distribution features are transformed into vectors."
+          ],
+          "sub_type": null,
+          "score": 8,
+          "dest_name": "2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffi__Fig__2__fcfb0a3099789d17.jpg",
+          "dest_rel": "images/2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffi__Fig__2__fcfb0a3099789d17.jpg"
         }
       ]
     }

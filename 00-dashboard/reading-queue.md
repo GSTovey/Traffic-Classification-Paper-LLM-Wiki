@@ -1,6 +1,6 @@
 # Reading Queue
 
-本页面用于管理知识库中全部 355 篇标准论文的阅读状态。
+本页面用于管理知识库中全部 369 篇标准论文的阅读状态。
 
 ---
 
@@ -460,3 +460,22 @@
 | important | HAD: Hierarchical Adversarial Defense for Network Intrusion Detection | 2026 | L3 | 用特征分区和双编码器距离补充 IDS。严重时间漂移削弱正常参考，小量目标良性样本能在文中部分恢复。 | [[03-paper-notes/2026-TIFS-HAD__Hierarchical_Adversarial_Defense_for_Network_Intrusion_Detection]] |
 | important | Post-Sketch Machine Learning for Accurate Flow-Size Estimation Across Sketch Structures | 2026 | L3 | 保留十一类 sketch 的写入方式，在查询侧用多计数特征和分桶校正估流大小。 | [[03-paper-notes/2026-TON-Post-Sketch_Machine_Learning_for_Accurate_Flow-Size_Estimation_Across_Sketch_Structures]] |
 | important | SEDMS: Space-Efficient Dynamic Metric Selection for Streaming Telemetry in Edge Networks | 2026 | L3 | 逐设备矩阵摘要和协方差误差触发用于遥测指标选择。记录保留率、下游质量与吞吐权衡。 | [[03-paper-notes/2026-TON-SEDMS__Space-Efficient_Dynamic_Metric_Selection_for_Streaming_Telemetry_in_Edge_Networks]] |
+
+## 2026-12-07　新入库论文
+
+| 状态 | 标题 | 年份 | 方向 | 原文 | 笔记 |
+| --- | --- | --- | --- | --- | --- |
+| important | Brewing Under Pressure: More Realistic Tor Flow Correlation Considering Low FPRs | 2026 | Tor 双侧流关联隐私风险评估 | [出版题录](https://doi.org/10.1145/3830454.3846708) | [[03-paper-notes/2026-CCS-Brewing_Under_Pressure__More_Realistic_Tor_Flow_Correlation_Considering_Low_FPRs]] |
+| important | Evaluating Practical Enumeration and Blocking Attacks on the Snowflake Circumvention System | 2026 | 审查规避基础设施的隐私和可达性评估 | [出版题录](https://doi.org/10.1145/3830454.3846627) | [[03-paper-notes/2026-CCS-Evaluating_Practical_Enumeration_and_Blocking_Attacks_on_the_Snowflake_Circumvention_System]] |
+| important | Frequency-Domain Mixing Data Augmentation for Malicious Traffic Detection | 2026 | 跨分布恶意流量二分类 | [[00-inbox/PDFs/2026-CCS-Frequency-Domain_Mixing_Data_Augmentation_for_Malicious_Traffic_Detection.pdf]] | [[03-paper-notes/2026-CCS-Frequency-Domain_Mixing_Data_Augmentation_for_Malicious_Traffic_Detection]] |
+| important | Large-Scale Measurement and Real-World Mitigation of Web Browser Fingerprinting in the Wild | 2026 | 浏览器指纹唯一性测量与防护评估 | [[00-inbox/PDFs/2026-CCS-Large-Scale_Measurement_and_Real-World_Mitigation_of_Web_Browser_Fingerprinting_in_the_Wild.pdf]] | [[03-paper-notes/2026-CCS-Large-Scale_Measurement_and_Real-World_Mitigation_of_Web_Browser_Fingerprinting_in_the_Wild]] |
+| processed | PhantomChannel: A Parasitic Covert Channel via a Parsing-Boundary Blind Spot in BLE Link-Layer Traffic | 2026 | BLE 物理发射与解码日志的监测差异评估 | [出版题录](https://doi.org/10.1145/3830454.3846684) | [[03-paper-notes/2026-CCS-PhantomChannel__A_Parasitic_Covert_Channel_via_a_Parsing-Boundary_Blind_Spot_in_BLE_Link-Layer_Traffic]] |
+| important | RT-MD: Host-Centric Real-Time Detection of Multi-Domain DNS Data Exfiltration | 2026 | 可见 DNS 查询的主机级数据外泄检测 | [出版题录](https://doi.org/10.1145/3830454.3832620) | [[03-paper-notes/2026-CCS-RT-MD__Host-Centric_Real-Time_Detection_of_Multi-Domain_DNS_Data_Exfiltration]] |
+| processed | Recovering Process Variables from Industrial Network Traffic via Search-Based Optimization | 2026 | 工控明文流量的过程变量暴露测量 | [出版题录](https://doi.org/10.1145/3830454.3846584) | [[03-paper-notes/2026-CCS-Recovering_Process_Variables_from_Industrial_Network_Traffic_via_Search-Based_Optimization]] |
+| important | When Tracking Learns: Learning-Based Browser Fingerprinting Under Anti-Fingerprinting Defenses | 2026 | 隐私防护下的浏览器设备重识别评估 | [出版题录](https://doi.org/10.1145/3830454.3846587) | [[03-paper-notes/2026-CCS-When_Tracking_Learns__Learning-Based_Browser_Fingerprinting_Under_Anti-Fingerprinting_Defenses]] |
+| processed | sPAR: (Somewhat) Practical Anonymous Router | 2026 | 单不可信路由的匿名批处理通信 | [[00-inbox/PDFs/2026-CCS-sPAR__(Somewhat)Practical_Anonymous_Router.pdf]] | [[03-paper-notes/2026-CCS-sPAR__(Somewhat)Practical_Anonymous_Router]] |
+| important | AURORA-ETC: Lifelong Encrypted Traffic Classification Through Self-Supervised Pretraining and AutoML-Guided Adaptation | 2026 | 漂移条件下的终身加密流量分类 | [出版题录](https://doi.org/10.1109/tdsc.2026.3753610) | [[03-paper-notes/2026-TDSC-AURORA-ETC__Lifelong_Encrypted_Traffic_Classification_Through_Self-Supervised_Pretraining_and_AutoML-Guided_Adaptation]] |
+| important | IPv6 Address Correlation Attacks on Encrypted Traffic via Self-Supervised Contrastive Learning | 2026 | IPv6 地址轮换的隐私与可关联性评价 | [出版题录](https://doi.org/10.1109/tifs.2026.3757544) | [[03-paper-notes/2026-TIFS-IPv6_Address_Correlation_Attacks_on_Encrypted_Traffic_via_Self-Supervised_Contrastive_Learning]] |
+| processed | OceanWhisper: A Covert Communication Scheme for Time-Varying Underwater Acoustic Channels | 2026 | 水声信道通信可靠性与可观测性评估 | [出版题录](https://doi.org/10.1109/tifs.2026.3750752) | [[03-paper-notes/2026-TIFS-OceanWhisper__A_Covert_Communication_Scheme_for_Time-Varying_Underwater_Acoustic_Channels]] |
+| important | FlowETC: Behavioral Modeling and Adaptive Decision for Encrypted Traffic Classification | 2026 | 开放世界流级加密应用识别 | [[00-inbox/PDFs/2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffic_Classification.pdf]] | [[03-paper-notes/2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffic_Classification]] |
+| important | Learning Invariant Website Fingerprints Across Heterogeneous Encrypted Proxy Environments | 2026 | 跨浏览器和代理的网站访问识别及隐私评估 | [出版题录](https://doi.org/10.1109/ton.2026.3753582) | [[03-paper-notes/2026-TON-Learning_Invariant_Website_Fingerprints_Across_Heterogeneous_Encrypted_Proxy_Environments]] |

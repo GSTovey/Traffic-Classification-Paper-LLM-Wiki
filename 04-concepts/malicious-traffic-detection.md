@@ -4,7 +4,7 @@ name: "Malicious Traffic Detection"
 aliases: ["恶意流量检测", "Malware Traffic Detection", "Malicious Network Traffic Detection"]
 tags: ["network-security", "intrusion-detection", "encrypted-traffic", "machine-learning", "deep-learning"]
 created: "2026-05-27"
-updated: "2026-09-19"
+updated: "2026-12-07"
 ---
 
 # Malicious Traffic Detection
@@ -205,3 +205,8 @@ updated: "2026-09-19"
 | 新增论文 | 联动点 | 证据口径与可迁移结论 |
 | --- | --- | --- |
 | [[03-paper-notes/2026-ICML-Threat2Traffic__Multi-Agent_Environment_Synthesis_for_Malware_Traffic_Generation_from_Threat_Intelligence\|Threat2Traffic]] | 测得的行为与样本标签 | 把样本家族、环境描述有效性和捕获行为分列。一个样本有家族标签时，仍可能缺少独立沙箱所见行为。 |
+
+## 2026-12-07　新入库论文
+
+- [[03-paper-notes/2026-CCS-Frequency-Domain_Mixing_Data_Augmentation_for_Malicious_Traffic_Detection|Frequency-Domain Mixing]]（CCS 2026）。在频域混合论文 D2 的 LSTM 试验中，相较 NoAug，增强提高 F1（0.3865 至 0.9182）并提高实测 FPR（0.0006 至 0.0045）。 PDF 第 10 页，§5.2，Table 2。候选 `EV-20261207-0703`。
+- [[03-paper-notes/2026-CCS-RT-MD__Host-Centric_Real-Time_Detection_of_Multi-Domain_DNS_Data_Exfiltration|RT-MD]]（CCS 2026）。RT-MD 在 GraphTunnel 混合背景、目标 FPR 0.001 的校准条件下，Table 2 报告主机级 TPR 0.9474 与实测 FPR 0.0007。 PDF 第 10 页，§5.3，Table 2。候选 `EV-20261207-0704`。

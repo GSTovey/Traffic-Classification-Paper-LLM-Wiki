@@ -2,7 +2,7 @@
 type: comparison
 name: open-source-registry
 created: "2026-05-29"
-updated: "2026-11-20"
+updated: "2026-12-07"
 ---
 
 # 开源模型/方法注册表
@@ -120,7 +120,10 @@ updated: "2026-11-20"
 | 99 | SEDMS | 2026 | 流式遥测指标选择 | [产物](https://github.com/SyCode2005/SEDMS) | 作者实验实现 | 仓库见说明 | [[03-paper-notes/2026-TON-SEDMS__Space-Efficient_Dynamic_Metric_Selection_for_Streaming_Telemetry_in_Edge_Networks\|SEDMS]] |
 | 100 | TACO | 2026 | 加密流量分类 | [作者仓库](https://github.com/NSSL-SJTU/TaCo) | 代码，README 链接预训练权重并说明数据处理 | Python | [[03-paper-notes/2026-TDSC-Learning_Flow_Semantics_for_Encrypted_Traffic_Analysis_A_Contrastive_Pre-training_Approach\|TACO]] |
 | 101 | HPETC | 2025 | 匿名流量分类 | [作者仓库](https://github.com/MHTTHM/HPETC) | 部分代码备份，完整复现材料待核 | 仓库见说明 | [[03-paper-notes/2025-TON-High_Precision_and_Efficient_Anonymous_Traffic_Classification_in_the_Real-World\|HPETC]] |
-
+| 102 | Firefox 指纹防护测量 | 2026 | 浏览器指纹唯一性测量与防护评估 | [作者仓库](https://github.com/tomrittervg/fingerprinting_paper_artifacts/tree/main/rfp_paper_code) | 防护评估分析代码，未见许可证 | Python | [[03-paper-notes/2026-CCS-Large-Scale_Measurement_and_Real-World_Mitigation_of_Web_Browser_Fingerprinting_in_the_Wild]] |
+| 103 | RT-MD | 2026 | 可见 DNS 查询的主机级数据外泄检测 | [作者仓库](https://github.com/kxxt/rt-md/tree/main/src) | Rust 检测器源码，GPL-3.0 | Rust | [[03-paper-notes/2026-CCS-RT-MD__Host-Centric_Real-Time_Detection_of_Multi-Domain_DNS_Data_Exfiltration]] |
+| 104 | sPAR | 2026 | 单不可信路由的匿名批处理通信 | [作者仓库](https://github.com/HyewonSung/sPAR) | C++/TFHE 原型和论文参数复核说明 | C++ | [[03-paper-notes/2026-CCS-sPAR__(Somewhat)Practical_Anonymous_Router]] |
+| 105 | X-EPRINT | 2026 | 跨浏览器和代理的网站访问识别及隐私评估 | [论文产物说明](https://doi.org/10.1109/ton.2026.3753582) | 作者在 PDF 第 2–3 页列出项目仓库，已核对公开可访问 | unknown | [[03-paper-notes/2026-TON-Learning_Invariant_Website_Fingerprints_Across_Heterogeneous_Encrypted_Proxy_Environments]] |
 
 ---
 
@@ -237,7 +240,7 @@ updated: "2026-11-20"
 
 | 类别 | 数量 |
 |---|---:|
-| 已确认公开产物（本知识库论文） | 101（含 4 项仅数据集公开和 1 项部分代码备份，授权与发布范围逐项记录） |
+| 已确认公开产物（本知识库论文） | 105（含仅公开数据和部分代码的产物，访问与授权按条目记录） |
 | 计划开源 / 待确认 | 9 |
 | 高频对比基线无开源地址 | 20+ |
 | CLET 论文确认有实现但缺地址 | 5 |
@@ -313,3 +316,16 @@ updated: "2026-11-20"
 | --- | --- | --- |
 | [[03-paper-notes/2026-TDSC-CryptoFormer__Multi-Currency_Traffic_Classification_Via_Two-Stage_Transformer_Architecture\|CryptoFormer]] | 作者称发布数据集 | 数据下载地址及可用性，代码 unknown |
 | [[03-paper-notes/2026-ICML-Threat2Traffic__Multi-Agent_Environment_Synthesis_for_Malware_Traffic_Generation_from_Threat_Intelligence\|Threat2Traffic]] | PMLR 出版记录注明作者发布代码和捕获语料 | 语料许可和复用范围 |
+
+## 2026-12-07　产物访问检查
+
+本批确认 4 个公开产物。代码入口可访问性与重用许可分别记载。
+
+| 论文 | 产物状态 |
+| --- | --- |
+| [[03-paper-notes/2026-CCS-Frequency-Domain_Mixing_Data_Augmentation_for_Malicious_Traffic_Detection\|Frequency-Domain Mixing]] | 论文给出的增强实现地址，查询时返回 404。 [论文所载地址](https://github.com/Yebmoon/Freqmix_imp) |
+| [[03-paper-notes/2026-CCS-Large-Scale_Measurement_and_Real-World_Mitigation_of_Web_Browser_Fingerprinting_in_the_Wild\|Firefox 指纹防护测量]] | 防护评估分析代码，未见许可证。[作者产物](https://github.com/tomrittervg/fingerprinting_paper_artifacts/tree/main/rfp_paper_code) |
+| [[03-paper-notes/2026-CCS-RT-MD__Host-Centric_Real-Time_Detection_of_Multi-Domain_DNS_Data_Exfiltration\|RT-MD]] | Rust 检测器源码，GPL-3.0。[作者产物](https://github.com/kxxt/rt-md/tree/main/src) |
+| [[03-paper-notes/2026-CCS-sPAR__(Somewhat)Practical_Anonymous_Router\|sPAR]] | C++/TFHE 原型和论文参数复核说明。[作者产物](https://github.com/HyewonSung/sPAR) |
+| [[03-paper-notes/2026-TDSC-AURORA-ETC__Lifelong_Encrypted_Traffic_Classification_Through_Self-Supervised_Pretraining_and_AutoML-Guided_Adaptation\|AURORA-ETC]] | 论文声明 PyTorch 实现，查询时返回 404。 [论文所载地址](https://github.com/encrypttraffic-class/aurora-etc-pytorch) |
+| [[03-paper-notes/2026-TON-Learning_Invariant_Website_Fingerprints_Across_Heterogeneous_Encrypted_Proxy_Environments\|X-EPRINT]] | 作者在 PDF 第 2–3 页列出项目仓库，已核对公开可访问。 |

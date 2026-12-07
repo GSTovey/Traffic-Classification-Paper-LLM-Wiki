@@ -2,7 +2,7 @@
 type: comparison
 name: dataset-comparison-table
 created: "2026-05-27"
-updated: "2026-10-21"
+updated: "2026-12-07"
 ---
 
 # Dataset Comparison Table
@@ -176,3 +176,20 @@ updated: "2026-10-21"
 | [[03-paper-notes/2026-S&P-A_Context_Is_Worth_a_Thousand_Lies__Evading_Intrusion_Detectors_via_Intelligent_Context_Distortion\|Contorter]] | DARPA E3 分模型核对切分与正例类型。UNICORN、StreamSpot 用图级标签。 | §4、附录 B |
 | [[03-paper-notes/2026-S&P-CenRL__A_Framework_for_Performing_Intelligent_Censorship_Measurements\|CenRL]] | 同候选池的受控比较与不同候选池的实测对照分别汇总。 | §5.1–5.2 |
 | [[03-paper-notes/2026-TDSC-Trustworthy_Traffic_Analysis_via_Large_Language_Models\|MPA-LLM]] | 区分随机插补、连续预测和规则标注异常。联合与分开训练单列。 | §III-G、§IV-D/E |
+
+## 2026-12-07　新增数据与划分口径
+
+| 数据或子集 | 论文 | 规模及构成 | 使用条件 |
+| --- | --- | --- | --- |
+| Appsniffer 原始侧子集 | [[03-paper-notes/2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffic_Classification\|FlowETC]] | 150 应用，原始侧；开放对照为 75 已知、75 仅测试类别 | 先用 Appsniffer 原始流；校园另用锚点。 |
+| AURORA 纵向评估组合 | [[03-paper-notes/2026-TDSC-AURORA-ETC__Lifelong_Encrypted_Traffic_Classification_Through_Self-Supervised_Pretraining_and_AutoML-Guided_Adaptation\|AURORA-ETC]] | 24 个等流数前后不重叠窗 | 复用公开基准并另列校园轨迹；时间戳缺失采用原顺序。 |
+| DoH 环境组合与 CSD | [[03-paper-notes/2026-CCS-Frequency-Domain_Mixing_Data_Augmentation_for_Malicious_Traffic_Detection\|Frequency-Domain Mixing]] | D1–D4 人工环境对照，D5–D6 真实日期划分 | 公开原语料重组；CSD 为作者私有。 |
+| Žiža、GraphTunnel 混合与多域名验证集 | [[03-paper-notes/2026-CCS-RT-MD__Host-Centric_Real-Time_Detection_of_Multi-Domain_DNS_Data_Exfiltration\|RT-MD]] | 约 3507 万／7.81 亿／2.34 万查询，阳性主机 2／19／9 | 三组数据分别为公开、混合和全阳性模拟。 |
+| CE-450×6 | [[03-paper-notes/2026-TON-Learning_Invariant_Website_Fingerprints_Across_Heterogeneous_Encrypted_Proxy_Environments\|X-EPRINT]] | 450 站点 × 六环境 × 每站每环境 50 次 | 在加密代理客户端与服务器间捕获；代理日志辅助真值。 |
+| Correlated GTT23 / Correlated CellFlow | [[03-paper-notes/2026-CCS-Brewing_Under_Pressure__More_Realistic_Tor_Flow_Correlation_Considering_Low_FPRs\|ESPRESSO]] | GTTCorr-All 使用 10,000 训练和 9,000 测试实例 | 转换配对和双侧实测配对各有来源。 |
+| Snowflake 2025 纵向观测 | [[03-paper-notes/2026-CCS-Evaluating_Practical_Enumeration_and_Blocking_Attacks_on_the_Snowflake_Circumvention_System\|Snowflake 韧性测量]] | 48 天累计超过 21,000 个代理 IP | 真实有限观测与仿真数据分开。 |
+| Firefox Release 遥测 2026-03/04 | [[03-paper-notes/2026-CCS-Large-Scale_Measurement_and_Real-World_Mitigation_of_Web_Browser_Fingerprinting_in_the_Wild\|Firefox 指纹防护测量]] | 近 2500 万客户端，133 项特征和 708 项测量 | 按操作系统和浏览器防护阶段统计。 |
+| LearnedFP 众包设备回访 | [[03-paper-notes/2026-CCS-When_Tracking_Learns__Learning-Based_Browser_Fingerprinting_Under_Anti-Fingerprinting_Defenses\|LearnedFP]] | 完整图库 3,303/3,896；跨期与冷启动分设 | 回访真值基于参与者与设备一致性筛选。 |
+| PVParser 三套工业测试床 | [[03-paper-notes/2026-CCS-Recovering_Process_Variables_from_Industrial_Network_Traffic_via_Search-Based_Optimization\|PVParser]] | SWaT、WADI 与 SCADA-N | 字段真值依赖 historian；SCADA-N 用于周期校核。 |
+| IPv6 D1–D5 | [[03-paper-notes/2026-TIFS-IPv6_Address_Correlation_Attacks_on_Encrypted_Traffic_via_Self-Supervised_Contrastive_Learning\|6Falcon]] | 2,492 用户，5,359 临时 IPv6 地址 | 持久标识构建标签；主任务用 TLS 观察。 |
+| 两类海域水声信道场景 | [[03-paper-notes/2026-TIFS-OceanWhisper__A_Covert_Communication_Scheme_for_Time-Varying_Underwater_Acoustic_Channels\|OceanWhisper]] | 近岸 Rician 与外海 Rayleigh 条件 | 实测传播条件驱动仿真。 |

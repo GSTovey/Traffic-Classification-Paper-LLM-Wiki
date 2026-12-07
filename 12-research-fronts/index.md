@@ -1,7 +1,7 @@
 ---
 type: research-front-index
 created: "2026-06-21"
-updated: "2026-11-18"
+updated: "2026-12-07"
 ---
 
 # Research Fronts Index
@@ -67,3 +67,7 @@ updated: "2026-11-18"
 ## 2026-11-18　入库联动
 
 本次向 [[payload-learnability]]、[[multimodal-fusion-strategy]]、[[pretraining-necessity]]、[[representation-vs-shallow]]、[[tokenization-optimal]]、[[tor-over-proxy-low-fpr-detection]] 追加待审核证据。DHOR 与 DHBCorr 的跨论文对照见 [[03-paper-notes/2026-COSINT-北邮时金桥|COSINT 汇报]]。
+
+## 2026-12-07　证据更新
+
+候选证据已登记于 [[pretraining-necessity]]、[[representation-vs-shallow]]、[[tor-over-proxy-low-fpr-detection]]、[[wf-attack-defense-limit]]。逐条审核见 [[00-dashboard/research-review-queue]]。

@@ -1407,3 +1407,14 @@ Next steps:
 - Notes:
   - 355 篇注册论文通过笔记、原文、解析稿及引文的一致性检查。七条前沿严格结构校验通过。支持、挑战和条件不可比三种模拟均只进入候选账本。
   - 旧条目、补齐记录和仍缺 DOI 的数量见 [[quality-check-report]]。标准论文、原始资料和历史记录均保留。
+
+## [2026-12-07] ingest | 14 篇新论文与证据更新
+
+- Added:
+  - 14 篇 L3 论文笔记、对应 PDF 和 MinerU 解析记录。新增 [[04-concepts/browser-fingerprinting]]。
+- Updated:
+  - [[paper-registry]]、[[reading-queue]]、[[research-map]]、[[proposition-index]]、论文比较表、开源注册表、参考文献库与 4 个相关研究前沿。
+- Notes:
+  - 检查输入 15 份。KAN-Vis 与 #338 的 DOI 相同，保留已有条目；频域增强、FlowETC 和 X-EPRINT 的近邻核对为不同论文。
+  - 8 篇全文解析，6 篇首页解析。逐篇对照 PDF 复核结果与适用条件，14 条 v2 证据登记为 `pending_review`。
+  - 公开版包含知识库笔记、索引、题录和具备再分发许可的资料。

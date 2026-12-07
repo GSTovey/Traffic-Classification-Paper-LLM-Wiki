@@ -4,7 +4,7 @@ name: "Encrypted Tunnel Detection"
 aliases: ["加密隧道检测", "Tunnel Traffic Analysis", "VPN/SSH Tunnel Detection"]
 tags: [tunnel-detection, encrypted-tunnel, SSH, VPN, HTTPS-proxy, traffic-separation, statistical-fingerprint]
 created: "2026-05-27"
-updated: "2026-10-21"
+updated: "2026-12-07"
 ---
 
 # Encrypted Tunnel Detection（加密隧道检测）
@@ -166,3 +166,8 @@ Encrypted Tunnel Detection（加密隧道检测）是指识别网络流量中使
 ## 2026-11-18　低基率判定与报告线索
 
 DHOR 的邻域拒判可以作为负类尾部的诊断。单流混淆类的低基率结果、同代理背景下的 ToP 检测和跨点配对需分别标注输出单位。按同等召回及覆盖率比较判定，并检查源阈值在异质背景中的行为。来源见 [[03-paper-notes/2026-COSINT-北邮时金桥|COSINT 汇报]] 第 18–31 页及 [[03-paper-notes/2026-TIFS-HAD__Hierarchical_Adversarial_Defense_for_Network_Intrusion_Detection|HAD]] §VII。
+
+## 2026-12-07　新入库论文
+
+- [[03-paper-notes/2026-CCS-PhantomChannel__A_Parasitic_Covert_Channel_via_a_Parsing-Boundary_Blind_Spot_in_BLE_Link-Layer_Traffic|PhantomChannel]]（CCS 2026）。PhantomChannel 的观测差异在事先控制底层发射的受控试验中得到评估，Table 2 按实现和模式分别覆盖五个 BLE 对端。 PDF 第 9 页，§6.1–6.2，Tables 1–2。候选 `EV-20261207-0711`。
+- [[03-paper-notes/2026-CCS-RT-MD__Host-Centric_Real-Time_Detection_of_Multi-Domain_DNS_Data_Exfiltration|RT-MD]]（CCS 2026）。RT-MD 在 GraphTunnel 混合背景、目标 FPR 0.001 的校准条件下，Table 2 报告主机级 TPR 0.9474 与实测 FPR 0.0007。 PDF 第 10 页，§5.3，Table 2。候选 `EV-20261207-0704`。

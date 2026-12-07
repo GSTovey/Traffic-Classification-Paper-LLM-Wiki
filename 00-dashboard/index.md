@@ -15,8 +15,8 @@
 | 页面 | 说明 |
 |---|---|
 | [[project-overview]] | **项目全景速览** — 任何智能体首次对齐上下文的入口 |
-| [[paper-registry]] | **论文去重注册表** — 355 条注册记录的 DOI/标题索引，新入库前必须比对 |
-| [[reading-queue]] | 论文阅读状态与重要性标记（含 2026-11-18 批次） |
+| [[paper-registry]] | **论文去重注册表** — 369 条注册记录的 DOI/标题索引，新入库前必须比对 |
+| [[reading-queue]] | 论文阅读状态与重要性标记（含 2026-12-07 批次） |
 | [[proposition-index]] | 正式命题、适用范围和待签审索引 |
 | [[front-review-2026-11-18]] | 七条研究前沿审核稿 |
 | [[open-questions]] | 历史开放问题与当前证据缺口 |
@@ -32,7 +32,7 @@
 
 | 目录 | 用途 |
 |---|---|
-| `00-inbox/PDFs/` | 355 篇标准论文的 PDF 原文，另有学术报告 1 份 |
+| `00-inbox/PDFs/` | 369 篇标准论文的 PDF 原文，另有学术报告 1 份 |
 | `01-mineru-output/` | MinerU API 返回的原始解析结果 |
 | `02-parsed-markdown/` | 整理后的 MinerU Markdown 文件 |
 
@@ -42,8 +42,8 @@
 
 | 目录 | 用途 | 当前数量 |
 |---|---|---|
-| `03-paper-notes/` | 单篇论文结构化笔记 | 355 篇，另有学术报告 1 份 |
-| `04-concepts/` | 研究概念页 | 13 个 |
+| `03-paper-notes/` | 单篇论文结构化笔记 | 369 篇，另有学术报告 1 份 |
+| `04-concepts/` | 研究概念页 | 14 个 |
 | `05-methods/` | 方法页 | 10 个 |
 | `06-tasks/` | 任务页 | 9 个 |
 | `07-surveys/` | 综述页 | 5 个 |
@@ -133,7 +133,7 @@
 
 ## 9. 当前状态
 
-- 355 篇注册论文的笔记、原版 PDF、解析稿和引文已逐项对应。其中 142 篇为 L3/L4，另有 1 份 COSINT 学术报告。
+- 369 篇注册论文的笔记、原版 PDF、解析稿和引文已逐项对应。其中 142 篇为 L3/L4，另有 1 份 COSINT 学术报告。
 - 正式研究前沿快照覆盖 7 条前沿。35 条现行命题已按原文范围签审，其中 7 条记为证据不足，2 条仅用于引用 COSINT 报告结果。
 - [[quality-check-report#2026-11-20　全库结构与论文笔记补齐|11 月 20 日全库复核记录]] 包含题录、正文、链接和模拟入库的检查结果。
 - 13 个概念页已创建于 `04-concepts/`。
@@ -143,7 +143,7 @@
 - 5 个对比表已创建于 `08-comparisons/`（含开源注册表和动机/叙事对比）。
 - [[proposition-index|命题索引]] 与 [[contradictions|跨论文关系]] 为现行证据入口。旧文档计数留存于 [[claims-index|历史 Claims]] 和 [[claim-migration-map|迁移清单]]。
 - 9 个研究前沿文件已创建于 `12-research-fronts/`（7 个活跃前沿 + 索引 + 模板）。
-- 参考文献现为 356 条 JSON 与 373 条 BibTeX，全覆盖 355 篇注册论文。未注册的 TrafficSliver 旧记录作为历史引文保留。
+- 参考文献现为 356 条 JSON 与 373 条 BibTeX，全覆盖 369 篇注册论文。未注册的 TrafficSliver 旧记录作为历史引文保留。
 
 ---
 
@@ -173,3 +173,7 @@
 ## 2026-11-18　批次入库（13 篇）
 
 13 篇新论文的入口见 [[reading-queue#2026-11-18　批次入库（13 篇）|阅读队列]]。本批 13 篇均已独立完成 L3 分析，新增联动覆盖流量语料质量、溯源图防御、主动测量、Tor 可用性、遥测编译及流量矩阵。与 DHOR 和 DHBCorr 的交叉阅读见 [[03-paper-notes/2026-COSINT-北邮时金桥|COSINT 学术汇报]] 第 14 节。
+
+## 2026-12-07　批次入口
+
+[[03-paper-notes/2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffic_Classification|FlowETC]]、[[03-paper-notes/2026-TDSC-AURORA-ETC__Lifelong_Encrypted_Traffic_Classification_Through_Self-Supervised_Pretraining_and_AutoML-Guided_Adaptation|AURORA-ETC]]、[[03-paper-notes/2026-CCS-RT-MD__Host-Centric_Real-Time_Detection_of_Multi-Domain_DNS_Data_Exfiltration|RT-MD]]、[[03-paper-notes/2026-TON-Learning_Invariant_Website_Fingerprints_Across_Heterogeneous_Encrypted_Proxy_Environments|X-EPRINT]]、[[03-paper-notes/2026-CCS-Frequency-Domain_Mixing_Data_Augmentation_for_Malicious_Traffic_Detection|Frequency-Domain Mixing]]、[[03-paper-notes/2026-CCS-Brewing_Under_Pressure__More_Realistic_Tor_Flow_Correlation_Considering_Low_FPRs|ESPRESSO]]、[[03-paper-notes/2026-CCS-Large-Scale_Measurement_and_Real-World_Mitigation_of_Web_Browser_Fingerprinting_in_the_Wild|Firefox 指纹防护测量]]。逐篇条目见 [[paper-registry]]；浏览器设备指纹见 [[04-concepts/browser-fingerprinting]]。
