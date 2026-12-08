@@ -121,3 +121,7 @@
 - 跨环境网站访问识别与设备可关联性。[[03-paper-notes/2026-TON-Learning_Invariant_Website_Fingerprints_Across_Heterogeneous_Encrypted_Proxy_Environments|X-EPRINT]] §V 按网站访问作单位，[[03-paper-notes/2026-CCS-Large-Scale_Measurement_and_Real-World_Mitigation_of_Web_Browser_Fingerprinting_in_the_Wild|Firefox 指纹防护测量]] Fig. 4 度量群体单例比例，[[03-paper-notes/2026-CCS-When_Tracking_Learns__Learning-Based_Browser_Fingerprinting_Under_Anti-Fingerprinting_Defenses|LearnedFP]] Fig. 4 在给定图库度量设备回访 Top-1。后两项可以在同一防护人群分别测两个指标；跨代理网站标签属于另一项评估。
 - 低误报关联的候选对与单流检测。[[03-paper-notes/2026-CCS-Brewing_Under_Pressure__More_Realistic_Tor_Flow_Correlation_Considering_Low_FPRs|ESPRESSO]] Fig. 7(a) 是双侧轨迹候选对、GTTCorr-All 的 ROC 工作点。[[03-paper-notes/2026-COSINT-北邮时金桥|COSINT DHBCorr]] 第 48 页 Table 2 汇报双侧候选结果，[[03-paper-notes/2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traffic_with_Factorized_Decisions|NestTor]] Table VI 是单流分类及各自负类分母。前者可用作关联侧的邻近证据，单流冻结门限仍需单独验收。
 - 恶意流量检测中的输入偏移与统计实体。[[03-paper-notes/2026-CCS-Frequency-Domain_Mixing_Data_Augmentation_for_Malicious_Traffic_Detection|Frequency-Domain Mixing]] Tables 2–3 改变流训练数据，误报按负流计算。[[03-paper-notes/2026-CCS-RT-MD__Host-Centric_Real-Time_Detection_of_Multi-Domain_DNS_Data_Exfiltration|RT-MD]] Table 2 按主机汇聚可见 DNS 查询，误报按负主机计算。未来验证可在同一导航主机和同一组负样本下分别比较表示与聚合的贡献。
+
+## 2026-12-08　跨论文融合复核
+
+[[09-claims/contradictions#2026-12-08　跨论文融合复核|七组跨论文融合关系]] 覆盖表征、决策、融合顺序、观测尺度、隐私和部署约束。沿各论文 §9.6 回到原文表图及评估单位。

@@ -30,7 +30,7 @@ relevance: high
 source_access: local-vault
 extraction_scope: title-page
 created: '2026-12-07'
-updated: "2026-12-07"
+updated: '2026-12-08'
 ---
 
 # Evaluating Practical Enumeration and Blocking Attacks on the Snowflake Circumvention System
@@ -67,6 +67,16 @@ updated: "2026-12-07"
 
 动态代理池规模很大，同一地址是否仍在网取决于周转时间，因此历史可见记录与即时封锁影响对应不同量。§3–5 把累计覆盖、仍可用代理和会合可用性写成可分开度量的研究问题。
 
+### 3.4 问题发现路径
+
+§3–5 将代理池韧性分为历史可见性与客户端服务可用性，用受限实地观察估计周转，再用仿真估计会合成功与资源影响。
+
+### 3.5 科学假设形成
+
+周转可使历史累计代理和当前可用集合走出不同趋势。候选防护的收益应体现在独立的会合成功和合法用户中断评价中。
+
+Figs. 2–3 是受限实测，Figs. 7–10 是独立仿真。累积可见 IP 数使用跨天统计，受影响连接与域名使用各自分母。
+
 ## 4. 方法设计
 
 | 输入 | 处理 | 输出 | 目的 |
@@ -78,6 +88,10 @@ updated: "2026-12-07"
 ### 机制与适用条件
 
 当代理周转增加时，历史累计可见地址数可能增加，同时历史记录更快失去对当前合格代理的解释力。§5.2、§7 分别分析这一方向差异和防护选择。累计代理、在线代理和各类抵达请求的相互区别，是可迁移的隐私评估方法。
+
+### 4.5 进一步复核
+
+除了记录覆盖率，需要明确时间是测量窗口、在线保持时间还是客户端等待时间。sPAR 测单批协议延时，Snowflake 测服务的连通性变化，两项可共同提示长尾可用性值得单独验收。比较时使用独立、授权的服务测量和汇总信息。
 
 ## 5. 与其他方法对比
 
@@ -126,6 +140,10 @@ updated: "2026-12-07"
 - [[07-surveys/survey-encrypted-traffic-analysis]]
 - [[08-comparisons/method-comparison-table]]
 - [[08-comparisons/dataset-comparison-table]]
+
+### 9.6 跨论文关联
+
+[[03-paper-notes/2026-CCS-sPAR__(Somewhat)Practical_Anonymous_Router|sPAR]]、[[04-concepts/censorship-circumvention|CensorConcept]]。具体比较见 [[09-claims/contradictions#2026-12-08　跨论文融合复核|实验条件与交叉证据]]。
 
 ## 10. 证据记录
 

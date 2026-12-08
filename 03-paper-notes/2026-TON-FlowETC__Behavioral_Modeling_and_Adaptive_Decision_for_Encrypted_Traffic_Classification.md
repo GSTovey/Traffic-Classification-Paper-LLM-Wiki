@@ -31,7 +31,7 @@ relevance: high
 source_access: open-pdf
 extraction_scope: full
 created: '2026-12-07'
-updated: "2026-12-07"
+updated: '2026-12-08'
 ---
 
 # FlowETC: Behavioral Modeling and Adaptive Decision for Encrypted Traffic Classification
@@ -68,6 +68,16 @@ DBTM 将方向统计、包大小分布和流复用行为编码为流表示。LDA
 
 一条流的大小均值可能相近，方向分布、包大小峰和复用行为仍可区分应用。开放部署中的未知应用比例会变化。论文据此把表征的信息量与接受/拒绝决策拆成两个可独立检验的问题。§I、§IV。
 
+### 3.4 问题发现路径
+
+同一应用在原始侧仍具有方向不对称、大小分布与连接复用结构，但未知应用混入会单独改变接受/拒绝的工作点。作者依次检查行为统计的有效性和决策成本，把表征与分类后拒识分别放入 §IV 和 §V-C。
+
+### 3.5 科学假设形成
+
+在等划分和同一主流程中，加入 PSD 或 FR 可以提升已知类表征的判别力。改变未知类别占比时，历史类条件分数可提供可调的拒识依据。
+
+Table VII 的完整、去 PSD、去 FR 是特征消融。§V-C Fig. 6 另调测试中的未知比例与决策参数。两组实验分别对应表征贡献与决策，Table VIII 的校园 UB-FPR 来自未标注背景。
+
 ## 4. 方法设计
 
 | 输入 | 处理 | 输出 | 目的 |
@@ -83,6 +93,10 @@ DBTM 将方向统计、包大小分布和流复用行为编码为流表示。LDA
 ![[10-outputs/key-figures/images/2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffi__Fig__1__e554ab50ef43126f.jpg]]
 
 图源为论文 Fig. 1。
+
+### 4.5 进一步复核
+
+§IV-C 用折外预测将底模型输出交给堆叠层，目的在于避免元分类器读到用同一样本拟合后得到的训练预测。折外分数与 LDAD 在部署中的已知历史参考是两种信息。复核时应验证折是否按原流及相关连接分组，并保留各方法对目标样本的访问权限。
 
 ## 5. 与其他方法对比
 
@@ -135,6 +149,10 @@ DBTM 将方向统计、包大小分布和流复用行为编码为流表示。LDA
 - [[08-comparisons/method-comparison-table]]
 - [[08-comparisons/dataset-comparison-table]]
 - [[12-research-fronts/representation-vs-shallow]]
+
+### 9.6 跨论文关联
+
+[[03-paper-notes/2026-TDSC-AURORA-ETC__Lifelong_Encrypted_Traffic_Classification_Through_Self-Supervised_Pretraining_and_AutoML-Guided_Adaptation|AURORA-ETC]]、[[03-paper-notes/2026-arXiv-Improving_the_Reliability_of_Anomaly_Detection_for_Encrypted_OPC_UA_Traffic_over_Private_5G|OPC5G]]、[[03-paper-notes/2025-CCS-MM4flow__A_Pre-trained_Multi-modal_Model_for_Versatile_Network_Traffic_Analysis|MM4flow]]。具体比较见 [[09-claims/contradictions#2026-12-08　跨论文融合复核|实验条件与交叉证据]]。
 
 ## 10. 证据记录
 

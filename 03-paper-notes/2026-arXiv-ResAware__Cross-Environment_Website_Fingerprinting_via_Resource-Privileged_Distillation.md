@@ -5,8 +5,8 @@ title_cn: "ResAware: 基于资源特权蒸馏的跨环境网站指纹攻击"
 authors: ["Chongru Fan", "Wei Wang", "Wentao Huang", "Zhenquan Ding", "Jinqiao Shi", "Lei Cui", "Zhiyu Hao", "Xiaochun Yun"]
 year: 2026
 venue: "arXiv 2026"
-doi: unknown
-url: "https://arxiv.org/abs/2605.xxxxx"
+doi: "10.48550/arXiv.2606.17462"
+url: "https://arxiv.org/abs/2606.17462v1"
 pdf: "00-inbox/PDFs/2026-arXiv-ResAware__Cross-Environment_Website_Fingerprinting_via_Resource-Privileged_Distillation.pdf"
 mineru_md: "02-parsed-markdown/2026-arXiv-ResAware__Cross-Environment_Website_Fingerprinting_via_Resource-Privileged_Distillation.md"
 status: processed
@@ -18,7 +18,8 @@ dataset: ["self-collected (160K+ paired samples, 5 months, 6 vantage points, 100
 code: "https://github.com/aimafan123/ResAware"
 relevance: medium
 created: "2026-06-21"
-updated: "2026-06-21"
+updated: "2026-12-08"
+archived_preprint_url: "https://arxiv.org/abs/2606.17462v1"
 ---
 
 # ResAware: Cross-Environment Website Fingerprinting via Resource-Privileged Distillation
@@ -424,3 +425,7 @@ CESM_F(s,t) = 1 - Delta_same^F / Delta_diff^F，衡量特征 F 在跨环境条�
 - alpha 的最优值与学生容量的耦合关系能否通过自适应机制自动调节，而非手动调参？
 - 在资源结构高度动态的场景（频繁 A/B 测试、重度广告注入）中，ResAware 的退化程度如何量化？
 - ResAware 的 LUPI 范式能否推广到其他加密流量分析任务（如恶意流量检测、应用识别）？哪些辅助信息可作为特权信号？
+
+## 2026-12-08　引文与研读版本
+
+当前引文指向已核对的公开预印本 [arXiv:2606.17462v1](https://arxiv.org/abs/2606.17462v1)。本地原稿对应的观察与实验定位沿用原记录。

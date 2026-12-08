@@ -4,7 +4,7 @@ name: "Multi-modal Fusion"
 aliases: ["多模态融合", "跨模态融合", "Cross-Modality Fusion"]
 tags: [multi-modal, feature-fusion, traffic-analysis, deep-learning]
 created: "2026-05-27"
-updated: "2026-09-19"
+updated: "2026-12-08"
 ---
 
 # Multi-modal Fusion（多模态融合）
@@ -130,3 +130,7 @@ updated: "2026-09-19"
 | 论文或报告 | 关联与适用条件 |
 | --- | --- |
 | [[03-paper-notes/2026-TDSC-CryptoFormer__Multi-Currency_Traffic_Classification_Via_Two-Stage_Transformer_Architecture\|CryptoFormer]] | 自适应门控混合包内容与行为表示。对同一协议和明密文分层检查，避免混合平均掩盖某一模态的失效。 |
+
+## 2026-12-08　跨论文融合复核
+
+[[03-paper-notes/2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffic_Classification|FlowETC]] 的 PSD 和 FR 去除检查同源特征的增量。[[03-paper-notes/2025-CCS-MM4flow__A_Pre-trained_Multi-modal_Model_for_Versatile_Network_Traffic_Analysis|MM4flow]] 的包长、字节单视图对照关注独立输入视图及其任务依赖。比较融合算子时，先对齐可见字段与数据分组，再按同骨干和训练预算解释各自消融。[[09-claims/contradictions#2026-12-08　跨论文融合复核|七组跨论文融合关系]]。

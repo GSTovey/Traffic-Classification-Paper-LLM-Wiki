@@ -34,7 +34,7 @@ relevance: high
 source_access: local-vault
 extraction_scope: full
 created: '2026-12-07'
-updated: "2026-12-07"
+updated: '2026-12-08'
 ---
 
 # RT-MD: Host-Centric Real-Time Detection of Multi-Domain DNS Data Exfiltration
@@ -71,6 +71,16 @@ RT-MD 把跨多个域名的可疑查询归并到同一主机，使用近似计�
 
 以域为中心的检测单位很难表达同一主机跨域累积的行为，长窗口又会增加响应时间。§3–4 让检测单位与处置对象对齐，并用有界状态避免每个被访问域都成为独立长期状态。
 
+### 3.4 问题发现路径
+
+DNS 网关能看到查询，却需要判断哪台主机出现累积异常。§3 把长期按域跟踪的状态开销和跨域分摊问题转成主机单位及可计量信息增量。
+
+### 3.5 科学假设形成
+
+在同一主机真值和误报预算下，汇集主机的跨域证据可以补充按域方法的可见性，并在网关可承受的状态与吞吐约束内运行。
+
+Tables 1–2 分开公开、混合、全阳性三类语料及可接受和实测 FPR。Table 3 在同机测吞吐和内存，UniqD 的吞吐比 RT-MD 高，因此只能引用实际检测与资源的折衷。
+
 ## 4. 方法设计
 
 | 输入 | 处理 | 输出 | 目的 |
@@ -86,6 +96,10 @@ RT-MD 把跨多个域名的可疑查询归并到同一主机，使用近似计�
 ![[10-outputs/key-figures/images/2026-CCS-RT-MD__Host-Centric_Real-Time_Detection_of_Multi-Domain_DNS_Data_Exfilt__Figure_2__17d75e3d3ee3a33b.jpg]]
 
 图源为论文 Figure 2。
+
+### 4.5 进一步复核
+
+Table 2 在混合 GraphTunnel 背景目标 FPR 0.001 时，RT-MD 与 UniqD 的 TPR 同为 0.9474，实测 FPR 为 0.0007 和 0.0009。若以 19 个正主机计，该 TPR 对应 18/19。把 NAT 后的地址逐条视为终端会使主机分母失真，误报警应按来源映射和可处置单位核对。
 
 ## 5. 与其他方法对比
 
@@ -138,6 +152,10 @@ Rust 检测器源码，GPL-3.0。[作者产物](https://github.com/kxxt/rt-md/tr
 - [[07-surveys/survey-malicious-traffic-detection]]
 - [[08-comparisons/method-comparison-table]]
 - [[08-comparisons/dataset-comparison-table]]
+
+### 9.6 跨论文关联
+
+[[03-paper-notes/2026-CCS-Frequency-Domain_Mixing_Data_Augmentation_for_Malicious_Traffic_Detection|Frequency-Domain Mixing]]、[[03-paper-notes/2026-CCS-Recovering_Process_Variables_from_Industrial_Network_Traffic_via_Search-Based_Optimization|PVParser]]、[[03-paper-notes/2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffic_Classification|FlowETC]]。具体比较见 [[09-claims/contradictions#2026-12-08　跨论文融合复核|实验条件与交叉证据]]。
 
 ## 10. 证据记录
 

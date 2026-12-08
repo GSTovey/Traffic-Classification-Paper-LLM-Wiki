@@ -8,8 +8,8 @@ authors:
   - Tao Wang
 year: 2026
 venue: "arXiv 2026"
-doi: ""
-url: "https://arxiv.org/abs/2605.xxxxx"
+doi: "10.48550/arXiv.2603.07412"
+url: "https://arxiv.org/abs/2603.07412v1"
 pdf: "00-inbox/PDFs/2026-arXiv-Reality_Check_for_Tor_Website_Fingerprinting_in_the_Open_World.pdf"
 mineru_md: "02-parsed-markdown/2026-arXiv-Reality_Check_for_Tor_Website_Fingerprinting_in_the_Open_World.md"
 status: processed
@@ -24,7 +24,8 @@ research_area: ["网站指纹", "Tor流量分析", "隐私与匿名"]
 task: ["开放世界网站指纹", "Conflux流量分析", "Guard节点攻击"]
 method: ["DF (CNN)", "RF (TAM)", "k-FP", "Tik-Tok", "Holmes"]
 created: "2026-06-21"
-updated: "2026-06-21"
+updated: "2026-12-08"
+archived_preprint_url: "https://arxiv.org/abs/2603.07412v1"
 ---
 
 # Reality Check for Tor Website Fingerprinting in the Open World
@@ -391,3 +392,7 @@ $$F_1 = 2 \cdot \frac{\pi_r \cdot TPR}{\pi_r + TPR}$$
 |------|------|------|
 | 数据集 | https://osf.io/9m8ea/ | 800,000+ traces 数据集 |
 | Tranco List | https://tranco-list.eu/ | 网站排名数据源 |
+
+## 2026-12-08　引文与研读版本
+
+当前引文指向已核对的公开预印本 [arXiv:2603.07412v1](https://arxiv.org/abs/2603.07412v1)。本地原稿对应的观察与实验定位沿用原记录。

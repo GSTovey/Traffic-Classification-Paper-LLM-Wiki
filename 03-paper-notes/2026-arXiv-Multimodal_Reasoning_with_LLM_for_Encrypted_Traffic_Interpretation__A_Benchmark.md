@@ -4,7 +4,7 @@ title_original: "Multimodal Reasoning with LLM for Encrypted Traffic Interpretat
 title_cn: "基于大语言模型多模态推理的加密流量解读：一个基准数据集"
 authors: ["Longgang Zhang", "Xiaowei Fu", "Fuxiang Huang", "Lei Zhang"]
 year: 2026
-venue: "arXiv 2026"
+venue: "TMM"
 doi: "10.1109/tmm.2026.3730256"
 url: "https://doi.org/10.1109/tmm.2026.3730256"
 pdf: "00-inbox/PDFs/2026-arXiv-Multimodal_Reasoning_with_LLM_for_Encrypted_Traffic_Interpretation__A_Benchmark.pdf"
@@ -18,7 +18,12 @@ dataset: ["CrossPlatform-Android", "CrossPlatform-iOS", "ISCXVPN2016", "ISCX-Tor
 code: "Traffic-Reasoning-Project"
 relevance: high
 created: "2026-06-21"
-updated: "2026-11-20"
+updated: "2026-12-08"
+citation_status: "published"
+citation_key: "zhang2026multimodal"
+publication_title: "Multimodal Reasoning With LLM for Encrypted Traffic Interpretation: A Benchmark"
+publication_container: "IEEE Transactions on Multimedia"
+archived_preprint_url: "https://arxiv.org/abs/2604.08140v1"
 ---
 
 # Multimodal Reasoning with LLM for Encrypted Traffic Interpretation: A Benchmark
@@ -314,3 +319,9 @@ mmTraffic 在所有数据集上保持稳健、近乎对称的雷达图，推向�
 - [[traffic-foundation-model]]
 - [[survey-encrypted-traffic-analysis]]
 - [[traffic-representation-learning]]
+
+## 2026-12-08　引文与研读版本
+
+Longgang Zhang, Chenxu Zhang, Xiaowei Fu, Fuxiang Huang, Lei Zhang. Multimodal Reasoning With LLM for Encrypted Traffic Interpretation: A Benchmark. IEEE Transactions on Multimedia, vol. 28, pp. 14855–14865, 2026. [正式题录](https://doi.org/10.1109/tmm.2026.3730256)
+
+本地研读稿为 [arXiv:2604.08140v1](https://arxiv.org/abs/2604.08140v1)。此笔记的页码、表图与证据位置沿用归档原稿。 旧题录载体标签为 `arXiv 2026`。

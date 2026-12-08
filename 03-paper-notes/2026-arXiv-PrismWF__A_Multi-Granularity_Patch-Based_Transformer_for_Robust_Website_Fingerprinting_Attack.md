@@ -10,7 +10,7 @@ authors:
   - Xiucheng Wang
   - Nan Cheng
 year: 2026
-venue: "arXiv 2026"
+venue: "TDSC"
 doi: "10.1109/tdsc.2026.3746307"
 url: "https://doi.org/10.1109/tdsc.2026.3746307"
 pdf: "00-inbox/PDFs/2026-arXiv-PrismWF__A_Multi-Granularity_Patch-Based_Transformer_for_Robust_Website_Fingerprinting_Attack.pdf"
@@ -26,7 +26,12 @@ research_area: ["网站指纹", "流量分析", "多标签分类", "隐私与匿
 task: ["多标签网站指纹攻击", "Tor 流量分析", "多 Tab 混合流量识别"]
 method: ["Transformer", "Multi-Granularity Attention", "CNN", "Router Token"]
 created: "2026-06-21"
-updated: "2026-11-20"
+updated: "2026-12-08"
+citation_status: "early_access"
+citation_key: "pan2026prismwf"
+publication_title: "PrismWF: A Multi-Granularity Patch-Based Transformer for Robust Website Fingerprinting Attack"
+publication_container: "IEEE Transactions on Dependable and Secure Computing"
+archived_preprint_url: "https://arxiv.org/abs/2603.21117v1"
 ---
 
 # PrismWF: A Multi-Granularity Patch-Based Transformer for Robust Website Fingerprinting Attack
@@ -464,3 +469,9 @@ $$\mathcal{L} = \begin{cases} \mathrm{CE}(\mathbf{o}, y) & \text{single-tab} \\ 
 | Router Token 设计 | 借鉴 DETR 的 Object Query 思想，但改为粒度级语义代理 | "为每个子问题引入一个可学习的代理 Token"——用 Token 聚合子问题的全局信息 |
 | 实验递进结构 | 标准→挑战（Tab 增加）→更挑战（混合 Tab）→最强挑战（+防御） | 从理想条件逐步推向真实场景 |
 | 消融实验设计 | 组件消融（RI/GI/Single-G）+ 特征消融 + 超参数消融 | 三维消融覆盖：架构组件、输入特征、超参数 |
+
+## 2026-12-08　引文与研读版本
+
+Yuhao Pan, Wenchao Xu, Fushuo Huo, Haozhao Wang, Xiucheng Wang, Nan Cheng. PrismWF: A Multi-Granularity Patch-Based Transformer for Robust Website Fingerprinting Attack. IEEE Transactions on Dependable and Secure Computing, pp. 1–16, Early Access, 2026. [正式题录](https://doi.org/10.1109/tdsc.2026.3746307)
+
+本地研读稿为 [arXiv:2603.21117v1](https://arxiv.org/abs/2603.21117v1)。此笔记的页码、表图与证据位置沿用归档原稿。 旧题录载体标签为 `arXiv 2026`。

@@ -4,9 +4,9 @@ title_original: "Robust Coverless Linguistic Steganography via Sentence Embeddin
 title_cn: "基于句嵌入空间与全局重同步的鲁棒无载体语言隐写"
 authors: [Lizhi Xiong, Yuping Lu, Ziqiang Li, Jun Li, Zhangjie Fu]
 year: 2026
-venue: "arXiv 2026"
-doi: "unknown"
-url: "https://arxiv.org/abs/2609.04970"
+venue: "ACM Multimedia"
+doi: "10.1145/3767308.3835958"
+url: "https://doi.org/10.1145/3767308.3835958"
 pdf: "00-inbox/PDFs/2026-arXiv-Robust_Coverless_Linguistic_Steganography_via_Sentence_Embedding_Space_with_Global_Resynchronization.pdf"
 mineru_md: "02-parsed-markdown/2026-arXiv-Robust_Coverless_Linguistic_Steganography_via_Sentence_Embedding_Space_with_Global_Resynchronization.md"
 status: processed
@@ -18,7 +18,12 @@ dataset: ["PersonaChat", "C4", "IMDB"]
 code: "unknown"
 relevance: low
 created: "2026-09-19"
-updated: "2026-11-20"
+updated: "2026-12-08"
+citation_status: "published"
+citation_key: "xiong2026robust"
+publication_title: "Robust Coverless Linguistic Steganography via Sentence Embedding Space with Global Resynchronization"
+publication_container: "Proceedings of the 34th ACM International Conference on Multimedia"
+archived_preprint_url: "https://arxiv.org/abs/2609.04970v1"
 ---
 
 # Robust Coverless Linguistic Steganography via Sentence Embedding Space with Global Resynchronization
@@ -299,3 +304,9 @@ AC、ADG、Discop、SECC、STEAD、FSBTS；STEAD 用 Dream-7B，其余用 GPT-2�
 ## 12. 后续问题
 
 - 暂未整理。
+
+## 2026-12-08　引文与研读版本
+
+Lizhi Xiong, Yuping Lu, Jun Li, Ziqiang Li, Zhangjie Fu. Robust Coverless Linguistic Steganography via Sentence Embedding Space with Global Resynchronization. Proceedings of the 34th ACM International Conference on Multimedia, pp. 12339–12347, 2026. [正式题录](https://doi.org/10.1145/3767308.3835958)
+
+本地研读稿为 [arXiv:2609.04970v1](https://arxiv.org/abs/2609.04970v1)。此笔记的页码、表图与证据位置沿用归档原稿。 旧题录载体标签为 `arXiv 2026`。

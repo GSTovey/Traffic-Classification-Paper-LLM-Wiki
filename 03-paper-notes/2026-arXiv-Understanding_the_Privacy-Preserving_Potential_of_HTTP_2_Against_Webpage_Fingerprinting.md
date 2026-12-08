@@ -4,9 +4,9 @@ title_original: "Understanding the Privacy-Preserving Potential of HTTP/2 Agains
 title_cn: "理解 HTTP/2 对抗网页指纹的隐私保护潜力"
 authors: [Bogdan Cebere, Prateek Kumar, Wouter Lueks, Sylvain Chatel, Christian Rossow]
 year: 2026
-venue: "arXiv 2026"
-doi: unknown
-url: "https://arxiv.org/abs/2609.05119"
+venue: "CCS"
+doi: "10.1145/3830454.3846538"
+url: "https://doi.org/10.1145/3830454.3846538"
 pdf: "00-inbox/PDFs/2026-arXiv-Understanding_the_Privacy-Preserving_Potential_of_HTTP_2_Against_Webpage_Fingerprinting.pdf"
 mineru_md: "02-parsed-markdown/2026-arXiv-Understanding_the_Privacy-Preserving_Potential_of_HTTP_2_Against_Webpage_Fingerprinting.md"
 status: processed
@@ -18,7 +18,12 @@ dataset: [Amazon, BBC, Reddit, Udemy, Wikipedia]
 code: "https://github.com/bcebere/Understanding-the-Privacy-Preserving-Potential-of-HTTP2-Against-Webpage-Fingerprinting"
 relevance: high
 created: "2026-09-19"
-updated: "2026-09-19"
+updated: "2026-12-08"
+citation_status: "published"
+citation_key: "cebere2026understanding"
+publication_title: "Understanding the Privacy-Preserving Potential of HTTP/2 Against Webpage Fingerprinting"
+publication_container: "Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security"
+archived_preprint_url: "https://arxiv.org/abs/2609.05119v1"
 ---
 
 # Understanding the Privacy-Preserving Potential of HTTP/2 Against Webpage Fingerprinting
@@ -400,3 +405,9 @@ Macro-F1（$F1_c = 2TP_c/(2TP_c+FP_c+FN_c)$，跨类平均，100 类下随机≈
 - H2PS 依赖客户端遵循 103 Early Hints 预取；若客户端忽略 hints（或浏览器策略改变），防御是否完全失效？
 - 防御的自适应对抗：H2PC/H2PS 的随机化参数若被攻击者建模（如从多次访问中估计窗口分布），是否退化？论文未做自适应闭环实验。
 - 与 HTTP/3 版 QCSD 的同条件对比（同一数据、同一蓝图）尚未给出，可作为后续实验。
+
+## 2026-12-08　引文与研读版本
+
+Bogdan Constantin Cebere, Prateek Kumar, Sylvain Chatel, Wouter Lueks, Christian Rossow. Understanding the Privacy-Preserving Potential of HTTP/2 Against Webpage Fingerprinting. Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security, pp. 7073–7087, 2026. [正式题录](https://doi.org/10.1145/3830454.3846538)
+
+本地研读稿为 [arXiv:2609.05119v1](https://arxiv.org/abs/2609.05119v1)。此笔记的页码、表图与证据位置沿用归档原稿。 旧题录载体标签为 `arXiv 2026`。

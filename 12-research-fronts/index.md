@@ -1,7 +1,7 @@
 ---
 type: research-front-index
 created: "2026-06-21"
-updated: "2026-12-07"
+updated: "2026-12-08"
 ---
 
 # Research Fronts Index
@@ -71,3 +71,7 @@ updated: "2026-12-07"
 ## 2026-12-07　证据更新
 
 候选证据已登记于 [[pretraining-necessity]]、[[representation-vs-shallow]]、[[tor-over-proxy-low-fpr-detection]]、[[wf-attack-defense-limit]]。逐条审核见 [[00-dashboard/research-review-queue]]。
+
+## 2026-12-08　融合证据入口
+
+[[multimodal-fusion-strategy]] 补登记同源派生特征的消融证据，映射到 [[09-claims/contradictions#2026-12-08　跨论文融合复核|七组跨论文融合关系]]。

@@ -5,8 +5,8 @@ title_cn: "SoK:流标签从哪里来?加密流量基准测试的标签溯源审�
 authors: [Sizhe Huang, Shujie Yang]
 year: 2026
 venue: "arXiv 2026"
-doi: "unknown"
-url: "https://arxiv.org/abs/2609.02140"
+doi: "10.48550/arXiv.2609.02140"
+url: "https://arxiv.org/abs/2609.02140v1"
 pdf: "00-inbox/PDFs/2026-arXiv-SoK__Where_Do_Flow_Labels_Come_From__Auditing_Label_Provenance_in_Encrypted_Traffic_Benchmarks.pdf"
 mineru_md: "02-parsed-markdown/2026-arXiv-SoK__Where_Do_Flow_Labels_Come_From__Auditing_Label_Provenance_in_Encrypted_Traffic_Benchmarks.md"
 status: processed
@@ -18,7 +18,8 @@ dataset: [ISCXVPN2016, ISCXTor2016, USTC-TFC2016, MIRAGE-2019, CIC-Darknet2020, 
 code: "https://anonymous.4open.science/r/traffic_dataset_audit_script-440B/"
 relevance: high
 created: "2026-09-19"
-updated: "2026-11-20"
+updated: "2026-12-08"
+archived_preprint_url: "https://arxiv.org/abs/2609.02140v1"
 ---
 
 # SoK: Where Do Flow Labels Come From? Auditing Label Provenance in Encrypted Traffic Benchmarks
@@ -425,3 +426,7 @@ updated: "2026-11-20"
 3. 上界的最优规则是频率逆加权众数;若换成实际分类器,上界与可实现性能之间的 gap 有多大?论文只给了线性/1-NN 探针作参考。
 4. 对 WF 研究的直接含义:ISCXVPN2016 的严格侧信道上界 0.5597(app.)/0.6113(act.)——那么在该数据集上报告 >0.9 的 WF 结果必须声明使用了哪些信道;这一条应写入评测规范。
 5. 加密 DNS + 填充的预测尚未实测,论文明确说"neither is measured on this corpus"——这是一个可直接做的后续实验。
+
+## 2026-12-08　引文与研读版本
+
+当前引文指向已核对的公开预印本 [arXiv:2609.02140v1](https://arxiv.org/abs/2609.02140v1)。本地原稿对应的观察与实验定位沿用原记录。

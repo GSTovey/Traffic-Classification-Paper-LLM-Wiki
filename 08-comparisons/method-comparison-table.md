@@ -363,3 +363,7 @@ updated: "2026-12-07"
 | [[03-paper-notes/2026-TIFS-OceanWhisper__A_Covert_Communication_Scheme_for_Time-Varying_Underwater_Acoustic_Channels\|OceanWhisper]] | 水声信道通信可靠性与可观测性评估 | 时延–多普勒估计与信道条件编码 | 水听器阵列的时变观测、测量衰落条件和信道状态估计。 | OceanWhisper 在 Table III 的 Rayleigh 仿真消融中报告索引认证使替换检测率由 0.503 增为 1.000，替换评价使用 300 次独立试次。 | unknown |
 | [[03-paper-notes/2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffic_Classification\|FlowETC]] | 开放世界流级加密应用识别 | 行为表征与类条件决策 | 包方向、大小与到达时序形成的流统计，还使用流复用相关的历史行为。 | FlowETC 在 Appsniffer 原始侧流量 Table V 的 F1 为 0.9242，去掉包大小分布或流复用特征分别为 0.9150 和 0.9196。 | unknown |
 | [[03-paper-notes/2026-TON-Learning_Invariant_Website_Fingerprints_Across_Heterogeneous_Encrypted_Proxy_Environments\|X-EPRINT]] | 跨浏览器和代理的网站访问识别及隐私评估 | 目标条件区分的迁移与域泛化 | 加密流的可观测形态及辅助连接归属，训练支持按浏览器和代理环境分组。 | X-EPRINT 在 CE-450×6 的目标环境完全留出实验中报告平均 F1 0.783，较该实验最强对照高 16.2%。 | 可访问 |
+
+## 2026-12-08　跨论文融合复核
+
+跨方法的可比性、数据权限和指标边界见 [[09-claims/contradictions#2026-12-08　跨论文融合复核|七组跨论文融合关系]]。跨论文结果所支持的范围随观测点、采集/时间划分、候选分母与标签可用性而变化。

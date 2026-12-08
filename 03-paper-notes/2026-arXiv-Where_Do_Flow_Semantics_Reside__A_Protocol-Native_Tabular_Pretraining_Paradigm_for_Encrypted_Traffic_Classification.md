@@ -5,8 +5,8 @@ title_cn: "流语义何在：面向加密流量分类的协议原生表格预训
 authors: ["Sizhe Huang", "Zitong Li", "Shujie Yang"]
 year: 2026
 venue: "arXiv 2026"
-doi: unknown
-url: unknown
+doi: "10.48550/arXiv.2603.10051"
+url: "https://arxiv.org/abs/2603.10051v2"
 pdf: "00-inbox/PDFs/2026-arXiv-Where_Do_Flow_Semantics_Reside__A_Protocol-Native_Tabular_Pretraining_Paradigm_for_Encrypted_Traffic_Classification.pdf"
 mineru_md: "02-parsed-markdown/2026-arXiv-Where_Do_Flow_Semantics_Reside__A_Protocol-Native_Tabular_Pretraining_Paradigm_for_Encrypted_Traffic_Classification.md"
 status: processed
@@ -18,7 +18,8 @@ dataset: ["MAWI", "ISCX-VPN", "CSTNET-TLS 1.3 (TLS-120)"]
 code: unknown
 relevance: high
 created: "2026-06-21"
-updated: "2026-06-21"
+updated: "2026-12-08"
+archived_preprint_url: "https://arxiv.org/abs/2603.10051v2"
 ---
 
 # Where Do Flow Semantics Reside? A Protocol-Native Tabular Pretraining Paradigm for Encrypted Traffic Classification
@@ -447,3 +448,7 @@ FlowSem-MAE 由四个核心组件构成：（1）FSU 提取——将原始流量
 6. **实时部署可行性**：50.25M 参数在高速网络（10Gbps+）环境下的推理延迟如何？FSU 提取的开销是否成为瓶颈？
 7. **对抗鲁棒性**：面对流量整形、协议混淆等对抗手段，协议原生建模是否比字节级方法更鲁棒？
 8. **扩展到其他任务**：该范式能否有效迁移到流量生成、异常检测、恶意软件分类等非分类任务？
+
+## 2026-12-08　引文与研读版本
+
+当前引文指向已核对的公开预印本 [arXiv:2603.10051v2](https://arxiv.org/abs/2603.10051v2)。本地原稿对应的观察与实验定位沿用原记录。

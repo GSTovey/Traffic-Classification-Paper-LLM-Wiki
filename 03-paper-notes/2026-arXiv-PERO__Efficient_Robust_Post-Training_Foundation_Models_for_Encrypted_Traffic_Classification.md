@@ -4,9 +4,9 @@ title_original: "PERO: Efficient Robust Post-Training Foundation Models for Encr
 title_cn: "PERO:面向加密流量分类基础模型的高效鲁棒后训练框架"
 authors: [Wumei Du, Jiarong Wen, Kaiyu Zhang, Zi Yang, Yiqin Lv, Longfei Zhang, Dong Liang, Zheng Xie]
 year: 2026
-venue: "arXiv 2026"
-doi: "unknown"
-url: "https://arxiv.org/abs/2608.15504"
+venue: "CIKM"
+doi: "10.1145/3799682.3840944"
+url: "https://doi.org/10.1145/3799682.3840944"
 pdf: "00-inbox/PDFs/2026-arXiv-PERO__Efficient_Robust_Post-Training_Foundation_Models_for_Encrypted_Traffic_Classification.pdf"
 mineru_md: "02-parsed-markdown/2026-arXiv-PERO__Efficient_Robust_Post-Training_Foundation_Models_for_Encrypted_Traffic_Classification.md"
 status: processed
@@ -18,7 +18,12 @@ dataset: [USTC-TFC, ISCX-VPN-Service, ISCX-VPN-App]
 code: "https://anonymous.4open.science/r/PERO-D0A7"
 relevance: high
 created: "2026-09-19"
-updated: "2026-09-19"
+updated: "2026-12-08"
+citation_status: "published"
+citation_key: "du2026pero"
+publication_title: "PERO: Efficient Robust Post-Training Foundation Models for Encrypted Traffic Classification"
+publication_container: "Proceedings of the 35th ACM International Conference on Information and Knowledge Management"
+archived_preprint_url: "https://arxiv.org/abs/2608.15504v1"
 ---
 
 # PERO: Efficient Robust Post-Training Foundation Models for Encrypted Traffic Classification
@@ -375,3 +380,9 @@ USTC-TFC:该数据集上各基线的 F1_0.9 与 F1 落差最大(ERM 的 F1 97.04
 3. α=0.9 之外的尾部设定(如 0.95、0.99)结果如何?论文称"extreme tail",但未给出 α 扫描。
 4. §5 的 "four typical datasets" 与 §5.1 的 "Three commonly used benchmark datasets" 相互矛盾——第四个数据集是什么?是否为附录内容被正文误引?
 5. 能否把 PERO 的思路用于 WF 场景(尾部 = 少数易混淆站点)?proxy 的风险定义需要重新设计。
+
+## 2026-12-08　引文与研读版本
+
+Wumei Du, Jiarong Wen, Kaiyu Zhang, Zi Yang, Yiqin Lv, Longfei Zhang, Dong Liang, Zheng Xie. PERO: Efficient Robust Post-Training Foundation Models for Encrypted Traffic Classification. Proceedings of the 35th ACM International Conference on Information and Knowledge Management, pp. 1083–1094, 2026. [正式题录](https://doi.org/10.1145/3799682.3840944)
+
+本地研读稿为 [arXiv:2608.15504v1](https://arxiv.org/abs/2608.15504v1)。此笔记的页码、表图与证据位置沿用归档原稿。 旧题录载体标签为 `arXiv 2026`。

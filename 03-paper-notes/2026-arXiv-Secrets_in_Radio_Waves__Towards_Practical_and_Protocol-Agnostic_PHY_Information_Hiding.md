@@ -4,7 +4,7 @@ title_original: "Secrets in Radio Waves: Towards Practical and Protocol-Agnostic
 title_cn: "无线物理层信息隐藏的协议条件与风险"
 authors: ["Guanxiong Shen", "Hailang Jia", "Junqing Zhang", "Linning Peng", "Liquan Chen", "Aiqun Hu", "Jun Luo"]
 year: 2026
-venue: arXiv
+venue: "TMC"
 doi: "10.1109/tmc.2026.3736788"
 url: "https://doi.org/10.1109/tmc.2026.3736788"
 pdf: "00-inbox/PDFs/2026-arXiv-Secrets_in_Radio_Waves__Towards_Practical_and_Protocol-Agnostic_PHY_Information_Hiding.pdf"
@@ -18,8 +18,13 @@ dataset: ["LoRa 与 BLE 实物原型"]
 code: unknown
 relevance: medium
 created: "2026-09-29"
-updated: "2026-11-20"
+updated: "2026-12-08"
 local_version: "arXiv:2609.23319"
+citation_status: "early_access"
+citation_key: "unknown2026secrets"
+publication_title: "Secrets in Radio Waves: Towards Practical and Protocol-Agnostic PHY Information Hiding"
+publication_container: "IEEE Transactions on Mobile Computing"
+archived_preprint_url: "https://arxiv.org/abs/2609.23319v1"
 ---
 
 # Secrets in Radio Waves: Towards Practical and Protocol-Agnostic PHY Information Hiding
@@ -134,3 +139,9 @@ dataset: []
 
 
 ```
+
+## 2026-12-08　引文与研读版本
+
+Guanxiong Shen, Hailang Jia, Junqing Zhang, Linning Peng, Liquan Chen, Aiqun Hu, Jun Luo. Secrets in Radio Waves: Towards Practical and Protocol-Agnostic PHY Information Hiding. IEEE Transactions on Mobile Computing, pp. 1–16, Early Access, 2026. [正式题录](https://doi.org/10.1109/tmc.2026.3736788)
+
+本地研读稿为 [arXiv:2609.23319v1](https://arxiv.org/abs/2609.23319v1)。此笔记的页码、表图与证据位置沿用归档原稿。 旧题录载体标签为 `arXiv`。

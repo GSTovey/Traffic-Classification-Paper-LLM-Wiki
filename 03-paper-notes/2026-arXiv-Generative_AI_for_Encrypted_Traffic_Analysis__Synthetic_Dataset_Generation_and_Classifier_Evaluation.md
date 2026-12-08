@@ -5,8 +5,8 @@ title_cn: "面向加密流量分析的生成式 AI：合成数据集生成与分
 authors: ["Harshil Patel", "Himanshu Garg", "Aswani Kumar Cherukuri"]
 year: 2026
 venue: "arXiv 2026"
-doi: unknown
-url: unknown
+doi: "10.48550/arXiv.2608.09852"
+url: "https://arxiv.org/abs/2608.09852"
 pdf: "00-inbox/PDFs/2026-arXiv-Generative_AI_for_Encrypted_Traffic_Analysis__Synthetic_Dataset_Generation_and_Classifier_Evaluation.pdf"
 mineru_md: "02-parsed-markdown/2026-arXiv-Generative_AI_for_Encrypted_Traffic_Analysis__Synthetic_Dataset_Generation_and_Classifier_Evaluation.md"
 status: processed
@@ -18,7 +18,8 @@ dataset: ["CICIDS2017", "Darknet traffic data"]
 code: "https://github.com/harshilpatel22/Synthetic-Traffic-Generator"
 relevance: medium
 created: "2026-09-19"
-updated: "2026-11-20"
+updated: "2026-12-08"
+archived_preprint_url: "https://arxiv.org/abs/2608.09852"
 ---
 
 # Generative AI for Encrypted Traffic Analysis: Synthetic Dataset Generation and Classifier Evaluation
@@ -338,3 +339,7 @@ updated: "2026-11-20"
 - 混合训练（Mixed→Real）的数值缺失：真实/合成的最佳配比是多少？论文未答。
 - 合成数据在时间漂移（如 CICIDS2017 → 更新的流量）下的价值未验证；与 DawnGuard 一类"自调整数据增强"工作相比缺少漂移场景对照。
 - 与 GAN/VAE 生成器缺少同条件对比，无法判断"聚类+相关校正"相对神经生成器的成本-收益优势。
+
+## 2026-12-08　引文与研读版本
+
+当前引文指向已核对的公开预印本 [arXiv:2608.09852](https://arxiv.org/abs/2608.09852)。本地原稿对应的观察与实验定位沿用原记录。

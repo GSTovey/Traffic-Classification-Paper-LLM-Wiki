@@ -5,8 +5,8 @@ title_cn: "超越表象：面向泛化网站指纹的语义感知流量增强框
 authors: ["Youquan Xian", "Xueying Zeng", "Lingjia Meng", "Lei Cui", "Runhan Song", "Wei Wang", "Zhengquan Ding", "Peng Liu", "Zhiyu Hao"]
 year: 2026
 venue: "arXiv 2026"
-doi: unknown
-url: "https://anonymous.4open.science/r/SATA-B6C2/"
+doi: "10.48550/arXiv.2605.11402"
+url: "https://arxiv.org/abs/2605.11402v1"
 pdf: "00-inbox/PDFs/2026-arXiv-More_Than_Meets_the_Eye__A_Semantics-Aware_Traffic_Augmentation_Framework_for_Generalizable_Website_Fingerprinting.pdf"
 mineru_md: "02-parsed-markdown/2026-arXiv-More_Than_Meets_the_Eye__A_Semantics-Aware_Traffic_Augmentation_Framework_for_Generalizable_Website_Fingerprinting.md"
 status: processed
@@ -18,7 +18,8 @@ dataset: ["Singapore-A", "SouthKorea-A", "France-A", "Singapore-B", "China-C"]
 code: "https://anonymous.4open.science/r/SATA-B6C2/"
 relevance: medium
 created: "2026-06-21"
-updated: "2026-06-21"
+updated: "2026-12-08"
+archived_preprint_url: "https://arxiv.org/abs/2605.11402v1"
 ---
 
 # More Than Meets the Eye: A Semantics-Aware Traffic Augmentation Framework for Generalizable Website Fingerprinting
@@ -446,3 +447,7 @@ GPLS 是帧序列到包长序列的理想化中间表示，假设每帧独立封
 6. **对 WF 防御的鲁棒性**：SATA 专注于自然环境泛化，未评估对 WF 防御（如 WTF-PAD、Front）的效果
 7. **计算开销**：二次规划求解和两阶段蒸馏的计算开销如何？与直接使用原始数据训练相比增加多少时间？
 8. **中国网站数据集 (China-C)**：仅用于开放世界评估中的未知类，SATA 在中国网站上的泛化能力如何？
+
+## 2026-12-08　引文与研读版本
+
+当前引文指向已核对的公开预印本 [arXiv:2605.11402v1](https://arxiv.org/abs/2605.11402v1)。本地原稿对应的观察与实验定位沿用原记录。

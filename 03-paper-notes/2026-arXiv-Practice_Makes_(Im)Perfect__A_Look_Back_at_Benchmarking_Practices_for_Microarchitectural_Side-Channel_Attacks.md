@@ -4,9 +4,9 @@ title_original: "Practice Makes (Im)Perfect: A Look Back at Benchmarking Practic
 title_cn: "熟未必生巧：微架构侧信道攻击基准测试实践回顾"
 authors: [Iliana Fayolle, Daniel De Almeida Braga, Antoine Geimer, Clémentine Maurice]
 year: 2026
-venue: "CCS 2026"
+venue: "CCS"
 doi: "10.1145/3830454.3846555"
-url: "https://arxiv.org/abs/2609.03893"
+url: "https://doi.org/10.1145/3830454.3846555"
 pdf: "00-inbox/PDFs/2026-arXiv-Practice_Makes_(Im)Perfect__A_Look_Back_at_Benchmarking_Practices_for_Microarchitectural_Side-Channel_Attacks.pdf"
 mineru_md: "02-parsed-markdown/2026-arXiv-Practice_Makes_(Im)Perfect__A_Look_Back_at_Benchmarking_Practices_for_Microarchitectural_Side-Channel_Attacks.md"
 status: processed
@@ -18,7 +18,12 @@ dataset: ["自建语料：83 篇微架构侧信道论文（2014–2024，CCS/NDS
 code: "https://github.com/Naeele/Practice_Makes_-Im-Perfect---Artifacts"
 relevance: low
 created: "2026-09-19"
-updated: "2026-11-20"
+updated: "2026-12-08"
+citation_status: "published"
+citation_key: "fayolle2026practice"
+publication_title: "Practice Makes (Im)Perfect: A Look Back at Benchmarking Practices for Microarchitectural Side-Channel Attacks"
+publication_container: "Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security"
+archived_preprint_url: "https://arxiv.org/abs/2609.03893v2"
 ---
 
 # Practice Makes (Im)Perfect: A Look Back at Benchmarking Practices for Microarchitectural Side-Channel Attacks
@@ -291,3 +296,9 @@ updated: "2026-11-20"
 ## 12. 后续问题
 
 - 暂未整理。
+
+## 2026-12-08　引文与研读版本
+
+Iliana Fayolle, Antoine Geimer, Daniel De Almeida Braga, Clémentine Maurice. Practice Makes (Im)Perfect: A Look Back at Benchmarking Practices for Microarchitectural Side-Channel Attacks. Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security, pp. 1655–1669, 2026. [正式题录](https://doi.org/10.1145/3830454.3846555)
+
+本地研读稿为 [arXiv:2609.03893v2](https://arxiv.org/abs/2609.03893v2)。此笔记的页码、表图与证据位置沿用归档原稿。 旧题录载体标签为 `CCS 2026`。

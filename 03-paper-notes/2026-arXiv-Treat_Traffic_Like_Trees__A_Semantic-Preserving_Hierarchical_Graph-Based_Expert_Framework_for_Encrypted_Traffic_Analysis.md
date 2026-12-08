@@ -5,8 +5,8 @@ title_cn: "像树一样看待流量：语义保持的层次化图注意力混合
 authors: [Yuantu Luo, Jun Tao, Linxiao Yu, Guang Cheng]
 year: 2026
 venue: "arXiv 2026"
-doi: "unknown"
-url: "https://arxiv.org/abs/2606"
+doi: "10.48550/arXiv.2606.04517"
+url: "https://arxiv.org/abs/2606.04517v1"
 pdf: "00-inbox/PDFs/2026-arXiv-Treat_Traffic_Like_Trees__A_Semantic-Preserving_Hierarchical_Graph-Based_Expert_Framework_for_Encrypted_Traffic_Analysis.pdf"
 mineru_md: "02-parsed-markdown/2026-arXiv-Treat_Traffic_Like_Trees__A_Semantic-Preserving_Hierarchical_Graph-Based_Expert_Framework_for_Encrypted_Traffic_Analysis.md"
 status: processed
@@ -18,7 +18,8 @@ dataset: [CSTNET-TLS1.3, CipherSpectrum]
 code: "unknown"
 relevance: high
 created: "2026-06-21"
-updated: "2026-06-21"
+updated: "2026-12-08"
+archived_preprint_url: "https://arxiv.org/abs/2606.04517v1"
 ---
 
 # 2026-arXiv PTGAMoE
@@ -415,3 +416,7 @@ PTGAMoE 的工作流分为三个主要阶段：
 - 在更大规模数据集（如 CIC-IoT2022、USTC-TFC2016）上 PTGAMoE 的表现如何？
 - Sink 节点的行为不一致是否可以通过结构约束或训练策略来稳定？
 - 与 TrafficMoE（同期 MoE 方法）的对比：PTGAMoE 的协议层对齐专家 vs TrafficMoE 的头部/载荷解耦专家，哪种 MoE 设计更适合加密流量？
+
+## 2026-12-08　引文与研读版本
+
+当前引文指向已核对的公开预印本 [arXiv:2606.04517v1](https://arxiv.org/abs/2606.04517v1)。本地原稿对应的观察与实验定位沿用原记录。

@@ -35,7 +35,7 @@ relevance: high
 source_access: local-vault
 extraction_scope: title-page
 created: '2026-12-07'
-updated: "2026-12-07"
+updated: '2026-12-08'
 ---
 
 # IPv6 Address Correlation Attacks on Encrypted Traffic via Self-Supervised Contrastive Learning
@@ -72,6 +72,16 @@ updated: "2026-12-07"
 
 地址标识变化能减少地址本身的追踪，流量行为变化的速度与地址轮换可能不同。§III–VI 将跨期可识别性与标注成本合成问题，并用少样本与持久标注可得性区分任务设定。
 
+### 3.4 问题发现路径
+
+§III–VI 将 IPv6 临时地址轮换后的行为连贯性与可得标注的稀缺联系起来，把跨时段风险写成对独立标注数据的候选对评价。
+
+### 3.5 科学假设形成
+
+某些加密流量行为在地址变化后仍保留一致性，因而少量已知地址也可支持风险评估。减少观测到的握手信息可能改变这种关联强度。
+
+Fig. 6、Tables IV–VI 区分监督和自监督的训练与验证访问，Table VIII 单列模拟降低握手可见性的实验。报告中的 F1 按地址候选对并依赖可标注样本。
+
 ## 4. 方法设计
 
 | 输入 | 处理 | 输出 | 目的 |
@@ -83,6 +93,10 @@ updated: "2026-12-07"
 ### 机制与适用条件
 
 方法把同一来源的行为一致性作为表征学习依据，并比较时间行为与上下文关系的消融。主结果的表现依赖被标注子集以及测试候选组成，不能从单一 F1 直接得到开放网络误关联率。§VII 的可见信号变化属于仿真式反事实。
+
+### 4.5 进一步复核
+
+HTTP cookie 与 TLS 会话标识在研究中承担身份参考角色，行为输入仍按作者定义。作安全政策推断时，应另记录参考身份覆盖率和模型可见字段，并分别对域外网络和真实 ECH 可见性做测量。
 
 ## 5. 与其他方法对比
 
@@ -134,6 +148,10 @@ SiamHAN、6RIS 等监督关联方法和 AutoGCL 等图对比设置。对照的�
 - [[08-comparisons/method-comparison-table]]
 - [[08-comparisons/dataset-comparison-table]]
 - [[12-research-fronts/pretraining-necessity]]
+
+### 9.6 跨论文关联
+
+[[03-paper-notes/2026-CCS-When_Tracking_Learns__Learning-Based_Browser_Fingerprinting_Under_Anti-Fingerprinting_Defenses|LearnedFP]]、[[03-paper-notes/2026-CCS-Brewing_Under_Pressure__More_Realistic_Tor_Flow_Correlation_Considering_Low_FPRs|ESPRESSO]]、[[03-paper-notes/2026-TDSC-AURORA-ETC__Lifelong_Encrypted_Traffic_Classification_Through_Self-Supervised_Pretraining_and_AutoML-Guided_Adaptation|AURORA-ETC]]。具体比较见 [[09-claims/contradictions#2026-12-08　跨论文融合复核|实验条件与交叉证据]]。
 
 ## 10. 证据记录
 

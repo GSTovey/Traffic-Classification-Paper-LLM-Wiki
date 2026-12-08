@@ -4,9 +4,9 @@ title_original: "AVP-Inspect: Coordinated Cyber-Physical Testing for Privacy Ana
 title_cn: "AVP-Inspect：面向 COTS Apple Vision Pro 应用隐私分析的协同信息-物理测试"
 authors: ["Yichang Xiong", "Yue Xiao", "Vamsi Shankar Simhadri", "Xiaokuan Zhang"]
 year: 2026
-venue: "CCS 2026"
+venue: "CCS"
 doi: "10.1145/3830454.3846586"
-url: "https://arxiv.org/abs/2609.08103"
+url: "https://doi.org/10.1145/3830454.3846586"
 pdf: "00-inbox/PDFs/2026-arXiv-AVP-Inspect__Coordinated_Cyber-Physical_Testing_for_Privacy_Analysis_of_COTS_Apple_Vision_Pro_Applications.pdf"
 mineru_md: "02-parsed-markdown/2026-arXiv-AVP-Inspect__Coordinated_Cyber-Physical_Testing_for_Privacy_Analysis_of_COTS_Apple_Vision_Pro_Applications.md"
 status: deep-analyzed
@@ -18,7 +18,12 @@ dataset: ["self-collected AVP app dataset: 374 apps（324 大规模分析 + 50 �
 code: "https://github.com/SECSAT-LAB-GMU/AVP-Inspect"
 relevance: medium
 created: "2026-09-19"
-updated: "2026-11-20"
+updated: "2026-12-08"
+citation_status: "published"
+citation_key: "xiong2026avp"
+publication_title: "AVP-Inspect: Coordinated Cyber-Physical Testing for Privacy Analysis of COTS Apple Vision Pro Applications"
+publication_container: "Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security"
+archived_preprint_url: "https://arxiv.org/abs/2609.08103v2"
 ---
 
 # AVP-Inspect: Coordinated Cyber-Physical Testing for Privacy Analysis of COTS Apple Vision Pro Applications
@@ -353,3 +358,9 @@ AVP-Inspect 的工作流（`§4`, Fig. 3）：设置阶段用 AVP 自带 AirPlay
 - 论文未说明 ground truth 数据集与应用元数据是否会随 artifact 一并发布；若要复现"违规覆盖率 96.2%"这一指标，需要人工重建 GT。
 - 分类学中"purpose"层依赖 Lalaine 的用途分类器（基于元数据与网络特征），其准确率对 Purpose 违规数量的影响未做敏感性分析。
 - 该文的 key/value + 文档比对路线与 KB 中 ML 驱动的隐私/流量分类方法（如标签一致性研究）如何互补？规则法在 SDK 快速迭代下的维护成本如何？
+
+## 2026-12-08　引文与研读版本
+
+Yichang Xiong, Vamsi Shankar Simhadri, Yue Xiao, Xiaokuan Zhang. AVP-Inspect: Coordinated Cyber-Physical Testing for Privacy Analysis of COTS Apple Vision Pro Applications. Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security, pp. 4402–4416, 2026. [正式题录](https://doi.org/10.1145/3830454.3846586)
+
+本地研读稿为 [arXiv:2609.08103v2](https://arxiv.org/abs/2609.08103v2)。此笔记的页码、表图与证据位置沿用归档原稿。 旧题录载体标签为 `CCS 2026`。

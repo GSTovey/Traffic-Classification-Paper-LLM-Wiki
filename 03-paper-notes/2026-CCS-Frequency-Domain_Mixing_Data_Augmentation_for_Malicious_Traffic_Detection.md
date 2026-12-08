@@ -31,7 +31,7 @@ relevance: high
 source_access: open-pdf
 extraction_scope: full
 created: '2026-12-07'
-updated: "2026-12-07"
+updated: '2026-12-08'
 ---
 
 # Frequency-Domain Mixing Data Augmentation for Malicious Traffic Detection
@@ -68,6 +68,16 @@ updated: "2026-12-07"
 
 采集环境与工具组合有限时，训练流的统计结构覆盖面不足，普通抖动或置换也可能改变原有业务形态。论文在 §3–4 将问题写成怎样选择可扰动的频域成分，同时控制标签相关结构的变化。
 
+### 3.4 问题发现路径
+
+§3 从训练样本对跨环境变化的覆盖不足出发，§4 将增强问题转化为频带变化是否保留标签信息，§5 再用人工环境留出和真实日期划分检查该假设。
+
+### 3.5 科学假设形成
+
+修改频带组成和时域边缘过渡可增加训练变化，仍能保留足够的类相关信息。这里的总体 F1 和固定低 FPR 下的召回是独立假设。
+
+D2 的 LSTM 在 Table 2 同时出现 F1 上升与 FPR 上升。Fig. 5 在 D1 的很低误报区间给出部分骨干的召回反例，Fig. 6 用消融分离线性混合与窗处理的影响。
+
 ## 4. 方法设计
 
 | 输入 | 处理 | 输出 | 目的 |
@@ -83,6 +93,10 @@ updated: "2026-12-07"
 ![[10-outputs/key-figures/images/2026-CCS-Frequency-Domain_Mixing_Data_Augmentation_for_Malicious_Traffic_Detecti__Figure_6__bc76b42f2b794594.jpg]]
 
 图源为论文 Figure 6。
+
+### 4.5 进一步复核
+
+§4 的论证以低频分量承载更多标签信息为前提。若换环境时主要变化发生在低频，或同一类的有效判别信号位于高频，增强可能改变条件标签分布。因而先固定骨干和母流分组，再分别查低 FPR 区间与同分布代价，更能解释收益来自训练多样性还是工作点移动。
 
 ## 5. 与其他方法对比
 
@@ -133,6 +147,10 @@ updated: "2026-12-07"
 - [[08-comparisons/method-comparison-table]]
 - [[08-comparisons/dataset-comparison-table]]
 - [[12-research-fronts/representation-vs-shallow]]
+
+### 9.6 跨论文关联
+
+[[03-paper-notes/2026-TON-Learning_Invariant_Website_Fingerprints_Across_Heterogeneous_Encrypted_Proxy_Environments|X-EPRINT]]、[[03-paper-notes/2026-CCS-RT-MD__Host-Centric_Real-Time_Detection_of_Multi-Domain_DNS_Data_Exfiltration|RT-MD]]、[[03-paper-notes/2025-TIFS-FG-SAT_Efficient_Flow_Graph_for_Encrypted_Traffic_Classification_Under_Environment_Shifts|FG-SAT]]。具体比较见 [[09-claims/contradictions#2026-12-08　跨论文融合复核|实验条件与交叉证据]]。
 
 ## 10. 证据记录
 

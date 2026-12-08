@@ -30,7 +30,7 @@ relevance: medium
 source_access: local-vault
 extraction_scope: title-page
 created: '2026-12-07'
-updated: "2026-12-07"
+updated: '2026-12-08'
 ---
 
 # PhantomChannel: A Parasitic Covert Channel via a Parsing-Boundary Blind Spot in BLE Link-Layer Traffic
@@ -67,6 +67,16 @@ updated: "2026-12-07"
 
 按规范解码得到的分组是无线观测的一种截取。若检测器仅核对解码字段和普通连接状态，它看到的信息可能少于射频观测。§3、§6 把问题落到这两类观测在不同 BLE 状态下的可比性。
 
+### 3.4 问题发现路径
+
+§3 把 BLE 正常连接能被解码与射频覆盖有差异的现象转化为跨层监测问题，§6 测不同模式、实现与观察点，§7 讨论防护。
+
+### 3.5 科学假设形成
+
+在作者限定的受控发射条件下，某些底层观测异常与正常解码或应用连接可同时出现，因此协议日志和无线端的覆盖性需要分别评估。
+
+§6.1–6.2 的 Tables 1–2 按实现和模式报告兼容性，§6.5–8 分析检测可见性与设备范围。方案以先有底层控制为前提，局部结果来自五个测试对端。
+
 ## 4. 方法设计
 
 | 输入 | 处理 | 输出 | 目的 |
@@ -78,6 +88,10 @@ updated: "2026-12-07"
 ### 机制与适用条件
 
 文中所指盲区是发射信号与解码器输出之间的覆盖差。Table 2 中随实现和链路状态变化的观察条件，说明设备和监测视角是重要混杂因素。§7 把发射合规、终端控制面与监测可见性联系起来。
+
+### 4.5 进一步复核
+
+层间对照的核心是让两种监测端对齐同一参考事件，再解释哪层可见、哪层欠覆盖。合规评估可使用审核过的既有无线测试样本，先报告监测设备、固件版本与参考真值，再解释漏报来源。
 
 ## 5. 与其他方法对比
 
@@ -125,6 +139,10 @@ updated: "2026-12-07"
 - [[06-tasks/tunnel-detection]]
 - [[08-comparisons/method-comparison-table]]
 - [[08-comparisons/dataset-comparison-table]]
+
+### 9.6 跨论文关联
+
+[[03-paper-notes/2026-TIFS-OceanWhisper__A_Covert_Communication_Scheme_for_Time-Varying_Underwater_Acoustic_Channels|OceanWhisper]]、[[03-paper-notes/2026-CCS-Recovering_Process_Variables_from_Industrial_Network_Traffic_via_Search-Based_Optimization|PVParser]]。具体比较见 [[09-claims/contradictions#2026-12-08　跨论文融合复核|实验条件与交叉证据]]。
 
 ## 10. 证据记录
 

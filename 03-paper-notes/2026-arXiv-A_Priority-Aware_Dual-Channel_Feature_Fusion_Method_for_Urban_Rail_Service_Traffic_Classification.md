@@ -4,7 +4,7 @@ title_original: "A priority-aware dual-channel feature fusion method for urban r
 title_cn: "面向城市轨道交通业务的优先级感知双通道流量分类"
 authors: ["Xinpeng Liu", "Junhui Zhao", "Zhengyuan Wu", "Huaicheng Li"]
 year: 2026
-venue: arXiv
+venue: "Applied Intelligence"
 doi: "10.1007/s10489-026-07560-z"
 url: "https://doi.org/10.1007/s10489-026-07560-z"
 pdf: "00-inbox/PDFs/2026-arXiv-A_Priority-Aware_Dual-Channel_Feature_Fusion_Method_for_Urban_Rail_Service_Traffic_Classification.pdf"
@@ -18,8 +18,13 @@ dataset: ["作者采集的城市轨道交通数据"]
 code: unknown
 relevance: medium
 created: "2026-09-29"
-updated: "2026-11-20"
+updated: "2026-12-08"
 local_version: "arXiv:2609.32168"
+citation_status: "published"
+citation_key: "unknown2026priority"
+publication_title: "A priority-aware dual-channel feature fusion method for urban rail service traffic classification"
+publication_container: "Applied Intelligence"
+archived_preprint_url: "https://arxiv.org/abs/2609.32168v1"
 ---
 
 # A priority-aware dual-channel feature fusion method for urban rail service traffic classification
@@ -129,3 +134,9 @@ dataset: []
 
 
 ```
+
+## 2026-12-08　引文与研读版本
+
+Xinpeng Liu, Junhui Zhao, Zhengyuan Wu, Huaicheng Li. A priority-aware dual-channel feature fusion method for urban rail service traffic classification. Applied Intelligence, vol. 56(16), Article 517, 2026. [正式题录](https://doi.org/10.1007/s10489-026-07560-z)
+
+本地研读稿为 [arXiv:2609.32168v1](https://arxiv.org/abs/2609.32168v1)。此笔记的页码、表图与证据位置沿用归档原稿。 旧题录载体标签为 `arXiv`。

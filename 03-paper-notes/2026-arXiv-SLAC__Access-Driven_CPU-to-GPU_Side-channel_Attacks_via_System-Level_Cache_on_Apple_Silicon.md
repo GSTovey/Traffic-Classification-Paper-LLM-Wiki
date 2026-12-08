@@ -4,9 +4,9 @@ title_original: "SLAC: Access-Driven CPU-to-GPU Side-channel Attacks via System-
 title_cn: "SLAC：Apple Silicon 上经系统级缓存的访问驱动型 CPU-to-GPU 侧信道攻击"
 authors: [Tianhong Xu, Saion K. Roy, Aidong Adam Ding, Ruyi Ding, Yunsi Fei]
 year: 2026
-venue: "arXiv 2026"
-doi: "unknown"
-url: "https://arxiv.org/abs/2608.09075"
+venue: "CCS"
+doi: "10.1145/3830454.3846599"
+url: "https://doi.org/10.1145/3830454.3846599"
 pdf: "00-inbox/PDFs/2026-arXiv-SLAC__Access-Driven_CPU-to-GPU_Side-channel_Attacks_via_System-Level_Cache_on_Apple_Silicon.pdf"
 mineru_md: "02-parsed-markdown/2026-arXiv-SLAC__Access-Driven_CPU-to-GPU_Side-channel_Attacks_via_System-Level_Cache_on_Apple_Silicon.md"
 status: processed
@@ -18,7 +18,12 @@ dataset: ["Cora", "Citeseer", "Pubmed", "Computers", "Photo", "MedQuad", "Financ
 code: "https://anonymous.4open.science/r/SLAC_CCS2026-7FB3"
 relevance: low
 created: "2026-09-19"
-updated: "2026-11-20"
+updated: "2026-12-08"
+citation_status: "published"
+citation_key: "xu2026slac"
+publication_title: "SLAC: Access-Driven CPU-to-GPU Side-channel Attacks via System-Level Cache on Apple Silicon"
+publication_container: "Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security"
+archived_preprint_url: "https://arxiv.org/abs/2608.09075v2"
 ---
 
 # SLAC: Access-Driven CPU-to-GPU Side-channel Attacks via System-Level Cache on Apple Silicon
@@ -302,3 +307,9 @@ GNN：Cora、Citeseer、Pubmed、Computers、Photo（GCN 模型，PyTorch + Meta
 ## 12. 后续问题
 
 - 暂未整理。
+
+## 2026-12-08　引文与研读版本
+
+Tianhong Xu, Saion Kumar Roy, Ruyi Ding, A. Adam Ding, Yunsi Fei. SLAC: Access-Driven CPU-to-GPU Side-channel Attacks via System-Level Cache on Apple Silicon. Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security, pp. 6091–6105, 2026. [正式题录](https://doi.org/10.1145/3830454.3846599)
+
+本地研读稿为 [arXiv:2608.09075v2](https://arxiv.org/abs/2608.09075v2)。此笔记的页码、表图与证据位置沿用归档原稿。 旧题录载体标签为 `arXiv 2026`。

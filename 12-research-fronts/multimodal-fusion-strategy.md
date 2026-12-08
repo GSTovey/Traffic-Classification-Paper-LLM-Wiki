@@ -9,7 +9,7 @@ synthesis_claim_ids: ["CLM-0401","CLM-0402","CLM-0005","CLM-0403"]
 synthesis_evidence_ids: ["EV-V2-MM4FLOW-MODAL","EV-V2-BPFDAG-ABLATION","EV-V2-CRYPTO-CONTENT"]
 historical_status: converging
 created: "2026-06-21"
-last_updated: "2026-11-18"
+last_updated: "2026-12-08"
 related_concepts:
   - "[[traffic-foundation-model]]"
   - "[[traffic-representation-learning]]"
@@ -135,3 +135,7 @@ related_methods:
 | --- | --- | --- | --- | --- | --- |
 | 2026 | [[03-paper-notes/2026-TDSC-CryptoFormer__Multi-Currency_Traffic_Classification_Via_Two-Stage_Transformer_Architecture\|CryptoFormer]] | 条件支持 | 同数据的门控/简单融合消融，需按协议分层 | §IV-D、§V-G 图 8 | EV-20261118-CRYPTO-MODAL · pending_review |
 <!-- evidence-governance:archive:end -->
+
+## 2026-12-08　融合相关候选证据
+
+[[03-paper-notes/2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffic_Classification|FlowETC]] Table VII 提供同源派生视图的增量证据。去 PSD 或 FR 的 F1 分别为 0.9150、0.9196，完整值为 0.9242（`EV-20261207-0701`，`pending_review`）。结合 MM4flow 的单视图对照，可以提出同一字段和同一训练预算下的融合顺序比较。现有 CLM-0403 对跨环境的早晚融合排序仍为证据不足。细化候选见 [[09-claims/contradictions#2026-12-08　跨论文融合复核|七组跨论文融合关系]]。

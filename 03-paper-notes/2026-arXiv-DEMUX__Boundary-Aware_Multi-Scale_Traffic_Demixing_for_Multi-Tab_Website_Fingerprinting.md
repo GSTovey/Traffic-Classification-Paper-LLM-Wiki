@@ -5,8 +5,8 @@ title_cn: "DEMUX：面向多标签网站指纹的边界感知多尺度流量解�
 authors: [Yali Yuan, Yaosheng Liu, Qianqi Niu, Guang Cheng]
 year: 2026
 venue: "arXiv 2026"
-doi: "unknown"
-url: "https://arxiv.org/abs/2606"
+doi: "10.48550/arXiv.2604.15677"
+url: "https://arxiv.org/abs/2604.15677v1"
 pdf: "00-inbox/PDFs/2026-arXiv-DEMUX__Boundary-Aware_Multi-Scale_Traffic_Demixing_for_Multi-Tab_Website_Fingerprinting.pdf"
 mineru_md: "02-parsed-markdown/2026-arXiv-DEMUX__Boundary-Aware_Multi-Scale_Traffic_Demixing_for_Multi-Tab_Website_Fingerprinting.md"
 status: processed
@@ -18,7 +18,8 @@ dataset: [ARES-closed-world, ARES-open-world, WTF-PAD, FRONT, TrafficSliver]
 code: "unknown"
 relevance: medium
 created: "2026-06-21"
-updated: "2026-06-21"
+updated: "2026-12-08"
+archived_preprint_url: "https://arxiv.org/abs/2604.15677v1"
 ---
 
 # 2026-arXiv DEMUX
@@ -384,3 +385,7 @@ $$\langle \tilde{\mathbf{Q}}_m^{(\ell)}, \tilde{\mathbf{K}}_n^{(\ell)} \rangle =
 5. 解混视角是否可推广到其他流量分析场景（如加密流量分类中的多应用并发）？
 6. BM 与其他流量表示方法（如 TAM 矩阵、burst 序列）的组合效果如何？
 7. 两阶段 Transformer 的 Stage 1/Stage 2 层数比（当前 2:2）是否最优？
+
+## 2026-12-08　引文与研读版本
+
+当前引文指向已核对的公开预印本 [arXiv:2604.15677v1](https://arxiv.org/abs/2604.15677v1)。本地原稿对应的观察与实验定位沿用原记录。

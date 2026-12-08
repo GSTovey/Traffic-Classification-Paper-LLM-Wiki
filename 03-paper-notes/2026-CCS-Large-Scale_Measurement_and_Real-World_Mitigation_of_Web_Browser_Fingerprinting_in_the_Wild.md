@@ -31,7 +31,7 @@ relevance: high
 source_access: open-pdf
 extraction_scope: full
 created: '2026-12-07'
-updated: "2026-12-07"
+updated: '2026-12-08'
 ---
 
 # Large-Scale Measurement and Real-World Mitigation of Web Browser Fingerprinting in the Wild
@@ -68,6 +68,16 @@ updated: "2026-12-07"
 
 小型自选样本容易高估唯一性，单项特征的高熵也未必转化为组合指纹的边际贡献。§3 由此转向同一人群的样本规模敏感性、OS 分层和去除测量对照，并以群组集中度补充 singleton 比例。
 
+### 3.4 问题发现路径
+
+从自选小样本和单项熵能否代表真实人群出发，§3 先查样本规模及 OS，继而以删除单项测量和群组结构检验总体唯一率。
+
+### 3.5 科学假设形成
+
+浏览器配置的组合效应决定唯一比例，同时记录单例和群组集中度可以识别不同的隐私变化。只观察高熵单项可能错过作用较大的组合。
+
+Table 1 及 Fig. 1 查看分层基线，§3.5 的去单项对照用于估计边际成分，Fig. 4 比较累计防护阶段。Firefox 143 与其后实验阶段分别引用。
+
 ## 4. 方法设计
 
 | 输入 | 处理 | 输出 | 目的 |
@@ -83,6 +93,10 @@ updated: "2026-12-07"
 ![[10-outputs/key-figures/images/2026-CCS-Large-Scale_Measurement_and_Real-World_Mitigation_of_Web_Browser_Finger__Figure__f5fc2ea4c913c453.jpg]]
 
 图源为论文 Figure 4。
+
+### 4.5 进一步复核
+
+样本量变化会改变对同一真实分布的 singleton 估计。群组集中度度量两名随机客户端落入同组的概率，随群组大小而变。以这两项结合回访重识别来验收更有辨识力，但需要同一受试人群与防护配置。
 
 ## 5. 与其他方法对比
 
@@ -131,6 +145,10 @@ Akamai、Fingerprint Pro、Signifyd 是作者建立的三个商业指纹模型�
 - [[07-surveys/survey-website-fingerprinting]]
 - [[08-comparisons/method-comparison-table]]
 - [[08-comparisons/dataset-comparison-table]]
+
+### 9.6 跨论文关联
+
+[[03-paper-notes/2026-CCS-When_Tracking_Learns__Learning-Based_Browser_Fingerprinting_Under_Anti-Fingerprinting_Defenses|LearnedFP]]、[[03-paper-notes/2026-TIFS-IPv6_Address_Correlation_Attacks_on_Encrypted_Traffic_via_Self-Supervised_Contrastive_Learning|6Falcon]]。具体比较见 [[09-claims/contradictions#2026-12-08　跨论文融合复核|实验条件与交叉证据]]。
 
 ## 10. 证据记录
 

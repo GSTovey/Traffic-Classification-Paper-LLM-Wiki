@@ -321,3 +321,7 @@ updated: "2026-12-07"
 
 - [[03-paper-notes/2026-CCS-Frequency-Domain_Mixing_Data_Augmentation_for_Malicious_Traffic_Detection|Frequency-Domain Mixing]]（CCS 2026）。在频域混合论文 D2 的 LSTM 试验中，相较 NoAug，增强提高 F1（0.3865 至 0.9182）并提高实测 FPR（0.0006 至 0.0045）。 PDF 第 10 页，§5.2，Table 2。候选 `EV-20261207-0703`。
 - [[03-paper-notes/2026-CCS-RT-MD__Host-Centric_Real-Time_Detection_of_Multi-Domain_DNS_Data_Exfiltration|RT-MD]]（CCS 2026）。RT-MD 在 GraphTunnel 混合背景、目标 FPR 0.001 的校准条件下，Table 2 报告主机级 TPR 0.9474 与实测 FPR 0.0007。 PDF 第 10 页，§5.3，Table 2。候选 `EV-20261207-0704`。
+
+## 2026-12-08　跨论文融合复核
+
+[[03-paper-notes/2026-CCS-Frequency-Domain_Mixing_Data_Augmentation_for_Malicious_Traffic_Detection|频域增强]] Fig. 5 说明低误报区间的召回可以与总体 F1 分开变化。[[03-paper-notes/2026-CCS-RT-MD__Host-Centric_Real-Time_Detection_of_Multi-Domain_DNS_Data_Exfiltration|RT-MD]] Table 2 采用主机级负类和独立误报预算。整理基准时同时记录目标 FPR、实际 FPR 和部署观测单位。[[09-claims/contradictions#2026-12-08　跨论文融合复核|融合复核]]。

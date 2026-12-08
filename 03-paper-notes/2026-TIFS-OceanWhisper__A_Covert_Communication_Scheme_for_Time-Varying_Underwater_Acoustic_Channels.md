@@ -29,7 +29,7 @@ relevance: low
 source_access: local-vault
 extraction_scope: full
 created: '2026-12-07'
-updated: "2026-12-07"
+updated: '2026-12-08'
 ---
 
 # OceanWhisper: A Covert Communication Scheme for Time-Varying Underwater Acoustic Channels
@@ -66,6 +66,16 @@ OceanWhisper 面向海况变化与非均匀阵列造成的水声传播失配，�
 
 时变水下传播同时带来多径和多普勒扩展，固定编码与网格化估计在复杂场景会产生失配。§II–IV 将问题拆成接收端估计误差、码块可靠性、监听侧判断与消息认证。
 
+### 3.4 问题发现路径
+
+§II 从海况和非均匀阵列造成的传播失配出发，区分估计误差、接收可靠性、监听侧可见性与内容完整性几个评价对象。
+
+### 3.5 科学假设形成
+
+给定两类实测信道驱动的仿真，降低信道估计失配能改善接收块的错误表现。消息认证在同样通信性能下独立影响篡改检出的能力。
+
+PDF 第 12 页 Table III 的去索引绑定行中 NMSE、BLER 和速率与完整行相同，替换检测率不同。Fig. 2 用等检测方口径比较两类传播条件。
+
 ## 4. 方法设计
 
 | 输入 | 处理 | 输出 | 目的 |
@@ -77,6 +87,10 @@ OceanWhisper 面向海况变化与非均匀阵列造成的水声传播失配，�
 ### 机制与适用条件
 
 NHA-ANM 用连续原子范数描述阵列中的非整数时延和多普勒，PSWF 基用于刻画非均匀阵列效应。增益至 LLR 方差把物理信道参数接到译码可靠性。Table III 另用索引认证消融，展示通信块性能与伪造检测是可分离的贡献。
+
+### 4.5 进一步复核
+
+对该论文的引用应先区分实测传播参数和仿真产生的独立试次。监听 ROC 的正负标签来自仿真假设，不能作为物理海试覆盖的替代。相较 BLE 的设备兼容性试验，这里更接近信道与检测器假设的敏感性分析。
 
 ## 5. 与其他方法对比
 
@@ -123,6 +137,10 @@ NHA-ANM 用连续原子范数描述阵列中的非整数时延和多普勒，PSW
 - [[06-tasks/network-traffic-measurement]]
 - [[08-comparisons/method-comparison-table]]
 - [[08-comparisons/dataset-comparison-table]]
+
+### 9.6 跨论文关联
+
+[[03-paper-notes/2026-CCS-PhantomChannel__A_Parasitic_Covert_Channel_via_a_Parsing-Boundary_Blind_Spot_in_BLE_Link-Layer_Traffic|PhantomChannel]]、[[03-paper-notes/2026-CCS-Recovering_Process_Variables_from_Industrial_Network_Traffic_via_Search-Based_Optimization|PVParser]]。具体比较见 [[09-claims/contradictions#2026-12-08　跨论文融合复核|实验条件与交叉证据]]。
 
 ## 10. 证据记录
 

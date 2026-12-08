@@ -4,9 +4,9 @@ title_original: "TDDM-Melatt: A Decoupled Memory and Diffusion Framework for Gen
 title_cn: "TDDM-Melatt:面向可泛化加密流量分类的解耦记忆与扩散框架"
 authors: [Ze Chen, Qiming Yu, Guozheng Yang, Zijia Song, Wei Yan]
 year: 2026
-venue: "arXiv 2026"
-doi: "unknown"
-url: "https://arxiv.org/abs/2608.30745"
+venue: "CCS"
+doi: "10.1145/3830454.3846533"
+url: "https://doi.org/10.1145/3830454.3846533"
 pdf: "00-inbox/PDFs/2026-arXiv-TDDM-Melatt__A_Decoupled_Memory_and_Diffusion_Framework_for_Generalizable_Encrypted_Traffic_Classification.pdf"
 mineru_md: "02-parsed-markdown/2026-arXiv-TDDM-Melatt__A_Decoupled_Memory_and_Diffusion_Framework_for_Generalizable_Encrypted_Traffic_Classification.md"
 status: processed
@@ -18,7 +18,12 @@ dataset: [CIC-IDS-2017, ISCX-VPN-2016, USTC-TFC2016, CSTNET-TLS1.3]
 code: "unknown"
 relevance: high
 created: "2026-09-19"
-updated: "2026-09-19"
+updated: "2026-12-08"
+citation_status: "published"
+citation_key: "chen2026tddm"
+publication_title: "TDDM-Melatt: A Decoupled Memory and Diffusion Framework for Generalizable Encrypted Traffic Classification"
+publication_container: "Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security"
+archived_preprint_url: "https://arxiv.org/abs/2608.30745v1"
 ---
 
 # TDDM-Melatt: A Decoupled Memory and Diffusion Framework for Generalizable Encrypted Traffic Classification
@@ -447,3 +452,9 @@ TDDM-Melatt 由两块组成:**Melatt**(记忆解耦的流量表示模型)与 **T
 3. 类质心引导的紧凑采样对生成多样性有多大损失?论文称"影响很小"但未给出定量多样性指标(仅有 MMD/APD)。
 4. USTC-TFC2016 被描述为"dedicated to Tor anonymous network traffic classification",而 A 表与其他论文通常把它当作恶意流量检测数据集;同一数据集的语义在不同论文间不一致(可与 SoK 标签溯源笔记互参)。
 5. 在 WF 场景下,记忆库的 N(槽位数)该如何设定?论文未给出 N 的敏感性分析。
+
+## 2026-12-08　引文与研读版本
+
+Ze Chen, Qiming Yu, Zijia Song, Guozheng Yang, Wei Yan. TDDM-Melatt: A Decoupled Memory and Diffusion Framework for Generalizable Encrypted Traffic Classification. Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security, pp. 4507–4521, 2026. [正式题录](https://doi.org/10.1145/3830454.3846533)
+
+本地研读稿为 [arXiv:2608.30745v1](https://arxiv.org/abs/2608.30745v1)。此笔记的页码、表图与证据位置沿用归档原稿。 旧题录载体标签为 `arXiv 2026`。

@@ -4,9 +4,9 @@ title_original: "NetMamba+: A Framework of Pre-trained Models for Efficient and 
 title_cn: "NetMamba+: 高效准确网络流量分类的预训练模型框架"
 authors: ["Tongze Wang", "Xiaohui Xie", "Wenduo Wang", "Chuyi Wang", "Jinzhou Liu", "Boyan Huang", "Yannan Hu", "Youjian Zhao", "Yong Cui"]
 year: 2026
-venue: "arXiv (extended version of ICNP 2024)"
+venue: "TON"
 doi: "10.1109/ton.2026.3734044"
-url: "https://arxiv.org/abs/2405.11449v3"
+url: "https://doi.org/10.1109/ton.2026.3734044"
 pdf: "00-inbox/PDFs/2026-arXiv-NetMamba+__A_Framework_of_Pre-trained_Models_for_Efficient_and_Accurate_Network_Traffic_Classification.pdf"
 mineru_md: "02-parsed-markdown/2026-arXiv-NetMamba+__A_Framework_of_Pre-trained_Models_for_Efficient_and_Accurate_Network_Traffic_Classification.md"
 status: processed
@@ -18,12 +18,17 @@ dataset: ["Browser", "Kitsune", "CipherSpectrum", "CSTNET-TLS1.3", "CrossNet2021
 code: "https://github.com/UniBuc/NetMamba"
 relevance: high
 created: "2026-05-27"
-updated: "2026-11-20"
+updated: "2026-12-08"
 internal_citation_count: 1
 citation_impact: 1.0
 composite_weight: 0.65
 citation_count_scope: "verified DOI or normalized complete titles in vault References; lower bound"
 citation_count_verified: "2026-11-18"
+citation_status: "published"
+citation_key: "wang2026netmamba"
+publication_title: "NetMamba+: A Framework of Pre-Trained Models for Efficient and Accurate Network Traffic Classification"
+publication_container: "IEEE Transactions on Networking"
+archived_preprint_url: "https://arxiv.org/abs/2601.21792v1"
 ---
 
 # NetMamba+: A Framework of Pre-trained Models for Efficient and Accurate Network Traffic Classification
@@ -790,3 +795,9 @@ Sweet Danger 揭示了流量分类评估中的漏洞，与本文的评估设计�
 - **评估漏洞意识**：Sweet Danger 指出许多流量分类方法的评估存在缺陷（如数据泄露、分布偏移），本文在 §VIII-J 中通过时序划分实验主动评估了分布偏移敏感性
 - **泛化实验**：本文在 §VIII-J 中按时间戳排序数据，使用早期数据训练、后期数据测试，发现 CSTNET-TLS1.3 上准确率下降 8.47%，这一设计回应了 Sweet Danger 对评估严谨性的呼吁
 - **OOD 检测**：本文的 OOD 检测实验（§VIII-H）也体现了对真实部署场景中未知类别问题的关注
+
+## 2026-12-08　引文与研读版本
+
+Tongze Wang, Xiaohui Xie, Wenduo Wang, Chuyi Wang, Jinzhou Liu, Boyan Huang, Yannan Hu, Xiaolong Chen, Yuming Xie, Baoze Han, Hu Xie, Youjian Zhao, Yong Cui. NetMamba+: A Framework of Pre-Trained Models for Efficient and Accurate Network Traffic Classification. IEEE Transactions on Networking, vol. 34, pp. 7361–7376, 2026. [正式题录](https://doi.org/10.1109/ton.2026.3734044)
+
+本地研读稿为 [arXiv:2601.21792v1](https://arxiv.org/abs/2601.21792v1)。此笔记的页码、表图与证据位置沿用归档原稿。 旧题录载体标签为 `arXiv (extended version of ICNP 2024)`。

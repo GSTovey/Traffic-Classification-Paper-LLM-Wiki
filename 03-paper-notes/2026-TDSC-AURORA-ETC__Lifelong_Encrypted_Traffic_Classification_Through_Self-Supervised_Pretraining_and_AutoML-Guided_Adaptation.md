@@ -35,7 +35,7 @@ relevance: high
 source_access: local-vault
 extraction_scope: full
 created: '2026-12-07'
-updated: "2026-12-07"
+updated: '2026-12-08'
 ---
 
 # AURORA-ETC: Lifelong Encrypted Traffic Classification Through Self-Supervised Pretraining and AutoML-Guided Adaptation
@@ -72,6 +72,16 @@ updated: "2026-12-07"
 
 固定模型无法持续跟随应用和协议变化，周期性全量更新又会耗费算力和标签并遗忘历史类别。§III–IV 将是否更新、更新多大以及更新后如何交付拆成独立决策。
 
+### 3.4 问题发现路径
+
+固定分类器的长程退化和重训练的成本并存。§III–IV 将前者转化为分窗口的可观测漂移，把后者分成轻量维护和重新配置两类决策。
+
+### 3.5 科学假设形成
+
+在共同表示和适配预算下，按漂移强度选择更新幅度有望提高后窗性能并降低遗忘，收益随标签能否及时取得而变。
+
+§V-A 的 W1–W24、§V-B 的共同表示基线及 Table III 形成时间验证。Table V 的 QUIC 个案检验一次重配置，与纵向稳定性表各有独立解释。
+
 ## 4. 方法设计
 
 | 输入 | 处理 | 输出 | 目的 |
@@ -84,6 +94,10 @@ updated: "2026-12-07"
 ### 机制与适用条件
 
 每个时间窗既是分布变化的统计单位，也是预算核算单位。论文对非 NAS 基线统一预训练编码器，对 AutoML4ETC 和 ANASETC 保留搜索框架并统一输入与预算。这组对照隔离适配机制的差异，不能替代原架构的独立复现。Table V 的 QUIC 阶段案例与 Table III 的 VPN/Tor 纵向均值属于不同评估。Table VI 回放大小的关系也呈非单调。
+
+### 4.5 进一步复核
+
+§IV-D 区分无标签漂移分数与依赖参考标签的判据。预判分布变化使用无标签的输出及协议统计。判断分类校准或实测性能是否退化，需要可核实的标签指标或有明确分母的 SLA。借用这套设置时应视标签延迟为实验变量，并固定标注、更新次数与资源预算。
 
 ## 5. 与其他方法对比
 
@@ -138,6 +152,10 @@ updated: "2026-12-07"
 - [[08-comparisons/dataset-comparison-table]]
 - [[12-research-fronts/pretraining-necessity]]
 - [[12-research-fronts/representation-vs-shallow]]
+
+### 9.6 跨论文关联
+
+[[03-paper-notes/2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffic_Classification|FlowETC]]、[[03-paper-notes/2026-arXiv-Improving_the_Reliability_of_Anomaly_Detection_for_Encrypted_OPC_UA_Traffic_over_Private_5G|OPC5G]]、[[03-paper-notes/2026-TIFS-IPv6_Address_Correlation_Attacks_on_Encrypted_Traffic_via_Self-Supervised_Contrastive_Learning|6Falcon]]。具体比较见 [[09-claims/contradictions#2026-12-08　跨论文融合复核|实验条件与交叉证据]]。
 
 ## 10. 证据记录
 

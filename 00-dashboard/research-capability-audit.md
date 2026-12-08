@@ -1,7 +1,7 @@
 <!-- evidence-audit:generated:start -->
 # 研究能力审计报告
 
-- 生成日期：2026-12-07
+- 生成日期：2026-12-08
 - 试点：`tor-over-proxy-low-fpr-detection`
 - 研究问题：在代理封装、观测条件变化和真实背景流量下，哪些条件允许稳定区分 Tor-over-Proxy 与 Pure Proxy 或其他背景，并达到预设低误报工作点？
 

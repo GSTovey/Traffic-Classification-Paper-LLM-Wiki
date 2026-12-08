@@ -30,7 +30,7 @@ relevance: medium
 source_access: local-vault
 extraction_scope: title-page
 created: '2026-12-07'
-updated: "2026-12-07"
+updated: '2026-12-08'
 ---
 
 # Recovering Process Variables from Industrial Network Traffic via Search-Based Optimization
@@ -67,6 +67,16 @@ PVParser 用周期结构和时序参考值衡量明文工业流量中可恢复�
 
 协议格式推断可以分出字段，实际告警和工艺诊断更关心字段对应哪个过程变量。§2–4 因此加入独立 historian 记录，并分别对照周期发现与变量恢复，以免把任意周期通信当成过程数据真值。
 
+### 3.4 问题发现路径
+
+§2–4 从周期性工控流量中可能存在过程值出发，把发现周期、确定字段与验证工艺语义拆成三个证据问题。
+
+### 3.5 科学假设形成
+
+在明文工业网络具备同步 historian 时，周期统计可发现待检查路径，独立过程值可支持字段语义核验。周期发现和字段确认的成功率应分别测量。
+
+Table 2 对 SCADA-N 有明示的 10 秒真值，SWaT/WADI 的周期结果以跨段一致性与架构为参照。Table 4 的字段指标另用 historian 和作者的复核规则。
+
 ## 4. 方法设计
 
 | 输入 | 处理 | 输出 | 目的 |
@@ -78,6 +88,10 @@ PVParser 用周期结构和时序参考值衡量明文工业流量中可恢复�
 ### 机制与适用条件
 
 历史过程值为字段恢复提供外部参考。只用通信周期无法证明某段负载携带哪一变量。SCADA-N 有预设周期真值而无 historian，SWaT/WADI 有 historian 但缺公开字段对应表。§4 因此使用两种不同类型的核对。
+
+### 4.5 进一步复核
+
+SWaT/WADI 的真值受 historian 能观测到的变量范围和对齐要求约束。跨 6 份 PCAP 的一致性衡量稳定性。后续做安全审计时可分别记录可用负载和可获得参考真值，避免把同一衍生记录的对齐当成独立外部验证。
 
 ## 5. 与其他方法对比
 
@@ -126,6 +140,10 @@ SWaT/WADI 真值是基于 historian 的人工验证，文中明示缺公开的 P
 - [[07-surveys/survey-encrypted-traffic-analysis]]
 - [[08-comparisons/method-comparison-table]]
 - [[08-comparisons/dataset-comparison-table]]
+
+### 9.6 跨论文关联
+
+[[03-paper-notes/2026-CCS-RT-MD__Host-Centric_Real-Time_Detection_of_Multi-Domain_DNS_Data_Exfiltration|RT-MD]]、[[03-paper-notes/2026-CCS-PhantomChannel__A_Parasitic_Covert_Channel_via_a_Parsing-Boundary_Blind_Spot_in_BLE_Link-Layer_Traffic|PhantomChannel]]、[[03-paper-notes/2026-arXiv-Improving_the_Reliability_of_Anomaly_Detection_for_Encrypted_OPC_UA_Traffic_over_Private_5G|OPC5G]]。具体比较见 [[09-claims/contradictions#2026-12-08　跨论文融合复核|实验条件与交叉证据]]。
 
 ## 10. 证据记录
 

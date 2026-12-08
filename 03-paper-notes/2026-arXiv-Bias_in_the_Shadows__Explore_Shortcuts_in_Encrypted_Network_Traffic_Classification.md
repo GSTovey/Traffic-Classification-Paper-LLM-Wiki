@@ -4,9 +4,9 @@ title_original: "Bias in the Shadows: Explore Shortcuts in Encrypted Network Tra
 title_cn: "阴影中的偏差：探索加密网络流量分类中的捷径学习"
 authors: [Chuyi Wang, Xiaohui Xie, Tongze Wang, Yong Cui]
 year: 2026
-venue: "arXiv"
+venue: "IWQoS"
 doi: "10.1109/iwqos70441.2026.11661209"
-url: "https://arxiv.org/abs/2605"
+url: "https://doi.org/10.1109/iwqos70441.2026.11661209"
 pdf: "00-inbox/PDFs/2026-arXiv-Bias_in_the_Shadows__Explore_Shortcuts_in_Encrypted_Network_Traffic_Classification.pdf"
 mineru_md: "02-parsed-markdown/2026-arXiv-Bias_in_the_Shadows__Explore_Shortcuts_in_Encrypted_Network_Traffic_Classification.md"
 status: processed
@@ -18,7 +18,7 @@ dataset: [NordVPN, SuperVPN, Surfshark, TurboVPN, ISCXVPN2016, CIC-AndMal2017, U
 code: "unknown"
 relevance: high
 created: "2026-06-03"
-updated: "2026-11-20"
+updated: "2026-12-08"
 venue_factor: 0.65
 time_factor: 1.0
 citation_impact: 1.0
@@ -27,6 +27,11 @@ internal_citation_count: 2
 citation_count_scope: "verified normalized-title matches in parsed References; lower bound"
 citation_count_verified: "2026-10-21"
 citation_update_source: "2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traffic_with_Factorized_Decisions"
+citation_status: "published"
+citation_key: "wang2026bias"
+publication_title: "Bias in the Shadows: Explore Shortcuts in Encrypted Network Traffic Classification"
+publication_container: "2026 IEEE/ACM International Symposium on Quality of Service (IWQoS)"
+archived_preprint_url: "https://arxiv.org/abs/2601.10180v1"
 ---
 
 # 2026-arXiv BiasSeeker
@@ -602,3 +607,9 @@ Table III 提供了在 6 个数据集上、2 种模型（NetMamba / Decision Tre
 | FlowRefiner (2025-NeurIPS) | 标签噪声 | SII 作为标签噪声载体的检测 | 去噪可与捷径检测结合 |
 | Training Robust (2025-CCS) | 鲁棒性范式 | 数据视角的鲁棒性风险识别 | 捷径特征列表可指导训练策略 |
 | ASNet (2025-TIFS) | 无需预训练 | 捷径问题不只限于预训练模型 | 无预训练模型更依赖特征选择 |
+
+## 2026-12-08　引文与研读版本
+
+Chuyi Wang, Xiaohui Xie, Tongze Wang, Yong Cui. Bias in the Shadows: Explore Shortcuts in Encrypted Network Traffic Classification. 2026 IEEE/ACM International Symposium on Quality of Service (IWQoS), pp. 1–6, 2026. [正式题录](https://doi.org/10.1109/iwqos70441.2026.11661209)
+
+本地研读稿为 [arXiv:2601.10180v1](https://arxiv.org/abs/2601.10180v1)。此笔记的页码、表图与证据位置沿用归档原稿。 旧题录载体标签为 `arXiv`。

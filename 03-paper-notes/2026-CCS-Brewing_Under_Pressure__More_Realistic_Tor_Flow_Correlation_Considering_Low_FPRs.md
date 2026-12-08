@@ -32,7 +32,7 @@ relevance: high
 source_access: local-vault
 extraction_scope: title-page
 created: '2026-12-07'
-updated: "2026-12-07"
+updated: '2026-12-08'
 ---
 
 # Brewing Under Pressure: More Realistic Tor Flow Correlation Considering Low FPRs
@@ -69,6 +69,16 @@ updated: "2026-12-07"
 
 受控语料中的密集、重复访问可能掩盖真实 Tor 流量在时间、稀疏程度与候选池上的差异。§4 与 §6 先拆清轨迹来源和配对条件，再用独立 CellFlow 对照转换近似，并把低 FPR 与稀有正对纳入实验定义。
 
+### 3.4 问题发现路径
+
+从受控 Tor 配对基准到多样化实测分布，§4 首先检查数据来源、轨迹稀疏性和配对真值，§7 再检验标准曲线、域偏移与低正对基率。
+
+### 3.5 科学假设形成
+
+在给定测试候选池中，能保留稀疏轨迹事件的表征有望减少旧基线在低 FPR 区间的召回退化。能外推到独立实测配对，需要另有可比的观测和真值。
+
+Table 1 和 §6.1 给出来源差异，Fig. 7(a) 报 GTTCorr-All 的候选对工作点，Fig. 9(d) 查基率变化。原文配对构造中有转换入口，双侧实测 CellFlow 需单列。
+
 ## 4. 方法设计
 
 | 输入 | 处理 | 输出 | 目的 |
@@ -80,6 +90,10 @@ updated: "2026-12-07"
 ### 机制与适用条件
 
 关键区别是固定时间片在稀疏轨迹上可能只包含很少事件。作者将表示对照和整体关联评估分开，并用 DeepCoFFEA+ 检查窗口条件是否解释旧基线退化。Fig. 9 的变基率 PR-AUC 反映候选池变化后的全曲线行为，不能与某个冻结阈值的 PPV 互换。
+
+### 4.5 进一步复核
+
+候选对数比原轨迹数增长更快，多条负对可能共享原轨迹。防御侧比较两个低误报声明时，应报告原轨迹和候选对两个样本量、候选构造及阈值来源，并对真实配对和转换配对分层计算误差。
 
 ## 5. 与其他方法对比
 
@@ -129,6 +143,10 @@ updated: "2026-12-07"
 - [[08-comparisons/method-comparison-table]]
 - [[08-comparisons/dataset-comparison-table]]
 - [[12-research-fronts/tor-over-proxy-low-fpr-detection]]
+
+### 9.6 跨论文关联
+
+[[03-paper-notes/2026-TIFS-IPv6_Address_Correlation_Attacks_on_Encrypted_Traffic_via_Self-Supervised_Contrastive_Learning|6Falcon]]、[[12-research-fronts/tor-over-proxy-low-fpr-detection|TorFront]]、[[03-paper-notes/2026-COSINT-北邮时金桥|COSINT]]。具体比较见 [[09-claims/contradictions#2026-12-08　跨论文融合复核|实验条件与交叉证据]]。
 
 ## 10. 证据记录
 

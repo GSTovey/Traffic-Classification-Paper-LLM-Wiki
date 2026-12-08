@@ -27,7 +27,7 @@ relevance: high
 source_access: local-vault
 extraction_scope: title-page
 created: '2026-12-07'
-updated: "2026-12-07"
+updated: '2026-12-08'
 ---
 
 # When Tracking Learns: Learning-Based Browser Fingerprinting Under Anti-Fingerprinting Defenses
@@ -64,6 +64,16 @@ updated: "2026-12-07"
 
 浏览器输出变化并不自动消除设备特征，多次观测可能保留统计相似性。§3、§5–6 把是否仍可重识别放在匹配图库、可用观测和间隔可比的条件下评估。
 
+### 3.4 问题发现路径
+
+单次浏览器输出不稳定时，多次访问仍可能保留可辨识信息。§5 将其写成有参考图库的回访与冷启动对照，§6 再检查部署防护的观察范围。
+
+### 3.5 科学假设形成
+
+在相同图库和查询单位下，学习式估计有可能提高测试回访中的 Top-1。该提升能否外推到新设备、新浏览器版本和现实防护强度需要另外检验。
+
+§5.3 的 Fig. 4 固定匹配图库比较 DRAWNAPART，Table 2 的 3303/3896 图库与随机基线用于规模对照，§6 的防护单元每配置五个实例。
+
 ## 4. 方法设计
 
 | 输入 | 处理 | 输出 | 目的 |
@@ -75,6 +85,10 @@ updated: "2026-12-07"
 ### 机制与适用条件
 
 学习式相似性以一批观测的统计结构评价身份可辨识性，固定匹配则更容易受页面或环境变化影响。原文的匹配样本对照、全样本库结果及防护实验规模各异。§8.2 指向一致的可读性控制和基于可学性的防护测试。
+
+### 4.5 进一步复核
+
+Q 次访问的观测成本和参考图库大小共同决定实际解释。主表在冷启动和跨期队列使用不同候选数，回访过滤也影响总体样本。重复采样时保留同设备身份级分组，防护收益同时看匹配准确率和未登记设备误链接。
 
 ## 5. 与其他方法对比
 
@@ -124,6 +138,10 @@ DRAWNAPART 是匹配场景对照，FingerprintJS 另衡量直接身份匹配与�
 - [[07-surveys/survey-website-fingerprinting]]
 - [[08-comparisons/method-comparison-table]]
 - [[08-comparisons/dataset-comparison-table]]
+
+### 9.6 跨论文关联
+
+[[03-paper-notes/2026-CCS-Large-Scale_Measurement_and_Real-World_Mitigation_of_Web_Browser_Fingerprinting_in_the_Wild|Firefox 指纹防护测量]]、[[03-paper-notes/2026-TIFS-IPv6_Address_Correlation_Attacks_on_Encrypted_Traffic_via_Self-Supervised_Contrastive_Learning|6Falcon]]、[[03-paper-notes/2026-TON-Learning_Invariant_Website_Fingerprints_Across_Heterogeneous_Encrypted_Proxy_Environments|X-EPRINT]]。具体比较见 [[09-claims/contradictions#2026-12-08　跨论文融合复核|实验条件与交叉证据]]。
 
 ## 10. 证据记录
 

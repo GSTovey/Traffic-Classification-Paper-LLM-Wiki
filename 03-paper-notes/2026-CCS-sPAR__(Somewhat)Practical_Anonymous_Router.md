@@ -27,7 +27,7 @@ relevance: medium
 source_access: open-pdf
 extraction_scope: full
 created: '2026-12-07'
-updated: "2026-12-07"
+updated: '2026-12-08'
 ---
 
 # sPAR: (Somewhat) Practical Anonymous Router
@@ -64,6 +64,16 @@ sPAR 用一次性多方设置与每轮新随机性实现单个不可信路由上
 
 Shi–Wu 的 NIAR 给出单路由器模型，但旧设置依赖某一置换，重复多轮会暴露同一顺序或需要重新初始化。§2 把重复多轮、无可信基础设施、可实现密码原语三个要求合成同一系统问题。
 
+### 3.4 问题发现路径
+
+§2 从单个不可信路由、每轮随机置换、摊薄设置成本三项要求导出批处理密码协议，§5 将协议复杂度落实到逐阶段计时。
+
+### 3.5 科学假设形成
+
+将一次性设置从每轮置换中解耦允许重用设置，实际成本主要由测试后端中累积的逐轮计算和参与者同步决定。
+
+§5 的 Tables 4–5 分开各阶段 CPU 时间和每轮延迟，GPU 列只是替换自举算子的估算。§6.1 单列客户端可用性限制与讨论。
+
 ## 4. 方法设计
 
 | 输入 | 处理 | 输出 | 目的 |
@@ -79,6 +89,10 @@ Shi–Wu 的 NIAR 给出单路由器模型，但旧设置依赖某一置换，�
 ![[10-outputs/key-figures/images/2026-CCS-sPAR___Somewhat_Practical_Anonymous_Router__Figure__08030a9d9e68cc3d.jpg]]
 
 图源为论文 Figure 2(a)。
+
+### 4.5 进一步复核
+
+批中的消息数增长时，顺序执行的放置阶段和每个参与者的部分解密共同影响端到端时延。比较其他匿名协议时至少先约定参与者可用性、路由信任和计时起止，否则一条单核或投影数字难以代表用户感知延迟。
 
 ## 5. 与其他方法对比
 
@@ -126,6 +140,10 @@ C++/TFHE 原型和论文参数复核说明。[作者产物](https://github.com/H
 - [[07-surveys/survey-encrypted-traffic-analysis]]
 - [[08-comparisons/method-comparison-table]]
 - [[08-comparisons/dataset-comparison-table]]
+
+### 9.6 跨论文关联
+
+[[03-paper-notes/2026-CCS-Evaluating_Practical_Enumeration_and_Blocking_Attacks_on_the_Snowflake_Circumvention_System|Snowflake 韧性测量]]。具体比较见 [[09-claims/contradictions#2026-12-08　跨论文融合复核|实验条件与交叉证据]]。
 
 ## 10. 证据记录
 

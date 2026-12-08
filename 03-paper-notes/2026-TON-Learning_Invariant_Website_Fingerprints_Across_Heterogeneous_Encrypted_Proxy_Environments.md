@@ -34,7 +34,7 @@ relevance: high
 source_access: local-vault
 extraction_scope: full
 created: '2026-12-07'
-updated: "2026-12-07"
+updated: '2026-12-08'
 ---
 
 # Learning Invariant Website Fingerprints Across Heterogeneous Encrypted Proxy Environments
@@ -71,6 +71,16 @@ X-EPRINT 研究浏览器和代理软件变化引起的网站指纹迁移问题�
 
 同一网站在不同浏览器和加密代理组合中会产生不同的连接行为，故原有同环境成绩不足以衡量隐私风险。§II 用目标环境可识别性定义两个任务，避免把少量目标标注和严格域外留出混写为一项泛化能力。
 
+### 3.4 问题发现路径
+
+§II 把跨环境性能下降与浏览器、代理组合导致的观测变化相连。论文将目标是否能辨认、是否提供目标站点样本分别设为可操控条件。
+
+### 3.5 科学假设形成
+
+在网站标签固定时，特征稳定性和源环境覆盖可支持留出域的识别。若允许有限目标标注，对该目标域的适配可带来额外增益。
+
+Tables II–III 对应目标已知零样本，Table IV 对应 3/5/10-shot，Table VI 对应目标域留一。§V-C.2 的测试集选门限只可解释该段作者报告成绩。
+
 ## 4. 方法设计
 
 | 输入 | 处理 | 输出 | 目的 |
@@ -82,6 +92,10 @@ X-EPRINT 研究浏览器和代理软件变化引起的网站指纹迁移问题�
 ### 机制与适用条件
 
 已知目标使用按环境变化选择的稳定特征与按收益选样，未知目标使用对抗域对齐和原型约束。消融 Table VII 用于判断两者在留出环境的贡献。前置用于选稳定特征的站点与最终求分站点需核对独立性。目标已知与不知的表示设计和划分均有差异，故跨设置点值不能单独归因到目标标签。
+
+### 4.5 进一步复核
+
+原文第 11 页 Table IV 在三样本设定给出各环境与平均值，第 13 页 Table VII 对留一目标的不同模块做消融。按环境已知、目标样本可用性、门限来源分别登记，才能把域泛化的性能差异与目标校准带来的改善区分开。
 
 ## 5. 与其他方法对比
 
@@ -134,6 +148,10 @@ CAWF 面向加密代理的流上下文，ERF、BRF 是文内按输入组合的�
 - [[08-comparisons/method-comparison-table]]
 - [[08-comparisons/dataset-comparison-table]]
 - [[12-research-fronts/wf-attack-defense-limit]]
+
+### 9.6 跨论文关联
+
+[[03-paper-notes/2024-TON-Website_Fingerprinting_on_Encrypted_Proxies__A_Flow-Context-Aware_Approach_and_Countermeasures|CAWF]]、[[03-paper-notes/2026-CCS-Frequency-Domain_Mixing_Data_Augmentation_for_Malicious_Traffic_Detection|Frequency-Domain Mixing]]、[[03-paper-notes/2026-CCS-When_Tracking_Learns__Learning-Based_Browser_Fingerprinting_Under_Anti-Fingerprinting_Defenses|LearnedFP]]。具体比较见 [[09-claims/contradictions#2026-12-08　跨论文融合复核|实验条件与交叉证据]]。
 
 ## 10. 证据记录
 

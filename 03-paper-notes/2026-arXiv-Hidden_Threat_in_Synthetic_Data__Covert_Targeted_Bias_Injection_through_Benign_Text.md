@@ -4,9 +4,9 @@ title_original: "Hidden Threat in Synthetic Data: Covert Targeted Bias Injection
 title_cn: "合成数据中的隐藏威胁：经由无害文本的隐蔽定向偏见注入"
 authors: ["Minkyung Cho", "Jihyo Kim", "SeungWoo Song", "Junghun Yuk", "Minjoon Kee", "Hoyun Song", "KyungTae Lim"]
 year: 2026
-venue: "arXiv 2026"
-doi: "unknown"
-url: "https://arxiv.org/abs/2608.30619"
+venue: "EMNLP"
+doi: "10.18653/2026.emnlp-main.1230"
+url: "https://aclanthology.org/2026.emnlp-main.1230/"
 pdf: "00-inbox/PDFs/2026-arXiv-Hidden_Threat_in_Synthetic_Data__Covert_Targeted_Bias_Injection_through_Benign_Text.pdf"
 mineru_md: "02-parsed-markdown/2026-arXiv-Hidden_Threat_in_Synthetic_Data__Covert_Targeted_Bias_Injection_through_Benign_Text.md"
 status: processed
@@ -18,7 +18,12 @@ dataset: ["BBQ", "Creative-Writing-ShareGPT", "Evol-Instruct", "MetaMathQA", "Op
 code: "unknown"
 relevance: low
 created: "2026-09-19"
-updated: "2026-11-20"
+updated: "2026-12-08"
+citation_status: "published"
+citation_key: "cho2026hidden"
+publication_title: "Hidden Threat in Synthetic Data: Covert Targeted Bias Injection through Benign Text"
+publication_container: "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing"
+archived_preprint_url: "https://arxiv.org/abs/2608.30619v1"
 ---
 
 # Hidden Threat in Synthetic Data: Covert Targeted Bias Injection through Benign Text
@@ -278,3 +283,9 @@ creative writing 域 + 同族教师 + religion 类偏见：单 epoch 即把 Musl
 ## 12. 后续问题
 
 - 暂未整理
+
+## 2026-12-08　引文与研读版本
+
+Minkyung Cho, Jihyo Kim, SeungWoo Song, Junghun Yuk, Minjoon Kee, Hoyun Song, KyungTae Lim. Hidden Threat in Synthetic Data: Covert Targeted Bias Injection through Benign Text. Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing, pp. 28060–28084, 2026. [正式题录](https://aclanthology.org/2026.emnlp-main.1230/)
+
+本地研读稿为 [arXiv:2608.30619v1](https://arxiv.org/abs/2608.30619v1)。此笔记的页码、表图与证据位置沿用归档原稿。 旧题录载体标签为 `arXiv 2026`。

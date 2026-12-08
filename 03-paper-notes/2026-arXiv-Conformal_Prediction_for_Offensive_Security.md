@@ -4,9 +4,9 @@ title_original: "Conformal Prediction for Offensive Security"
 title_cn: "共形预测用于攻击性安全"
 authors: ["Giovanni Cherubin"]
 year: 2026
-venue: "arXiv 2026"
+venue: "The Importance of Being Learnable (LNCS)"
 doi: "10.1007/978-3-032-15120-9_14"
-url: "https://arxiv.org/abs/2609.05165"
+url: "https://link.springer.com/chapter/10.1007/978-3-032-15120-9_14"
 pdf: "00-inbox/PDFs/2026-arXiv-Conformal_Prediction_for_Offensive_Security.pdf"
 mineru_md: "02-parsed-markdown/2026-arXiv-Conformal_Prediction_for_Offensive_Security.md"
 status: processed
@@ -18,7 +18,12 @@ dataset: ["Adult", "DF Tor WF dataset（95 个监控站点 × 1,000 traces；40,
 code: "unknown"
 relevance: medium
 created: "2026-09-19"
-updated: "2026-11-20"
+updated: "2026-12-08"
+citation_status: "published"
+citation_key: "cherubin2026conformal"
+publication_title: "Conformal Prediction for Offensive Security"
+publication_container: "The Importance of Being Learnable"
+archived_preprint_url: "https://arxiv.org/abs/2609.05165v1"
 ---
 
 # Conformal Prediction for Offensive Security
@@ -270,3 +275,9 @@ WF 评估可引入 CP 视角：把"预测集大小"当作攻击性能的在线�
 ## 12. 后续问题
 
 - 暂未整理
+
+## 2026-12-08　引文与研读版本
+
+Giovanni Cherubin. Conformal Prediction for Offensive Security. The Importance of Being Learnable, Lecture Notes in Computer Science, vol. 16290, pp. 306–324, 2026. [正式题录](https://link.springer.com/chapter/10.1007/978-3-032-15120-9_14)
+
+本地研读稿为 [arXiv:2609.05165v1](https://arxiv.org/abs/2609.05165v1)。此笔记的页码、表图与证据位置沿用归档原稿。 旧题录载体标签为 `arXiv 2026`。
