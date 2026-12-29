@@ -44,6 +44,7 @@ code: "https://github.com/TrafficSliver"
 kb_read_only: true
 created: "2026-06-21"
 updated: "2026-06-21"
+paper_id: TP-00096
 ---
 
 # TrafficSliver: Fighting Website Fingerprinting Attacks with Traffic Splitting
@@ -438,11 +439,11 @@ $$f(x, \lambda) = 1 - e^{-\lambda x}, \quad x \geq 0$$
 
 ## 9. 知识链接
 
-- [[website-fingerprinting]] — 本文防御的核心攻击类型
+- [[04-concepts/website-fingerprinting]] — 本文防御的核心攻击类型
 - [[website-fingerprinting-defense]] — 本文所属的防御方法类别，多路径分割范式
 - [[encrypted-traffic-analysis]] — WFP 作为加密流量分析的子问题
 - [[survey-website-fingerprinting]] — 可加入 TrafficSliver 作为多路径防御代表
-- [[tunnel-detection]] — 流量分割思想可迁移到隧道检测场景
+- [[04-concepts/tunnel-detection]] — 流量分割思想可迁移到隧道检测场景
 
 ---
 
@@ -539,3 +540,15 @@ $$f(x, \lambda) = 1 - e^{-\lambda x}, \quad x \geq 0$$
 | 策略探索 | 先理论分析再实验验证，从简单到复杂逐步推进 | "简单 baseline → 理论改进 → 实验验证"的递进逻辑 |
 | 实验组织 | 仿真→真实网络→高级攻击者→多恶意节点→开销 | "基础验证→真实性确认→鲁棒性→边界探索→实用性" |
 | 最值得借鉴的写法 | "我们的防御在几乎不引入开销的情况下远优于已有方案"——同时强调效果和效率的对比论证 | 安全论文应同时论证防御效果和部署可行性 |
+
+## 2026-12-29　动机与叙事复核
+
+原有分析沿用 [[#3.2 问题发现路径 (Problem Discovery)|3.2 问题发现路径 (Problem Discovery)]] · [[#3.3 研究假设 (Hypotheses)|3.3 研究假设 (Hypotheses)]] · [[#13. 叙事分析|13. 叙事分析]]。
+
+**原文对照**　[[00-inbox/PDFs/2020-CCS-TrafficSliver__Fighting_Website_Fingerprinting_Attacks_with_Traffic_Splitting.pdf#page=10|PDF 10]] 表 3–4。表 4 同一 DF 列中网络层 8.07%、应用层 57.34%。
+
+**引用边界**　仅解释原观测条件，不能推断多点联合观测表现。
+
+
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

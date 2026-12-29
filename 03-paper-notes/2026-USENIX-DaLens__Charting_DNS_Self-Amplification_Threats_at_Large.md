@@ -19,6 +19,7 @@ code: "artifact: https://doi.org/10.5281/zenodo.17832418; information page: http
 relevance: medium
 created: "2026-09-29"
 updated: "2026-10-10"
+paper_id: TP-00354
 ---
 
 # DaLens: Charting DNS Self-Amplification Threats at Large
@@ -220,3 +221,28 @@ Zenodo artifact DOI 为 10.5281/zenodo.17832418，包含源码和实验脚本；
 | 结果递进 | discovery→classification→primitive→composition | 每层结果都成为下一层实验的输入 |
 | 证据边界 | 直接说明观测等价类、保守 MAF 和更高上限未测 | 把测到什么和不能推出什么写在同一段 |
 | 影响落地 | 用依赖集中度和 MAF 排序运营者优先级 | 将大规模测量转译为具体治理动作 |
+
+## 2026-12-29　动机与叙事复核
+
+原有分析沿用 [[#13. 写作叙事与故事线分析|13. 写作叙事与故事线分析]]。
+
+### 3.4 问题发现路径（原文复核）
+
+| 阶段 | 内容 | 证据来源 |
+| --- | --- | --- |
+| 现象观察 | 多个解析入口可能复用共同出口。 | 原文问题背景，[[00-inbox/PDFs/2026-USENIX-DaLens__Charting_DNS_Self-Amplification_Threats_at_Large.pdf#page=2\|PDF 2]] |
+| 痛点提炼 | 按入口数量估算独立主体会重复计数。 | 分析推断 |
+| 问题转化 | 区分入口、出口集合与递归核心的观测单位。 | 据图 6–7，参见第 14 页图 15重构 |
+| 文献定位 | 集合数不能视为独立机构或事件数。 | 分析推断，范围限本研究 |
+
+### 3.5 科学假设形成（原文复核）
+
+| 假设 | 具体内容 | 推导依据 | 验证方式 |
+| --- | --- | --- | --- |
+| 可检验解释 | 共享依赖会使地址覆盖和有效独立覆盖分离。 | 按入口数量估算独立主体会重复计数（分析推断） | 区分入口、出口集合与递归核心的观测单位 |
+
+| 假设 | 支撑范围 | 关键证据 | 位置 |
+| --- | --- | --- | --- |
+| 上述解释 | 集合数不能视为独立机构或事件数。 | 原文汇总 21,344 个唯一出口集合，另图比较不同条件的分布。 | [[00-inbox/PDFs/2026-USENIX-DaLens__Charting_DNS_Self-Amplification_Threats_at_Large.pdf#page=11\|PDF 11]] 图 6–7，参见第 14 页图 15 |
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

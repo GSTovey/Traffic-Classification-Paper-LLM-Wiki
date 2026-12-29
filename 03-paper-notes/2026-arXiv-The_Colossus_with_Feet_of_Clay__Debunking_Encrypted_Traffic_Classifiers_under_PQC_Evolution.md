@@ -4,9 +4,9 @@ title_original: "The Colossus with Feet of Clay: Debunking Encrypted Traffic Cla
 title_cn: "泥足巨人：PQC 演进下加密流量分类器的实证祛魅"
 authors: [Bingzhen Li, Lingjia Meng, Runhan Song, Chuanzhou Pan, Tongjun Pu, Ziqiang Ma, Yupeng Jiang, Lei Cui, Zhiyu Hao]
 year: 2026
-venue: "arXiv 2026"
-doi: unknown
-url: "https://arxiv.org/abs/2608.22683"
+venue: "arXiv"
+doi: "10.48550/arXiv.2608.22683"
+url: "https://arxiv.org/abs/2608.22683v1"
 pdf: "00-inbox/PDFs/2026-arXiv-The_Colossus_with_Feet_of_Clay__Debunking_Encrypted_Traffic_Classifiers_under_PQC_Evolution.pdf"
 mineru_md: "02-parsed-markdown/2026-arXiv-The_Colossus_with_Feet_of_Clay__Debunking_Encrypted_Traffic_Classifiers_under_PQC_Evolution.md"
 status: processed
@@ -18,7 +18,12 @@ dataset: [Non-PQC Website Dataset, PQC Website Dataset, Tranco]
 code: "http://anonymous.4open.science/r/PQ-WF-Eval"
 relevance: high
 created: "2026-09-19"
-updated: "2026-09-19"
+updated: "2026-12-28"
+citation_status: "preprint"
+citation_key: "li2026colossus"
+publication_checked: "2026-12-28"
+archived_preprint_url: "https://arxiv.org/abs/2608.22683v1"
+paper_id: TP-00258
 ---
 
 # The Colossus with Feet of Clay: Debunking Encrypted Traffic Classifiers under PQC Evolution
@@ -303,11 +308,11 @@ accuracy、precision、recall、F1 score（每类均值聚合为 macro 形式报
 ### 9.1 相关概念
 
 - [[encrypted-traffic-analysis]]
-- [[website-fingerprinting]]
-- [[traffic-classification]]
+- [[04-concepts/website-fingerprinting]]
+- [[04-concepts/traffic-classification]]
 - [[traffic-representation-learning]]
-- [[2025-S&P-SoK_Decoding_the_Enigma_of_Encrypted_Network_Traffic_Classifiers]]（SoK：本文引用的 [1]，漂移与评测陷阱的直接前作）
-- [[2025-SIGCOMM-The_Sweet_Danger_of_Sugar_Debunking_Representation_Learning_for_Encrypted_Traffic_Classification]]（Sweet Danger：本文引用的 [2]，表征学习有效性的争议来源）
+- [[03-paper-notes/2025-S&P-SoK_Decoding_the_Enigma_of_Encrypted_Network_Traffic_Classifiers]]（SoK：本文引用的 [1]，漂移与评测陷阱的直接前作）
+- [[03-paper-notes/2025-SIGCOMM-The_Sweet_Danger_of_Sugar_Debunking_Representation_Learning_for_Encrypted_Traffic_Classification]]（Sweet Danger：本文引用的 [2]，表征学习有效性的争议来源）
 
 ### 9.2 相关方法
 
@@ -315,16 +320,16 @@ accuracy、precision、recall、F1 score（每类均值聚合为 macro 形式报
 - [[transformer]]
 - [[pre-training-finetuning]]
 - [[self-supervised-learning]]
-- [[2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]]（DF：本文评测的五分类器之一，兼作 RQ4 受控骨架）
-- [[2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]]（ET-BERT：本文评测中 N-P 最稳的模型）
-- [[2023-AAAI-Yet_Another_Traffic_Classifier_a_Masked_Autoencoder_Based_Traffic_Transformer_With_Multi-level_Flow_Representation]]（YaTC：本文评测中匹配域最强、跨域崩塌最明显的模型）
-- [[2025-S&P-TrafficFormer_An_Efficient_Pre-trained_Model_for_Traffic_Data]]（同类预训练范式，本文引作预训练字节级表征的代表之一 [45]）
-- [[2024-ICNP-NetMamba__Efficient_Network_Traffic_Classification_via_Pre-training_Unidirectional_Mamba]]（预训练流量模型邻域工作，本文引用 [44]）
+- [[03-paper-notes/2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]]（DF：本文评测的五分类器之一，兼作 RQ4 受控骨架）
+- [[03-paper-notes/2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]]（ET-BERT：本文评测中 N-P 最稳的模型）
+- [[03-paper-notes/2023-AAAI-Yet_Another_Traffic_Classifier_a_Masked_Autoencoder_Based_Traffic_Transformer_With_Multi-level_Flow_Representation]]（YaTC：本文评测中匹配域最强、跨域崩塌最明显的模型）
+- [[03-paper-notes/2025-S&P-TrafficFormer_An_Efficient_Pre-trained_Model_for_Traffic_Data]]（同类预训练范式，本文引作预训练字节级表征的代表之一 [45]）
+- [[03-paper-notes/2024-ICNP-NetMamba__Efficient_Network_Traffic_Classification_via_Pre-training_Unidirectional_Mamba]]（预训练流量模型邻域工作，本文引用 [44]）
 
 ### 9.3 相关任务
 
-- [[website-fingerprinting]]
-- [[traffic-classification]]
+- [[06-tasks/website-fingerprinting]]
+- [[06-tasks/traffic-classification]]
 - [[encrypted-traffic-detection]]
 
 ### 9.4 可更新的综述页面

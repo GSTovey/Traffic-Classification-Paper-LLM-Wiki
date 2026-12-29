@@ -19,6 +19,7 @@ code: "https://github.com/lurw2000/CascadeNet"
 relevance: high
 created: "2026-09-19"
 updated: "2026-10-10"
+paper_id: TP-00200
 ---
 
 # CascadeNet: Generating Network Traffic with High-Fidelity Temporal Patterns
@@ -306,8 +307,8 @@ CTGAN（表格数据 GAN SOTA，本文把字段编码为类别/数值变量）�
 ### 9.1 相关概念
 
 - [[traffic-representation-learning]]
-- [[anomaly-detection]]
-- [[traffic-classification]]
+- [[04-concepts/anomaly-detection]]
+- [[04-concepts/traffic-classification]]
 
 ### 9.2 相关方法
 
@@ -317,7 +318,7 @@ CTGAN（表格数据 GAN SOTA，本文把字段编码为类别/数值变量）�
 ### 9.3 相关任务
 
 - [[traffic-representation]]
-- [[anomaly-detection]]
+- [[06-tasks/anomaly-detection]]
 
 ### 9.4 可更新的综述页面
 

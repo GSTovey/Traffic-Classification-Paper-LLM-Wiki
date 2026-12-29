@@ -19,6 +19,7 @@ code: "https://doi.org/10.5281/zenodo.20428322"
 relevance: medium
 created: "2026-09-19"
 updated: "2026-10-10"
+paper_id: TP-00229
 ---
 
 ## 0. 论文基础信息
@@ -216,7 +217,7 @@ updated: "2026-10-10"
 
 ### 9.7 相关论文笔记
 
-- [[2020-CCS-Censored_Planet__An_Internet-wide__Longitudinal_Censorship_Observatory]] — 论文引言在论证"监控与内容审查普遍化"时引用了 Censored Planet（原文参考文献 [22]）。
+- [[03-paper-notes/2020-CCS-Censored_Planet__An_Internet-wide__Longitudinal_Censorship_Observatory]] — 论文引言在论证"监控与内容审查普遍化"时引用了 Censored Planet（原文参考文献 [22]）。
 
 ## 10. 证据记录
 
@@ -301,3 +302,20 @@ updated: "2026-10-10"
 4. **分布失配边界**：float32→float16 是单一精度场景；论文未测跨模型 rank、top-k 边界翻转、网络 API 非确定性或 rank 推断的样本成本。
 5. **复现依赖**：HMAC-DRBG 52-bit 精度、token 级同步、模型版本、top-k 集合和固定 prompt 必须完全记录；Zenodo 10.5281/zenodo.20428322 是 rank 方案与实验 artifact，不是论文 DOI。
 6. **知识库边界**：本文不更新流量分类主知识层；其对加密流量研究的关联仅限于“分布失配下粗粒度表示更稳定”的方法类比。
+
+## 2026-12-29　动机与叙事复核
+
+原有分析沿用 [[#3.5 科学假设形成|3.5 科学假设形成]] · [[#13. 写作叙事与故事线分析|13. 写作叙事与故事线分析]]。
+
+**复核边界**　实验结果不扩大形式保证的范围。
+
+### 3.4 问题发现路径（原文复核）
+
+| 阶段 | 内容 | 证据来源 |
+| --- | --- | --- |
+| 现象观察 | 研究区分接收方可用信息与实验分布。 | 原文问题背景，[[00-inbox/PDFs/2026-USENIX-From_Symmetry_toward_Weak_Asymmetry__Secure_Steganography_under_the_Receiver's_Partial_Channel_Knowledge.pdf#page=2\|PDF 2]] |
+| 痛点提炼 | 先验条件变化可能与实现差异同时出现。 | 分析推断 |
+| 问题转化 | 按假设、经验设置、结果范围三栏阅读。 | 据表 1 与第 15 页表 2重构 |
+| 文献定位 | 实验结果不扩大形式保证的范围。 | 分析推断，范围限本研究 |
+
+[[00-inbox/PDFs/2026-USENIX-From_Symmetry_toward_Weak_Asymmetry__Secure_Steganography_under_the_Receiver's_Partial_Channel_Knowledge.pdf#page=14|PDF 14]] 表 1 与第 15 页表 2 · [[00-dashboard/deep-semantic-review|本轮语义复核索引]]

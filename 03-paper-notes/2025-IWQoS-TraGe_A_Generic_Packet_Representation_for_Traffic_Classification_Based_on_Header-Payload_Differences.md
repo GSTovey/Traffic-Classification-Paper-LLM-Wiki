@@ -33,6 +33,7 @@ citation_impact: 1.0
 composite_weight: 0.65
 citation_count_scope: "verified DOI or normalized complete titles in vault References; lower bound"
 citation_count_verified: "2026-11-18"
+paper_id: TP-00089
 ---
 
 # TraGe: A Generic Packet Representation for Traffic Classification Based on Header-Payload Differences

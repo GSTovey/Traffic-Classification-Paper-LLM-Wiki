@@ -19,6 +19,7 @@ code: unknown
 relevance: medium
 created: "2026-09-29"
 updated: "2026-11-20"
+paper_id: TP-00269
 ---
 
 # Replicability: Challenging the Myth of Randomness Patterns in Encrypted Traffic
@@ -29,8 +30,8 @@ updated: "2026-11-20"
 | 原文标题 | Replicability: Challenging the Myth of Randomness Patterns in Encrypted Traffic |
 | 年份 | 2026 |
 | 会议/期刊 | IMC |
-| PDF | [[2026-IMC-Replicability__Challenging_the_Myth_of_Randomness_Patterns_in_Encrypted_Traffic.pdf]] |
-| MinerU Markdown | [[2026-IMC-Replicability__Challenging_the_Myth_of_Randomness_Patterns_in_Encrypted_Traffic.md]] |
+| PDF | [[00-inbox/PDFs/2026-IMC-Replicability__Challenging_the_Myth_of_Randomness_Patterns_in_Encrypted_Traffic.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2026-IMC-Replicability__Challenging_the_Myth_of_Randomness_Patterns_in_Encrypted_Traffic]] |
 | 作者 | Timofey Shpakov, Martin Burkhart, Laurent Vanbever |
 | DOI | [10.1145/3777912.3839783](https://doi.org/10.1145/3777912.3839783) |
 
@@ -56,7 +57,7 @@ Several recent studies claim that encrypted network trafic exhibits statisticall
 原研究的部分数据与配置不可得。结论限于作者复核的随机性证据，包长、时序及其他侧信道另评。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态
@@ -127,3 +128,11 @@ Wickramasinghe et al. [40] provide a systematic critique of prominent approaches
 
 
 ```
+
+## 2026-12-28　跨论文机制对读
+
+以下为复核建议，比较范围以链接的原表为准。
+
+- **同源泄漏**。本篇 [[00-inbox/PDFs/2026-IMC-Replicability__Challenging_the_Myth_of_Randomness_Patterns_in_Encrypted_Traffic.pdf#page=9|p. 9]] 与 [[03-paper-notes/2025-SIGCOMM-The_Sweet_Danger_of_Sugar_Debunking_Representation_Learning_for_Encrypted_Traffic_Classification|Sweet Danger]] [[00-inbox/PDFs/2025-SIGCOMM-The_Sweet_Danger_of_Sugar_Debunking_Representation_Learning_for_Encrypted_Traffic_Classification.pdf#page=10|p. 10]]。会话分组与包级划分都涉及父样本，但任务不同。按会话隔离后仍须检查长度与身份信息。 [[split-independence]]
+
+[[09-claims/mechanism-comparisons|机制对读索引]]

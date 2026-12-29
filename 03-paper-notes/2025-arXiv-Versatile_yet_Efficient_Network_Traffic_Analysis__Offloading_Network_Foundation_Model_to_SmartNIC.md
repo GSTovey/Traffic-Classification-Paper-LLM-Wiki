@@ -19,7 +19,7 @@ dataset: ["Bottlenet-HTTPS", "ISCX-SlowDoS", "ISCX-VPN-App", "ISCX-VPN-Service",
 code: "https://github.com/lincgcg/Nepco"
 relevance: "high"
 created: "2026-11-18"
-updated: "2026-11-18"
+updated: "2026-12-28"
 metadata_source: "OpenAlex W4417101704 + arXiv v2 (author names and archived version)"
 source_sha256: "ac6373728f64278555b823e9c1bfde4809fd447bd22eddf99fa3a724d1d98824"
 arxiv_id: "2508.02001v2"
@@ -28,6 +28,13 @@ citation_impact: 1.0
 composite_weight: 0.65
 citation_count_scope: "verified DOI or normalized complete titles in vault References; lower bound"
 citation_count_verified: "2026-11-18"
+citation_status: "preprint"
+citation_key: "lin2025versatile"
+publication_checked: "2026-12-28"
+archived_preprint_url: "https://arxiv.org/abs/2508.02001v2"
+accepted_at: "NDSS 2027"
+acceptance_source: "https://arxiv.org/abs/2508.02001"
+paper_id: TP-00336
 ---
 
 # Versatile yet Efficient Network Traffic Analysis: Offloading Network Foundation Model to SmartNIC
@@ -157,7 +164,7 @@ Nepco 以头部遮蔽的短包前缀、局部卷积预训练和网卡内多引�
 - 方法　[[05-methods/convolutional-network]]、[[05-methods/pre-training-finetuning]]。
 - 任务　[[06-tasks/traffic-classification]]、[[06-tasks/traffic-representation]]、[[06-tasks/network-traffic-measurement]]。
 - 综述　[[survey-traffic-foundation-model]]、[[survey-encrypted-traffic-analysis]]。
-- 对比与相邻资料　[[method-comparison-table]]、[[03-paper-notes/2026-COSINT-北邮时金桥]]、[[2025-NDSS-SketchFeature__High-Quality_Per-Flow_Feature_Extractor_Towards_Security-Aware_Data_Plane]]。
+- 对比与相邻资料　[[method-comparison-table]]、[[03-paper-notes/2026-COSINT-北邮时金桥]]、[[03-paper-notes/2025-NDSS-SketchFeature__High-Quality_Per-Flow_Feature_Extractor_Towards_Security-Aware_Data_Plane]]。
 
 ## 10. 证据记录
 
@@ -179,3 +186,7 @@ Nepco 以头部遮蔽的短包前缀、局部卷积预训练和网卡内多引�
 ## 13. 写作叙事与故事线分析
 
 先将表面上的通用性/效率冲突分解到前处理、架构与执行，再以局部性观测支持卷积选择。最后用同设备负载扫描和完成量验证端到端收益。
+
+## 2026-12-28　录用信息
+
+[作者更新的 arXiv 记录](https://arxiv.org/abs/2508.02001)注明已获 NDSS 2027 录用。当前引文对应[归档稿](https://arxiv.org/abs/2508.02001v2)，本次未查到同作的正式论文集题录。

@@ -1,0 +1,227 @@
+{
+  "EV-20261207-0701": {
+    "page": 12,
+    "locator": "表 V、VII（p.15），Appsniffer 原始侧 F1",
+    "reading": "完整 0.9242，去 PSD 为 0.9150，去 FR 为 0.9196。两个消融分别减 0.0092 和 0.0046。",
+    "limit": "同一研究的两次消融，未检验二者的交互。校园结果单列。",
+    "claim": "CLM-0701",
+    "source_sha256": "ccd53b27fea66547e0c8f3b8f6552f9860dd5caead495dd5bca675ced2562084",
+    "approved_digest": "6c7b18bc6c26b40066259cb10aaaf13c36be68405cdf0fec027dc5fce03d679e"
+  },
+  "EV-20261207-0702": {
+    "page": 13,
+    "locator": "表 III，AURORA-ETC 行，两个 W24 列",
+    "reading": "ISCX-VPN 93.8±0.18，ISCX-Tor 89.5±0.14，单位为 macro-F1 百分数。",
+    "limit": "同表示对照。W24 是等量顺序窗，不能直接解释为自然周。",
+    "claim": "CLM-0702",
+    "source_sha256": "7a8cdb807fe990ed88d885f7762b0efc7ab499d505912349bfde711e4b00fcc7",
+    "approved_digest": "ccccdf8b5c1a4de799b9786cbab66412e9932973e1254e3db4f260720d70dd27"
+  },
+  "EV-20261207-0703": {
+    "page": 10,
+    "locator": "表 2，LSTM × D2 × NoAug / Ours",
+    "reading": "F1 0.3865→0.9182，FPR 0.0006→0.0045。",
+    "limit": "人工域划分，误报同时上升。缺相同误报约束的检出比较。",
+    "claim": "CLM-0703",
+    "source_sha256": "2e0d6cbe9f29945171e84bee9fc64fa4e93bf87823a36bd4fcc3d227bd752f82",
+    "approved_digest": "f9a6f2fbdef420a518822f5f448ce3692165181c6e35be1a17fdaabb20934273"
+  },
+  "EV-20261207-0704": {
+    "page": 10,
+    "locator": "表 2，RT-MD × D_G，中间预算列",
+    "reading": "校准预算 0.001，实测主机 TPR 0.9474、FPR 0.0007。",
+    "limit": "同一主机有多条查询，不能换算为单查询误报；132 是 TTD 列。",
+    "claim": "CLM-0704",
+    "source_sha256": "a1a58393804dfd87e68d68301cbcee54fe37899bff2e657dfd014a7ca6f46756",
+    "approved_digest": "51831d46456179d447d072aad6b8eec8381ee7a1d0860b2b23944ba3b1b2f981"
+  },
+  "EV-20261207-0705": {
+    "page": 13,
+    "locator": "表 VI 及 pp.13–14 的目标未知条件",
+    "reading": "轮流留出六种环境，作者报告平均 F1 0.783，相对最强对照高 16.2%。",
+    "limit": "相对增幅不同于百分点。留出组合仍可能见过构成软件。",
+    "claim": "CLM-0705",
+    "source_sha256": "7e49e0f49b283005aa71cef55c1d725c1a2fc8471d6e4a39d3447158e7364771",
+    "approved_digest": "401aea4d7cf491f1f91b8d8ea91f270ee72454f70929e94e7c5c18ae31e21c08"
+  },
+  "EV-20261207-0706": {
+    "page": 9,
+    "locator": "§4.2 图 4，Fingerprint Pro",
+    "reading": "在同一遥测人口上对照防护配置，唯一客户端比例从约 75% 变为 46%。",
+    "limit": "截面唯一性变化约 29 个百分点。不能推断跨期回访识别率下降 29 个百分点。",
+    "claim": "CLM-0706",
+    "source_sha256": "fc2bf1c70624ed9b45f7d7d7bfd7975b04be673e3ae913ac2bbedba1ca87f782",
+    "approved_digest": "acf04baedba0360e2c9fad4df6c1e8eadc565a7587c082063ed1b61a257ab84f"
+  },
+  "EV-20261207-0707": {
+    "page": 12,
+    "locator": "表 5，20 / 100 客户端行",
+    "reading": "原型每轮实测 251.7 / 6087.9 秒。GPU 估计为 13.1 / 318.9 秒。",
+    "limit": "投影依赖算子性能，不能作第二组实测。",
+    "claim": "CLM-0707",
+    "source_sha256": "87260a5f45db477af49fbc1d3bed19ef38ca5ac73c3df9776102391cf1919300",
+    "approved_digest": "55dbe9764823dc6c327f687ce6239aedcdafd35c77b09f678bc00cf7129b7666"
+  },
+  "EV-20261207-0708": {
+    "page": 12,
+    "locator": "表 III、紧邻消融段，替换检测率",
+    "reading": "完整与去索引绑定为 1.000 / 0.503，替换试验 300 次。",
+    "limit": "限定为论文模拟条件的拒绝比例。与另列的通信块仿真次数分开。",
+    "claim": "CLM-0708",
+    "source_sha256": "e9149212eb091b3951656ee490f9d6040ac9a03e0e6ed97060647c8705223f8b",
+    "approved_digest": "bfcf282428f5f0dcd2c5ef7588c22432b52b84e238b54d3dd0b8ae43e8007489"
+  },
+  "EV-20261207-0709": {
+    "page": 9,
+    "locator": "图 7(a)，GTTCorr-All，FPR 10⁻⁵",
+    "reading": "阈值和 MLP 评价的 TPR 分别为 0.660 与 0.880。",
+    "limit": "使用转换入口、实测出口。候选对共享轨迹，无法推出独立主体告警率。",
+    "claim": "CLM-0709",
+    "source_sha256": "cc562a406350c884178ccd3705966500ecddb8d442feea83314be2ff5029bf23",
+    "approved_digest": "f8b39244a04cfc2e3a94084b744aa5d82e2991c03115ed3f84356d3ed2ac920a"
+  },
+  "EV-20261207-0710": {
+    "page": 4,
+    "locator": "pp.1–2 摘要及范围、p.4 时间窗、p.7 合并计数",
+    "reading": "2025 年 5 月 8 日至 6 月 24 日，48 天累计超过 21,000 个唯一 IP，涉及近 1,000 个 AS。",
+    "limit": "跨天累计，不代表某一天的在线数、设备数或运营者数量。",
+    "claim": "CLM-0710",
+    "source_sha256": "e31762ba1cb8becc330824286c2d82d5d87b4065e5b22c445ca49db34aa69d84",
+    "approved_digest": "75f87b5d6717ea8fcc57476a8628484764f40d9a1750cb61cc2891aa2b32b24d"
+  },
+  "EV-20261207-0711": {
+    "page": 9,
+    "locator": "§6 表 1–2，实验覆盖",
+    "reading": "表 1 对照发射端实现，表 2 的兼容性评价覆盖五个对端。",
+    "limit": "实验室覆盖范围，不是市场覆盖率。两个表的对象不可相加。",
+    "claim": "CLM-0711",
+    "source_sha256": "6e97f3b012d05efebeba7608ffc71cdc0a8ca4bcbf3257583d9063530f723d1f",
+    "approved_digest": "f560a9d17ebb132b1bd5bc25b895faadaf5f53724ab3d4550bca6833a81549a0"
+  },
+  "EV-20261207-0712": {
+    "page": 11,
+    "locator": "表 4，PVParser × SWaT / WADI × F1",
+    "reading": "35 分钟训练窗，字段 F1 为 0.9859 / 0.9630。",
+    "limit": "以可确认的字段和历史记录为参照。不能外推到未确认字段或密文链路。",
+    "claim": "CLM-0712",
+    "source_sha256": "f92c28023a241a1df9ce78d9541a7b7ba27ae06f49466d6876d1f002edffd31f",
+    "approved_digest": "700f2f425437008a48d17f924cd12b3698de277bd4f74ada23f7a18f0b5b456e"
+  },
+  "EV-20261207-0713": {
+    "page": 6,
+    "locator": "图 4 及正文，跨期 Top-1",
+    "reading": "1,022 台设备的图库，270 台回访设备进入匹配对照；LearnedFP 12.59%，DRAWNAPART 4.44%。",
+    "limit": "匹配采集预算 11.5 秒。不能以图库规模为查询分母。原账本的指标误填为图库名称残片。",
+    "claim": "CLM-0713",
+    "source_sha256": "c4aa9aecc2b6e4d5732c926486787927a9dd7551d9baf74ab14677e7342d10a5",
+    "approved_digest": "58777a5882162ed68b8a0d43e342425fe8b7e7031bdbc11c169086688c73e380"
+  },
+  "EV-20261207-0714": {
+    "page": 9,
+    "locator": "表 IV–VI，D1 适配、D5 测试",
+    "reading": "100 个标注地址用于适配，D5 共 1,074 个地址，相关地址对召回 0.9134，F1 0.9201。",
+    "limit": "两项指标以地址对计。表中五期总计为 2,492 用户、5,359 地址，不能用地址数作召回分母。",
+    "claim": "CLM-0714",
+    "source_sha256": "ce3c0a19195fa40cbf26dba024e08ca1bdf31f26102360f56e49297183476b3d",
+    "approved_digest": "c945a3a0b1443e7410ca9b8d3eb58021151b753aaa55530e8c4dc255ff9fceb8"
+  },
+  "EV-20261228-0801-F": {
+    "page": 10,
+    "locator": "表 5 与 p.9 表 4，TLS-120 × Frozen",
+    "reading": "按包 AC/F1 为 17.5/10.2，按流为 10.9/6.7，均为百分数。",
+    "limit": "F1 相差 3.5 个百分点。97.0 属 VPN-app 未冻结组，原引用继续停用。",
+    "claim": "CLM-0801",
+    "source_sha256": "a88fa4b15359a6d5acbf58d6c64700836b36516e6dec5d433698dc56a1772a95",
+    "approved_digest": "8e45d102459a6b17f6b68f965f27d96eb11db275dd7143a4724b6b9e08b80145"
+  },
+  "EV-20261228-0801-U": {
+    "page": 10,
+    "locator": "表 5 与 p.9 表 4，TLS-120 × Unfrozen",
+    "reading": "按包 AC/F1 为 97.4/96.8，按流为 28.0/21.5，均为百分数。",
+    "limit": "F1 相差 75.3 个百分点。两组训练状态不同，不能跨组估计划分作用。",
+    "claim": "CLM-0801",
+    "source_sha256": "a88fa4b15359a6d5acbf58d6c64700836b36516e6dec5d433698dc56a1772a95",
+    "approved_digest": "6f9fe625822bd1ee0ac4aaf86642a631e734aa3a52575cfa0a7b62018a49395b"
+  },
+  "EV-20261228-0802-A": {
+    "page": 12,
+    "locator": "表 3，DataCon2021-p2，SFT",
+    "reading": "包长与字节单视图 macro-F1 为 0.8999 / 0.0125。",
+    "limit": "只支持本任务的方向。两种输入是否应融合需要额外对照。",
+    "claim": "CLM-0802",
+    "source_sha256": "933d0d00a2f3f753b98d773ee1155d7080350ea469ae81829587d940bc3f957a",
+    "approved_digest": "84577eb0aa417ab60c29033f376412b43cfdc43b09506a69405c33f8b2086712"
+  },
+  "EV-20261228-0802-B": {
+    "page": 12,
+    "locator": "表 3，Browser，SFT",
+    "reading": "包长与字节为 0.8580 / 0.9903，顺序反转。",
+    "limit": "否定“两个任务均占优”，属于任务范围差异，沿用 CLM-0401。",
+    "claim": "CLM-0802",
+    "source_sha256": "933d0d00a2f3f753b98d773ee1155d7080350ea469ae81829587d940bc3f957a",
+    "approved_digest": "e30921d15176521dfaee03538a18eeb6d30869469f6a4ec7689d47d1196450b1"
+  },
+  "EV-20261228-0803-A": {
+    "page": 9,
+    "locator": "表 3，CSE-CIC-IDS2018 v3，PR-AUC",
+    "reading": "GraphIDS 与 Anomal-E 均值为 0.8819 / 0.2555。",
+    "limit": "v3 的局部方向，未识别时间字段单独贡献。",
+    "claim": "CLM-0803",
+    "source_sha256": "ad1b62c4582373b7a002e81995d044d77c5d13064190e98bdf2e82c61efd5b22",
+    "approved_digest": "c654e43fd7da9f61ade575de87aff7d67ff1ee9790d263f21f461571e01c2d7b"
+  },
+  "EV-20261228-0803-B": {
+    "page": 9,
+    "locator": "表 3，同名语料 v2，PR-AUC",
+    "reading": "两者均值为 0.9201 / 0.9287，差 −0.0086。",
+    "limit": "否定“两版均值都高于”。均值次序不能代表显著优劣，沿用 CLM-0104。",
+    "claim": "CLM-0803",
+    "source_sha256": "ad1b62c4582373b7a002e81995d044d77c5d13064190e98bdf2e82c61efd5b22",
+    "approved_digest": "ffdcde28906bffcd3d6d8cf6dbbc3cd68ac09bafa1602c970b55c022123dea4e"
+  },
+  "EV-20261228-0804-A": {
+    "page": 15,
+    "locator": "表 IV，SS 列，Residual 对比校准行",
+    "reading": "二类 macro-F1 90.37%→97.77%，增加 7.40 个百分点。",
+    "limit": "使用目标 Pure Proxy，和目标零访问分开。",
+    "claim": "CLM-0804",
+    "source_sha256": "47637794edba34acd5b9b21e65bac702b6293d44579f3ccde07a5d299c0a3a7d",
+    "approved_digest": "70d9ac8f5ab5bf1e668a04740d76eed31ac9da1918468eec676ba2f0b8c60fb7"
+  },
+  "EV-20261228-0804-B": {
+    "page": 15,
+    "locator": "表 IV，Trojan 列，同一对照",
+    "reading": "97.24%→93.60%，减少 3.64 个百分点。",
+    "limit": "足以否定“每折均提高”。其余三折均上升，沿用 CLM-0603。",
+    "claim": "CLM-0804",
+    "source_sha256": "47637794edba34acd5b9b21e65bac702b6293d44579f3ccde07a5d299c0a3a7d",
+    "approved_digest": "a5221b05c174ffdbdc1b872eeb7c41659a1a33e09c1fd1cac346a7c269d92718"
+  },
+  "EV-20261228-0805": {
+    "page": 16,
+    "locator": "表 VIII，校园部署的 UB-FPR 行",
+    "reading": "三档依表序为 4.6%、0.9%、0.6%。",
+    "limit": "未标注流可能包含已知类。按作者上界定义解释，不能与锚点召回拼成带真值 ROC。",
+    "claim": "CLM-0805",
+    "source_sha256": "ccd53b27fea66547e0c8f3b8f6552f9860dd5caead495dd5bca675ced2562084",
+    "approved_digest": "9f2b672369786b7301e7eb9a224066104c8c67b814677df4c4be81fecae31b3d"
+  },
+  "EV-20261228-0806": {
+    "page": 10,
+    "locator": "表 6，按包未冻结的 AC 列",
+    "reading": "原始 97.4%，只改测试端 19.5%，训练测试两侧处理 52.2%。",
+    "limit": "前者混入测试分布变化，后者允许模型重学。二者都不测平台互换。",
+    "claim": "CLM-0806",
+    "source_sha256": "a88fa4b15359a6d5acbf58d6c64700836b36516e6dec5d433698dc56a1772a95",
+    "approved_digest": "509b002f1baf95303f5d50aa3eb86854e1b2bc9c1e21437b8bf7787ca5b6188c"
+  },
+  "EV-20261228-0807": {
+    "page": 11,
+    "locator": "表 4，Standard BPE / Our Traffic Embedding",
+    "reading": "CSTNET 2023，F1 0.8839 / 0.9610，长度 2847 / 1247。",
+    "limit": "编码与长度同时变化。表 3 去 tokenizer 的 0.8957 是另一干预。",
+    "claim": "CLM-0807",
+    "source_sha256": "36a140c93758b7174b208989db53f1250493f9fa7bd5b3522bcd91bf28626048",
+    "approved_digest": "0ddc9a3a480764cfb7259c30f2e50a99c3e03fa1ba4233d62f24c0206b6aef27"
+  }
+}

@@ -7,10 +7,10 @@ authors:
   - Jiaojiao Jiang
   - Nadeem Ahmed
   - Sanjay K. Jha
-year: 2023
+year: 2024
 venue: IEEE TIFS
 doi: "10.1109/TIFS.2023.3342607"
-url: unknown
+url: "https://doi.org/10.1109/tifs.2023.3342607"
 pdf: "00-inbox/PDFs/2023-TIFS-Exploring_Uncharted_Waters_of_Website_Fingerprinting.pdf"
 mineru_md: "02-parsed-markdown/2023-TIFS-Exploring_Uncharted_Waters_of_Website_Fingerprinting.md"
 status: processed
@@ -27,7 +27,15 @@ dataset:
 code: unknown
 relevance: high
 created: 2026-06-09
-updated: 2026-06-09
+updated: "2026-12-28"
+citation_status: "published"
+citation_key: "karunanayake2023exploring"
+publication_checked: "2026-12-28"
+publication_title: "Exploring Uncharted Waters of Website Fingerprinting"
+publication_container: "IEEE Transactions on Information Forensics and Security"
+volume: "19"
+pages: "1840-1854"
+paper_id: TP-00082
 ---
 
 # Exploring Uncharted Waters of Website Fingerprinting
@@ -39,7 +47,7 @@ updated: 2026-06-09
 | 原文标题 | Exploring Uncharted Waters of Website Fingerprinting |
 | 中文标题 | 探索网站指纹识别的未知领域 |
 | 作者 | Ishan Karunanayake, Jiaojiao Jiang, Nadeem Ahmed, Sanjay K. Jha |
-| 年份 | 2023 |
+| 年份 | 2024 |
 | 会议/期刊 | IEEE TIFS |
 | DOI | 10.1109/TIFS.2023.3342607 |
 | 研究方向 | 网站指纹识别、Tor 匿名性、图神经网络 |
@@ -458,3 +466,7 @@ GNN 能够建模复杂的关系和依赖，可能在 WF 中捕获 CNN 无法捕�
 | 实验组织逻辑 | 5 个场景 × 7 种方法的全面矩阵 | 系统性的实验设计 |
 | 局限性讨论方式 | 详细讨论可扩展性和数据集局限 | 坦诚且有建设性 |
 | 最值得借鉴的一句话/一段结构 | "GNN-based techniques surpass the performance of state-of-the-art WF techniques when reload traffic is used" | 用条件限定的方式陈述贡献 |
+
+## 2026-12-28　出版题录
+
+[IEEE Transactions on Information Forensics and Security](https://doi.org/10.1109/tifs.2023.3342607)，2024, 19, 1840–1854。

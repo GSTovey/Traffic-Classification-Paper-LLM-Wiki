@@ -19,6 +19,7 @@ code: "unknown"
 relevance: high
 created: "2026-06-03"
 updated: "2026-11-20"
+paper_id: TP-00071
 ---
 
 ## §0 基础信息
@@ -111,7 +112,7 @@ updated: "2026-11-20"
 ## §9 知识链接
 
 - [[encrypted-traffic-analysis]] — 加密流量分析
-- [[traffic-classification]] — 流量分类
+- [[04-concepts/traffic-classification]] — 流量分类
 - [[multi-modal-fusion]] — 多模态融合
 - [[graph-neural-network]] — GNN编码器
 - [[self-supervised-learning]] — SSL预训练

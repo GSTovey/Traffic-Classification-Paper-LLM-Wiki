@@ -6,6 +6,9 @@ synthesis_state: pending_review
 
 # 七条研究前沿审核稿
 
+> [!warning] 2026-12-28 引用暂停
+> CLM-0003 与 EV-V2-SWEET-SPLIT 的旧签审误读表 5。历史状态仅供追溯。[[09-claims/evidence-review-20261228#四格复核|核对表 4–6]]，另见 [[09-claims/review-history-20261228|修订依据]]。已按 [[signoff-20261228|2026-12-28 签审决定]] 采用 CLM-0801。
+
 ## 2026-11-19 原文核验更新
 
 两条 COSINT 记录按幻灯片所载结果签审，仍记为报告级证据。[[2026-COSINT-北邮时金桥]] 记载各表分母和尚缺协议。[[contradictions|跨论文关系]] 已处置历史 26 项。两个未解比较保留证据缺口。

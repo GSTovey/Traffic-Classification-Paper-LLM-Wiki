@@ -19,6 +19,7 @@ code: "yes (Zenodo: 10.5281/zenodo.18300502)"
 relevance: medium
 created: "2026-09-29"
 updated: "2026-11-20"
+paper_id: TP-00283
 ---
 
 # JitterSketch: Finding Jittery Flows in Network Streams
@@ -29,8 +30,8 @@ updated: "2026-11-20"
 | 原文标题 | JitterSketch: Finding Jittery Flows in Network Streams |
 | 年份 | 2026 |
 | 会议/期刊 | WWW |
-| PDF | [[2026-WWW-JitterSketch__Finding_Jittery_Flows_in_Network_Streams.pdf]] |
-| MinerU Markdown | [[2026-WWW-JitterSketch__Finding_Jittery_Flows_in_Network_Streams.md]] |
+| PDF | [[00-inbox/PDFs/2026-WWW-JitterSketch__Finding_Jittery_Flows_in_Network_Streams.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2026-WWW-JitterSketch__Finding_Jittery_Flows_in_Network_Streams]] |
 
 ## 1. 一句话总结
 > 基于 MinerU 提取结果的待深读论文记录；具体贡献需结合全文核验。
@@ -53,7 +54,7 @@ In the modern internet, with the proliferation of real-time applications such as
 - 先核验数据来源、代码状态、划分和指标，再决定复现等级。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态
@@ -164,3 +165,58 @@ In the modern internet, with the proliferation of real-time applications such as
 
 - 本笔记前部的自动入库、摘要级或待核验段落是入库时的历史快照，按规范保留以避免删除原始记录。
 - 本次新增的深度分析段落、证据记录和局限说明优先；历史段落中的“待深读/待核验”状态不代表当前分析尚未完成。
+
+## 2026-12-29　动机与叙事复核
+
+### 3.4 问题发现路径（原文复核）
+
+| 阶段 | 内容 | 证据来源 |
+| --- | --- | --- |
+| 现象观察 | 平均时延和总流量可能掩盖瞬时抖动。 | 原文问题背景，[[00-inbox/PDFs/2026-WWW-JitterSketch__Finding_Jittery_Flows_in_Network_Streams.pdf#page=1\|PDF 1]] |
+| 痛点提炼 | 间隔突增与突减的检测成本不同。 | 分析推断 |
+| 问题转化 | 将相邻包间隔变化定义为事件。 | 据流内抖动结果，定义见第 2 页重构 |
+| 文献定位 | 该点不能代表全部内存档，状态替换对低频流的影响还需单列。 | 分析推断，范围限本研究 |
+
+### 3.5 科学假设形成（原文复核）
+
+| 假设 | 具体内容 | 推导依据 | 验证方式 |
+| --- | --- | --- | --- |
+| 可检验解释 | 在同内存下应同时降低漏报并保持吞吐。 | 间隔突增与突减的检测成本不同（分析推断） | 将相邻包间隔变化定义为事件 |
+
+| 假设 | 支撑范围 | 关键证据 | 位置 |
+| --- | --- | --- | --- |
+| 上述解释 | 该点不能代表全部内存档，状态替换对低频流的影响还需单列。 | MAWI2020 的 200 KB 条件下报告 F1 0.99，另列处理速率。 | [[00-inbox/PDFs/2026-WWW-JitterSketch__Finding_Jittery_Flows_in_Network_Streams.pdf#page=6\|PDF 6]] 流内抖动结果，定义见第 2 页 |
+
+### 13 写作叙事与故事线分析（原文复核）
+
+#### 13.1 论文主线故事线
+
+平均时延和总流量可能掩盖瞬时抖动。间隔突增与突减的检测成本不同。作者的转折在于将相邻包间隔变化定义为事件。以下按论证功能归纳，属于分析推断。
+
+#### 13.2 章节叙事功能
+
+| 章节 | 叙事功能 | 承担的角色 | 关键转折点 |
+| --- | --- | --- | --- |
+| 开篇 | 确定问题范围 | 需求驱动 | 平均时延和总流量可能掩盖瞬时抖动 |
+| 方法与论证 | 建立判断标准 | 工程型 | 将相邻包间隔变化定义为事件 |
+| 结果与讨论 | 界定可引用范围 | 检查外推 | 该点不能代表全部内存档，状态替换对低频流的影响还需单列 |
+
+#### 13.3 Gap 展开方式
+
+| 缺口 | 具体内容 | 论证方式 | 位置 |
+| --- | --- | --- | --- |
+| 需求驱动 | 间隔突增与突减的检测成本不同 | 从问题条件定位比较对象 | [[00-inbox/PDFs/2026-WWW-JitterSketch__Finding_Jittery_Flows_in_Network_Streams.pdf#page=1\|PDF 1]]，分析推断 |
+
+#### 13.4 实验叙事方式
+
+| 实验环节 | 叙事功能 | 与主线的关系 |
+| --- | --- | --- |
+| [[00-inbox/PDFs/2026-WWW-JitterSketch__Finding_Jittery_Flows_in_Network_Streams.pdf#page=6\|PDF 6]] 流内抖动结果，定义见第 2 页 | 原文观察 | MAWI2020 的 200 KB 条件下报告 F1 0.99，另列处理速率。 |
+
+#### 13.5 写作风格与可迁移写法
+
+| 维度 | 本文做法 | 可迁移的写作模式 |
+| --- | --- | --- |
+| 证据组织 | 流内抖动结果，定义见第 2 页 | 先定义流内事件，再展示有限状态如何影响可见性，最后用内存和处理量限定结果。 |
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

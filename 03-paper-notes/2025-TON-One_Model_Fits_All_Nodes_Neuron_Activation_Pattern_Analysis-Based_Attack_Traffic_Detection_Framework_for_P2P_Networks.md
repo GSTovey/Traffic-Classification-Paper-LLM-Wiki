@@ -19,6 +19,7 @@ code: "unknown"
 relevance: high
 created: "2026-06-03"
 updated: "2026-06-03"
+paper_id: TP-00068
 ---
 
 ## §0 基础信息
@@ -112,10 +113,10 @@ updated: "2026-06-03"
 
 ## §9 知识链接
 
-- [[malicious-traffic-detection]] — 恶意流量检测
-- [[anomaly-detection]] — 异常检测
+- [[04-concepts/malicious-traffic-detection]] — 恶意流量检测
+- [[04-concepts/anomaly-detection]] — 异常检测
 - [[transformer]] — Transformer编码器作为影子模型
-- [[traffic-classification]] — 流量分类
+- [[04-concepts/traffic-classification]] — 流量分类
 
 ## §10 证据记录
 

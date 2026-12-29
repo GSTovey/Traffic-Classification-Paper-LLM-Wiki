@@ -25,6 +25,7 @@ task: ["流量分类", "特征优化"]
 method: ["DBN", "symmetric uncertainty", "feature generation", "dimensionality reduction"]
 created: "2026-05-27"
 updated: "2026-11-20"
+paper_id: TP-00003
 ---
 
 # 0. 基础信息

@@ -19,6 +19,7 @@ code: unknown
 relevance: medium
 created: "2026-09-19"
 updated: "2026-09-19"
+paper_id: TP-00189
 ---
 
 # AdaDoHTool: A test-time adaptive framework for identifying DoH tunneling tools with unknown resolvers
@@ -310,9 +311,9 @@ Table 2：输入序列长度 15；嵌入维度 64；卷积窗口高 3/4/5；最�
 
 ### 9.1 相关概念
 
-- [[tunnel-detection]]
+- [[04-concepts/tunnel-detection]]
 - [[encrypted-traffic-analysis]]
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[traffic-representation-learning]]
 
 ### 9.2 相关方法
@@ -322,8 +323,8 @@ Table 2：输入序列长度 15；嵌入维度 64；卷积窗口高 3/4/5；最�
 
 ### 9.3 相关任务
 
-- [[tunnel-detection]]
-- [[traffic-classification]]
+- [[06-tasks/tunnel-detection]]
+- [[06-tasks/traffic-classification]]
 
 ### 9.4 可更新的综述页面
 

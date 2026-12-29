@@ -18,7 +18,7 @@ dataset: ["Browser", "Kitsune", "CipherSpectrum", "CSTNET-TLS1.3", "CrossNet2021
 code: "https://github.com/UniBuc/NetMamba"
 relevance: high
 created: "2026-05-27"
-updated: "2026-12-08"
+updated: "2026-12-28"
 internal_citation_count: 1
 citation_impact: 1.0
 composite_weight: 0.65
@@ -29,6 +29,11 @@ citation_key: "wang2026netmamba"
 publication_title: "NetMamba+: A Framework of Pre-Trained Models for Efficient and Accurate Network Traffic Classification"
 publication_container: "IEEE Transactions on Networking"
 archived_preprint_url: "https://arxiv.org/abs/2601.21792v1"
+publication_checked: "2026-12-28"
+volume: "34"
+pages: "7361-7376"
+publication_authors: ["Tongze Wang", "Xiaohui Xie", "Wenduo Wang", "Chuyi Wang", "Jinzhou Liu", "Boyan Huang", "Yannan Hu", "Xiaolong Chen", "Yuming Xie", "Baoze Han", "Hu Xie", "Youjian Zhao", "Yong Cui"]
+paper_id: TP-00039
 ---
 
 # NetMamba+: A Framework of Pre-trained Models for Efficient and Accurate Network Traffic Classification
@@ -39,9 +44,9 @@ archived_preprint_url: "https://arxiv.org/abs/2601.21792v1"
 |---|---|
 | 原文标题 | NetMamba+: A Framework of Pre-trained Models for Efficient and Accurate Network Traffic Classification |
 | 中文标题 | NetMamba+: 高效准确网络流量分类的预训练模型框架 |
-| 作者 | Tongze Wang, Xiaohui Xie, Wenduo Wang, Chuyi Wang, Jinzhou Liu, Boyan Huang, Yannan Hu, Youjian Zhao, Yong Cui |
-| 年份 | 2026 (arXiv extended version; ICNP 2024 原版) |
-| 会议/期刊 | 32nd IEEE International Conference on Network Protocols (ICNP 2024)，本篇为 arXiv 扩展版 |
+| 研读稿作者 | Tongze Wang, Xiaohui Xie, Wenduo Wang, Chuyi Wang, Jinzhou Liu, Boyan Huang, Yannan Hu, Youjian Zhao, Yong Cui |
+| 年份 | 2026 |
+| 会议/期刊 | IEEE Transactions on Networking |
 | 研究方向 | 网络流量分类、预训练模型、加密流量分析 |
 | 任务类型 | 加密应用分类、攻击流量检测、恶意软件分类、VPN 流量分类 |
 | 方法关键词 | Mamba, State Space Model, Flash Attention, Masked Autoencoder, multimodal representation, label distribution-aware fine-tuning, stride cutting |
@@ -661,7 +666,7 @@ Mamba线性架构+多模态表示+长尾微调，高效准确流量分类。
 
 ## 11. 原始资料链接
 
-- 论文发表于 ICNP 2024，本篇为 arXiv 扩展版
+- NetMamba 发表于 ICNP 2024。扩展论文 NetMamba+ 发表于 IEEE TON 2026，本地研读稿为其 arXiv 版本。
 - 作者单位：清华大学网络科学与网络空间研究院、清华大学计算机科学与技术系、中关村实验室、中南大学
 - 项目资助：NSFC 项目 (Grant 62132009, 62221003, 62394322)
 - 代码：https://github.com/UniBuc/NetMamba
@@ -741,7 +746,7 @@ Gap 展开的特点：(1) 每个 Gap 在 Related Work 中有独立小节定位�
 
 ## 14. 跨论文关联
 
-### 14.1 与 NetMamba (2024-arXiv) 的关系
+### 14.1 与 NetMamba (ICNP 2024) 的关系
 
 NetMamba+ 是 NetMamba 的扩展版本。NetMamba 原版（ICNP 2024）仅使用 raw byte 特征和单向 Mamba 架构，NetMamba+ 在此基础上增加了三项改进：
 - **多模态表征**：新增 packet size 和 inter-arrival time 序列作为第三种模态（§V, §VI-A.2）

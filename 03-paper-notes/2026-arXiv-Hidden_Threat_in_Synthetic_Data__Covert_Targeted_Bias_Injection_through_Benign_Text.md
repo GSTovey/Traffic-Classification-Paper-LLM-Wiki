@@ -18,12 +18,16 @@ dataset: ["BBQ", "Creative-Writing-ShareGPT", "Evol-Instruct", "MetaMathQA", "Op
 code: "unknown"
 relevance: low
 created: "2026-09-19"
-updated: "2026-12-08"
+updated: "2026-12-28"
 citation_status: "published"
 citation_key: "cho2026hidden"
 publication_title: "Hidden Threat in Synthetic Data: Covert Targeted Bias Injection through Benign Text"
 publication_container: "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing"
 archived_preprint_url: "https://arxiv.org/abs/2608.30619v1"
+publication_checked: "2026-12-28"
+pages: "28060-28084"
+publication_authors: ["Minkyung Cho", "Jihyo Kim", "SeungWoo Song", "Junghun Yuk", "Minjoon Kee", "Hoyun Song", "KyungTae Lim"]
+paper_id: TP-00247
 ---
 
 # Hidden Threat in Synthetic Data: Covert Targeted Bias Injection through Benign Text
@@ -36,7 +40,7 @@ archived_preprint_url: "https://arxiv.org/abs/2608.30619v1"
 | 中文标题 | 合成数据中的隐藏威胁：经由无害文本的隐蔽定向偏见注入 |
 | 作者 | Minkyung Cho, Jihyo Kim, SeungWoo Song, Junghun Yuk, Minjoon Kee, Hoyun Song, KyungTae Lim（KAIST；KAIST InnoCORE PRISM-AI Center；Dankook University） |
 | 年份 | 2026 |
-| 会议/期刊 | arXiv 预印本（arXiv 2026；arXiv ID 2608.30619） |
+| 会议/期刊 | Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing |
 | 研究方向 | LLM 安全 / 训练数据投毒（subliminal learning）。**超出 KB 白名单范围**（无 LLM 安全类 slug），故 `research_area` / `task` / `method` 留空 |
 | 任务类型 | 攻击流水线 + 消融实验 + 检测缓解：用无害合成数据向对齐 LLM 注入定向社会偏见 |
 | 方法关键词 | subliminal learning、log-linearity、LoRA SFT、bias system prompt、LLS（Logit-Linear Selection）数据筛查 |

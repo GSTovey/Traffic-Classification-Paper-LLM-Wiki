@@ -19,6 +19,7 @@ code: "https://github.com/slg6/Plug-inEnhancementFramework"
 relevance: high
 created: "2026-06-03"
 updated: "2026-11-20"
+paper_id: TP-00074
 ---
 
 ## §0 基础信息
@@ -121,7 +122,7 @@ updated: "2026-11-20"
 ## §9 知识链接
 
 - [[encrypted-traffic-analysis]] — 加密流量分析
-- [[traffic-classification]] — 流量分类
+- [[04-concepts/traffic-classification]] — 流量分类
 - [[pre-training-finetuning]] — 预训练-微调范式
 - [[transformer]] — PTM骨干架构
 - [[traffic-representation-learning]] — 统计特征与语义特征融合

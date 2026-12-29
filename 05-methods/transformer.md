@@ -83,7 +83,7 @@ Transformer 是一种完全基于 Self-Attention 机制的序列建模架构，�
 | ASNet (TIFS 2025) | 2025 | 无预训练 Transformer，WSA（词义聚合器）+ CSS（类别约束语义分离器）+ 任务感知提示 | 通过无参数 WSA 恢复 BERT 对流量字节的完整词义，CSS 配合 task-aware prompts 将不同类别语义显式分离到独立空间；无需预训练即在 5 个数据集 7 个任务上达到 SOTA，大幅降低计算成本 |
 | Session-Transformer (JIoT 2025) | 2025 | 修改 Transformer encoder 作为特征提取器 + DNN 分类器 | 针对加密恶意流量检测，将 Transformer encoder 作为 Session 级特征提取器自动学习 TLS 流量的上下文关联和时序特征，结合 DNN 分类器；DataCon2020 召回率达 98.34% |
 | TrafficGPT (arXiv 2024) | 2024 | GPT-style Decoder-only Transformer，线性注意力机制，12K token 容量 | 通过线性注意力将 token 长度从 512 扩展到 12,032，结合可逆 token 表示实现 pcap ↔ token 双向映射；使用 GPT-style 自回归预训练（next token prediction）在 189GB 流量数据上训练；同一模型同时支持分类（平均 F1 提升 2%）和流量生成（判别器 F1 接近随机猜测）；24 层、12 头、隐藏维度 512 |
-| NetMamba+ NetTrans (arXiv 2026) | 2026 | Flash Attention 2 + Pre-norm + GeGLU FFN 的高效 Transformer 变体 | 作为 NetMamba+ 框架中与 NetMamba block 并列的骨干选项；Flash Attention 2 通过 IO-aware tiling 降低内存访问；GeGLU FFN 替代标准 ReLU FFN 提升分类精度；在 Huawei-VPN 真实数据集上准确率达 94.5%，超越 ET-BERT 和 YaTC |
+| NetMamba+ NetTrans (TON 2026) | 2026 | Flash Attention 2 + Pre-norm + GeGLU FFN 的高效 Transformer 变体 | 作为 NetMamba+ 框架中与 NetMamba block 并列的骨干选项；Flash Attention 2 通过 IO-aware tiling 降低内存访问；GeGLU FFN 替代标准 ReLU FFN 提升分类精度；在 Huawei-VPN 真实数据集上准确率达 94.5%，超越 ET-BERT 和 YaTC |
 | LitCVit (TIFS 2026) | 2026 | ViT + 自监督对比预训练（windowed factorized attention + 卷积 patchify stem） | 轻量级对比视觉 Transformer，图像化流量表征用于加密恶意流量检测 |
 | Tabular Transformer for OS Fingerprinting (Cybersecurity 2026) | 2026 | 表格化 Transformer（自注意力应用于表格特征） | 将操作系统指纹识别建模为表格分类任务，在 IPFIX/自采/Nmap 流量上实现 OS 指纹识别 |
 | DTPN (WSDM 2025) | 2025 | UNetFormer（Transformer 骨干）扩散模型 | 扩散净化网络从 WF 防御扰动流量中重建纯净流量表示 |
@@ -104,9 +104,9 @@ Transformer 是一种完全基于 Self-Attention 机制的序列建模架构，�
 | MMF (USENIX Security 2026) | 2026 | DF 风格 1D CNN trace 编码器 + Top-m self-attention 与 cross-class attention（各 2 层）精炼混合 trace 特征，support 引导通道重加权 | 把多标签页 WF 从单标签分类重构为 support 引导的逐类存在性检测，5-shot/5-tab 与 10-shot/5-tab 下 Novel P@k 提升超 300%、20-shot 接近 0.8；仅用 3-tab 微调在 2–5 tab 混合测试集 AUC 0.9612 |
 | Tracegram (USENIX Security 2026) | 2026 | 线性注意力（O(L)）flow 编码器配局部注意力 + 可逆网络 + token shift，聚合端用 Bi-LSTM + attention 做时间感知聚合 | 以 trace 为 MIL bag、flow 为 instance，IDI/ISD F1 达 1.000、UAV 0.9751；推理时延与峰值显存仅为 ET-BERT 的 1/4.17 与 19.6%，并可由注意力权重给出 key-flow 弱监督归因（top 10% flows 覆盖 >95% 攻击行为） |
 | CipherSight (arXiv 2026) | 2026 | TLS 记录级 tokenization + L1 流内 block-diagonal 注意力 + L2 流间全注意力（[PCLS]），MRM 掩码记录建模预训练后以 LoRA 微调 | 2,008 类闭世界 95.41%（超 VarCNN 3.25 pp）、16 天时移 92.99%（H&W 79.96%）、同日跨洲地理漂移 91.09%/90.59%，开世界 AUROC 97.64%；收益集中于第一选择判别而非候选召回（top-5 仅高 0.44 pp） |
-| PERO (arXiv 2026) | 2026 | 面向已预训练加密流量基础模型的尾部鲁棒后训练：轻量 MLP 代理（770/385/385）估样本损失，再只用 CVaR 式 top-B（B=32）高风险样本更新骨干 | 把 ET-BERT 在 USTC-TFC 的 F1_0.9 从 MC-CVaR 的 75.73% 提到 87.63%（ERM 仅 31.29%），GPU 显存 26.18→11.75 GB（−55.1%）、每轮 1.568→0.826 s；风险代理只需中等保真度（Pearson/Spearman 约 0.5–0.6）即可支撑筛选 |
+| PERO (CIKM 2026) | 2026 | 面向已预训练加密流量基础模型的尾部鲁棒后训练：轻量 MLP 代理（770/385/385）估样本损失，再只用 CVaR 式 top-B（B=32）高风险样本更新骨干 | 把 ET-BERT 在 USTC-TFC 的 F1_0.9 从 MC-CVaR 的 75.73% 提到 87.63%（ERM 仅 31.29%），GPU 显存 26.18→11.75 GB（−55.1%）、每轮 1.568→0.826 s；风险代理只需中等保真度（Pearson/Spearman 约 0.5–0.6）即可支撑筛选 |
 | SoK: Flow Label Provenance (arXiv 2026) | 2026 | 以 ET-BERT 等预训练流量分类器的评估为审计对象，用表示阶梯 R1→R5-256 与免训练的平衡准确率上界诊断回检已发表评估 | 审计 14 个公开基准的标签溯源：继承式基准上界 ≤0.7589、对齐式 ≥0.8956；表示阶梯使边界占比共降 94.32 pp，其中身份承载信道（地址/端口/payload）贡献 91.92 pp（97.5%），时序/头部精化仅 2.40 pp |
-| TDDM-Melatt (arXiv 2026) | 2026 | 把类条件扩散增强（TDDM）作为后训练/增强模块，叠加到 ET-BERT、YaTC、NetMamba 等骨干上检验可迁移性 | 类条件扩散是全部生成式增强中唯一取得统计显著增益者（TLS-120class F1 +9.98%、VPN-6class +5.56%）；但迁移性取决于骨干的预处理范式——叠加 ET-BERT 增益 +1.90%/+14.12%，叠加 YaTC 反降 7.29%/6.61% |
+| TDDM-Melatt (CCS 2026) | 2026 | 把类条件扩散增强（TDDM）作为后训练/增强模块，叠加到 ET-BERT、YaTC、NetMamba 等骨干上检验可迁移性 | 类条件扩散是全部生成式增强中唯一取得统计显著增益者（TLS-120class F1 +9.98%、VPN-6class +5.56%）；但迁移性取决于骨干的预处理范式——叠加 ET-BERT 增益 +1.90%/+14.12%，叠加 YaTC 反降 7.29%/6.61% |
 | The Colossus with Feet of Clay (arXiv 2026) | 2026 | 在受控配对基准上评测 YaTC/ET-BERT 等 Transformer 分类器在 TLS 1.3 混合后量子密钥建立（X25519MLKEM768）下的跨密码域迁移 | PQC 漂移不消灭网站可学习性，却系统性摧毁跨域可靠性（YaTC 1.0000→0.3582、ET-BERT 0.9316→0.6255、CUMUL 0.7731→0.1919），迁移方向非对称；说明匹配域精度无法预测部署可靠性 |
 
 ## 9. 与其他方法的比较
@@ -138,43 +138,43 @@ Transformer 是一种完全基于 Self-Attention 机制的序列建模架构，�
 - 12 层 Transformer 的推理延迟能否通过知识蒸馏（如 DistilBERT）、模型剪枝或量化等技术降低到满足实际高速网络监控的实时性要求？
 - 如何将 Transformer 与其他模态信息（如流量图结构、网络拓扑信息、时间特征）更好地融合，实现真正的统一多模态流量分析框架？
 
-- [[2025-WWW-AdvTG__An_Adversarial_Traffic_Generation_Framework_to_Deceive_DL-Based_Malicious_Traffic_Detection_Models]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2025-WWW-AdvTG__An_Adversarial_Traffic_Generation_Framework_to_Deceive_DL-Based_Malicious_Traffic_Detection_Models]]（2026 批量深度分析；证据需正文复核）
 
-- [[2025-WWW-Facing_Anomalies_Head-On__Network_Traffic_Anomaly_Detection_via_Uncertainty_Inspired_Inter-Sample_Differences]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2025-WWW-Facing_Anomalies_Head-On__Network_Traffic_Anomaly_Detection_via_Uncertainty_Inspired_Inter-Sample_Differences]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-IMC-Quantifying_the_Privacy_Implications_of_High-Fidelity_Synthetic_Network_Traffic]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-IMC-Quantifying_the_Privacy_Implications_of_High-Fidelity_Synthetic_Network_Traffic]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-IMC-Replicability__Challenging_the_Myth_of_Randomness_Patterns_in_Encrypted_Traffic]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-IMC-Replicability__Challenging_the_Myth_of_Randomness_Patterns_in_Encrypted_Traffic]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-JCN-SaGNN__Encrypted_traffic_classification_with_semantic-aware_heterogeneous_graph_neural_network]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-JCN-SaGNN__Encrypted_traffic_classification_with_semantic-aware_heterogeneous_graph_neural_network]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-JCS-PacketPatch__Practical_generation_and_deployment_of_adversarial_packets_for_byte-feature-based_encrypted_traffic_classification]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-JCS-PacketPatch__Practical_generation_and_deployment_of_adversarial_packets_for_byte-feature-based_encrypted_traffic_classification]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-NSDI-FENIX__Enabling_In-Network_DNN_Inference_with_FPGA-Enhanced_Programmable_Switches]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-NSDI-FENIX__Enabling_In-Network_DNN_Inference_with_FPGA-Enhanced_Programmable_Switches]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-NSDI-Supercharging_Packet-level_Network_Simulation_of_Large_Model_Training_via_Memoization_and_Fast-Forwarding]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-NSDI-Supercharging_Packet-level_Network_Simulation_of_Large_Model_Training_via_Memoization_and_Fast-Forwarding]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-TDSC-Ultimate_Encrypted_Traffic_Feature_Engineering_HTTPS_Encrypted_Traffic_Classification_Using_Restored_Application_Data_Unit_Length]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-TDSC-Ultimate_Encrypted_Traffic_Feature_Engineering_HTTPS_Encrypted_Traffic_Classification_Using_Restored_Application_Data_Unit_Length]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-WWW-Forge__A_Robust_Multi-tab_Website_Fingerprinting_Attack_Via_Blind_Source_Separation]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-WWW-Forge__A_Robust_Multi-tab_Website_Fingerprinting_Attack_Via_Blind_Source_Separation]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-WWW-HiFi-WF__Toward_Realistic_Website_Fingerprinting_with_Multi-tab_and_Subpage_Recognition]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-WWW-HiFi-WF__Toward_Realistic_Website_Fingerprinting_with_Multi-tab_and_Subpage_Recognition]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-WWW-Less_is_More__Simplifying_Network_Traffic_Classification_Leveraging_RFCs]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-WWW-Less_is_More__Simplifying_Network_Traffic_Classification_Leveraging_RFCs]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-WWW-RoFiRe__Robust_Website_Fingerprinting_on_Real-World_Tor_Traffic_via_Improved_Augmentation_and_Normalization]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-WWW-RoFiRe__Robust_Website_Fingerprinting_on_Real-World_Tor_Traffic_via_Improved_Augmentation_and_Normalization]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-WWW-Robust_LLM-Based_Website_Fingerprinting_under_Dynamic_Real-World_Conditions]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-WWW-Robust_LLM-Based_Website_Fingerprinting_under_Dynamic_Real-World_Conditions]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-WWW-Zero-Shot_Forecasting_of_Network_Dynamics_through_Weight_Flow_Matching]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-WWW-Zero-Shot_Forecasting_of_Network_Dynamics_through_Weight_Flow_Matching]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-arXiv-A_Priority-Aware_Dual-Channel_Feature_Fusion_Method_for_Urban_Rail_Service_Traffic_Classification]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-arXiv-A_Priority-Aware_Dual-Channel_Feature_Fusion_Method_for_Urban_Rail_Service_Traffic_Classification]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-arXiv-Secrets_in_Radio_Waves__Towards_Practical_and_Protocol-Agnostic_PHY_Information_Hiding]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-arXiv-Secrets_in_Radio_Waves__Towards_Practical_and_Protocol-Agnostic_PHY_Information_Hiding]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-arXiv-Unknown-Traffic_Detection_Calibration_and_Shortcut_Reliance_in_Distilled_Encrypted-Traffic_Classifiers_over_One_Year]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-arXiv-Unknown-Traffic_Detection_Calibration_and_Shortcut_Reliance_in_Distilled_Encrypted-Traffic_Classifiers_over_One_Year]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-arXiv-Your_Model_Is_Leaking__Covert_Information_Transfer_through_LLM_Residual_Streams]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-arXiv-Your_Model_Is_Leaking__Covert_Information_Transfer_through_LLM_Residual_Streams]]（2026 批量深度分析；证据需正文复核）
 
 
 ## 2026-11-18　新论文证据
@@ -183,3 +183,7 @@ Transformer 是一种完全基于 Self-Attention 机制的序列建模架构，�
 | --- | --- |
 | [[03-paper-notes/2025-NIPS-Self-Supervised_Learning_of_Graph_Representations_for_Network_Intrusion_Detection\|GraphIDS]] | 批内 Transformer 重构图嵌入，关闭位置编码与测试期随机掩码。SimpleAE 对照反映注意力的边际作用。 |
 | [[03-paper-notes/2026-TDSC-CryptoFormer__Multi-Currency_Traffic_Classification_Via_Two-Stage_Transformer_Architecture\|CryptoFormer]] | 短会话的内容/行为融合，作者在混合明密文的多币种基准上报告 macro F1 95.02%。 |
+
+## 关联研究问题与对照
+
+[[15-features/token-coverage|切词与有效字节覆盖]] · [[15-features/field-visibility|协议字段与身份线索]] · [[00-dashboard/research-workbench|研究工作台]]

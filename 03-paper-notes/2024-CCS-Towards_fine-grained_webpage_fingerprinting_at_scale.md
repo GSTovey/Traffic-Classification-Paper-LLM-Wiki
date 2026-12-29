@@ -31,6 +31,7 @@ updated: "2026-11-03"
 deep_analysis_verified: "2026-11-03"
 deep_analysis_sources: ["03-paper-notes/2024-CCS-Towards_fine-grained_webpage_fingerprinting_at_scale.md", "02-parsed-markdown/2024-CCS-Towards_fine-grained_webpage_fingerprinting_at_scale.md"]
 evidence_audit: "source-linked; existing numerical claims remain subject to source-location review"
+paper_id: TP-00060
 ---
 
 # Oscar: 面向大规模细粒度网页指纹攻击
@@ -382,8 +383,8 @@ Oscar 的核心思想是通过多标签度量学习变换特征空间，从混�
 
 ## 9. 知识链接（Knowledge Links）
 
-- [[website-fingerprinting]]：本文的背景任务，Oscar 是其细粒度扩展
-- [[traffic-classification]]：更广泛的任务类别
+- [[04-concepts/website-fingerprinting]]：本文的背景任务，Oscar 是其细粒度扩展
+- [[04-concepts/traffic-classification]]：更广泛的任务类别
 - [[contrastive-learning]]：度量学习与对比学习密切相关
 - [[encrypted-traffic-analysis]]：加密流量分析的应用
 - [[few-shot-traffic-learning]]：度量学习在少样本场景中的应用
@@ -470,9 +471,9 @@ Oscar 的核心思想是通过多标签度量学习变换特征空间，从混�
 
 ## 14. 跨论文链接（Cross-Paper Links）
 
-- [[2024-CCS-Robust_and_reliable_early-stage_website_fingerprinting_attacks_via_spatial-temporal_distribution_analysis]]：同为 CCS 2024 的 WF 攻击，Holmes 关注早期阶段识别，Oscar 关注细粒度网页识别；两者都使用对比学习/度量学习变换特征空间
-- [[2025-AAAI-MIETT__Multi-Instance_Encrypted_Traffic_Transformer_for_Encrypted_Traffic_Classification]]：MIETT 使用 Transformer + 多实例学习，Oscar 使用 CNN + 度量学习；两者都关注流量的层次结构
-- [[2026-NDSS-A_Hard-Label_Black-Box_Evasion_Attack_against_ML-based_Malicious_Traffic_Detection_Systems]]：NetMasquerade 是逃逸攻击，Oscar 是 WF 攻击；两者都关注 ML 流量分析系统的实际部署
+- [[03-paper-notes/2024-CCS-Robust_and_reliable_early-stage_website_fingerprinting_attacks_via_spatial-temporal_distribution_analysis]]：同为 CCS 2024 的 WF 攻击，Holmes 关注早期阶段识别，Oscar 关注细粒度网页识别；两者都使用对比学习/度量学习变换特征空间
+- [[03-paper-notes/2025-AAAI-MIETT__Multi-Instance_Encrypted_Traffic_Transformer_for_Encrypted_Traffic_Classification]]：MIETT 使用 Transformer + 多实例学习，Oscar 使用 CNN + 度量学习；两者都关注流量的层次结构
+- [[03-paper-notes/2026-NDSS-A_Hard-Label_Black-Box_Evasion_Attack_against_ML-based_Malicious_Traffic_Detection_Systems]]：NetMasquerade 是逃逸攻击，Oscar 是 WF 攻击；两者都关注 ML 流量分析系统的实际部署
 - **方法关联**：Oscar 的多标签度量学习 → Holmes 的监督对比学习 → MIETT 的 Flow Contrastive Learning，三种方法都通过变换特征空间提升分类性能
 - **任务关联**：Oscar（网页级 WPF）+ Holmes（早期 WF）共同推进 WF 攻击的实用性；Oscar 首次将 WF 从网站级扩展到网页级
 
@@ -482,5 +483,5 @@ Oscar 的核心思想是通过多标签度量学习变换特征空间，从混�
 - **复核范围**：按 L3 深度分析要求核对方法动机、输入→处理→输出、公式/算法、方法对比、实验设计与指标、局限性、复现条件和迁移价值；详细内容保留在本文 §3–§13。
 - **证据基线**：本文现有分析与 `02-parsed-markdown/2024-CCS-Towards_fine-grained_webpage_fingerprinting_at_scale.md` 配对使用；未在 MinerU 原文中明确的内容继续标为“论文未明确说明”，不补造代码、数据划分或额外结果。
 - **证据边界**：本次更新只提升分析等级、补充可追溯入口并同步索引；本文已有数字和作者结论仍以 MinerU 原文定位为准，不自动升级为领域共识。
-- **知识层入口**：[[website-fingerprinting]]、[[traffic-classification]]、[[contrastive-learning]]、[[encrypted-traffic-analysis]]、[[few-shot-traffic-learning]]
+- **知识层入口**：[[04-concepts/website-fingerprinting]]、[[04-concepts/traffic-classification]]、[[contrastive-learning]]、[[encrypted-traffic-analysis]]、[[few-shot-traffic-learning]]
 - **状态**：`status: deep-analyzed`，`reading_level: L3`；如需把单条结论写入 Claims 或研究前沿，须另行完成来源定位、条件核验和反证检查。

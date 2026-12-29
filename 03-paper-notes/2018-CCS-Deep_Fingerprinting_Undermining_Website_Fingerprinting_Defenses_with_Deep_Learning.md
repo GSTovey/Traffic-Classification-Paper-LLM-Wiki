@@ -30,6 +30,7 @@ citation_impact: 1.8
 composite_weight: 0.2925
 citation_count_scope: "verified DOI or normalized complete titles in vault References; lower bound"
 citation_count_verified: "2026-11-18"
+paper_id: TP-00002
 ---
 
 # Deep Fingerprinting: Undermining Website Fingerprinting Defenses with Deep Learning
@@ -404,8 +405,8 @@ DF 的分层 dropout 策略（pooling 后 0.1, FC1 后 0.7, FC2 后 0.5）是关
 
 ### 跨论文关联
 
-- [[2023-USENIX-Subverting_Website_Fingerprinting_Defenses_with_Robust_Traffic_Representation]] — DF 的后继攻击工作，提出 RF (Representation Fingerprinting) 方法，使用更鲁棒的流量表示来攻破防御
-- [[2024-S&P-Real-Time_Website_Fingerprinting_Defense_via_Traffic_Cluster_Anonymization]] — Palette 防御方案，作为 DF 等攻击的对应防御方，提出实时 WF 防御机制
+- [[03-paper-notes/2023-USENIX-Subverting_Website_Fingerprinting_Defenses_with_Robust_Traffic_Representation]] — DF 的后继攻击工作，提出 RF (Representation Fingerprinting) 方法，使用更鲁棒的流量表示来攻破防御
+- [[03-paper-notes/2024-S&P-Real-Time_Website_Fingerprinting_Defense_via_Traffic_Cluster_Anonymization]] — Palette 防御方案，作为 DF 等攻击的对应防御方，提出实时 WF 防御机制
 
 ### 相关概念
 - Website Fingerprinting
@@ -593,3 +594,11 @@ DF 的分层 dropout 策略（pooling 后 0.1, FC1 后 0.7, FC2 后 0.5）是关
 | 跨领域类比 | CV（VGG/GoogleNet/ResNet）→ 流量分析（DF） |
 | 对审稿批评的预处理 | §5.2（过拟合）、§5.5（训练成本）、§5.7（开世界） |
 | 贡献声明位置 | §1 最后一段（5 个 bullet points） |
+
+## 2026-12-28　跨论文机制对读
+
+以下为复核建议，比较范围以链接的原表为准。
+
+- **防御成本**。本篇 [[00-inbox/PDFs/2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning.pdf#page=11|p. 11]] 与 [[03-paper-notes/2024-S&P-Real-Time_Website_Fingerprinting_Defense_via_Traffic_Cluster_Anonymization|Palette]] [[00-inbox/PDFs/2024-S&P-Real-Time_Website_Fingerprinting_Defense_via_Traffic_Cluster_Anonymization.pdf#page=10|p. 10]]。DF 在两篇闭集设置中的准确率不能脱离防御参数、站点与开销解释，优先看各表内部同攻击列。 [[matched-ablation]]
+
+[[09-claims/mechanism-comparisons|机制对读索引]]

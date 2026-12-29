@@ -4,7 +4,7 @@ title_original: "Treat Traffic Like Trees: A Semantic-Preserving Hierarchical Gr
 title_cn: "像树一样看待流量：语义保持的层次化图注意力混合专家加密流量分析框架"
 authors: [Yuantu Luo, Jun Tao, Linxiao Yu, Guang Cheng]
 year: 2026
-venue: "arXiv 2026"
+venue: "arXiv"
 doi: "10.48550/arXiv.2606.04517"
 url: "https://arxiv.org/abs/2606.04517v1"
 pdf: "00-inbox/PDFs/2026-arXiv-Treat_Traffic_Like_Trees__A_Semantic-Preserving_Hierarchical_Graph-Based_Expert_Framework_for_Encrypted_Traffic_Analysis.pdf"
@@ -18,8 +18,12 @@ dataset: [CSTNET-TLS1.3, CipherSpectrum]
 code: "unknown"
 relevance: high
 created: "2026-06-21"
-updated: "2026-12-08"
+updated: "2026-12-28"
 archived_preprint_url: "https://arxiv.org/abs/2606.04517v1"
+citation_status: "preprint"
+citation_key: "luo2026treat"
+publication_checked: "2026-12-28"
+paper_id: TP-00146
 ---
 
 # 2026-arXiv PTGAMoE
@@ -35,7 +39,7 @@ archived_preprint_url: "https://arxiv.org/abs/2606.04517v1"
 | 年份 | 2026 |
 | 会议/期刊 | arXiv（已投稿 IEEE，具体会议/期刊未知） |
 | 研究方向 | [[encrypted-traffic-analysis]]、[[graph-neural-network]]、[[traffic-representation-learning]] |
-| 任务类型 | [[traffic-classification]]（加密流量分类） |
+| 任务类型 | [[06-tasks/traffic-classification]]（加密流量分类） |
 | 方法关键词 | Protocol Tree Graph Attention (PTGA)、Mixture of Experts (MoE)、层次化图注意力、协议树图、字段级嵌入、排列不变聚合 |
 | 数据集 | CSTNET-TLS1.3（26 类）、CipherSpectrum（41 类） |
 | 是否开源 | 否（未提供代码链接） |
@@ -362,7 +366,7 @@ PTGAMoE 的工作流分为三个主要阶段：
 - [[encrypted-traffic-analysis]]
 - [[graph-neural-network]]
 - [[traffic-representation-learning]]
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 
 ### 9.2 相关方法
 
@@ -373,7 +377,7 @@ PTGAMoE 的工作流分为三个主要阶段：
 
 ### 9.3 相关任务
 
-- [[traffic-classification]] — 加密流量应用/网站分类
+- [[06-tasks/traffic-classification]] — 加密流量应用/网站分类
 
 ### 9.4 可更新的综述页面
 

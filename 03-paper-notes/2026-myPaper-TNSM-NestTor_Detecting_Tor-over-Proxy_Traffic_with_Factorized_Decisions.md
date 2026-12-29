@@ -35,7 +35,15 @@ internal_citation_count: 0
 composite_weight: 0.52
 weight_rule: "AGENTS.md §11: TNSM 未列入 Tier 2，按其他期刊 0.65，不自行调整规则"
 created: "2026-10-21"
-updated: "2026-10-21"
+updated: "2026-12-28"
+citation_status: "published"
+citation_key: "zhou2026nesttor"
+publication_checked: "2026-12-28"
+publication_title: "NestTor: Detecting Tor-Over-Proxy Traffic With Factorized Decisions"
+publication_container: "IEEE Transactions on Network and Service Management"
+volume: "23"
+pages: "8424-8438"
+paper_id: TP-00261
 ---
 
 # NESTTOR: Detecting Tor-over-Proxy Traffic with Factorized Decisions
@@ -343,7 +351,7 @@ Earlier 的“2025 年 6–7 月”名称是包含更早公开数据的归并报
 ### 9.5 可加入的对比表
 
 - [[method-comparison-table]]、[[dataset-comparison-table]]、[[open-source-registry]]、[[motivation-pattern-comparison]]、[[narrative-pattern-comparison]]。
-- 相关主库论文：[[2019-INFOCOM-FS-Net__A_Flow_Sequence_Network_For_Encrypted_Traffic_Classification]]、[[2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]]、[[2023-AAAI-Yet_Another_Traffic_Classifier_a_Masked_Autoencoder_Based_Traffic_Transformer_With_Multi-level_Flow_Representation]]、[[2024-ICNP-NetMamba__Efficient_Network_Traffic_Classification_via_Pre-training_Unidirectional_Mamba]]、[[2025-S&P-TrafficFormer_An_Efficient_Pre-trained_Model_for_Traffic_Data]]。
+- 相关主库论文：[[03-paper-notes/2019-INFOCOM-FS-Net__A_Flow_Sequence_Network_For_Encrypted_Traffic_Classification]]、[[03-paper-notes/2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]]、[[03-paper-notes/2023-AAAI-Yet_Another_Traffic_Classifier_a_Masked_Autoencoder_Based_Traffic_Transformer_With_Multi-level_Flow_Representation]]、[[03-paper-notes/2024-ICNP-NetMamba__Efficient_Network_Traffic_Classification_via_Pre-training_Unidirectional_Mamba]]、[[03-paper-notes/2025-S&P-TrafficFormer_An_Efficient_Pre-trained_Model_for_Traffic_Data]]。
 
 ## 10. 证据记录
 
@@ -422,3 +430,18 @@ Earlier 的“2025 年 6–7 月”名称是包含更早公开数据的归并报
 | 实验 | RQ1–RQ4 从存在性到适用边界 | 每一组实验只承担清晰论证职责 |
 | 局限 | 用失败条件、误报类别和开销构成描述边界 | 以具体测量取代泛化式自我辩护 |
 | 值得借鉴的结构 | 语义定义 → 观察变换 → 条件分解 → 受控验证 | 适合嵌套目标检测的写作组织 |
+
+## 2026-12-28　出版题录
+
+[IEEE Transactions on Network and Service Management](https://ieeexplore.ieee.org/document/11735245)，2026, 23, 8424–8438。
+
+## 2026-12-28　跨论文机制对读
+
+以下为复核建议，比较范围以链接的原表为准。
+
+- **路径变化与分段**。[[03-paper-notes/2025-NDSS-The_Discriminative_Power_of_Cross-layer_RTTs_in_Fingerprinting_Proxy_Traffic|跨层 RTT]] [[00-inbox/PDFs/2025-NDSS-The_Discriminative_Power_of_Cross-layer_RTTs_in_Fingerprinting_Proxy_Traffic.pdf#page=5|p. 5]] 与 本篇 [[00-inbox/PDFs/2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traffic_with_Factorized_Decisions.pdf#page=15|p. 15]]。跨层时差解释依赖共同路径，分段诊断改变包边界。分别控制路径和包化，不能互作复现。 [[timing-rtt]]
+- **观测单元**。[[03-paper-notes/2026-TDSC-Ultimate_Encrypted_Traffic_Feature_Engineering_HTTPS_Encrypted_Traffic_Classification_Using_Restored_Application_Data_Unit_Length|ADU 恢复]] [[00-inbox/PDFs/2026-TDSC-Ultimate_Encrypted_Traffic_Feature_Engineering_HTTPS_Encrypted_Traffic_Classification_Using_Restored_Application_Data_Unit_Length.pdf#page=8|p. 8]] 与 本篇 [[00-inbox/PDFs/2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traffic_with_Factorized_Decisions.pdf#page=15|p. 15]]。从记录恢复应用单元需要额外监督。与原始长度表示比较时同时控制等待和失败样本。 [[burst-adu]]
+- **分解决策和特征增量**。本篇 [[00-inbox/PDFs/2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traffic_with_Factorized_Decisions.pdf#page=14|p. 14]] 与 [[03-paper-notes/2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffic_Classification|FlowETC]] [[00-inbox/PDFs/2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffic_Classification.pdf#page=15|p. 15]]。共享门控比较控制前级决策，特征移除控制输入。只在各论文内部解释作用。 [[decision-or-representation]]
+- **低误报分母**。本篇 [[00-inbox/PDFs/2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traffic_with_Factorized_Decisions.pdf#page=16|p. 16]] 与 [[03-paper-notes/2026-CCS-RT-MD__Host-Centric_Real-Time_Detection_of_Multi-Domain_DNS_Data_Exfiltration|RT-MD]] p. 10（本地存档）。负流与主机不同。按主机告警还要定义聚合时间和多次判断规则。 [[open-world-budget]]
+
+[[13-datasets/nesttor-benchmark|NestTor 的确认集、背景与后采集流]] · [[14-evaluation-protocols/open-world-budget|固定阈值、误报单位与开放世界]] · [[14-evaluation-protocols/target-access|跨域时允许使用哪些信息]] · [[15-features/burst-adu|Burst、交互结构与应用数据单元]] · [[16-research-problems/feature-invariance|重组到交互单元能否缓解分段变化？]] · [[16-research-problems/decision-or-representation|跨域退化能否只靠调整决策规则恢复？]] · [[16-research-problems/threshold-transfer|源域低误报阈值能否跨背景维持？]] · [[09-claims/mechanism-comparisons|机制对读索引]]

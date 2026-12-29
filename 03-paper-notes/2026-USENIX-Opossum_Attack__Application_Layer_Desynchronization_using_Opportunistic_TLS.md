@@ -18,7 +18,15 @@ dataset: ["IPv4-wide protocol scans", "HTTP/FTP/POP3/SMTP endpoint measurements"
 code: "artifact 归档 https://doi.org/10.5281/zenodo.17855525(Zenodo artifact DOI,非论文 DOI)"
 relevance: low
 created: "2026-09-19"
-updated: "2026-10-10"
+updated: "2026-12-28"
+citation_status: "published"
+citation_key: "merget2026opossum"
+publication_checked: "2026-12-28"
+publication_title: "Opossum Attack: Application-Layer Desynchronization using Opportunistic TLS"
+publication_container: "35th USENIX Security Symposium (USENIX Security 26)"
+pages: "399-416"
+publication_authors: ["Robert Merget", "Nurullah Erinola", "Marcel Maehren", "Lukas Knittel", "Sven Hebrok", "Marcus Brinkmann", "Juraj Somorovsky", "Jörg Schwenk"]
+paper_id: TP-00233
 ---
 
 # Opossum Attack: Application-Layer Desynchronization using Opportunistic TLS
@@ -335,3 +343,7 @@ Table 3 的脚注标明各协议扫描的端口对:FTP = 990 与 21、POP3 = 995
 
 - 现有笔记已包含 I2O/O2I 条件、HTTP 利用链、扫描数字和缓解边界；全网扫描结果与 exploit 细节应以原文表格/制品核对。
 - 可向协议安全/STARTTLS 审计专题记录；不计入 traffic-* 方法统计。本次未修改共享页面。
+
+## 2026-12-28　出版题录
+
+[35th USENIX Security Symposium (USENIX Security 26)](https://www.usenix.org/conference/usenixsecurity26/presentation/merget)，2026, 399–416。正式作者顺序见 publication_authors。

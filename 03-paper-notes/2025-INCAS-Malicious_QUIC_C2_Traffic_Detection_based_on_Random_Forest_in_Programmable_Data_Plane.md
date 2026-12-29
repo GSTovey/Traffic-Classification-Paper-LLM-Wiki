@@ -19,6 +19,7 @@ code: unknown
 relevance: medium
 created: "2026-05-27"
 updated: "2026-05-27"
+paper_id: TP-00030
 ---
 
 # Malicious QUIC C2 Traffic Detection based on Random Forest in Programmable Data Plane

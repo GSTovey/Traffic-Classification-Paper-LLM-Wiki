@@ -19,6 +19,7 @@ code: "unknown（论文承诺开源；项目页 https://censoredplanet.org/#/res
 relevance: medium
 created: "2026-09-19"
 updated: "2026-10-10"
+paper_id: TP-00198
 ---
 
 # MVPNalyzer: An Investigative Framework for Auditing the Security & Privacy of Mobile VPNs
@@ -281,7 +282,7 @@ MVPNalyzer 分为三个模块：**Collection（采集）**、**Processing（处�
 
 ### 9.1 相关概念
 
-- [[tunnel-detection]]
+- [[04-concepts/tunnel-detection]]
 - [[censorship-circumvention]]
 - [[anonymous-traffic-identification]]
 - [[encrypted-traffic-analysis]]
@@ -292,7 +293,7 @@ MVPNalyzer 分为三个模块：**Collection（采集）**、**Processing（处�
 
 ### 9.3 相关任务
 
-- [[tunnel-detection]]
+- [[06-tasks/tunnel-detection]]
 
 ### 9.4 可更新的综述页面
 
@@ -334,7 +335,7 @@ MVPNalyzer 分为三个模块：**Collection（采集）**、**Processing（处�
 - 框架的自动交互脚本覆盖了多少应用内功能路径？未覆盖路径上的明文/泄漏是否被低估？（解析稿未明确）
 - 三轮可封锁性启发式各自的精确率/召回率是否有评估？（解析稿未给出）
 - 数据集与代码是否会归档发布？若发布可用于哪些后续研究？
-- 与库内 [[2024-USENIX-OpenVPN_is_Open_to_VPN_Fingerprinting]] 的指纹方法结合，能否把"配置合规"与"网络可识别"做联合分析？
+- 与库内 [[03-paper-notes/2024-USENIX-OpenVPN_is_Open_to_VPN_Fingerprinting]] 的指纹方法结合，能否把"配置合规"与"网络可识别"做联合分析？
 
 ---
 

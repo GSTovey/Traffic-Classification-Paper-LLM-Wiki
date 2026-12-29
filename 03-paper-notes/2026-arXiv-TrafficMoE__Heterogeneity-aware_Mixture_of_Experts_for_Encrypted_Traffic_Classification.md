@@ -6,7 +6,7 @@ authors: [Qing He, Xiaowei Fu, Lei Zhang]
 year: 2026
 venue: "arXiv"
 doi: "10.48550/arXiv.2603.29520"
-url: "https://arxiv.org/abs/2603.29520"
+url: "https://arxiv.org/abs/2603.29520v1"
 pdf: "00-inbox/PDFs/2026-arXiv-TrafficMoE__Heterogeneity-aware_Mixture_of_Experts_for_Encrypted_Traffic_Classification.pdf"
 mineru_md: "02-parsed-markdown/2026-arXiv-TrafficMoE__Heterogeneity-aware_Mixture_of_Experts_for_Encrypted_Traffic_Classification.md"
 status: processed
@@ -18,7 +18,12 @@ dataset: [CSTNET-TLS1.3, ISCX-Tor2016, CIC-IoT2022, USTC-TFC2016, ISCX-VPN-App, 
 code: "https://github.com/Posuly/TrafficMoE"
 relevance: high
 created: "2026-06-03"
-updated: "2026-11-20"
+updated: "2026-12-28"
+citation_status: "preprint"
+citation_key: "he2026trafficmoe"
+publication_checked: "2026-12-28"
+archived_preprint_url: "https://arxiv.org/abs/2603.29520v1"
+paper_id: TP-00079
 ---
 
 # 2026-arXiv TrafficMoE

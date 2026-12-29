@@ -19,6 +19,7 @@ code: unknown
 relevance: high
 created: "2026-08-17"
 updated: "2026-08-17"
+paper_id: TP-00167
 ---
 
 # LitCVit: A Lightweight Self-Supervised Contrastive Vision Transformer for Encrypted Malicious Traffic Detection
@@ -243,7 +244,7 @@ Accuracy、Precision、Recall、F1-score，以及 TPR/TNR/FPR/FNR（误报鲁棒
 ### 6.5 关键实验结果
 
 | 任务/数据集 | 指标 | 本文方法 | 最优对比方法 | 提升 | 说明 |
-|---|---|---|---:|---:|---:|---|
+|---|---|---|---|---|---|
 | USTC-TFC2016 | Acc / F1 | 98.37 / 98.32 | 96.34 / 96.33 (YaTC) | +2.03 / +1.99 | Table III |
 | CICIoT-2022 | Acc / F1 | 99.12 / 99.11 | 95.85 / 95.12 (YaTC) | +3.27 / +3.99 | Table III |
 | 5GAD-2022 | Acc / F1 | 97.24 / 97.25 | 96.04 / 96.75 (YaTC) | +1.20 / +0.50 | 预训练未见数据集 |
@@ -337,7 +338,7 @@ Accuracy、Precision、Recall、F1-score，以及 TPR/TNR/FPR/FNR（误报鲁棒
 ### 9.1 相关概念
 
 - [[encrypted-traffic-analysis]] - 加密流量分析
-- [[malicious-traffic-detection]] - 恶意流量检测
+- [[04-concepts/malicious-traffic-detection]] - 恶意流量检测
 - [[traffic-representation-learning]] - 流量表示学习
 - [[self-supervised-learning]] - 自监督学习
 
@@ -351,9 +352,9 @@ Accuracy、Precision、Recall、F1-score，以及 TPR/TNR/FPR/FNR（误报鲁棒
 
 ### 9.3 相关任务
 
-- [[malicious-traffic-detection]] - 恶意流量检测
+- [[06-tasks/malicious-traffic-detection]] - 恶意流量检测
 - [[encrypted-traffic-detection]] - 加密流量检测
-- [[traffic-classification]] - 流量分类
+- [[06-tasks/traffic-classification]] - 流量分类
 - [[traffic-representation]] - 流量表示
 
 ### 9.4 可更新的综述页面

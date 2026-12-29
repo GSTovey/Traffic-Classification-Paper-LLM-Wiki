@@ -1,4 +1,5 @@
 ---
+paper_id: TP-00362
 type: paper
 title_original: Recovering Process Variables from Industrial Network Traffic via Search-Based Optimization
 title_cn: 基于搜索优化的工业网络流量过程变量恢复评估
@@ -147,12 +148,12 @@ SWaT/WADI 真值是基于 historian 的人工验证，文中明示缺公开的 P
 
 ## 10. 证据记录
 
-| 作者报告 | 实验条件 | 原文位置 | 候选 ID |
+| 作者报告 | 实验条件 | 原文位置 | 证据 ID |
 | --- | --- | --- | --- |
 | 0.9859 | SWaT，35 分钟训练窗 | PDF 第 11 页，§4.2，Table 4 | EV-20261207-0712 |
 | 0.9630 | WADI，35 分钟训练窗 | PDF 第 11 页，§4.2，Table 4 | EV-20261207-0712 |
 
-[[09-claims/proposition-index]] 的 `CLM-0712` 待签审。
+[[09-claims/proposition-index]] 的 `CLM-0712` 已于 2026-12-28 按原文条件签审。[[signoff-20261228|核验依据]]。
 
 ## 11. 原始资料链接
 

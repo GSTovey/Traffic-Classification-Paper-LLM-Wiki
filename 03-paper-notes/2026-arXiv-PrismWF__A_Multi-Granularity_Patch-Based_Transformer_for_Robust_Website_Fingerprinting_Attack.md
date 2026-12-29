@@ -26,12 +26,16 @@ research_area: ["网站指纹", "流量分析", "多标签分类", "隐私与匿
 task: ["多标签网站指纹攻击", "Tor 流量分析", "多 Tab 混合流量识别"]
 method: ["Transformer", "Multi-Granularity Attention", "CNN", "Router Token"]
 created: "2026-06-21"
-updated: "2026-12-08"
+updated: "2026-12-28"
 citation_status: "early_access"
 citation_key: "pan2026prismwf"
 publication_title: "PrismWF: A Multi-Granularity Patch-Based Transformer for Robust Website Fingerprinting Attack"
 publication_container: "IEEE Transactions on Dependable and Secure Computing"
 archived_preprint_url: "https://arxiv.org/abs/2603.21117v1"
+publication_checked: "2026-12-28"
+pages: "1-16"
+publication_authors: ["Yuhao Pan", "Wenchao Xu", "Fushuo Huo", "Haozhao Wang", "Xiucheng Wang", "Nan Cheng"]
+paper_id: TP-00142
 ---
 
 # PrismWF: A Multi-Granularity Patch-Based Transformer for Robust Website Fingerprinting Attack
@@ -43,8 +47,8 @@ archived_preprint_url: "https://arxiv.org/abs/2603.21117v1"
 | 论文标题 | PrismWF: A Multi-Granularity Patch-Based Transformer for Robust Website Fingerprinting Attack |
 | 作者 | Yuhao Pan, Wenchao Xu, Fushuo Huo, Haozhao Wang, Xiucheng Wang, Nan Cheng |
 | 机构 | HKUST (通讯); Xidian University; Southeast University; Huazhong University of Science and Technology |
-| 会议/期刊 | arXiv 2026 (preprint) |
-| 发表状态 | preprint |
+| 会议/期刊 | IEEE Transactions on Dependable and Secure Computing |
+| 发表状态 | IEEE Early Access（2026） |
 | 关键词 | Tor; Website Fingerprinting; Multi-Tab Attack; Multi-Granularity; Transformer; Router Token |
 | 数据集 | ARES multi-tab datasets (100 sites, 2/3/4/5-tab), closed-world 58,000+ instances/subset, open-world 64,000 instances/subset |
 | 代码仓库 | 未开源 |
@@ -85,7 +89,7 @@ archived_preprint_url: "https://arxiv.org/abs/2603.21117v1"
 
 ### 3.1 相关概念
 
-- [[website-fingerprinting]]
+- [[04-concepts/website-fingerprinting]]
 - [[encrypted-traffic-analysis]]
 
 ### 3.2 相关方法
@@ -94,11 +98,11 @@ archived_preprint_url: "https://arxiv.org/abs/2603.21117v1"
 
 ### 3.3 相关任务
 
-- [[website-fingerprinting]] (多标签变体)
+- [[06-tasks/website-fingerprinting]] (多标签变体)
 
 ### 3.4 基于哪些已有论文
 
-- [[2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]] — DF 作为特征提取 backbone 的灵感来源
+- [[03-paper-notes/2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]] — DF 作为特征提取 backbone 的灵感来源
 - [[survey-website-fingerprinting]] — WF 领域综述参考
 
 ### 3.5 与已有 Claims 的关系
@@ -206,7 +210,7 @@ archived_preprint_url: "https://arxiv.org/abs/2603.21117v1"
 
 ### 6.3 与我的研究主线的关系
 
-> 本文属于 [[website-fingerprinting]] 领域的多 Tab 攻击方向，与 [[encrypted-traffic-analysis]] 中的多标签分类问题相关。对 Transformer 在流量分析中的应用提供了新思路。
+> 本文属于 [[04-concepts/website-fingerprinting]] 领域的多 Tab 攻击方向，与 [[encrypted-traffic-analysis]] 中的多标签分类问题相关。对 Transformer 在流量分析中的应用提供了新思路。
 
 ---
 

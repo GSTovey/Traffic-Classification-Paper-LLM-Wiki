@@ -18,12 +18,16 @@ dataset: ["self-collected AVP app dataset: 374 apps（324 大规模分析 + 50 �
 code: "https://github.com/SECSAT-LAB-GMU/AVP-Inspect"
 relevance: medium
 created: "2026-09-19"
-updated: "2026-12-08"
+updated: "2026-12-28"
 citation_status: "published"
 citation_key: "xiong2026avp"
 publication_title: "AVP-Inspect: Coordinated Cyber-Physical Testing for Privacy Analysis of COTS Apple Vision Pro Applications"
 publication_container: "Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security"
 archived_preprint_url: "https://arxiv.org/abs/2609.08103v2"
+publication_checked: "2026-12-28"
+pages: "4402-4416"
+publication_authors: ["Yichang Xiong", "Vamsi Shankar Simhadri", "Yue Xiao", "Xiaokuan Zhang"]
+paper_id: TP-00240
 ---
 
 # AVP-Inspect: Coordinated Cyber-Physical Testing for Privacy Analysis of COTS Apple Vision Pro Applications
@@ -36,7 +40,7 @@ archived_preprint_url: "https://arxiv.org/abs/2609.08103v2"
 | 中文标题 | AVP-Inspect：面向 COTS Apple Vision Pro 应用隐私分析的协同信息-物理测试 |
 | 作者 | Yichang Xiong（George Mason University）、Yue Xiao（William & Mary）、Vamsi Shankar Simhadri（George Mason University）、Xiaokuan Zhang（George Mason University） |
 | 年份 | 2026 |
-| 会议/期刊 | CCS '26（2026 ACM SIGSAC Conference on Computer and Communications Security, November 15–19, 2026, The Hague, Netherlands；DOI 10.1145/3830454.3846586）。原按分配登记为 arXiv 2026，聚合时已按解析稿首页的 ACM Reference Format 更正 |
+| 会议/期刊 | Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security |
 | 研究方向 | XR（Apple Vision Pro / visionOS）应用隐私合规；通过自动化 UI 探索 + 网络流量分析检测隐私披露违规 |
 | 任务类型 | 动态隐私合规审计、自动化 UI 探索（3D UI）、设备控制（硬件 HID）、流量-披露一致性比对 |
 | 方法关键词 | Coordinated Cyber-Physical Testing、ESP32-S3 蓝牙 HID + 舵机物理按键控制、AirPlay 投屏 + OmniParserV2 UI 识别、DFS 状态图探索 + 同态剪枝、统一隐私分类学（VPVet 扩展至 153 类）、六类违规（Omit/Incorrect/Mismatched Entity/Neglect/Contrary/Purpose）、mitmproxy MITM 抓包 |
@@ -364,3 +368,43 @@ AVP-Inspect 的工作流（`§4`, Fig. 3）：设置阶段用 AVP 自带 AirPlay
 Yichang Xiong, Vamsi Shankar Simhadri, Yue Xiao, Xiaokuan Zhang. AVP-Inspect: Coordinated Cyber-Physical Testing for Privacy Analysis of COTS Apple Vision Pro Applications. Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security, pp. 4402–4416, 2026. [正式题录](https://doi.org/10.1145/3830454.3846586)
 
 本地研读稿为 [arXiv:2609.08103v2](https://arxiv.org/abs/2609.08103v2)。此笔记的页码、表图与证据位置沿用归档原稿。 旧题录载体标签为 `CCS 2026`。
+
+## 2026-12-29　动机与叙事复核
+
+原有分析沿用 [[#3.4 问题发现路径|3.4 问题发现路径]] · [[#3.5 科学假设形成|3.5 科学假设形成]]。
+
+**复核边界**　请求数量不能直接换算为隐私违规数。
+
+### 13 写作叙事与故事线分析（原文复核）
+
+#### 13.1 论文主线故事线
+
+自动交互触达的功能有限。未触发的行为可能不会出现在网络记录中。作者的转折在于先量化探索覆盖再讨论隐私观察。以下按论证功能归纳，属于分析推断。
+
+#### 13.2 章节叙事功能
+
+| 章节 | 叙事功能 | 承担的角色 | 关键转折点 |
+| --- | --- | --- | --- |
+| 开篇 | 确定问题范围 | 需求驱动 | 自动交互触达的功能有限 |
+| 方法与论证 | 建立判断标准 | 工程型 | 先量化探索覆盖再讨论隐私观察 |
+| 结果与讨论 | 界定可引用范围 | 检查外推 | 请求数量不能直接换算为隐私违规数 |
+
+#### 13.3 Gap 展开方式
+
+| 缺口 | 具体内容 | 论证方式 | 位置 |
+| --- | --- | --- | --- |
+| 需求驱动 | 未触发的行为可能不会出现在网络记录中 | 从问题条件定位比较对象 | [[00-inbox/PDFs/2026-arXiv-AVP-Inspect__Coordinated_Cyber-Physical_Testing_for_Privacy_Analysis_of_COTS_Apple_Vision_Pro_Applications.pdf#page=1\|PDF 1]]，分析推断 |
+
+#### 13.4 实验叙事方式
+
+| 实验环节 | 叙事功能 | 与主线的关系 |
+| --- | --- | --- |
+| [[00-inbox/PDFs/2026-arXiv-AVP-Inspect__Coordinated_Cyber-Physical_Testing_for_Privacy_Analysis_of_COTS_Apple_Vision_Pro_Applications.pdf#page=10\|PDF 10]] 应用覆盖讨论与第 18 页表 3 | 原文观察 | 第 10 页讨论 324 个应用，表 3 比较每应用每分钟的独特请求量。 |
+
+#### 13.5 写作风格与可迁移写法
+
+| 维度 | 本文做法 | 可迁移的写作模式 |
+| --- | --- | --- |
+| 证据组织 | 应用覆盖讨论与第 18 页表 3 | 先解释设备限制，再用行为覆盖校验测量能力，最后限定隐私判断的分母。 |
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

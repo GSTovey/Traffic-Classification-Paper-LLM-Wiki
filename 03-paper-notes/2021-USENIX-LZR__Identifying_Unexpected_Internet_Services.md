@@ -19,9 +19,13 @@ code: "https://github.com/stanford-esrg/lzr"
 relevance: high
 created: "2026-06-21"
 updated: "2026-06-21"
+paper_id: TP-00102
 ---
 
 # LZR: Identifying Unexpected Internet Services
+
+> [!warning] 2026-12-29 数据复核
+> 第 2 页报告按端口的最高未完成率。[[00-inbox/PDFs/2021-USENIX-LZR__Identifying_Unexpected_Internet_Services.pdf#page=4|PDF 4]] 的平均 96% 以未完成应用握手的服务为分母。详见修订后的 E1、E2。
 
 ## 0. 论文基础信息
 
@@ -32,7 +36,7 @@ updated: "2026-06-21"
 | 作者 | Liz Izhikevich (Stanford), Renata Teixeira (Inria), Zakir Durumeric (Stanford) |
 | 年份 | 2021 |
 | 会议/期刊 | 30th USENIX Security Symposium |
-| 研究方向 | 全网扫描、服务发现、中间件行为分析、[[tunnel-detection]] |
+| 研究方向 | 全网扫描、服务发现、中间件行为分析、[[04-concepts/tunnel-detection]] |
 | 任务类型 | 识别非预期端口上的互联网服务，过滤伪服务，加速应用层扫描 |
 | 方法关键词 | TCP 状态推断、协议指纹识别、贪婪握手排序、中间件保护行为分类 |
 | 数据集 | 1% IPv4 随机样本（37 IANA 端口 + 2000 随机端口）、0.1% IPv4 全端口扫描、100% IPv4 扫描（2020 年 6 月） |
@@ -395,7 +399,7 @@ Internet-wide scanning is a commonly used research technique that has helped unc
 ### 7.5 能否迁移到其他任务？
 
 - **[[censorship-circumvention]]**：LZR 的中间件行为分类可用于识别审查设备和策略
-- **[[tunnel-detection]]**：非预期协议识别方法可用于检测隧道和代理服务
+- **[[06-tasks/tunnel-detection]]**：非预期协议识别方法可用于检测隧道和代理服务
 - **IoT 安全评估**：非预期端口扫描可系统发现暴露的 IoT 设备
 - **Botnet 追踪**：Telnet 部署长尾分析表明 botnet 攻击面比先前估计大 15 倍
 - **密码学弱点研究**：扩展到非标准端口可发现更多弱密钥和证书
@@ -412,7 +416,7 @@ Internet-wide scanning is a commonly used research technique that has helped unc
 
 ### 7.7 对我的研究有什么启发？
 
-1. **[[traffic-classification]] 研究**：仅关注标准端口会遗漏大量服务，分类器训练数据应包含非标准端口流量
+1. **[[04-concepts/traffic-classification]] 研究**：仅关注标准端口会遗漏大量服务，分类器训练数据应包含非标准端口流量
 2. **[[encrypted-traffic-analysis]] 研究**：93% TLS 不在端口 443 上，TLS 分析应覆盖全端口
 3. **[[survey-encrypted-traffic-analysis]] 综述**：应强调端口选择偏差对研究结论的影响
 4. **[[survey-malicious-traffic-detection]] 综述**：恶意流量可能隐藏在非标准端口上
@@ -457,9 +461,9 @@ Internet-wide scanning is a commonly used research technique that has helped unc
 
 ### 9.3 相关任务
 
-- [[traffic-classification]] - 流量分类
+- [[06-tasks/traffic-classification]] - 流量分类
 - [[encrypted-traffic-analysis]] - 加密流量分析
-- [[tunnel-detection]] - 隧道检测
+- [[06-tasks/tunnel-detection]] - 隧道检测
 - [[censorship-circumvention]] - 审查规避
 - IoT Security Assessment - IoT 安全评估
 - Botnet Tracking - 僵尸网络追踪
@@ -482,7 +486,7 @@ Internet-wide scanning is a commonly used research technique that has helped unc
 
 | 编号 | 类型 | 证据内容 | 页码/位置 |
 |---|---|---|---|
-| E1 | L4-L7 差距 | 37 个端口上平均 96% 的服务不完成 L7 握手 | Section 2.1, Figure 1 |
+| E1 | 条件分母 | 在未完成应用层握手的服务中，第二轮仍有传输层响应的比例按端口平均约为 96%。与 E2 的最高未完成率不同。 | PDF 第 4 页图 1 旁正文 |
 | E2 | L4-L7 差距 | 端口 80 上 14% 不完成 L7 握手，端口 102 上 96% | Section 2.1, Figure 1 |
 | E3 | 连接回避 | 70% 的"消失"主机对新 IP 有响应，确认为连接回避 | Section 2.2 |
 | E4 | 连接回避 | 40% 的回避网络是 /32（主机级），10% > /24（网络级） | Section 2.2, Figure 4 |
@@ -557,14 +561,14 @@ LZR 揭示 93% TLS 服务不在端口 443 上，这对加密流量分析研究�
 - 非标准端口 TLS 更可能属于 IoT 设备，具有不同的流量特征
 - 构建 TLS 流量数据集时应考虑全端口采样
 
-### 与 [[traffic-classification]] 的关联
+### 与 [[04-concepts/traffic-classification]] 的关联
 
 协议部署的极度分散性对流量分类器训练和评估有直接影响：
 - 仅基于标准端口流量训练的分类器可能无法泛化到非标准端口
 - 非预期端口上的服务可能有不同的流量模式（如 IoT 设备的 TLS）
 - 流量分类基准数据集应包含非标准端口流量
 
-### 与 [[tunnel-detection]] 的关联
+### 与 [[04-concepts/tunnel-detection]] 的关联
 
 LZR 的非预期服务发现方法可应用于隧道检测：
 - 隧道服务通常运行在非标准端口上以规避检测
@@ -584,3 +588,58 @@ LZR 的中间件行为分类直接关联审查规避研究：
 - 端口选择偏差是现有研究的系统性问题，综述应强调这一局限
 - 非预期端口上的安全问题（弱 TLS、弱 SSH）应纳入恶意流量检测综述
 - IoT 设备在非标准端口上的广泛部署是新兴研究方向
+
+## 2026-12-29　动机与叙事复核
+
+### 3.4 问题发现路径（原文复核）
+
+| 阶段 | 内容 | 证据来源 |
+| --- | --- | --- |
+| 现象观察 | 传输层有响应并不保证应用层握手完成。 | 原文问题背景，[[00-inbox/PDFs/2021-USENIX-LZR__Identifying_Unexpected_Internet_Services.pdf#page=2\|PDF 2]] |
+| 痛点提炼 | 两种分母可产生相同的 96% 数字。 | 分析推断 |
+| 问题转化 | 按端口分组并以未完成应用握手为条件复读比例。 | 据图 1 及相邻正文，另见第 2 页重构 |
+| 文献定位 | 区分原始总体和条件子集，不能称为平均未完成率。 | 分析推断，范围限本研究 |
+
+### 3.5 科学假设形成（原文复核）
+
+| 假设 | 具体内容 | 推导依据 | 验证方式 |
+| --- | --- | --- | --- |
+| 可检验解释 | 未完成组若仍有传输层响应，单次不可达就不能解释全部差异。 | 两种分母可产生相同的 96% 数字（分析推断） | 按端口分组并以未完成应用握手为条件复读比例 |
+
+| 假设 | 支撑范围 | 关键证据 | 位置 |
+| --- | --- | --- | --- |
+| 上述解释 | 区分原始总体和条件子集，不能称为平均未完成率。 | 第 2 页的 96% 是按端口未完成率的高点；第 4 页的平均 96% 是未完成组中第二轮仍有响应的比例。 | [[00-inbox/PDFs/2021-USENIX-LZR__Identifying_Unexpected_Internet_Services.pdf#page=4\|PDF 4]] 图 1 及相邻正文，另见第 2 页 |
+
+### 13 写作叙事与故事线分析（原文复核）
+
+#### 13.1 论文主线故事线
+
+传输层有响应并不保证应用层握手完成。两种分母可产生相同的 96% 数字。作者的转折在于按端口分组并以未完成应用握手为条件复读比例。以下按论证功能归纳，属于分析推断。
+
+#### 13.2 章节叙事功能
+
+| 章节 | 叙事功能 | 承担的角色 | 关键转折点 |
+| --- | --- | --- | --- |
+| 开篇 | 确定问题范围 | 评估驱动 | 传输层有响应并不保证应用层握手完成 |
+| 方法与论证 | 建立判断标准 | 颠覆型 | 按端口分组并以未完成应用握手为条件复读比例 |
+| 结果与讨论 | 界定可引用范围 | 检查外推 | 区分原始总体和条件子集，不能称为平均未完成率 |
+
+#### 13.3 Gap 展开方式
+
+| 缺口 | 具体内容 | 论证方式 | 位置 |
+| --- | --- | --- | --- |
+| 评估驱动 | 两种分母可产生相同的 96% 数字 | 从问题条件定位比较对象 | [[00-inbox/PDFs/2021-USENIX-LZR__Identifying_Unexpected_Internet_Services.pdf#page=2\|PDF 2]]，分析推断 |
+
+#### 13.4 实验叙事方式
+
+| 实验环节 | 叙事功能 | 与主线的关系 |
+| --- | --- | --- |
+| [[00-inbox/PDFs/2021-USENIX-LZR__Identifying_Unexpected_Internet_Services.pdf#page=4\|PDF 4]] 图 1 及相邻正文，另见第 2 页 | 原文观察 | 第 2 页的 96% 是按端口未完成率的高点；第 4 页的平均 96% 是未完成组中第二轮仍有响应的比例。 |
+
+#### 13.5 写作风格与可迁移写法
+
+| 维度 | 本文做法 | 可迁移的写作模式 |
+| --- | --- | --- |
+| 证据组织 | 图 1 及相邻正文，另见第 2 页 | 在连续两项百分比之前分别写清条件与分母，再讨论可能解释。 |
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

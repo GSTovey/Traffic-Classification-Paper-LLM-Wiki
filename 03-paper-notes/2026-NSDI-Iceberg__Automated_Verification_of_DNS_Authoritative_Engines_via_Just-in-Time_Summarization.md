@@ -19,6 +19,7 @@ code: unknown
 relevance: high
 created: "2026-09-29"
 updated: "2026-10-10"
+paper_id: TP-00349
 ---
 
 # THE ADVANCED COMPUTING SYSTEMS ASSOCIATION
@@ -29,8 +30,8 @@ updated: "2026-10-10"
 | 原文标题 | THE ADVANCED COMPUTING SYSTEMS ASSOCIATION |
 | 年份 | 2026 |
 | 会议/期刊 | NSDI |
-| PDF | [[2026-NSDI-Iceberg__Automated_Verification_of_DNS_Authoritative_Engines_via_Just-in-Time_Summarization.pdf]] |
-| MinerU Markdown | [[2026-NSDI-Iceberg__Automated_Verification_of_DNS_Authoritative_Engines_via_Just-in-Time_Summarization.md]] |
+| PDF | [[00-inbox/PDFs/2026-NSDI-Iceberg__Automated_Verification_of_DNS_Authoritative_Engines_via_Just-in-Time_Summarization.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2026-NSDI-Iceberg__Automated_Verification_of_DNS_Authoritative_Engines_via_Just-in-Time_Summarization]] |
 
 ## 1. 一句话总结
 > 基于 MinerU 提取结果的待深读论文记录；具体贡献需结合全文核验。
@@ -53,7 +54,7 @@ updated: "2026-10-10"
 - 先核验数据来源、代码状态、划分和指标，再决定复现等级。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态
@@ -118,8 +119,8 @@ DNS authoritative engine 的错误会直接产生错误响应、错误标志或�
 
 论文实现超过 16,000 行 Rust，在四个开源 DNS 权威引擎和四类 zone（SCALE/简单/复杂/真实生产区）上评估 bug-finding、人工规格量与验证时间，并与 SCALE 测试生成器比较。
 
-| 结果 | 证据 |
-|---|---|
+| 指标或场景 | 结果 | 证据 |
+|---|---|---|
 | 缺陷发现 | 发现 12 个新 bug：CoreDNS 8 个、PowerDNS 2 个、HickoryDNS 2 个；BIND 9 复核既有问题并验证内存管理 API | §8.1, Table 4 |
 | 与 SCALE 对比 | SCALE 只能触发 12 个 bug 中的 2 个 | §8.1 |
 | 人工规格 | 初次移植约 1 人周，版本回迁最低约 1 人时；stub 占被验证代码行数不足 10% | §8.2, Table 5 |
@@ -137,3 +138,58 @@ Iceberg 依赖 LLVM、Z3、框架和语言运行时建模的可信性，也依�
 
 - 本笔记前部的自动入库、摘要级或待核验段落是入库时的历史快照，按规范保留以避免删除原始记录。
 - 本次新增的深度分析段落、证据记录和局限说明优先；历史段落中的“待深读/待核验”状态不代表当前分析尚未完成。
+
+## 2026-12-29　动机与叙事复核
+
+### 3.4 问题发现路径（原文复核）
+
+| 阶段 | 内容 | 证据来源 |
+| --- | --- | --- |
+| 现象观察 | 大型实现的性质核查需要人工规格与抽象。 | 原文问题背景，[[00-inbox/PDFs/2026-NSDI-Iceberg__Automated_Verification_of_DNS_Authoritative_Engines_via_Just-in-Time_Summarization.pdf#page=2\|PDF 2]] |
+| 痛点提炼 | 只计确认结果会忽略移植成本。 | 分析推断 |
+| 问题转化 | 把覆盖与人工投入分别量化。 | 据表 5，参见第 11 页表 4重构 |
+| 文献定位 | 不能将一次移植经验当作所有代码库的人力上界。 | 分析推断，范围限本研究 |
+
+### 3.5 科学假设形成（原文复核）
+
+| 假设 | 具体内容 | 推导依据 | 验证方式 |
+| --- | --- | --- | --- |
+| 可检验解释 | 若抽象可重用，版本迁移成本应低于初次移植。 | 只计确认结果会忽略移植成本（分析推断） | 把覆盖与人工投入分别量化 |
+
+| 假设 | 支撑范围 | 关键证据 | 位置 |
+| --- | --- | --- | --- |
+| 上述解释 | 不能将一次移植经验当作所有代码库的人力上界。 | 表 4 汇总实现核验结果，表 5 单列人工工作量。 | [[00-inbox/PDFs/2026-NSDI-Iceberg__Automated_Verification_of_DNS_Authoritative_Engines_via_Just-in-Time_Summarization.pdf#page=12\|PDF 12]] 表 5，参见第 11 页表 4 |
+
+### 13 写作叙事与故事线分析（原文复核）
+
+#### 13.1 论文主线故事线
+
+大型实现的性质核查需要人工规格与抽象。只计确认结果会忽略移植成本。作者的转折在于把覆盖与人工投入分别量化。以下按论证功能归纳，属于分析推断。
+
+#### 13.2 章节叙事功能
+
+| 章节 | 叙事功能 | 承担的角色 | 关键转折点 |
+| --- | --- | --- | --- |
+| 开篇 | 确定问题范围 | 需求驱动 | 大型实现的性质核查需要人工规格与抽象 |
+| 方法与论证 | 建立判断标准 | 工程型 | 把覆盖与人工投入分别量化 |
+| 结果与讨论 | 界定可引用范围 | 检查外推 | 不能将一次移植经验当作所有代码库的人力上界 |
+
+#### 13.3 Gap 展开方式
+
+| 缺口 | 具体内容 | 论证方式 | 位置 |
+| --- | --- | --- | --- |
+| 需求驱动 | 只计确认结果会忽略移植成本 | 从问题条件定位比较对象 | [[00-inbox/PDFs/2026-NSDI-Iceberg__Automated_Verification_of_DNS_Authoritative_Engines_via_Just-in-Time_Summarization.pdf#page=2\|PDF 2]]，分析推断 |
+
+#### 13.4 实验叙事方式
+
+| 实验环节 | 叙事功能 | 与主线的关系 |
+| --- | --- | --- |
+| [[00-inbox/PDFs/2026-NSDI-Iceberg__Automated_Verification_of_DNS_Authoritative_Engines_via_Just-in-Time_Summarization.pdf#page=12\|PDF 12]] 表 5，参见第 11 页表 4 | 原文观察 | 表 4 汇总实现核验结果，表 5 单列人工工作量。 |
+
+#### 13.5 写作风格与可迁移写法
+
+| 维度 | 本文做法 | 可迁移的写作模式 |
+| --- | --- | --- |
+| 证据组织 | 表 5，参见第 11 页表 4 | 从适用范围转向验证开销，把人工投入放在工具结果旁边。 |
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

@@ -27,6 +27,7 @@ created: "2026-06-21"
 updated: "2026-11-20"
 doi: "10.1109/tdsc.2019.2907240"
 url: "https://doi.org/10.1109/tdsc.2019.2907240"
+paper_id: TP-00100
 ---
 
 # BiMorphing: A Bi-Directional Bursting Defense against Website Fingerprinting Attacks
@@ -297,7 +298,7 @@ $A^{\uparrow\downarrow t}$：目标网站的 uplink-downlink 到达间隔时间�
 
 ### 跨论文关联
 
-- [[website-fingerprinting]] — 本文所属的核心研究领域
+- [[04-concepts/website-fingerprinting]] — 本文所属的核心研究领域
 - [[website-fingerprinting-defense]] — 本文直接贡献的防御方向
 - [[encrypted-traffic-analysis]] — 本文的上位研究领域
 - [[survey-website-fingerprinting]] — 领域综述参考

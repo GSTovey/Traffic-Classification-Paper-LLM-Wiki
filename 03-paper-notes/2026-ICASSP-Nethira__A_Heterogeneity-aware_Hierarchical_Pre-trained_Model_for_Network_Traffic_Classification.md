@@ -25,6 +25,7 @@ citation_impact: 1.0
 composite_weight: 0.65
 citation_count_scope: "verified DOI or normalized complete titles in vault References; lower bound"
 citation_count_verified: "2026-11-18"
+paper_id: TP-00078
 ---
 
 # 2026-ICASSP Nethira
@@ -196,7 +197,7 @@ Stage 2: 微调
 
 ## §9 知识链接
 
-- [[traffic-classification]] — 网络流量分类核心任务
+- [[04-concepts/traffic-classification]] — 网络流量分类核心任务
 - [[pre-training-finetuning]] — 预训练-微调范式
 - [[transformer]] — Transformer encoder-decoder 架构
 - [[encrypted-traffic-analysis]] — 加密流量分析

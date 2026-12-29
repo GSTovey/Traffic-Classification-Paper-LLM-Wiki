@@ -7,6 +7,9 @@ updated: "2026-10-21"
 
 # Claims Index
 
+> [!warning] 2026-12-28 引用暂停
+> CLM-0003 与 EV-V2-SWEET-SPLIT 的旧签审误读表 5。历史状态仅供追溯。[[09-claims/evidence-review-20261228#四格复核|核对表 4–6]]，另见 [[09-claims/review-history-20261228|修订依据]]。已按 [[signoff-20261228|2026-12-28 签审决定]] 采用 CLM-0801。
+
 本页面用于记录可以在综述、论文、项目申报中复用的关键观点。
 
 > **历史观点表。** 本页保留原表、原 ID、旧评分及各次补记。当前命题见 [[proposition-index]]，逐项对应关系见 [[claim-migration-map]]。

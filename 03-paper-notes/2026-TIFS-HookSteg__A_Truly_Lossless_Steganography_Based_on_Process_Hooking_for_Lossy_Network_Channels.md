@@ -19,6 +19,7 @@ code: "unknown"
 relevance: low
 created: "2026-09-19"
 updated: "2026-11-20"
+paper_id: TP-00213
 ---
 
 # HookSteg: A Truly Lossless Steganography Based on Process Hooking for Lossy Network Channels
@@ -327,8 +328,8 @@ HookSteg 分两大阶段（Fig. 3）：**预处理阶段**（三步——识别�
 
 主题相近的现有论文笔记（**未被本文引用**，仅作知识库内横向关联）：
 
-- [[2026-CS-Hiding_the_Trees_in_the_Forest__Building_Network_Covert_Channels_with_Hash-Based_Covert_Carrier_Filtering]]（同属隐蔽通信，但该工作在网络层构造隐蔽信道）
-- [[2025-TDSC-QuicCourier__Leveraging_the_Dynamics_of_QUIC-_Based_Website_Browsing_Behaviors_Through_Proxy_for_Covert_Communication]]（同属隐蔽通信，利用 QUIC 浏览行为动态）
+- [[03-paper-notes/2026-CS-Hiding_the_Trees_in_the_Forest__Building_Network_Covert_Channels_with_Hash-Based_Covert_Carrier_Filtering]]（同属隐蔽通信，但该工作在网络层构造隐蔽信道）
+- [[03-paper-notes/2025-TDSC-QuicCourier__Leveraging_the_Dynamics_of_QUIC-_Based_Website_Browsing_Behaviors_Through_Proxy_for_Covert_Communication]]（同属隐蔽通信，利用 QUIC 浏览行为动态）
 
 ---
 

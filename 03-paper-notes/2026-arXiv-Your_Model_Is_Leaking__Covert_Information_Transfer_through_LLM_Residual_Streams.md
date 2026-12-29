@@ -6,7 +6,7 @@ authors: ["Mingyuan Li", "Yanna Jiang", "Guangsheng Yu", "Qin Wang", "Xu Wang", 
 year: 2026
 venue: arXiv
 doi: "10.48550/arXiv.2609.27996"
-url: "https://doi.org/10.48550/arXiv.2609.27996"
+url: "https://arxiv.org/abs/2609.27996v1"
 pdf: "00-inbox/PDFs/2026-arXiv-Your_Model_Is_Leaking__Covert_Information_Transfer_through_LLM_Residual_Streams.pdf"
 mineru_md: "02-parsed-markdown/2026-arXiv-Your_Model_Is_Leaking__Covert_Information_Transfer_through_LLM_Residual_Streams.md"
 status: processed
@@ -18,7 +18,12 @@ dataset: ["作者所测模型与诊断导出环境"]
 code: unknown
 relevance: medium
 created: "2026-09-29"
-updated: "2026-11-20"
+updated: "2026-12-28"
+citation_status: "preprint"
+citation_key: "unknown2026your"
+publication_checked: "2026-12-28"
+archived_preprint_url: "https://arxiv.org/abs/2609.27996v1"
+paper_id: TP-00300
 ---
 
 # Your Model Is Leaking: Covert Information Transfer through LLM Residual Streams
@@ -29,8 +34,8 @@ updated: "2026-11-20"
 | 原文标题 | Your Model Is Leaking: Covert Information Transfer through LLM Residual Streams |
 | 年份 | 2026 |
 | 会议/期刊 | arXiv |
-| PDF | [[2026-arXiv-Your_Model_Is_Leaking__Covert_Information_Transfer_through_LLM_Residual_Streams.pdf]] |
-| MinerU Markdown | [[2026-arXiv-Your_Model_Is_Leaking__Covert_Information_Transfer_through_LLM_Residual_Streams.md]] |
+| PDF | [[00-inbox/PDFs/2026-arXiv-Your_Model_Is_Leaking__Covert_Information_Transfer_through_LLM_Residual_Streams.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2026-arXiv-Your_Model_Is_Leaking__Covert_Information_Transfer_through_LLM_Residual_Streams]] |
 | 作者 | Mingyuan Li, Yanna Jiang, Guangsheng Yu, Qin Wang, Xu Wang, Wei Ni, Ren Ping Liu |
 | DOI | [10.48550/arXiv.2609.27996](https://doi.org/10.48550/arXiv.2609.27996) |
 
@@ -56,7 +61,7 @@ updated: "2026-11-20"
 风险成立需要运行时被影响和导出权限等前提。可据此审查诊断导出信任边界，不能把结果归因于一般模型推理。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态

@@ -22,6 +22,7 @@ updated: "2026-11-03"
 deep_analysis_verified: "2026-11-03"
 deep_analysis_sources: ["03-paper-notes/2026-NDSS-Beyond_RTT__An_Adversarially_Robust_Two-Tiered_Approach_for_Residential_Proxy_Detection.md", "02-parsed-markdown/2026-NDSS-Beyond_RTT__An_Adversarially_Robust_Two-Tiered_Approach_for_Residential_Proxy_Detection.md"]
 evidence_audit: "source-linked; existing numerical claims remain subject to source-location review"
+paper_id: TP-00163
 ---
 
 # Beyond RTT: An Adversarially Robust Two-Tiered Approach for Residential Proxy Detection
@@ -249,7 +250,7 @@ CorrTransform 细节（§VI-B）：输入每个包投影到 128 维嵌入空间�
 **RQ2（ISP 连接级分类，Table IV，F1 视角）**：
 
 | 攻击设置 | TA | Corr | TA+Corr | CorrTransform | DeepCoFFEA |
-|---|---|---:|---:|---:|---:|---:|
+|---|---|---|---|---|---|
 | 无攻击 | 93.55 | 81.20 | 97.08 | **99.62** | 93.46 |
 | Scheduling | 60.77 | 41.39 | 74.03 | **92.01** | 84.94 |
 | Targeted Padding | 68.90 | 79.32 | 92.91 | **99.36** | 93.08 |
@@ -262,7 +263,7 @@ CorrTransform 细节（§VI-B）：输入每个包投影到 128 维嵌入空间�
 **RQ3（服务器端检测，Table V）**：
 
 | 测试集（中继:背景比例） | 精确率 (%) | 召回率 (%) | FPR (%) |
-|---|---|---:|---:|---:|
+|---|---|---|---|
 | D_S^test（约 14% 中继） | 98.76 | 98.15 | 0.2 |
 | 5% | 96.07 | 98.00 | 0.2 |
 | 3% | 93.65 | 98.33 | 0.2 |
@@ -346,10 +347,10 @@ CorrTransform 细节（§VI-B）：输入每个包投影到 128 维嵌入空间�
 
 ### 9.1 相关概念
 
-- [[tunnel-detection]] - 隧道检测（代理/隧道流量识别）
-- [[traffic-classification]] - 流量分类
+- [[04-concepts/tunnel-detection]] - 隧道检测（代理/隧道流量识别）
+- [[04-concepts/traffic-classification]] - 流量分类
 - [[anonymous-traffic-identification]] - 匿名流量识别
-- [[malicious-traffic-detection]] - 恶意流量检测
+- [[04-concepts/malicious-traffic-detection]] - 恶意流量检测
 - [[encrypted-traffic-analysis]] - 加密流量分析
 
 ### 9.2 相关方法
@@ -358,8 +359,8 @@ CorrTransform 细节（§VI-B）：输入每个包投影到 128 维嵌入空间�
 
 ### 9.3 相关任务
 
-- [[tunnel-detection]] - 代理/隧道流量检测
-- [[traffic-classification]] - 连接级二分类/多分类
+- [[06-tasks/tunnel-detection]] - 代理/隧道流量检测
+- [[06-tasks/traffic-classification]] - 连接级二分类/多分类
 - [[traffic-representation]] - 逐包序列表示与流相关表示
 
 ### 9.4 可更新的综述页面
@@ -460,5 +461,5 @@ CorrTransform 细节（§VI-B）：输入每个包投影到 128 维嵌入空间�
 - **复核范围**：按 L3 深度分析要求核对方法动机、输入→处理→输出、公式/算法、方法对比、实验设计与指标、局限性、复现条件和迁移价值；详细内容保留在本文 §3–§13。
 - **证据基线**：本文现有分析与 `02-parsed-markdown/2026-NDSS-Beyond_RTT__An_Adversarially_Robust_Two-Tiered_Approach_for_Residential_Proxy_Detection.md` 配对使用；未在 MinerU 原文中明确的内容继续标为“论文未明确说明”，不补造代码、数据划分或额外结果。
 - **证据边界**：本次更新只提升分析等级、补充可追溯入口并同步索引；本文已有数字和作者结论仍以 MinerU 原文定位为准，不自动升级为领域共识。
-- **知识层入口**：[[tunnel-detection]]、[[traffic-classification]]、[[anonymous-traffic-identification]]、[[malicious-traffic-detection]]、[[encrypted-traffic-analysis]]、[[transformer]]、[[traffic-representation]]、[[survey-encrypted-traffic-analysis]]、[[method-comparison-table]]、[[dataset-comparison-table]]
+- **知识层入口**：[[04-concepts/tunnel-detection]]、[[04-concepts/traffic-classification]]、[[anonymous-traffic-identification]]、[[04-concepts/malicious-traffic-detection]]、[[encrypted-traffic-analysis]]、[[transformer]]、[[traffic-representation]]、[[survey-encrypted-traffic-analysis]]、[[method-comparison-table]]、[[dataset-comparison-table]]
 - **状态**：`status: deep-analyzed`，`reading_level: L3`；如需把单条结论写入 Claims 或研究前沿，须另行完成来源定位、条件核验和反证检查。

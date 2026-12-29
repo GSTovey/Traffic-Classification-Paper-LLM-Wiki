@@ -27,6 +27,7 @@ task: ["开放世界匿名网站指纹识别", "少样本WF攻击"]
 method: ["自监督对比学习", "时频一致性", "DF骨干网络", "FFT频域增强"]
 created: "2026-06-21"
 updated: "2026-06-21"
+paper_id: TP-00129
 ---
 
 # WF-TFC: An Open-World Few-Shot Anonymous Website Fingerprinting via Time-Frequency Consistency
@@ -308,7 +309,7 @@ $$L_{C,i} = -\log \frac{\exp(\text{sim}(z_i^T, z_i^F)/\tau)}{\sum_{x_j \in D^{pr
 
 ## 11. 对本研究领域的启示
 
-1. **频域分析在 WF 中的价值被验证**：尽管频域编码器单独效果有限，但与时域结合并通过一致性对齐后，显著提升了表征质量。这为 [[website-fingerprinting]] 领域提供了新的特征工程思路。
+1. **频域分析在 WF 中的价值被验证**：尽管频域编码器单独效果有限，但与时域结合并通过一致性对齐后，显著提升了表征质量。这为 [[04-concepts/website-fingerprinting]] 领域提供了新的特征工程思路。
 2. **时频一致性作为一种通用预训练范式**：对齐不同域的表征以增强泛化性的思路，可能适用于 [[encrypted-traffic-analysis]] 的其他任务。
 3. **少样本场景下的 WF 仍具挑战性**：特别是在分布偏移和现实场景下，性能仍有较大提升空间，这是 [[few-shot-traffic-learning]] 的重要研究方向。
 4. **概念漂移是 WF 的核心难题**：WF-TFC 通过预训练-微调范式部分缓解了这一问题，但完全解决仍需更鲁棒的表征学习方法。
@@ -326,4 +327,4 @@ $$L_{C,i} = -\log \frac{\exp(\text{sim}(z_i^T, z_i^F)/\tau)}{\sum_{x_j \in D^{pr
 
 ---
 
-**相关知识节点**：[[website-fingerprinting]] | [[few-shot-traffic-learning]] | [[encrypted-traffic-analysis]] | [[survey-website-fingerprinting]]
+**相关知识节点**：[[04-concepts/website-fingerprinting]] | [[few-shot-traffic-learning]] | [[encrypted-traffic-analysis]] | [[survey-website-fingerprinting]]

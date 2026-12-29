@@ -18,12 +18,16 @@ dataset: [Amazon, BBC, Reddit, Udemy, Wikipedia]
 code: "https://github.com/bcebere/Understanding-the-Privacy-Preserving-Potential-of-HTTP2-Against-Webpage-Fingerprinting"
 relevance: high
 created: "2026-09-19"
-updated: "2026-12-08"
+updated: "2026-12-28"
 citation_status: "published"
 citation_key: "cebere2026understanding"
 publication_title: "Understanding the Privacy-Preserving Potential of HTTP/2 Against Webpage Fingerprinting"
 publication_container: "Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security"
 archived_preprint_url: "https://arxiv.org/abs/2609.05119v1"
+publication_checked: "2026-12-28"
+pages: "7073-7087"
+publication_authors: ["Bogdan Constantin Cebere", "Prateek Kumar", "Sylvain Chatel", "Wouter Lueks", "Christian Rossow"]
+paper_id: TP-00260
 ---
 
 # Understanding the Privacy-Preserving Potential of HTTP/2 Against Webpage Fingerprinting
@@ -38,13 +42,13 @@ archived_preprint_url: "https://arxiv.org/abs/2609.05119v1"
 | 中文标题 | 理解 HTTP/2 对抗网页指纹的隐私保护潜力 |
 | 作者 | Bogdan Cebere, Prateek Kumar, Wouter Lueks, Sylvain Chatel, Christian Rossow（CISPA Helmholtz Center for Information Security） |
 | 年份 | 2026 |
-| 会议/期刊 | arXiv 预印本（venue 记为 arXiv 2026）；解析稿首行注明「Full version of the paper accepted at ACM CCS 2026」，正式引用应引会议版 |
+| 会议/期刊 | Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security |
 | 研究方向 | website-fingerprinting；encrypted-traffic-analysis |
 | 任务类型 | 明文 HTTPS（无 Tor/VPN 封装）场景下的**子页面**网页指纹（subpage WF）防御评测与新防御设计 |
 | 方法关键词 | HTTP/2 协议原语（多路复用、流优先级、每流流控 WINDOW_UPDATE、PING、Server Push、103 Early Hints、≤255 B 填充）；BBQ 评估蓝图（BBQ 0–4）；五个攻击者（k-FP / DF / VarCNN / Holmes / RobustFP-CNN）；两个信息论泄漏估计器（WeFDE / DeepSE-WF）；匿名集代理 K* |
 | 数据集 | Amazon / BBC / Reddit / Udemy / Wikipedia 五个真实站点各 100 个子页、每页 500 条重放 PCAP（自采，非公开数据集） |
 | 是否开源 | 是，正式 GitHub 仓库（含 wfaudit 工具、采集/重放管线、数据集构建与基准代码） |
-| DOI | unknown（解析稿未给出） |
+| DOI | [10.1145/3830454.3846538](https://doi.org/10.1145/3830454.3846538) |
 | 备注 | 威胁模型：被动 on-path、defense-aware（已知防御并可用带防御标签数据训练）攻击者；封闭世界；防御均为单侧部署（纯客户端或纯服务器）；DDL/SNI 泄漏被明确排除在应用层防御能力之外 |
 
 ---
@@ -330,30 +334,30 @@ Macro-F1（$F1_c = 2TP_c/(2TP_c+FP_c+FN_c)$，跨类平均，100 类下随机≈
 
 ### 9.1 相关概念
 
-- [[website-fingerprinting]]
+- [[04-concepts/website-fingerprinting]]
 - [[encrypted-traffic-analysis]]
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[anonymous-traffic-identification]]（子页面指纹属于「已知域内的匿名内容识别」，威胁模型与之一致）
 
 ### 9.2 相关方法
 
 - [[convolutional-network]]
 - [[contrastive-learning]]
-- [[2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]]（DF：本文五个攻击者之一 [62]）
-- [[2024-CCS-Robust_and_reliable_early-stage_website_fingerprinting_attacks_via_spatial-temporal_distribution_analysis]]（Holmes [18]：本文攻击者之一，早期阶段 + 对比学习）
-- [[2023-USENIX-Subverting_Website_Fingerprinting_Defenses_with_Robust_Traffic_Representation]]（RobustFP [58]：本文复用其 CNN 前端作为攻击者之一）
-- [[2020-USENIX-Zero-delay_Lightweight_Defenses_against_Website_Fingerprinting]]（FRONT [23]：本文复现的客户端防御之一）
-- [[2020-CCS-TrafficSliver__Fighting_Website_Fingerprinting_Attacks_with_Traffic_Splitting]]（流量拆分防御，本文引言与相关工作引用 [30]）
-- [[2021-TDSC-BiMorphing_A_Bi-Directional_Bursting_Defense_against_Website_Fingerprinting_Attacks]]（突发重塑防御 [3]）
-- [[2021-USENIX-Defeating_DNN-Based_Traffic_Analysis_Systems_in_Real-Time_With_Blind_Adversarial_Perturbations]]（对抗扰动式填充 [44]）
-- [[2020-TIFS-Fine-Grained_Webpage_Fingerprinting_Using_Only_Packet_Length_Information_of_Encrypted_Traffic]]（子页面 + 包长信道 [60]，与本文「明文包长有信息量」的前提直接呼应）
-- [[2025-S&P-Countmamba__A_Generalized_Website_Fingerprinting_Attack_via_Coarse-Grained_Representation_and_Fine-Grained_Prediction]]（HTTP/2 场景攻击的近期代表 [19]）
-- [[2026-NDSS-Cease_at_the_Ultimate_Goodness__Towards_Efficient_Website_Fingerprinting_Defense_via_Iterative_Mutual_Information_Minimization]]（以互信息最小化为目标的防御 [69]，与本文 BBQ 3 的互信息度量同源）
-- [[2024-CCS-Towards_fine-grained_webpage_fingerprinting_at_scale]]（大规模细粒度 WF [75]，子页面指纹的直接同题工作）
+- [[03-paper-notes/2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]]（DF：本文五个攻击者之一 [62]）
+- [[03-paper-notes/2024-CCS-Robust_and_reliable_early-stage_website_fingerprinting_attacks_via_spatial-temporal_distribution_analysis]]（Holmes [18]：本文攻击者之一，早期阶段 + 对比学习）
+- [[03-paper-notes/2023-USENIX-Subverting_Website_Fingerprinting_Defenses_with_Robust_Traffic_Representation]]（RobustFP [58]：本文复用其 CNN 前端作为攻击者之一）
+- [[03-paper-notes/2020-USENIX-Zero-delay_Lightweight_Defenses_against_Website_Fingerprinting]]（FRONT [23]：本文复现的客户端防御之一）
+- [[03-paper-notes/2020-CCS-TrafficSliver__Fighting_Website_Fingerprinting_Attacks_with_Traffic_Splitting]]（流量拆分防御，本文引言与相关工作引用 [30]）
+- [[03-paper-notes/2021-TDSC-BiMorphing_A_Bi-Directional_Bursting_Defense_against_Website_Fingerprinting_Attacks]]（突发重塑防御 [3]）
+- [[03-paper-notes/2021-USENIX-Defeating_DNN-Based_Traffic_Analysis_Systems_in_Real-Time_With_Blind_Adversarial_Perturbations]]（对抗扰动式填充 [44]）
+- [[03-paper-notes/2020-TIFS-Fine-Grained_Webpage_Fingerprinting_Using_Only_Packet_Length_Information_of_Encrypted_Traffic]]（子页面 + 包长信道 [60]，与本文「明文包长有信息量」的前提直接呼应）
+- [[03-paper-notes/2025-S&P-Countmamba__A_Generalized_Website_Fingerprinting_Attack_via_Coarse-Grained_Representation_and_Fine-Grained_Prediction]]（HTTP/2 场景攻击的近期代表 [19]）
+- [[03-paper-notes/2026-NDSS-Cease_at_the_Ultimate_Goodness__Towards_Efficient_Website_Fingerprinting_Defense_via_Iterative_Mutual_Information_Minimization]]（以互信息最小化为目标的防御 [69]，与本文 BBQ 3 的互信息度量同源）
+- [[03-paper-notes/2024-CCS-Towards_fine-grained_webpage_fingerprinting_at_scale]]（大规模细粒度 WF [75]，子页面指纹的直接同题工作）
 
 ### 9.3 相关任务
 
-- [[website-fingerprinting]]
+- [[06-tasks/website-fingerprinting]]
 - [[traffic-representation]]（轨迹表征：2D 统计特征 vs 3D 双通道张量）
 
 ### 9.4 可更新的综述页面

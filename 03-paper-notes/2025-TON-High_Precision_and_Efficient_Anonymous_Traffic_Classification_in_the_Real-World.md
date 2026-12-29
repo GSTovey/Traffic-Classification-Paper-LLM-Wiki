@@ -24,6 +24,7 @@ number: "3"
 pages: "966--981"
 citation_key: "xie2025high"
 code_availability: "partial-code-backup"
+paper_id: TP-00093
 ---
 
 # High Precision and Efficient Anonymous Traffic Classification in the Real-World
@@ -164,7 +165,7 @@ updated: "2026-06-15"
 | 方法关键词 | SequOcc, stream merging, pixelization, CNN, image-based traffic analysis, backbone network |
 | 数据集 | ISCX-Tor, Cross-Platform, Cross-Platform APP, 骨干网数据集（14 类匿名应用） |
 | 是否开源 | unknown（论文提到代码可用但链接不完整） |
-| PDF | [[2025-TON-High_Precision_and_Efficient_Anonymous_Traffic_Classification_in_the_Real-World.pdf]] |
+| PDF | [[00-inbox/PDFs/2025-TON-High_Precision_and_Efficient_Anonymous_Traffic_Classification_in_the_Real-World.pdf]] |
 | MinerU Markdown | [[02-parsed-markdown/2025-TON-High_Precision_and_Efficient_Anonymous_Traffic_Classification_in_the_Real-World]] |
 
 ---
@@ -546,12 +547,12 @@ Pixelization 是 SequOcc 的另一个核心组件，其目标是将流量数据�
 
 ### 9.3 相关任务
 
-- [[traffic-classification]]
+- [[06-tasks/traffic-classification]]
 - [[anonymous-traffic-detection]]
 
 ### 9.4 可更新的综述页面
 
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 
 ### 9.5 可加入的对比表
 
@@ -573,7 +574,7 @@ Pixelization 是 SequOcc 的另一个核心组件，其目标是将流量数据�
 
 ## 11. 原始资料链接
 
-- PDF：[[2025-TON-High_Precision_and_Efficient_Anonymous_Traffic_Classification_in_the_Real-World.pdf]]
+- PDF：[[00-inbox/PDFs/2025-TON-High_Precision_and_Efficient_Anonymous_Traffic_Classification_in_the_Real-World.pdf]]
 - MinerU Markdown：[[02-parsed-markdown/2025-TON-High_Precision_and_Efficient_Anonymous_Traffic_Classification_in_the_Real-World]]
 
 ---

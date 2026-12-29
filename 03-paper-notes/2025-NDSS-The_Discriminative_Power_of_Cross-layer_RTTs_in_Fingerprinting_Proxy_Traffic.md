@@ -32,6 +32,7 @@ internal_citation_count: 5
 citation_count_scope: "verified normalized-title matches in parsed References; lower bound"
 citation_count_verified: "2026-10-21"
 citation_update_source: "2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traffic_with_Factorized_Decisions"
+paper_id: TP-00124
 ---
 
 # The Discriminative Power of Cross-layer RTTs in Fingerprinting Proxy Traffic
@@ -50,7 +51,7 @@ citation_update_source: "2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traf
 | 作者 | Diwen Xue, Robert Stanley, Piyush Kumar, Roya Ensafi |
 | 年份 | 2025 |
 | 会议/期刊 | NDSS 2025 (Network and Distributed Systems Security Symposium) |
-| 研究方向 | [[tunnel-detection]], [[encrypted-traffic-analysis]], [[censorship-circumvention]] |
+| 研究方向 | [[04-concepts/tunnel-detection]], [[encrypted-traffic-analysis]], [[censorship-circumvention]] |
 | 任务类型 | 代理流量检测、翻墙流量识别、协议无关指纹攻击 |
 | 方法关键词 | 跨层RTT差异 (RTT_diff)、互相关估计、序贯假设检验 (SHT)、被动监听、协议无关指纹 |
 | 数据集 | CrUX Top 5K 域名 (全球/区域)、Merit Network ISP 真实用户流量 (102M+ TCP 流) |
@@ -155,7 +156,7 @@ In this paper, we bring out the presence of an inherent fingerprint for detectin
 | Step 2: ARTT 估计 | 双向数据包时间序列 | 滑动窗口 (W=3) 内对出站/入站序列做互相关，找最大相关性对应的延迟 | ARTT 应用层RTT | 在加密条件下估计应用层时延 |
 | Step 3: RTT_diff | TRTT, ARTT | ARTT - TRTT | RTT_diff | 量化跨层差异 |
 | Step 4: 阈值判定 | RTT_diff, 阈值 T | Y_i = 1 if RTT_diff >= T (inflated), else 0 | 二值观测 Y_i | 将连续值转为二元假设 |
-| Step 5: SHT 累积 | 观测序列 Y_1...Y_N | 更新似然比 Λ(Y) = Π Pr[Y_n|H_1] / Pr[Y_n|H_0] | 累积似然比 | 流级别实时决策 |
+| Step 5: SHT 累积 | 观测序列 Y_1...Y_N | 更新似然比 Λ(Y) = Π Pr[Y_n\|H_1] / Pr[Y_n\|H_0] | 累积似然比 | 流级别实时决策 |
 | Step 6: 判定 | Λ(Y), 阈值 η | Λ(Y) >= η 则判定为代理 | 代理/非代理 | 最终输出 |
 
 ### 4.3 模型结构或系统模块
@@ -400,10 +401,10 @@ Zeek 插件已开源（作者明确表示开源可让协议开发者观察指纹
 
 ### 9.1 相关概念
 
-- [[website-fingerprinting]] — 流量指纹识别的上游领域，本文方法与之正交（使用时序而非包大小）
+- [[04-concepts/website-fingerprinting]] — 流量指纹识别的上游领域，本文方法与之正交（使用时序而非包大小）
 - [[encrypted-traffic-analysis]] — 加密流量分析的核心技术挑战
 - [[censorship-circumvention]] — 本文的直接应用场景
-- [[traffic-classification]] — 流量分类/检测的通用框架
+- [[04-concepts/traffic-classification]] — 流量分类/检测的通用框架
 
 ### 9.2 相关方法
 
@@ -517,3 +518,11 @@ Zeek 插件已开源（作者明确表示开源可让协议开发者观察指纹
 | 实验组织逻辑 | 先验证组件（互相关准确性）→ 再验证整体（ISP 流量）→ 最后讨论边界（缓解措施） | 从内到外的验证层次：组件 → 系统 → 对抗 |
 | 局限性讨论方式 | 将局限性融入"缓解措施"讨论，变为前瞻性的研究方向指引 | 把 Limitations 转化为 Future Work 的自然入口 |
 | 最值得借鉴的一句话/一段结构 | "obfs4 反而增加被检测率"的反直觉发现，用§VII-A 充分论证后才给出 | 在 Discussion 中安排一个反直觉发现作为"收尾亮点"，增强论文记忆点 |
+
+## 2026-12-28　跨论文机制对读
+
+以下为复核建议，比较范围以链接的原表为准。
+
+- **路径变化与分段**。本篇 [[00-inbox/PDFs/2025-NDSS-The_Discriminative_Power_of_Cross-layer_RTTs_in_Fingerprinting_Proxy_Traffic.pdf#page=5|p. 5]] 与 [[03-paper-notes/2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traffic_with_Factorized_Decisions|NestTor]] [[00-inbox/PDFs/2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traffic_with_Factorized_Decisions.pdf#page=15|p. 15]]。跨层时差解释依赖共同路径，分段诊断改变包边界。分别控制路径和包化，不能互作复现。 [[timing-rtt]]
+
+[[15-features/timing-rtt|到达间隔与跨层 RTT]] · [[09-claims/mechanism-comparisons|机制对读索引]]

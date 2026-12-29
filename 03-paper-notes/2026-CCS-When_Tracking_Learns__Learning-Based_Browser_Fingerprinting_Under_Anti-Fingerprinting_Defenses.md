@@ -1,4 +1,5 @@
 ---
+paper_id: TP-00363
 type: paper
 title_original: 'When Tracking Learns: Learning-Based Browser Fingerprinting Under Anti-Fingerprinting Defenses'
 title_cn: 当跟踪可以学习：有浏览器指纹防护时的设备重识别评估
@@ -108,9 +109,9 @@ DRAWNAPART 是匹配场景对照，FingerprintJS 另衡量直接身份匹配与�
 
 | 条件 | 指标 | 作者报告 | 对照与说明 | 原文位置 |
 | --- | --- | --- | --- | --- |
-| 匹配的时间重识别，1 | 022 设备图库 | Top-1 | 12.59% | DRAWNAPART 4.44% | PDF 第 6 页，§5.3，Fig. 4 |
-| 全可用跨期，图库 3 | 303，单样本 | Top-1 | 10.22%，1,233 个查询设备 | 随机 Top-1 0.030% | PDF 第 7 页，Table 2 |
-| 全可用冷启动，图库 3 | 896，单样本 | Top-1 | 15.35%，593 个查询设备 | 随机 Top-1 0.026% | PDF 第 7 页，Table 2 |
+| 匹配的时间重识别，1,022 设备图库 | Top-1 | 12.59% | DRAWNAPART 4.44% | PDF 第 6 页，§5.3，Fig. 4 |
+| 全可用跨期，图库 3,303，单样本 | Top-1 | 10.22%，1,233 个查询设备 | 随机 Top-1 0.030% | PDF 第 7 页，Table 2 |
+| 全可用冷启动，图库 3,896，单样本 | Top-1 | 15.35%，593 个查询设备 | 随机 Top-1 0.026% | PDF 第 7 页，Table 2 |
 
 ### 局限性
 
@@ -145,11 +146,11 @@ DRAWNAPART 是匹配场景对照，FingerprintJS 另衡量直接身份匹配与�
 
 ## 10. 证据记录
 
-| 作者报告 | 实验条件 | 原文位置 | 候选 ID |
+| 作者报告 | 实验条件 | 原文位置 | 证据 ID |
 | --- | --- | --- | --- |
-| Top-1 | 匹配的时间重识别，1 | DRAWNAPART 4.44% | EV-20261207-0713 |
+| Top-1 12.59%，DRAWNAPART 4.44% | 匹配的时间重识别，1,022 设备图库 | PDF 第 6 页，Fig. 4 | EV-20261207-0713 |
 
-[[09-claims/proposition-index]] 的 `CLM-0713` 待签审。
+[[09-claims/proposition-index]] 的 `CLM-0713` 已于 2026-12-28 按原文条件签审。[[signoff-20261228|核验依据]]。
 
 ## 11. 原始资料链接
 

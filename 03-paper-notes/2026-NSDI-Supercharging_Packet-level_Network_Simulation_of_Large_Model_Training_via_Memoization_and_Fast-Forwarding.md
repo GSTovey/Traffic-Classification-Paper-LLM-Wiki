@@ -19,6 +19,7 @@ code: unknown
 relevance: medium
 created: "2026-09-29"
 updated: "2026-11-20"
+paper_id: TP-00352
 ---
 
 # Supercharging Packet-level Network Simulation of Large Model Training via Memoization and Fast-Forwarding
@@ -29,8 +30,8 @@ updated: "2026-11-20"
 | 原文标题 | THE ADVANCED COMPUTING SYSTEMS ASSOCIATION |
 | 年份 | 2026 |
 | 会议/期刊 | NSDI |
-| PDF | [[2026-NSDI-Supercharging_Packet-level_Network_Simulation_of_Large_Model_Training_via_Memoization_and_Fast-Forwarding.pdf]] |
-| MinerU Markdown | [[2026-NSDI-Supercharging_Packet-level_Network_Simulation_of_Large_Model_Training_via_Memoization_and_Fast-Forwarding.md]] |
+| PDF | [[00-inbox/PDFs/2026-NSDI-Supercharging_Packet-level_Network_Simulation_of_Large_Model_Training_via_Memoization_and_Fast-Forwarding.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2026-NSDI-Supercharging_Packet-level_Network_Simulation_of_Large_Model_Training_via_Memoization_and_Fast-Forwarding]] |
 
 ## 1. 一句话总结
 > 基于 MinerU 提取结果的待深读论文记录；具体贡献需结合全文核验。
@@ -53,7 +54,7 @@ Packet-level discrete-event simulation (PLDES) is a preva lent tool for evaluati
 - 先核验数据来源、代码状态、划分和指标，再决定复现等级。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态
@@ -234,3 +235,43 @@ FCG 数据库只保存分区入口/出口快照、流速率和收敛时间，不
 
 - 本笔记前部的自动入库、摘要级或待核验段落是入库时的历史快照，按规范保留以避免删除原始记录。
 - 本次新增的深度分析段落、证据记录和局限说明优先；历史段落中的“待深读/待核验”状态不代表当前分析尚未完成。
+
+## 2026-12-29　动机与叙事复核
+
+原有分析沿用 [[#3.2 问题发现路径|3.2 问题发现路径]] · [[#3.3 核心假设及验证状态|3.3 核心假设及验证状态]]。
+
+**复核边界**　仅有速度提升无法说明完成时间估计偏差可接受。
+
+### 13 写作叙事与故事线分析（原文复核）
+
+#### 13.1 论文主线故事线
+
+包级仿真成本随负载重复累积。加速过程可能错过瞬态事件。作者的转折在于分开核算复用和快进的收益，并检查误差。以下按论证功能归纳，属于分析推断。
+
+#### 13.2 章节叙事功能
+
+| 章节 | 叙事功能 | 承担的角色 | 关键转折点 |
+| --- | --- | --- | --- |
+| 开篇 | 确定问题范围 | 需求驱动 | 包级仿真成本随负载重复累积 |
+| 方法与论证 | 建立判断标准 | 工程型 | 分开核算复用和快进的收益，并检查误差 |
+| 结果与讨论 | 界定可引用范围 | 检查外推 | 仅有速度提升无法说明完成时间估计偏差可接受 |
+
+#### 13.3 Gap 展开方式
+
+| 缺口 | 具体内容 | 论证方式 | 位置 |
+| --- | --- | --- | --- |
+| 需求驱动 | 加速过程可能错过瞬态事件 | 从问题条件定位比较对象 | [[00-inbox/PDFs/2026-NSDI-Supercharging_Packet-level_Network_Simulation_of_Large_Model_Training_via_Memoization_and_Fast-Forwarding.pdf#page=2\|PDF 2]]，分析推断 |
+
+#### 13.4 实验叙事方式
+
+| 实验环节 | 叙事功能 | 与主线的关系 |
+| --- | --- | --- |
+| [[00-inbox/PDFs/2026-NSDI-Supercharging_Packet-level_Network_Simulation_of_Large_Model_Training_via_Memoization_and_Fast-Forwarding.pdf#page=11\|PDF 11]] 图 8–9，参见第 5 页图 2 和第 13 页图 12 | 原文观察 | 图 8 报总体加速，图 9 拆分机制，图 12 改变监测条件。 |
+
+#### 13.5 写作风格与可迁移写法
+
+| 维度 | 本文做法 | 可迁移的写作模式 |
+| --- | --- | --- |
+| 证据组织 | 图 8–9，参见第 5 页图 2 和第 13 页图 12 | 原 §3.2–3.3 已给问题和假设。叙事以速度和精度的双重限制开篇，按总体、模块、条件展开。 |
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

@@ -18,7 +18,16 @@ dataset: ["ISCXVPN2016", "ISCXTor2016", "USTC-TFC2016", "CICIoT2022"]
 code: "unknown"
 relevance: medium
 created: "2026-06-03"
-updated: "2026-11-20"
+updated: "2026-12-28"
+citation_status: "published"
+citation_key: "cai2026lightweight"
+publication_checked: "2026-12-28"
+publication_title: "A Lightweight Deep Learning Framework for Encrypted Traffic Classification via Visual Flow Representation"
+publication_container: "Concurrency and Computation: Practice and Experience"
+volume: "38"
+issue: "7"
+article_number: "e70679"
+paper_id: TP-00070
 ---
 
 ## §0 基础信息
@@ -109,7 +118,7 @@ pcap → 会话流提取(五元组) → 应用层载荷提取
 ## §9 知识链接
 
 - [[encrypted-traffic-analysis]] — 加密流量分析
-- [[traffic-classification]] — 流量分类
+- [[04-concepts/traffic-classification]] — 流量分类
 - [[convolutional-network]] — CNN骨干网络
 - [[transformer]] — MobileViT中的Transformer模块
 - [[traffic-representation-learning]] — 流量可视化表示

@@ -19,6 +19,7 @@ code: unknown
 relevance: medium
 created: "2026-09-29"
 updated: "2026-11-20"
+paper_id: TP-00270
 ---
 
 # SaGNN: Encrypted traffic classification with semantic-aware heterogeneous graph neural network
@@ -29,8 +30,8 @@ updated: "2026-11-20"
 | 原文标题 | SaGNN: Encrypted traffic classification with semantic-aware heterogeneous graph neural network |
 | 年份 | 2026 |
 | 会议/期刊 | JCN |
-| PDF | [[2026-JCN-SaGNN__Encrypted_traffic_classification_with_semantic-aware_heterogeneous_graph_neural_network.pdf]] |
-| MinerU Markdown | [[2026-JCN-SaGNN__Encrypted_traffic_classification_with_semantic-aware_heterogeneous_graph_neural_network.md]] |
+| PDF | [[00-inbox/PDFs/2026-JCN-SaGNN__Encrypted_traffic_classification_with_semantic-aware_heterogeneous_graph_neural_network.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2026-JCN-SaGNN__Encrypted_traffic_classification_with_semantic-aware_heterogeneous_graph_neural_network]] |
 | 作者 | Junjie Luo, Min Liu, Sheng Sun, Yali Chen, Qixun Tang, Yuwei Wang |
 | DOI | [10.1016/j.comnet.2026.112763](https://doi.org/10.1016/j.comnet.2026.112763) |
 
@@ -56,7 +57,7 @@ both the interaction relationships and rich node attributes in the constructed H
 两份公开语料中的 VPN 与非 VPN 子集和 USTC-TFC 分开报告。现实新网络、新协议与少数类条件需相应验证。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态

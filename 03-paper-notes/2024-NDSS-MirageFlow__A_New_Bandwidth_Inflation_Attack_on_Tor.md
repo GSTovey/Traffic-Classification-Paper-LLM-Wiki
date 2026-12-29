@@ -1,4 +1,5 @@
 ---
+paper_id: TP-00084
 type: paper
 title_original: "MirageFlow: A New Bandwidth Inflation Attack on Tor"
 title_cn: "MirageFlow：一种针对 Tor 的新型带宽膨胀攻击"

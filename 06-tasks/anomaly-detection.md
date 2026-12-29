@@ -86,21 +86,21 @@ Network Anomaly Detection（网络异常检测）是指通过分析网络流量�
 
 ## 6. 代表论文
 
-- Whisper：频域分析的恶意加密流量实时检测，AUC 0.93-0.999，吞吐量 13.22 Gbps — `[[2021-CCS-Realtime_Robust_Malicious_Traffic_Detection_via_Frequency_Domain_Analysis]]`
-- FEC-OSL：端到端开放集半监督学习，99.60% AC — `[[2026-TIFS-End-to-End_Open-Set_Semi-Supervised_Learning_for_Fine-Grained_Encrypted_Traffic_Classification]]`
-- UT-PAB：BERT 预训练 + 原型对齐的未知流量分类，H-score 94.77 — `[[2026-JCN-A_prototypical_alignment_approach_to_unknown_traffic_classification_using_BERT]]`
-- tFusion：跨模态特征融合，0.1% 标注数据达 99.82% 准确率 — `[[2025-CCS-Training_with_Only_1.0 ‰_Samples__Malicious_Traffic_Detection_via_Cross-Modality_Feature_Fusion]]`
-- MET-LLM：大语言模型辅助的恶意加密流量检测 — `[[2025-ESA-MET-LLM__Enhancing_Large_Language_Models_for_Malicious_Encrypted_Traffic_Detection]]`
-- [[2026-INFOCOM-Decompose_to_Understand_Fuse_to_Detect__Frequency-Decoupled_Anomaly_Detection_for_Encrypted_Network_Traffic]]：频率解耦的加密流量异常检测，低频/高频分量分解 + 证据学习动态融合
-- [[2026-TIFS-Contextual_Masking_Distillation_for_Network_Traffic_Anomaly_Detection]]：上下文掩码蒸馏的零阳性网络流量异常检测，仅用正常流量训练
-- [[2025-ACSAC-TempoNet__Learning_Realistic_Communication_and_Timing_Patterns_for_Network_Traffic_Simulation]]：多标记时序点过程一次性生成 7–8 个混合类型字段的流量轨迹；用合成良性背景训练异常检测器（Isolation Forest/LSTM-AE）的各项指标与真实背景差距 ≤0.03，而 GReaT 背景使 LSTM-AE Attack-F1 从 0.84 降至 0.50，说明合成数据需报告下游任务忠实性
-- [[2026-IWQoS-Dynamic_Malicious_Encrypted_Traffic_Detection_via_Temporal_Knowledge_Graph_in_Cloud-Edge_Networks]]：常数内存 sketch 提取无 payload 流级特征 + 流式时序知识图谱 + 自监督时序对比学习，把偏离正常演化轨迹的事件判为恶意；完全无标注下三数据集平均准确率 95.73%、平均 Macro F1 89.88%，CIC-IoT2023 上比静态图基线 Anomal-E 高 37.89 点
-- [[2026-JCN-Ultra_fast_encrypted_network_traffic_classification_based_on_classification_by_retrieval_powered_by_out-of-distribution]]：HNSW 近邻检索式分类 + 单一全局距离阈值 OOD，分类与拒识共享同一步；良性-only 检索库（CESNET-TLS22，184 类无恶意样本）对跨数据集恶意流量（MTA，7 家族）OOD AUROC 0.996，新类仅需插入向量
-- [[2026-JCS-STUN_comprehension-optional_attributes_as_a_covert_channel__Design_implementation_and_detection]]：把以太网帧塞进 RFC 5389 规定必须静默忽略的 STUN 可选属性做出全双工 L2 隐蔽隧道，Snort 3/Suricata/FortiGate/Palo Alto 全部漏报；用属性值 Shannon 熵（4.5 bits 阈值）实现零误报 100% 检出，但消息级检测器（Suricata entropy 关键字）精度仅 41.2%
-- [[2026-NDSS-TIPSO-GAN__Malicious_Network_Traffic_Detection_Using_a_Novel_Optimized_Generative_Adversarial_Network]]：仅用正常流量训练 PSO 优化的 PSOGAN，再迁移生成器为判别器（DeePred）做无监督微调；三数据集 F1 98.7–98.9，在 CIC-DDoS2019 正常样本仅 0.93% 的极端不平衡下不退化，跨数据集 F1 79–83、留一族 LOFO 平均 F1 92.3
-- [[2026-NSDI-CascadeNet__Generating_Network_Traffic_with_High-Fidelity_Temporal_Patterns]]：把 flow 聚合为定长时间序列（≤200 步）并用三级级联 GAN 生成合成 trace，时间距离指标提升 41%~76%、训练/生成速度比 NetShare 快 7.3×~25× / 9.2×~62×；可为异常检测提供高保真合成背景流量，但须报告"记忆 vs 生成"（基线 REaLTabFormer 重复率高达 1.7%~56.5%）
-- [[2026-TDSC-MambaTIG__Fast_and_Robust_Encrypted_Traffic_Detection_Leveraging_Selective_State-Space_Masking]]：仅用良性流量做 TIGPageRank 课程掩码图自监督预训练 + Mamba 门控状态空间编码 + LSH 最近邻异常检测；四数据集 F1 98.84–99.61%（均 best 或 tied-best），时序对抗 reshaping 下仍达 F1 92.21%（DeepPacket/ET-Bert/Net-Mamba 仅 9.96%/19.20%/21.78%）
-- [[2026-arXiv-Generative_AI_for_Encrypted_Traffic_Analysis__Synthetic_Dataset_Generation_and_Classifier_Evaluation]]：Isolation Forest 伪标签 + K-means 类内聚类 + 相关性感知采样合成加密流量（综合质量分 88.2%，相关矩阵最大差异 0.016），缓解异常类严重不足；合成数据训练的分类器在真实数据上达 93.1%（XGBoost），但保真瓶颈集中在异常类
+- Whisper：频域分析的恶意加密流量实时检测，AUC 0.93-0.999，吞吐量 13.22 Gbps — `[[03-paper-notes/2021-CCS-Realtime_Robust_Malicious_Traffic_Detection_via_Frequency_Domain_Analysis]]`
+- FEC-OSL：端到端开放集半监督学习，99.60% AC — `[[03-paper-notes/2026-TIFS-End-to-End_Open-Set_Semi-Supervised_Learning_for_Fine-Grained_Encrypted_Traffic_Classification]]`
+- UT-PAB：BERT 预训练 + 原型对齐的未知流量分类，H-score 94.77 — `[[03-paper-notes/2026-JCN-A_prototypical_alignment_approach_to_unknown_traffic_classification_using_BERT]]`
+- tFusion：跨模态特征融合，机构实验标注约 1‰，作者对 25 种人工构造攻击报告 99.82% 准确率 — `[[03-paper-notes/2025-CCS-Training_with_Only_1.0 ‰_Samples__Malicious_Traffic_Detection_via_Cross-Modality_Feature_Fusion]]`
+- MET-LLM：大语言模型辅助的恶意加密流量检测 — `[[03-paper-notes/2025-ESA-MET-LLM__Enhancing_Large_Language_Models_for_Malicious_Encrypted_Traffic_Detection]]`
+- [[03-paper-notes/2026-INFOCOM-Decompose_to_Understand_Fuse_to_Detect__Frequency-Decoupled_Anomaly_Detection_for_Encrypted_Network_Traffic]]：频率解耦的加密流量异常检测，低频/高频分量分解 + 证据学习动态融合
+- [[03-paper-notes/2026-TIFS-Contextual_Masking_Distillation_for_Network_Traffic_Anomaly_Detection]]：上下文掩码蒸馏的零阳性网络流量异常检测，仅用正常流量训练
+- [[03-paper-notes/2025-ACSAC-TempoNet__Learning_Realistic_Communication_and_Timing_Patterns_for_Network_Traffic_Simulation]]：多标记时序点过程一次性生成 7–8 个混合类型字段的流量轨迹；用合成良性背景训练异常检测器（Isolation Forest/LSTM-AE）的各项指标与真实背景差距 ≤0.03，而 GReaT 背景使 LSTM-AE Attack-F1 从 0.84 降至 0.50，说明合成数据需报告下游任务忠实性
+- [[03-paper-notes/2026-IWQoS-Dynamic_Malicious_Encrypted_Traffic_Detection_via_Temporal_Knowledge_Graph_in_Cloud-Edge_Networks]]：常数内存 sketch 提取无 payload 流级特征 + 流式时序知识图谱 + 自监督时序对比学习，把偏离正常演化轨迹的事件判为恶意；完全无标注下三数据集平均准确率 95.73%、平均 Macro F1 89.88%，CIC-IoT2023 上比静态图基线 Anomal-E 高 37.89 点
+- [[03-paper-notes/2026-JCN-Ultra_fast_encrypted_network_traffic_classification_based_on_classification_by_retrieval_powered_by_out-of-distribution]]：HNSW 近邻检索式分类 + 单一全局距离阈值 OOD，分类与拒识共享同一步；良性-only 检索库（CESNET-TLS22，184 类无恶意样本）对跨数据集恶意流量（MTA，7 家族）OOD AUROC 0.996，新类仅需插入向量
+- [[03-paper-notes/2026-JCS-STUN_comprehension-optional_attributes_as_a_covert_channel__Design_implementation_and_detection]]：把以太网帧塞进 RFC 5389 规定必须静默忽略的 STUN 可选属性做出全双工 L2 隐蔽隧道，Snort 3/Suricata/FortiGate/Palo Alto 全部漏报；用属性值 Shannon 熵（4.5 bits 阈值）实现零误报 100% 检出，但消息级检测器（Suricata entropy 关键字）精度仅 41.2%
+- [[03-paper-notes/2026-NDSS-TIPSO-GAN__Malicious_Network_Traffic_Detection_Using_a_Novel_Optimized_Generative_Adversarial_Network]]：仅用正常流量训练 PSO 优化的 PSOGAN，再迁移生成器为判别器（DeePred）做无监督微调；三数据集 F1 98.7–98.9，在 CIC-DDoS2019 正常样本仅 0.93% 的极端不平衡下不退化，跨数据集 F1 79–83、留一族 LOFO 平均 F1 92.3
+- [[03-paper-notes/2026-NSDI-CascadeNet__Generating_Network_Traffic_with_High-Fidelity_Temporal_Patterns]]：把 flow 聚合为定长时间序列（≤200 步）并用三级级联 GAN 生成合成 trace，时间距离指标提升 41%~76%、训练/生成速度比 NetShare 快 7.3×~25× / 9.2×~62×；可为异常检测提供高保真合成背景流量，但须报告"记忆 vs 生成"（基线 REaLTabFormer 重复率高达 1.7%~56.5%）
+- [[03-paper-notes/2026-TDSC-MambaTIG__Fast_and_Robust_Encrypted_Traffic_Detection_Leveraging_Selective_State-Space_Masking]]：仅用良性流量做 TIGPageRank 课程掩码图自监督预训练 + Mamba 门控状态空间编码 + LSH 最近邻异常检测；四数据集 F1 98.84–99.61%（均 best 或 tied-best），时序对抗 reshaping 下仍达 F1 92.21%（DeepPacket/ET-Bert/Net-Mamba 仅 9.96%/19.20%/21.78%）
+- [[03-paper-notes/2026-arXiv-Generative_AI_for_Encrypted_Traffic_Analysis__Synthetic_Dataset_Generation_and_Classifier_Evaluation]]：Isolation Forest 伪标签 + K-means 类内聚类 + 相关性感知采样合成加密流量（综合质量分 88.2%，相关矩阵最大差异 0.016），缓解异常类严重不足；合成数据训练的分类器在真实数据上达 93.1%（XGBoost），但保真瓶颈集中在异常类
 
 ## 7. 工程落地问题
 
@@ -131,7 +131,7 @@ Network Anomaly Detection（网络异常检测）是指通过分析网络流量�
 
 | 年份 | 论文 | venue | 笔记 | 关联说明 |
 |---:|---|---|---|---|
-| 2026 | A Unified Oversampling-Based Imbalance Processing Framework for Network Traffic Anomaly Detection | TDSC | [[2026-TDSC-A_Unified_Oversampling-Based_Imbalance_Processing_Framework_for_Network_Traffic_Anomaly_Detection]] | DOI: 10.1109/TDSC.2026.3732576；摘要/正文候选证据待审核 |
+| 2026 | A Unified Oversampling-Based Imbalance Processing Framework for Network Traffic Anomaly Detection | TDSC | [[03-paper-notes/2026-TDSC-A_Unified_Oversampling-Based_Imbalance_Processing_Framework_for_Network_Traffic_Anomaly_Detection]] | DOI: 10.1109/TDSC.2026.3732576；摘要/正文候选证据待审核 |
 
 
 ## 2026-11-18　新论文证据
@@ -150,3 +150,7 @@ Network Anomaly Detection（网络异常检测）是指通过分析网络流量�
 | --- | --- | --- |
 | [[03-paper-notes/2026-S&P-A_Context_Is_Worth_a_Thousand_Lies__Evading_Intrusion_Detectors_via_Intelligent_Context_Distortion\|Contorter]] | 主机节点与图 | 相同图扰动不一定造成相同节点、图级告警变化，分列二者的支持数据、真值和原始阈值。 |
 | [[03-paper-notes/2026-TDSC-Trustworthy_Traffic_Analysis_via_Large_Language_Models\|MPA-LLM]] | OD 聚合时段异常 | 规则生成的异常标签、动态残差阈值与真实安全事件需按其来源解释，尤其在源/目标拓扑发生变化时。 |
+
+## 关联研究问题与对照
+
+[[14-evaluation-protocols/open-world-budget|固定阈值、误报单位与开放世界]] · [[14-evaluation-protocols/cohort-retention|样本过滤、可见性与分母]] · [[00-dashboard/research-workbench|研究工作台]]

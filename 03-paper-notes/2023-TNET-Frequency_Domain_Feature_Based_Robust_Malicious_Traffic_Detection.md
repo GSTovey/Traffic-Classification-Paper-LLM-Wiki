@@ -19,6 +19,7 @@ code: "unknown"
 relevance: high
 created: "2026-06-03"
 updated: "2026-06-03"
+paper_id: TP-00057
 ---
 
 ## §0 基础信息
@@ -194,8 +195,8 @@ Step 5: 统计聚类模块
 
 ## §9 知识链接
 
-- [[malicious-traffic-detection]] - 恶意流量检测技术
-- [[anomaly-detection]] - 异常检测方法
+- [[04-concepts/malicious-traffic-detection]] - 恶意流量检测技术
+- [[04-concepts/anomaly-detection]] - 异常检测方法
 - frequency-domain-analysis - 频域分析方法
 - fourier-transform - 傅里叶变换
 - real-time-detection - 实时检测技术

@@ -1,4 +1,5 @@
 ---
+paper_id: TP-00367
 type: paper
 title_original: 'OceanWhisper: A Covert Communication Scheme for Time-Varying Underwater Acoustic Channels'
 title_cn: OceanWhisper：面向时变水声信道的隐蔽通信方案
@@ -144,11 +145,11 @@ NHA-ANM 用连续原子范数描述阵列中的非整数时延和多普勒，PSW
 
 ## 10. 证据记录
 
-| 作者报告 | 实验条件 | 原文位置 | 候选 ID |
+| 作者报告 | 实验条件 | 原文位置 | 证据 ID |
 | --- | --- | --- | --- |
 | 1.000 | Rayleigh 场景，码块长度 1024 | PDF 第 12 页，§V-A，Table III | EV-20261207-0708 |
 
-[[09-claims/proposition-index]] 的 `CLM-0708` 待签审。
+[[09-claims/proposition-index]] 的 `CLM-0708` 已于 2026-12-28 按原文条件签审。[[signoff-20261228|核验依据]]。
 
 ## 11. 原始资料链接
 

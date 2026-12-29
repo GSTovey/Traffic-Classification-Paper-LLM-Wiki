@@ -125,9 +125,9 @@ CNN 在流量分类中主要解决以下问题：
 | Hardware-Aware NAS (TNSM 2026) | 2026 | 以 1D-CNN 为搜索基元（kernel 3–7、filters 16–140、stride 1–6 等），在参数/峰值张量/FLOPs 三重硬约束下用进化算法搜索，再做 INT8 量化部署 Cortex-M4/M7 | 搜出 88.26K 参数、10.08M FLOPs 的会话级 1D-CNN，精度 96.60%，参数/算力/最大张量相对 SOTA 最多压缩 444×/312×/15×；会话长度 784 B→196 B 使 FLOPs 降 4.5 倍而多数预处理配置仅掉 1–2% |
 | MMF (USENIX Security 2026) | 2026 | DF 风格 1D CNN trace encoder 分别编码 query 与 support 分支（2 通道：direction、mask），再由 support 生成类条件通道重加权向量 | 把多标签页 WF 重构为 support 引导的逐类存在性检测，5-shot/5-tab 与 10-shot/5-tab 下 Novel P@k 提升超 300%；去掉 Trace Encoding 后 4-tab 准确率由 0.9591 崩至 0.3134 |
 | Chameleon (arXiv 2026) | 2026 | 以 DF、Var-CNN 等 1D-CNN 系 WF 攻击为评测对象，并用 DAAE 配对 trace 攻击做防御感知评测 | 揭示"对对抗训练鲁棒 ≠ 对防御感知攻击鲁棒"；many-to-many 随机变形把 DAAE 复原后的 DF/RF 限制在 23.86%/35.19% F1（Palette 83.67%/70.30%），开销 130.60% 带宽 / 14.51% 时间 |
-| TDDM-Melatt (arXiv 2026) | 2026 | 以 1D-CNN / 2D-CNN 作为 6 个基础分类基线之一（与 MLP、LSTM、GRU、Transformer 并列），对照预训练表示模型与生成式增强 | Melatt 以 76 维头部手工特征 + XGBoost 在 TLS-120class 达 F1 0.681、延迟 <12 ms；类条件扩散增强（TDDM）是唯一统计显著的生成方法（F1 +9.98%/+5.56%），且分布距离指标更好不等于下游增益 |
+| TDDM-Melatt (CCS 2026) | 2026 | 以 1D-CNN / 2D-CNN 作为 6 个基础分类基线之一（与 MLP、LSTM、GRU、Transformer 并列），对照预训练表示模型与生成式增强 | Melatt 以 76 维头部手工特征 + XGBoost 在 TLS-120class 达 F1 0.681、延迟 <12 ms；类条件扩散增强（TDDM）是唯一统计显著的生成方法（F1 +9.98%/+5.56%），且分布距离指标更好不等于下游增益 |
 | The Colossus with Feet of Clay (arXiv 2026) | 2026 | 以 DF（1D-CNN）为受控骨架（固定架构仅换输入）做特征归因，并与 YaTC/CUMUL/ET-BERT 等组成五分类器跨密码域评测 | PQC 混合密钥建立（X25519MLKEM768）不消灭网站可学习性却摧毁跨密码域可靠性（YaTC 1.0000→0.3582、CUMUL 0.7731→0.1919）；包长仍是最强单侧信道，但漂移使其对方向的领先从 0.2089 收窄到 0.0582 |
-| HTTP/2 WF Defense (BBQ) (arXiv 2026) | 2026 | 复用 DF/VarCNN/Holmes/RobustFP-CNN 四种 CNN 攻击者（并为明文场景补上包长通道）作为统一评测对象，构建 BBQ 评测蓝图 | H2PC 在五个数据集保持攻击者 Macro-F1 ≤ 0.70 且 K* ≥ 7.3，延迟开销比最强照搬防御低 55–98%；服务端 H2PS 仅 1st-party 部署即达 K* ≥ 13.2，防御有效性取决于泄漏是否集中于单一连接 |
+| HTTP/2 WF Defense (BBQ) (CCS 2026) | 2026 | 复用 DF/VarCNN/Holmes/RobustFP-CNN 四种 CNN 攻击者（并为明文场景补上包长通道）作为统一评测对象，构建 BBQ 评测蓝图 | H2PC 在五个数据集保持攻击者 Macro-F1 ≤ 0.70 且 K* ≥ 7.3，延迟开销比最强照搬防御低 55–98%；服务端 H2PS 仅 1st-party 部署即达 K* ≥ 13.2，防御有效性取决于泄漏是否集中于单一连接 |
 
 ## 9. 与其他方法的比较
 
@@ -170,3 +170,7 @@ CNN 在流量分类中的主要优势在于计算效率和自动特征提取能�
 | 论文或报告 | 关联与适用条件 |
 | --- | --- |
 | [[03-paper-notes/2025-arXiv-Versatile_yet_Efficient_Network_Traffic_Analysis__Offloading_Network_Foundation_Model_to_SmartNIC\|Nepco]] | 五层局部卷积使用窗口固定打分和输入相关门控，适配 BlueField-3 的算子和设备调度。 |
+
+## 关联研究问题与对照
+
+[[15-features/burst-adu|Burst、交互结构与应用数据单元]] · [[15-features/packet-size-direction|包长与方向]] · [[00-dashboard/research-workbench|研究工作台]]

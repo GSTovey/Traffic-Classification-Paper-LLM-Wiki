@@ -53,6 +53,7 @@ citation_impact: 1.8
 composite_weight: 1.53
 citation_count_scope: "verified DOI or normalized complete titles in vault References; lower bound"
 citation_count_verified: "2026-11-18"
+paper_id: TP-00061
 ---
 
 # RAPIER: 仅低质量训练数据下的鲁棒加密恶意流量检测框架
@@ -434,14 +435,14 @@ RAPIER 的核心思想是利用正常和恶意流量在特征空间中的分布�
 
 ## 9. 知识链接（Knowledge Links）
 
-- [[malicious-traffic-detection]]：本文的核心任务
+- [[04-concepts/malicious-traffic-detection]]：本文的核心任务
 - [[encrypted-traffic-analysis]]：加密流量分析的背景
-- [[anomaly-detection]]：异常检测的广义框架
+- [[04-concepts/anomaly-detection]]：异常检测的广义框架
 - [[pre-training-finetuning]]：Auto-Encoder 作为预训练方法
 - [[self-supervised-learning]]：无监督特征提取的学习范式
-- [[2025-NIPS-FlowRefiner__A_Robust_Traffic_Classification_Framework_against_Label_Noise]] — FlowRefiner，同为处理标签噪声的流量分类方法
-- [[2025-USENIX-CertTA__Certified_Robustness_Made_Practical_for_Learning-Based_Traffic_Analysis]] — CertTA，认证鲁棒性方法
-- [[2026-TIFS-End-to-End_Open-Set_Semi-Supervised_Learning_for_Fine-Grained_Encrypted_Traffic_Classification]] — FEC-OSL，同为加密恶意流量检测
+- [[03-paper-notes/2025-NIPS-FlowRefiner__A_Robust_Traffic_Classification_Framework_against_Label_Noise]] — FlowRefiner，同为处理标签噪声的流量分类方法
+- [[03-paper-notes/2025-USENIX-CertTA__Certified_Robustness_Made_Practical_for_Learning-Based_Traffic_Analysis]] — CertTA，认证鲁棒性方法
+- [[03-paper-notes/2026-TIFS-End-to-End_Open-Set_Semi-Supervised_Learning_for_Fine-Grained_Encrypted_Traffic_Classification]] — FEC-OSL，同为加密恶意流量检测
 
 ## 10. 证据记录（Evidence）
 
@@ -527,5 +528,5 @@ RAPIER 的核心思想是利用正常和恶意流量在特征空间中的分布�
 - **复核范围**：按 L3 深度分析要求核对方法动机、输入→处理→输出、公式/算法、方法对比、实验设计与指标、局限性、复现条件和迁移价值；详细内容保留在本文 §3–§13。
 - **证据基线**：本文现有分析与 `02-parsed-markdown/2024-NDSS-Low-quality_training_data_only__A_robust_framework_for_detecting_encrypted_malicious_network_traffic.md` 配对使用；未在 MinerU 原文中明确的内容继续标为“论文未明确说明”，不补造代码、数据划分或额外结果。
 - **证据边界**：本次更新只提升分析等级、补充可追溯入口并同步索引；本文已有数字和作者结论仍以 MinerU 原文定位为准，不自动升级为领域共识。
-- **知识层入口**：[[malicious-traffic-detection]]、[[encrypted-traffic-analysis]]、[[anomaly-detection]]、[[pre-training-finetuning]]、[[self-supervised-learning]]
+- **知识层入口**：[[04-concepts/malicious-traffic-detection]]、[[encrypted-traffic-analysis]]、[[04-concepts/anomaly-detection]]、[[pre-training-finetuning]]、[[self-supervised-learning]]
 - **状态**：`status: deep-analyzed`，`reading_level: L3`；如需把单条结论写入 Claims 或研究前沿，须另行完成来源定位、条件核验和反证检查。

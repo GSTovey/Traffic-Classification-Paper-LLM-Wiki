@@ -18,12 +18,16 @@ dataset: ["自建语料：83 篇微架构侧信道论文（2014–2024，CCS/NDS
 code: "https://github.com/Naeele/Practice_Makes_-Im-Perfect---Artifacts"
 relevance: low
 created: "2026-09-19"
-updated: "2026-12-08"
+updated: "2026-12-28"
 citation_status: "published"
 citation_key: "fayolle2026practice"
 publication_title: "Practice Makes (Im)Perfect: A Look Back at Benchmarking Practices for Microarchitectural Side-Channel Attacks"
 publication_container: "Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security"
 archived_preprint_url: "https://arxiv.org/abs/2609.03893v2"
+publication_checked: "2026-12-28"
+pages: "1655-1669"
+publication_authors: ["Iliana Fayolle", "Antoine Geimer", "Daniel De Almeida Braga", "Clémentine Maurice"]
+paper_id: TP-00251
 ---
 
 # Practice Makes (Im)Perfect: A Look Back at Benchmarking Practices for Microarchitectural Side-Channel Attacks
@@ -34,9 +38,9 @@ archived_preprint_url: "https://arxiv.org/abs/2609.03893v2"
 |---|---|
 | 原文标题 | Practice Makes (Im)Perfect: A Look Back at Benchmarking Practices for Microarchitectural Side-Channel Attacks |
 | 中文标题 | 熟未必生巧：微架构侧信道攻击基准测试实践回顾 |
-| 作者 | Iliana Fayolle, Daniel De Almeida Braga, Antoine Geimer, Clémentine Maurice（Univ. Lille/CNRS/Inria、Univ. Rennes/CNRS/IRISA） |
+| 研读稿作者 | Iliana Fayolle, Daniel De Almeida Braga, Antoine Geimer, Clémentine Maurice（Univ. Lille/CNRS/Inria、Univ. Rennes/CNRS/IRISA） |
 | 年份 | 2026 |
-| 会议/期刊 | CCS '26（解析稿首页无会议页眉；DOI 10.1145/3830454.3846555 与 AVP-Inspect 同属 ACM 论文集 3830454，推断为 CCS '26 会议论文；原按分配登记为 arXiv 2026，聚合时已更正） |
+| 会议/期刊 | Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security |
 | 研究方向 | 微架构侧信道与隐蔽信道攻击的评估方法学（元分析/综述，非流量分析主题） |
 | 任务类型 | 系统文献综述 + 缺陷量化统计（无模型训练任务） |
 | 方法关键词 | systematic review、codebook 标注、19 类基准测试缺陷分类、评估属性清单 |
@@ -254,7 +258,7 @@ archived_preprint_url: "https://arxiv.org/abs/2609.03893v2"
 
 ### 9.1 相关概念
 
-- [[website-fingerprinting]]（语料含 23 个 fingerprinting 类缓存攻击、占 20.5%，其分类细节缺失缺陷 C5 直接讨论 website/application fingerprinting）
+- [[04-concepts/website-fingerprinting]]（语料含 23 个 fingerprinting 类缓存攻击、占 20.5%，其分类细节缺失缺陷 C5 直接讨论 website/application fingerprinting）
 
 ### 9.2 相关方法
 
@@ -262,7 +266,7 @@ archived_preprint_url: "https://arxiv.org/abs/2609.03893v2"
 
 ### 9.3 相关任务
 
-- 库内暂无直接对应的任务页（元分析不面向具体流量任务）；最近邻为 [[website-fingerprinting]]（仅作语料对象，非本文任务）。
+- 库内暂无直接对应的任务页（元分析不面向具体流量任务）；最近邻为 [[06-tasks/website-fingerprinting]]（仅作语料对象，非本文任务）。
 
 ### 9.4 可更新的综述页面
 

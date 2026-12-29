@@ -32,6 +32,7 @@ internal_citation_count: 11
 citation_count_scope: "verified DOI or normalized complete titles in vault References; lower bound"
 citation_count_verified: "2026-11-18"
 citation_update_source: "2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traffic_with_Factorized_Decisions"
+paper_id: TP-00113
 ---
 
 # How the Great Firewall of China Detects and Blocks Fully Encrypted Traffic
@@ -50,7 +51,7 @@ citation_update_source: "2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traf
 | 作者              | Mingshi Wu (GFW Report), Jackson Sippe (CU Boulder), Danesh Sivakumar (UMD), Jack Burg (UMD), Peter Anderson (Independent), Xiaokang Wang (V2Ray), Kevin Bock (UMD), Amir Houmansadr (UMass Amherst), Dave Levin (UMD), Eric Wustrow (CU Boulder) |
 | 年份              | 2023                                                                                                                                                                                                                                              |
 | 会议/期刊           | USENIX Security 2023 (第32届USENIX安全研讨会)                                                                                                                                                                                                            |
-| 研究方向            | [[censorship-circumvention]], [[encrypted-traffic-analysis]], [[tunnel-detection]]                                                                                                                                                                |
+| 研究方向            | [[censorship-circumvention]], [[encrypted-traffic-analysis]], [[04-concepts/tunnel-detection]]                                                                                                                                                                |
 | 任务类型            | 审查机制逆向分析、全加密流量检测规则推断、规避策略设计                                                                                                                                                                                                                       |
 | 方法关键词           | popcount熵检测、可打印ASCII豁免、协议指纹豁免、概率性阻断、残余审查                                                                                                                                                                                                          |
 | 数据集             | CU Boulder 40Gbps网络Tap (17亿连接)、10% IPv4互联网扫描 (550万IP)、中国腾讯云/阿里云VPS                                                                                                                                                                                |
@@ -374,16 +375,16 @@ GFW对从中国发出的TCP连接的第一个数据包(pkt)应用以下规则，
 
 - [[censorship-circumvention]] — 审查规避的核心任务域
 - [[encrypted-traffic-analysis]] — 加密流量分析技术背景
-- [[tunnel-detection]] — 隧道/代理检测的核心任务域
+- [[04-concepts/tunnel-detection]] — 隧道/代理检测的核心任务域
 
 ### 9.2 相关方法
 
-- [[traffic-classification]] — 流量分类的通用框架
+- [[04-concepts/traffic-classification]] — 流量分类的通用框架
 - [[survey-encrypted-traffic-analysis]] — 加密流量分析综述
 
 ### 9.3 相关任务
 
-- [[tunnel-detection]] — 检测加密隧道/代理
+- [[06-tasks/tunnel-detection]] — 检测加密隧道/代理
 - [[encrypted-traffic-analysis]] — 全加密流量的被动检测
 
 ### 9.4 可更新的综述页面
@@ -392,7 +393,7 @@ GFW对从中国发出的TCP连接的第一个数据包(pkt)应用以下规则，
 
 ### 9.5 可加入的对比表
 
-- [[tunnel-detection]] — 可在"检测方法对比表"中加入GFW的启发式规则方法
+- [[04-concepts/tunnel-detection]] — 可在"检测方法对比表"中加入GFW的启发式规则方法
 
 ---
 

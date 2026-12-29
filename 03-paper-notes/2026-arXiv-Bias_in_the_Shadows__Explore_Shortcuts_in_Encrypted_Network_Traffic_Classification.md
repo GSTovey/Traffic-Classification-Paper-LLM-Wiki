@@ -18,7 +18,7 @@ dataset: [NordVPN, SuperVPN, Surfshark, TurboVPN, ISCXVPN2016, CIC-AndMal2017, U
 code: "unknown"
 relevance: high
 created: "2026-06-03"
-updated: "2026-12-08"
+updated: "2026-12-28"
 venue_factor: 0.65
 time_factor: 1.0
 citation_impact: 1.0
@@ -32,9 +32,13 @@ citation_key: "wang2026bias"
 publication_title: "Bias in the Shadows: Explore Shortcuts in Encrypted Network Traffic Classification"
 publication_container: "2026 IEEE/ACM International Symposium on Quality of Service (IWQoS)"
 archived_preprint_url: "https://arxiv.org/abs/2601.10180v1"
+publication_checked: "2026-12-28"
+pages: "1-6"
+publication_authors: ["Chuyi Wang", "Xiaohui Xie", "Tongze Wang", "Yong Cui"]
+paper_id: TP-00077
 ---
 
-# 2026-arXiv BiasSeeker
+# 2026-IWQoS BiasSeeker
 
 ## §0 基础信息
 
@@ -43,7 +47,7 @@ archived_preprint_url: "https://arxiv.org/abs/2601.10180v1"
 | 论文全称 | Bias in the Shadows: Explore Shortcuts in Encrypted Network Traffic Classification |
 | 作者 | Chuyi Wang, Xiaohui Xie, Tongze Wang, Yong Cui |
 | 机构 | Tsinghua University |
-| 年份/会议 | 2026 / arXiv |
+| 年份/会议 | 2026 / IWQoS |
 | 关键词 | shortcut learning, adjusted mutual information, feature analysis, encrypted traffic classification |
 
 ## §1 一句话总结
@@ -613,3 +617,11 @@ Table III 提供了在 6 个数据集上、2 种模型（NetMamba / Decision Tre
 Chuyi Wang, Xiaohui Xie, Tongze Wang, Yong Cui. Bias in the Shadows: Explore Shortcuts in Encrypted Network Traffic Classification. 2026 IEEE/ACM International Symposium on Quality of Service (IWQoS), pp. 1–6, 2026. [正式题录](https://doi.org/10.1109/iwqos70441.2026.11661209)
 
 本地研读稿为 [arXiv:2601.10180v1](https://arxiv.org/abs/2601.10180v1)。此笔记的页码、表图与证据位置沿用归档原稿。 旧题录载体标签为 `arXiv`。
+
+## 2026-12-28　跨论文机制对读
+
+以下为复核建议，比较范围以链接的原表为准。
+
+- **平台与网络条件**。[[03-paper-notes/2026-TNSM-TunnelEye_An_Explainable_Framework_for_Real-Time_Detection_of_Malicious_DoH_Traffic_in_High-Speed_Backbone_Networks|TunnelEye]] [[00-inbox/PDFs/2026-TNSM-TunnelEye_An_Explainable_Framework_for_Real-Time_Detection_of_Malicious_DoH_Traffic_in_High-Speed_Backbone_Networks.pdf#page=17|p. 17]] 与 本篇 [[00-inbox/PDFs/2026-arXiv-Bias_in_the_Shadows__Explore_Shortcuts_in_Encrypted_Network_Traffic_Classification.pdf#page=7|p. 7]]。ACK 众数和窗口字段对应不同来源。控制采集平台再改变网络条件，分别对照环境可预测性与错误率。 [[environment-crossing]]
+
+[[13-datasets/cira-doh|CIRA-CIC-DoHBrw-2020 的采集平台]] · [[15-features/field-visibility|协议字段与身份线索]] · [[16-research-problems/environment-crossing|隐藏地址后，包长分类是否仍依赖平台？]] · [[09-claims/mechanism-comparisons|机制对读索引]]

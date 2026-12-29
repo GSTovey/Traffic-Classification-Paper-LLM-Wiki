@@ -4,9 +4,9 @@ title_original: "PQLN: Post-Quantum Security for the Bitcoin Lightning Network's
 title_cn: "PQLN：比特币闪电网络链下表面的后量子安全"
 authors: ["Ahmet Kurt", "Abdul-Salem Beibitkhan", "Yacoub Hanna", "Abdullah Aydeger"]
 year: 2026
-venue: "arXiv 2026"
-doi: "unknown"
-url: "https://arxiv.org/abs/2609.13781"
+venue: "arXiv"
+doi: "10.48550/arXiv.2609.13781"
+url: "https://arxiv.org/abs/2609.13781v1"
 pdf: "00-inbox/PDFs/2026-arXiv-PQLN__Post-Quantum_Security_for_the_Bitcoin_Lightning_Network's_Off-Chain_Surfaces.pdf"
 mineru_md: "02-parsed-markdown/2026-arXiv-PQLN__Post-Quantum_Security_for_the_Bitcoin_Lightning_Network's_Off-Chain_Surfaces.md"
 status: processed
@@ -18,7 +18,12 @@ dataset: ["Bitcoin Core regtest 与作者的闪电网络节点实验"]
 code: "unknown"
 relevance: low
 created: "2026-09-19"
-updated: "2026-11-20"
+updated: "2026-12-28"
+citation_status: "preprint"
+citation_key: "kurt2026pqln"
+publication_checked: "2026-12-28"
+archived_preprint_url: "https://arxiv.org/abs/2609.13781v1"
+paper_id: TP-00250
 ---
 
 # PQLN: Post-Quantum Security for the Bitcoin Lightning Network's Off-Chain Surfaces

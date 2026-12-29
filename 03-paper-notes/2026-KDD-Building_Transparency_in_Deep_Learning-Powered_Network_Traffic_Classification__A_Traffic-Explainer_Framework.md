@@ -19,6 +19,7 @@ code: "https://anonymous.4open.science/r/TrafficExplainer-5E2E/README.md"
 relevance: high
 created: "2026-06-03"
 updated: "2026-11-20"
+paper_id: TP-00075
 ---
 
 # 2026-KDD Traffic-Explainer
@@ -113,7 +114,7 @@ Recent advancements in deep learning (DL) have significantly enhanced the perfor
 | 步骤 | 输入 | 具体操作 | 输出 | 作用 |
 |------|------|----------|------|------|
 | Step 1 | 原始流量 PCAP | SplitCap 提取双向 flow，截取 50 packets，每包 150 payload + 40 header bytes | 字节序列 X^i | 数据预处理 |
-| Step 2 | 字节序列 X^i | Unit Tokenization: 可学习嵌入矩阵 E ∈ R^|V|×d，字节 b_k 映射为 e_j = E[X_j, :] | 嵌入序列 {e_j} | 离散→连续 |
+| Step 2 | 字节序列 X^i | Unit Tokenization: 可学习嵌入矩阵 E ∈ R^\|V\|×d，字节 b_k 映射为 e_j = E[X_j, :] | 嵌入序列 {e_j} | 离散→连续 |
 | Step 3 | 嵌入序列 + 位置编码 Φ_j | Multi-layer Self-Attention + FFN 迭代编码 | 上下文嵌入 {h_j} | 捕获单元间依赖 |
 | Step 4 | 上下文嵌入 {h_j} | Pooling（mean-pooling）→ 线性分类器 + softmax | 预测分布 y^i | 分类 |
 | Step 5 | 预测 + 可学习掩码 M | 掩码应用于第一层 self-attention: e_j * σ(M_j) | 掩码后预测 Ŷ^i | 解释优化 |
@@ -339,15 +340,15 @@ $$\mathbf{M}^{*} = \arg\min_{\mathbf{M}} \mathcal{L} = \alpha_1 \text{ReLU}(||\m
 
 ## §9 知识链接
 
-- [[traffic-classification]] — 论文核心任务
+- [[04-concepts/traffic-classification]] — 论文核心任务
 - [[encrypted-traffic-analysis]] — 解释加密流量分类决策
 - [[transformer]] — 作为分类器和解释对象
 - explainable-AI — 输入扰动解释方法
 - [[traffic-representation-learning]] — 字节序列表示
-- [[2023-SIGKDD-A_lightweight__efficient_and_explainable__by__design_convolutional_neural_network_for_internet_traffic_classification]] — LEXNet，另一个可解释流量分类方法
-- [[2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]] — ET-Bert，本文的分类器 backbone 和 baseline
-- [[2025-TIFS-Bottom_Aggregating_Top_Separating_An_Aggregator_and_Separator_Network_for_Encrypted_Traffic_Understanding]] — ASNet，同为 Transformer-based 流量分类
-- [[2025-TIFS-FG-SAT_Efficient_Flow_Graph_for_Encrypted_Traffic_Classification_Under_Environment_Shifts]] — FG-SAT，图结构流量分类方法
+- [[03-paper-notes/2023-SIGKDD-A_lightweight__efficient_and_explainable__by__design_convolutional_neural_network_for_internet_traffic_classification]] — LEXNet，另一个可解释流量分类方法
+- [[03-paper-notes/2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]] — ET-Bert，本文的分类器 backbone 和 baseline
+- [[03-paper-notes/2025-TIFS-Bottom_Aggregating_Top_Separating_An_Aggregator_and_Separator_Network_for_Encrypted_Traffic_Understanding]] — ASNet，同为 Transformer-based 流量分类
+- [[03-paper-notes/2025-TIFS-FG-SAT_Efficient_Flow_Graph_for_Encrypted_Traffic_Classification_Under_Environment_Shifts]] — FG-SAT，图结构流量分类方法
 
 ## §10 证据记录
 
@@ -400,7 +401,7 @@ $$\mathbf{M}^{*} = \arg\min_{\mathbf{M}} \mathcal{L} = \alpha_1 \text{ReLU}(||\m
 | Abstract | 概述问题（不透明）和解决方案（MI 最大化） | 全文缩影 | "improves upon existing explanation methods by approximately 42%" |
 | Introduction | 从运营商不信任到三个挑战的递进 | 动机铺垫 | 三个挑战：解释对象、分类器通用性、解释可解释性 |
 | Related Work | XAI 方法分类 + 网络领域空白 | 技术定位 | "no framework systematically explains DL behaviors" |
-| Preliminary | 数学符号和问题形式化 | 理论基础 | 掩码 M ∈ [0,1]^|X| 的定义 |
+| Preliminary | 数学符号和问题形式化 | 理论基础 | 掩码 M ∈ [0,1]^\|X\| 的定义 |
 | Framework | 分类器 + Explainer 双模块设计 | 核心贡献 | MI 最大化 → 条件熵最小化的推导 |
 | Experiments | 三个任务递进验证 | 支撑论点 | 字节交换跨模型迁移实验 |
 | Conclusion | 总结透明性价值 | 收尾 | "advancing the field of network cartography" |

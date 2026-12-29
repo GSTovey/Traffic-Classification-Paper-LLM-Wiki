@@ -19,6 +19,7 @@ code: "https://github.com/PolinaH/HyTMTC"
 relevance: high
 created: "2026-09-19"
 updated: "2026-09-19"
+paper_id: TP-00223
 ---
 
 # HyTMTC: A Pre-Training Method for Multi-Scenario Network Traffic Classification With Hybrid Transformer-Mamba
@@ -338,12 +339,12 @@ Accuracy、Precision、Recall、F1，全部 macro 平均（§IV-A2）；另有 F
 
 ### 9.1 相关概念
 
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 - [[traffic-representation-learning]]
 - [[traffic-foundation-model]]
 - [[few-shot-traffic-learning]]
-- [[malicious-traffic-detection]]
+- [[04-concepts/malicious-traffic-detection]]
 
 ### 9.2 相关方法
 
@@ -355,8 +356,8 @@ Accuracy、Precision、Recall、F1，全部 macro 平均（§IV-A2）；另有 F
 
 ### 9.3 相关任务
 
-- [[traffic-classification]]
-- [[malicious-traffic-detection]]
+- [[06-tasks/traffic-classification]]
+- [[06-tasks/malicious-traffic-detection]]
 - [[app-fingerprinting]]
 - [[encrypted-traffic-detection]]
 
@@ -371,7 +372,7 @@ Accuracy、Precision、Recall、F1，全部 macro 平均（§IV-A2）；另有 F
 - [[method-comparison-table]]（新增混合 Transformer-Mamba 骨干条目，可对比 NetMamba / YaTC / ET-BERT / MM4flow 的参数-精度折中）
 - [[open-source-registry]]（若 https://github.com/PolinaH/HyTMTC 实际可用，应登记）
 
-**相关论文（知识库内）**：[[2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]]、[[2023-AAAI-Yet_Another_Traffic_Classifier_a_Masked_Autoencoder_Based_Traffic_Transformer_With_Multi-level_Flow_Representation]]、[[2024-ICNP-NetMamba__Efficient_Network_Traffic_Classification_via_Pre-training_Unidirectional_Mamba]]、[[2025-S&P-TrafficFormer_An_Efficient_Pre-trained_Model_for_Traffic_Data]]、[[2025-CCS-MM4flow__A_Pre-trained_Multi-modal_Model_for_Versatile_Network_Traffic_Analysis]]、[[2023-TON-A_Novel_Multimodal_Deep_Learning_Framework_for_Encrypted_Traffic_Classification]]（PEAN）、[[2020-NDSS-Flowprint__Semi-Supervised_Mobile-App_Fingerprinting_on_Encrypted_Network_Traffic]]、[[2025-AAAI-MIETT__Multi-Instance_Encrypted_Traffic_Transformer_for_Encrypted_Traffic_Classification]]、[[2025-AAAI-Revolutionizing_Encrypted_Traffic_Classification_with_MH-Net__A_Multi-View_Heterogeneous_Graph_Model]]、[[2021-TIFS-Accurate_Decentralized_Application_Identification_via_Encrypted_Traffic_Analysis_Using_Graph_Neural_Networks]]、[[2019-INFOCOM-FlowPic__Encrypted_Internet_Traffic_Classification_is_as_Easy_as_Image_Recognition]]（引的是 TNSM 2021 期刊版 FlowPic）、[[2024-CCS-Robust_and_reliable_early-stage_website_fingerprinting_attacks_via_spatial-temporal_distribution_analysis]]、[[2026-INFOCOM-Decompose_to_Understand_Fuse_to_Detect__Frequency-Decoupled_Anomaly_Detection_for_Encrypted_Network_Traffic]]、[[2026-TIFS-Contextual_Masking_Distillation_for_Network_Traffic_Anomaly_Detection]]
+**相关论文（知识库内）**：[[03-paper-notes/2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]]、[[03-paper-notes/2023-AAAI-Yet_Another_Traffic_Classifier_a_Masked_Autoencoder_Based_Traffic_Transformer_With_Multi-level_Flow_Representation]]、[[03-paper-notes/2024-ICNP-NetMamba__Efficient_Network_Traffic_Classification_via_Pre-training_Unidirectional_Mamba]]、[[03-paper-notes/2025-S&P-TrafficFormer_An_Efficient_Pre-trained_Model_for_Traffic_Data]]、[[03-paper-notes/2025-CCS-MM4flow__A_Pre-trained_Multi-modal_Model_for_Versatile_Network_Traffic_Analysis]]、[[03-paper-notes/2023-TON-A_Novel_Multimodal_Deep_Learning_Framework_for_Encrypted_Traffic_Classification]]（PEAN）、[[03-paper-notes/2020-NDSS-Flowprint__Semi-Supervised_Mobile-App_Fingerprinting_on_Encrypted_Network_Traffic]]、[[03-paper-notes/2025-AAAI-MIETT__Multi-Instance_Encrypted_Traffic_Transformer_for_Encrypted_Traffic_Classification]]、[[03-paper-notes/2025-AAAI-Revolutionizing_Encrypted_Traffic_Classification_with_MH-Net__A_Multi-View_Heterogeneous_Graph_Model]]、[[03-paper-notes/2021-TIFS-Accurate_Decentralized_Application_Identification_via_Encrypted_Traffic_Analysis_Using_Graph_Neural_Networks]]、[[03-paper-notes/2019-INFOCOM-FlowPic__Encrypted_Internet_Traffic_Classification_is_as_Easy_as_Image_Recognition]]（引的是 TNSM 2021 期刊版 FlowPic）、[[03-paper-notes/2024-CCS-Robust_and_reliable_early-stage_website_fingerprinting_attacks_via_spatial-temporal_distribution_analysis]]、[[03-paper-notes/2026-INFOCOM-Decompose_to_Understand_Fuse_to_Detect__Frequency-Decoupled_Anomaly_Detection_for_Encrypted_Network_Traffic]]、[[03-paper-notes/2026-TIFS-Contextual_Masking_Distillation_for_Network_Traffic_Anomaly_Detection]]
 
 ---
 
@@ -461,3 +462,11 @@ Accuracy、Precision、Recall、F1，全部 macro 平均（§IV-A2）；另有 F
 | 实验组织逻辑 | 先横向（vs 9 基线）→ 再纵向（few-shot/未知攻击）→ 再机制（ERF）→ 再组件（消融）→ 再成本（效率）；最后 Limitations 用三条自述限制收口 | 五段式实验叙事：对标 → 泛化 → 机制 → 归因 → 成本 |
 | 局限性讨论方式 | §V 三条限制全部给出具体缓解路径（压缩量化/不平衡感知/漂移监控），并把这些称作"实际扩展而非核心方法的局限" | **限制 + 缓解路径捆绑**，同时用一句"而非核心方法局限"划清批评边界（注意：这类收尾话术读者需自行判断） |
 | 最值得借鉴的一句话/一段结构 | "Compared with the single-architecture models, the effective receptive field (ERF) of HyTMTC is significantly enhanced."——把"组合两个模块"从工程直觉升级为可测量的科学指标 | 用**一个可测量指标**（ERF/NCGN）为自己"为什么这样组合"的主张提供机制证据，而不是只给精度对比 |
+
+## 2026-12-28　跨论文机制对读
+
+以下为复核建议，比较范围以链接的原表为准。
+
+- **融合时机**。[[03-paper-notes/2025-CCS-MM4flow__A_Pre-trained_Multi-modal_Model_for_Versatile_Network_Traffic_Analysis|MM4flow]] [[00-inbox/PDFs/2025-CCS-MM4flow__A_Pre-trained_Multi-modal_Model_for_Versatile_Network_Traffic_Analysis.pdf#page=12|p. 12]] 与 本篇 [[00-inbox/PDFs/2026-TNSM-HyTMTC__A_Pre-Training_Method_for_Multi-Scenario_Network_Traffic_Classification_With_Hybrid_Transformer-Mamba.pdf#page=11|p. 11]]。单视图排序改变与不同模型端到端排序都不能确定融合时机。保持骨干和输入不变后再换融合层。 [[matched-ablation]]
+
+[[09-claims/mechanism-comparisons|机制对读索引]]

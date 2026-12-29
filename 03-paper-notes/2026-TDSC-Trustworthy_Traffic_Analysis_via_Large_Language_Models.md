@@ -20,7 +20,7 @@ dataset: ["Abilene", "GÉANT", "WS-DREAM"]
 code: "https://github.com/Labman-Wangjunjie/MPA-LLM"
 relevance: "medium"
 created: "2026-11-18"
-updated: "2026-11-18"
+updated: "2026-12-28"
 metadata_source: "Crossref"
 source_sha256: "a781035f94f2be45d745fa76df6b2a22eb4fd3229c756033b9b9d7dce35dac4d"
 extends: "2026-INFOCOM-ARI-LLM__Autoregressive_Imputation_for_Network_Traffic_Matrix_via_Large_Language_Models"
@@ -29,6 +29,13 @@ citation_impact: 0.8
 composite_weight: 0.68
 citation_count_scope: "verified DOI or normalized complete titles in vault References; lower bound"
 citation_count_verified: "2026-11-18"
+citation_status: "early_access"
+citation_key: "qiao2026trustworthy"
+publication_checked: "2026-12-28"
+publication_title: "Trustworthy Traffic Analysis via Large Language Models"
+publication_container: "IEEE Transactions on Dependable and Secure Computing"
+pages: "1-16"
+paper_id: TP-00344
 ---
 
 # Trustworthy Traffic Analysis via Large Language Models
@@ -177,7 +184,7 @@ Flow2Vec、逐阶段专家及提示模板分担拓扑、分辨率和任务三个
 
 - 概念　[[04-concepts/anomaly-detection]]、[[04-concepts/network-telemetry]]。
 - 任务　[[06-tasks/anomaly-detection]]、[[06-tasks/network-traffic-measurement]]。
-- 对比与相邻资料　[[method-comparison-table]]、[[2026-INFOCOM-ARI-LLM__Autoregressive_Imputation_for_Network_Traffic_Matrix_via_Large_Language_Models]]。
+- 对比与相邻资料　[[method-comparison-table]]、[[03-paper-notes/2026-INFOCOM-ARI-LLM__Autoregressive_Imputation_for_Network_Traffic_Matrix_via_Large_Language_Models]]。
 
 - 补充对照　[[06-tasks/network-traffic-measurement|流量矩阵观测任务]]。
 
@@ -205,3 +212,7 @@ Flow2Vec、逐阶段专家及提示模板分担拓扑、分辨率和任务三个
 ### 13.2 证据组织与写作借鉴
 
 文章从多尺度重构过渡到多任务架构。主比较、去阶段消融、联合训练和跨拓扑是四个不同证据，不能用一个平均赢家概括。
+
+## 2026-12-28　出版题录
+
+[IEEE Transactions on Dependable and Secure Computing](https://doi.org/10.1109/tdsc.2026.3752634)，2026, 1–16, Early Access。

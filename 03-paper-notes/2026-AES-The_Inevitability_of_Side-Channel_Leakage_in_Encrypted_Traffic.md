@@ -40,6 +40,7 @@ volume: "54"
 number: "2"
 pages: "837--850"
 local_version: "arXiv:2602.14055"
+paper_id: TP-00145
 ---
 
 # The Inevitability of Side-Channel Leakage in Encrypted Traffic
@@ -159,7 +160,7 @@ TLS 1.3 和 QUIC 的广泛部署使有效载荷内容不可见，推动流量分
 | 定义/定理 | 内容 | 作用 | 位置 |
 |---|---|---|---|
 | 定义 1：侧信道分析模型 | $\Sigma = (\Gamma, \Omega)$ | 分离"系统设计"与"外部观测" | §3.1 |
-| 定义 2：语义可区分性 | 存在 $\varphi$ 使得 $|\mathbb{E}[\varphi \mid X=x] - \mathbb{E}[\varphi \mid X=x']| \geq \bar{\Delta}$ | 排除退化情况 | §3.2 |
+| 定义 2：语义可区分性 | 存在 $\varphi$ 使得 $\|\mathbb{E}[\varphi \mid X=x] - \mathbb{E}[\varphi \mid X=x']\| \geq \bar{\Delta}$ | 排除退化情况 | §3.2 |
 | 定义 3：映射非退化性 | $\mathbb{E}[d(z_P, z_N) \mid X=x] \leq C_T$ | 效率约束的形式化 | §3.2 |
 | 定义 5：观测非退化性 | 存在 $\rho > 0$ 使观测保留至少 $\rho$ 比例的条件期望差异 | 排除常数映射退化 | §3.3 |
 | 命题 2：数据处理结构 | $X \to \Xi_A \to \Xi_P \to \Xi_C \to \Xi_N \to Y$ 为马尔可夫链 | 互信息沿链递减 | §3.3 |
@@ -343,8 +344,8 @@ N/A（纯理论论文，无代码）
 ### 9.1 相关概念
 
 - [[encrypted-traffic-analysis]]
-- [[website-fingerprinting]]
-- [[anomaly-detection]]
+- [[04-concepts/website-fingerprinting]]
+- [[04-concepts/anomaly-detection]]
 
 ### 9.2 相关方法
 
@@ -352,7 +353,7 @@ N/A（纯理论论文，无代码）
 
 ### 9.3 相关任务
 
-- [[tunnel-detection]]
+- [[06-tasks/tunnel-detection]]
 
 ### 9.4 可更新的综述页面
 
@@ -452,3 +453,10 @@ N/A（纯理论论文，无代码）
 | 局限性讨论 | 开放问题列表 + 每个问题的具体化表述 | 明确指出"下一步做什么" |
 | 最值得借鉴的结构 | 五条件推导链的逐步展开方式：每个条件都有直觉解释 + 形式化定义 + 来源论证 | 将抽象条件与工程直觉一一对应 |
 
+## 2026-12-28　跨论文机制对读
+
+以下为复核建议，比较范围以链接的原表为准。
+
+- **形式条件和实测预测**。本篇 [[00-inbox/PDFs/2026-AES-The_Inevitability_of_Side-Channel_Leakage_in_Encrypted_Traffic.pdf#page=14|p. 14]] 与 [[03-paper-notes/2026-TDSC-CryptoFormer__Multi-Currency_Traffic_Classification_Via_Two-Stage_Transformer_Architecture|CryptoFormer]] [[00-inbox/PDFs/2026-TDSC-CryptoFormer__Multi-Currency_Traffic_Classification_Via_Two-Stage_Transformer_Architecture.pdf#page=13|p. 13]]。定理要求的观测条件未从模块消融得到验证。引用时区分形式命题和特定任务下的性能结果。 [[field-visibility]]
+
+[[09-claims/mechanism-comparisons|机制对读索引]]

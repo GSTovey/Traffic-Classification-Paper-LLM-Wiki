@@ -27,6 +27,7 @@ citation_impact: 1.2
 composite_weight: 1.02
 citation_count_scope: "verified DOI or normalized complete titles in vault References; lower bound"
 citation_count_verified: "2026-11-18"
+paper_id: TP-00058
 ---
 
 ## §0 基础信息
@@ -496,8 +497,8 @@ CNN语义分析 → 相关性提取 → 流量分类
 
 ## §9 知识链接
 
-- [[tunnel-detection]] - 隧道流量检测技术
-- [[malicious-traffic-detection]] - 恶意流量检测方法
+- [[04-concepts/tunnel-detection]] - 隧道流量检测技术
+- [[04-concepts/malicious-traffic-detection]] - 恶意流量检测方法
 - ddos-detection - DDoS攻击检测
 - packet-length-analysis - 包长度分析方法
 - deep-learning - 深度学习方法
@@ -646,9 +647,9 @@ CNN语义分析 → 相关性提取 → 流量分类
 
 ## 跨论文链接
 
-- **Graph-based方法**：[[2021-TIFS-Accurate_Decentralized_Application_Identification_via_Encrypted_Traffic_Analysis_Using_Graph_Neural_Networks]] - GraphDApp使用图结构（TIG）进行DApp指纹识别，与Exosphere的包长度模式分析形成对比
-- **流交互图方法**：[[2023-NDSS-Detecting_unknown_encrypted_malicious_traffic_in_real_time_via_flow_interaction_graph_analysis]] - HyperVision使用流交互图进行恶意流量检测，与Exosphere的包级分析形成对比
-- **加密流量分类**：[[2023-SIGKDD-A_lightweight__efficient_and_explainable__by__design_convolutional_neural_network_for_internet_traffic_classification]] - LEXNet使用CNN进行流量分类，但采用prototype-based方法实现可解释性
+- **Graph-based方法**：[[03-paper-notes/2021-TIFS-Accurate_Decentralized_Application_Identification_via_Encrypted_Traffic_Analysis_Using_Graph_Neural_Networks]] - GraphDApp使用图结构（TIG）进行DApp指纹识别，与Exosphere的包长度模式分析形成对比
+- **流交互图方法**：[[03-paper-notes/2023-NDSS-Detecting_unknown_encrypted_malicious_traffic_in_real_time_via_flow_interaction_graph_analysis]] - HyperVision使用流交互图进行恶意流量检测，与Exosphere的包级分析形成对比
+- **加密流量分类**：[[03-paper-notes/2023-SIGKDD-A_lightweight__efficient_and_explainable__by__design_convolutional_neural_network_for_internet_traffic_classification]] - LEXNet使用CNN进行流量分类，但采用prototype-based方法实现可解释性
 - **HyperVision**：[34] - 基于流交互图的无监督检测方法，Exosphere的基线之一
 - **Whisper**：[33] - 基于流级特征的无监督检测方法，Exosphere的基线之一
 
@@ -658,5 +659,5 @@ CNN语义分析 → 相关性提取 → 流量分类
 - **复核范围**：按 L3 深度分析要求核对方法动机、输入→处理→输出、公式/算法、方法对比、实验设计与指标、局限性、复现条件和迁移价值；详细内容保留在本文 §3–§13。
 - **证据基线**：本文现有分析与 `02-parsed-markdown/2024-CCS-Detecting_tunneled_flooding_traffic_via_deep_semantic_analysis_of_packet_length_patterns.md` 配对使用；未在 MinerU 原文中明确的内容继续标为“论文未明确说明”，不补造代码、数据划分或额外结果。
 - **证据边界**：本次更新只提升分析等级、补充可追溯入口并同步索引；本文已有数字和作者结论仍以 MinerU 原文定位为准，不自动升级为领域共识。
-- **知识层入口**：[[tunnel-detection]]、[[malicious-traffic-detection]]、[[encrypted-traffic-analysis]]
+- **知识层入口**：[[04-concepts/tunnel-detection]]、[[04-concepts/malicious-traffic-detection]]、[[encrypted-traffic-analysis]]
 - **状态**：`status: deep-analyzed`，`reading_level: L3`；如需把单条结论写入 Claims 或研究前沿，须另行完成来源定位、条件核验和反证检查。

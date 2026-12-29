@@ -19,6 +19,7 @@ code: unknown
 relevance: high
 created: "2026-08-17"
 updated: "2026-08-17"
+paper_id: TP-00153
 ---
 
 # WF-A2D: Enhancing Privacy With Asymmetric Adversarial Defense Against Website Fingerprinting
@@ -301,7 +302,7 @@ unknown。论文正文与参考文献中未出现作者代码/项目链接。
 
 ### 9.1 相关概念
 
-- [[website-fingerprinting]] - 网站指纹（攻击与防御）
+- [[04-concepts/website-fingerprinting]] - 网站指纹（攻击与防御）
 - [[encrypted-traffic-analysis]] - 加密流量分析（流量特征可利用性）
 - [[anonymous-traffic-identification]] - 匿名流量识别
 
@@ -312,8 +313,8 @@ unknown。论文正文与参考文献中未出现作者代码/项目链接。
 
 ### 9.3 相关任务
 
-- [[website-fingerprinting]] - 网站指纹识别与防御任务
-- [[traffic-classification]] - 流量分类（攻击端任务）
+- [[06-tasks/website-fingerprinting]] - 网站指纹识别与防御任务
+- [[06-tasks/traffic-classification]] - 流量分类（攻击端任务）
 
 ### 9.4 可更新的综述页面
 

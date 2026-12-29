@@ -4,9 +4,9 @@ title_original: "Covert Communication with Spatially Heterogeneous User Cooperat
 title_cn: "面向几何感知典狱长的空间异构用户协作隐蔽通信"
 authors: ["Hyeonsik Yeom", "Jinyoung Lee"]
 year: 2026
-venue: "arXiv 2026"
-doi: "unknown"
-url: "https://arxiv.org/abs/2608.10446"
+venue: "arXiv"
+doi: "10.48550/arXiv.2608.10446"
+url: "https://arxiv.org/abs/2608.10446v1"
 pdf: "00-inbox/PDFs/2026-arXiv-Covert_Communication_with_Spatially_Heterogeneous_User_Cooperation_Against_a_Geometry-Aware_Warden.pdf"
 mineru_md: "02-parsed-markdown/2026-arXiv-Covert_Communication_with_Spatially_Heterogeneous_User_Cooperation_Against_a_Geometry-Aware_Warden.md"
 status: processed
@@ -18,7 +18,12 @@ dataset: ["3GPP Urban Macrocell 模型的仿真"]
 code: "unknown"
 relevance: low
 created: "2026-09-19"
-updated: "2026-11-20"
+updated: "2026-12-28"
+citation_status: "preprint"
+citation_key: "yeom2026covert"
+publication_checked: "2026-12-28"
+archived_preprint_url: "https://arxiv.org/abs/2608.10446v1"
+paper_id: TP-00245
 ---
 
 # Covert Communication with Spatially Heterogeneous User Cooperation Against a Geometry-Aware Warden

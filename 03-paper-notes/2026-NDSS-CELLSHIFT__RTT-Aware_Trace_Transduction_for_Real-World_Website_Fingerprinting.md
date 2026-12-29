@@ -22,6 +22,7 @@ kb_read_only: true
 promoted_to: ""
 created: "2026-06-21"
 updated: "2026-06-21"
+paper_id: TP-00132
 ---
 
 # CELLSHIFT: RTT-Aware Trace Transduction for Real-World Website Fingerprinting
@@ -45,7 +46,7 @@ updated: "2026-06-21"
 | 关键词 | website fingerprinting, trace transduction, RTT estimation, vantage point shift, data augmentation, Tor |
 | 数据集 | GTT23 (13M+ genuine Tor traces), Cor(entry-exit) (396x80 correlated), Tor(entry)/Tor(exit) (421x40/60 independent) |
 | 代码仓库 | https://github.com/robgjansen/cellshift |
-| 研究方向 | [[website-fingerprinting]], [[encrypted-traffic-analysis]], Tor 匿名通信隐私 |
+| 研究方向 | [[04-concepts/website-fingerprinting]], [[encrypted-traffic-analysis]], Tor 匿名通信隐私 |
 | Confidence | high |
 | 晋升状态 | 未晋升 |
 
@@ -81,7 +82,7 @@ updated: "2026-06-21"
 
 ### 3.1 相关概念
 
-- [[website-fingerprinting]] — 本文核心攻击场景，研究 WF 在真实世界条件下的威胁评估
+- [[04-concepts/website-fingerprinting]] — 本文核心攻击场景，研究 WF 在真实世界条件下的威胁评估
 - [[encrypted-traffic-analysis]] — 流量分析的上位概念，WF 是其在 Tor 匿名网络中的特化
 - [[survey-website-fingerprinting]] — WF 领域综述，本文的 trace transduction 方法是对该领域评估方法论的重要补充
 
@@ -91,7 +92,7 @@ updated: "2026-06-21"
 
 ### 3.3 相关任务
 
-- [[website-fingerprinting]] — WF 攻击的训练/测试数据准备
+- [[06-tasks/website-fingerprinting]] — WF 攻击的训练/测试数据准备
 
 ### 3.4 基于哪些已有论文
 
@@ -223,9 +224,9 @@ updated: "2026-06-21"
 
 ### 6.3 与我的研究主线的关系
 
-> 本文在我的研究轨迹中处于什么位置？（参照 [[my-research-thread]]）
+> 本文在相关文献中的位置见下方对读。
 >
-> 本文是 [[website-fingerprinting]] 领域中关于真实世界 WF 评估方法论的重要工作。它解决的是 WF 攻击评估中的一个基础设施问题——如何从 exit relay 采集的真实流量产生 entry 侧的训练/测试数据。这与 [[traffic-representation-learning]] 中流量表示变换的研究方向有交叉，但 CELLSHIFT 的变换是在 Tor 协议层面（cell 时间戳）而非特征层面进行的。
+> 本文是 [[04-concepts/website-fingerprinting]] 领域中关于真实世界 WF 评估方法论的重要工作。它解决的是 WF 攻击评估中的一个基础设施问题——如何从 exit relay 采集的真实流量产生 entry 侧的训练/测试数据。这与 [[traffic-representation-learning]] 中流量表示变换的研究方向有交叉，但 CELLSHIFT 的变换是在 Tor 协议层面（cell 时间戳）而非特征层面进行的。
 
 ---
 
@@ -454,3 +455,68 @@ CELLSHIFT 是 WF 领域的方法论基础设施贡献——它用优雅的数学
 6. **与其他增强方法的组合**：TRACEMORPH + GAN-based augmentation 或 TRACEMORPH + CIF (Swallow) 的组合效果如何？
 7. **GTT23 数据集的持续更新**：GTT23 是 2023 年的数据集，Tor 网络和网站内容已发生变化，是否需要持续更新的 genuine trace 数据集？
 8. **CELLSHIFT 的精度上限**：CELLSHIFT 的转换是近似的（基于 RTT 估计而非完整仿真），其理论精度上限是什么？在什么条件下近似会失效？
+
+## 2026-12-28　跨论文机制对读
+
+以下为复核建议，比较范围以链接的原表为准。
+
+- **出口实测与转换**。[[03-paper-notes/2026-PAM-A_Measurement_of_Genuine_Tor_Traces_for_Realistic_Website_Fingerprinting|GTT23]] [[00-inbox/PDFs/2026-PAM-A_Measurement_of_Genuine_Tor_Traces_for_Realistic_Website_Fingerprinting.pdf#page=10|p. 10]] 与 本篇 [[00-inbox/PDFs/2026-NDSS-CELLSHIFT__RTT-Aware_Trace_Transduction_for_Real-World_Website_Fingerprinting.pdf#page=10|p. 10]]。同源 GTT23 上的派生序列共用父样本。转换质量看自有双侧真值，部署效果还需独立目标观测。 [[gtt23]]
+- **位置与配对**。[[03-paper-notes/2023-S&P-Robust_Multi-tab_Website_Fingerprinting_Attacks_in_the_Wild|ARES]] [[00-inbox/PDFs/2023-S&P-Robust_Multi-tab_Website_Fingerprinting_Attacks_in_the_Wild.pdf#page=12|p. 12]] 与 本篇 [[00-inbox/PDFs/2026-NDSS-CELLSHIFT__RTT-Aware_Trace_Transduction_for_Real-World_Website_Fingerprinting.pdf#page=10|p. 10]]。桥端任务结果没有同次访问的反事实。双侧配对可估计位置差，变换误差仍须与任务效果分开。 [[vantage-pairing]]
+- **派生语料复用**。本篇 [[00-inbox/PDFs/2026-NDSS-CELLSHIFT__RTT-Aware_Trace_Transduction_for_Real-World_Website_Fingerprinting.pdf#page=10|p. 10]] 与 [[03-paper-notes/2026-CCS-Brewing_Under_Pressure__More_Realistic_Tor_Flow_Correlation_Considering_Low_FPRs|ESPRESSO]] p. 9（本地存档）。转换入口与真实入口的标签质量不同。候选对共享轨迹，统计独立性按父活动核对。 [[vantage-transfer]]
+
+[[13-datasets/gtt23|GTT23 的真实出口与转换入口]] · [[14-evaluation-protocols/vantage-pairing|观测位置与活动配对]] · [[16-research-problems/vantage-transfer|换观测点造成的损失来自样本消失还是信号改变？]] · [[09-claims/mechanism-comparisons|机制对读索引]]
+
+## 2026-12-29　动机与叙事复核
+
+### 3.4 问题发现路径（原文复核）
+
+| 阶段 | 内容 | 证据来源 |
+| --- | --- | --- |
+| 现象观察 | 易采集的出口视图与待评价的入口视图不同。 | 原文问题背景，[[00-inbox/PDFs/2026-NDSS-CELLSHIFT__RTT-Aware_Trace_Transduction_for_Real-World_Website_Fingerprinting.pdf#page=1\|PDF 1]] |
+| 痛点提炼 | 没有同电路双侧记录就缺少直接转换参照。 | 分析推断 |
+| 问题转化 | 用双侧配对检验转换，再单独考察下游任务。 | 据表 I–II重构 |
+| 文献定位 | 距离缩小不能直接证明真实入口可以被替代。 | 分析推断，范围限本研究 |
+
+### 3.5 科学假设形成（原文复核）
+
+| 假设 | 具体内容 | 推导依据 | 验证方式 |
+| --- | --- | --- | --- |
+| 可检验解释 | 若点间变换改善保真度，配对距离应小于未转换条件。 | 没有同电路双侧记录就缺少直接转换参照（分析推断） | 用双侧配对检验转换，再单独考察下游任务 |
+
+| 假设 | 支撑范围 | 关键证据 | 位置 |
+| --- | --- | --- | --- |
+| 上述解释 | 距离缩小不能直接证明真实入口可以被替代。 | 表 I 在 31,680 条电路上给出的平均编辑距离为 75.8 和 63.7，表 II 另测任务。 | [[00-inbox/PDFs/2026-NDSS-CELLSHIFT__RTT-Aware_Trace_Transduction_for_Real-World_Website_Fingerprinting.pdf#page=10\|PDF 10]] 表 I–II |
+
+### 13 写作叙事与故事线分析（原文复核）
+
+#### 13.1 论文主线故事线
+
+易采集的出口视图与待评价的入口视图不同。没有同电路双侧记录就缺少直接转换参照。作者的转折在于用双侧配对检验转换，再单独考察下游任务。以下按论证功能归纳，属于分析推断。
+
+#### 13.2 章节叙事功能
+
+| 章节 | 叙事功能 | 承担的角色 | 关键转折点 |
+| --- | --- | --- | --- |
+| 开篇 | 确定问题范围 | 评估驱动 | 易采集的出口视图与待评价的入口视图不同 |
+| 方法与论证 | 建立判断标准 | 填补型 | 用双侧配对检验转换，再单独考察下游任务 |
+| 结果与讨论 | 界定可引用范围 | 检查外推 | 距离缩小不能直接证明真实入口可以被替代 |
+
+#### 13.3 Gap 展开方式
+
+| 缺口 | 具体内容 | 论证方式 | 位置 |
+| --- | --- | --- | --- |
+| 评估驱动 | 没有同电路双侧记录就缺少直接转换参照 | 从问题条件定位比较对象 | [[00-inbox/PDFs/2026-NDSS-CELLSHIFT__RTT-Aware_Trace_Transduction_for_Real-World_Website_Fingerprinting.pdf#page=1\|PDF 1]]，分析推断 |
+
+#### 13.4 实验叙事方式
+
+| 实验环节 | 叙事功能 | 与主线的关系 |
+| --- | --- | --- |
+| [[00-inbox/PDFs/2026-NDSS-CELLSHIFT__RTT-Aware_Trace_Transduction_for_Real-World_Website_Fingerprinting.pdf#page=10\|PDF 10]] 表 I–II | 原文观察 | 表 I 在 31,680 条电路上给出的平均编辑距离为 75.8 和 63.7，表 II 另测任务。 |
+
+#### 13.5 写作风格与可迁移写法
+
+| 维度 | 本文做法 | 可迁移的写作模式 |
+| --- | --- | --- |
+| 证据组织 | 表 I–II | 从同源配对到距离检查再到独立任务指标，每一步明确限定能回答的问题。 |
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

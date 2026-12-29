@@ -31,6 +31,7 @@ internal_citation_count: 26
 citation_count_scope: "verified DOI or normalized complete titles in vault References; lower bound"
 citation_count_verified: "2026-11-18"
 citation_update_source: "2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traffic_with_Factorized_Decisions"
+paper_id: TP-00007
 ---
 
 # 0 - 基础信息表格
@@ -356,7 +357,7 @@ Whisper 提出了一种基于频域分析的恶意流量检测新范式，核心
 
 ### 跨论文关联
 
-- [[2025-CCS-Training_with_Only_1.0 ‰_Samples__Malicious_Traffic_Detection_via_Cross-Modality_Feature_Fusion]] — Fu 系列工作的延续，探索用更少样本进行恶意流量检测
+- [[03-paper-notes/2025-CCS-Training_with_Only_1.0 ‰_Samples__Malicious_Traffic_Detection_via_Cross-Modality_Feature_Fusion]] — Fu 系列工作的延续，探索用更少样本进行恶意流量检测
 
 ## 与流量分类任务的联系
 

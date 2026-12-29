@@ -1,4 +1,5 @@
 ---
+paper_id: TP-00359
 type: paper
 title_original: Large-Scale Measurement and Real-World Mitigation of Web Browser Fingerprinting in the Wild
 title_cn: 野外浏览器指纹的大规模测量与实际缓解
@@ -152,11 +153,11 @@ Akamai、Fingerprint Pro、Signifyd 是作者建立的三个商业指纹模型�
 
 ## 10. 证据记录
 
-| 作者报告 | 实验条件 | 原文位置 | 候选 ID |
+| 作者报告 | 实验条件 | 原文位置 | 证据 ID |
 | --- | --- | --- | --- |
 | 约 75% → 46% | Firefox 143 对应部署阶段，Fingerprint Pro 模型 | PDF 第 9 页，§4.2，Fig. 4 | EV-20261207-0706 |
 
-[[09-claims/proposition-index]] 的 `CLM-0706` 待签审。
+[[09-claims/proposition-index]] 的 `CLM-0706` 已于 2026-12-28 按原文条件签审。[[signoff-20261228|核验依据]]。
 
 ## 11. 原始资料链接
 

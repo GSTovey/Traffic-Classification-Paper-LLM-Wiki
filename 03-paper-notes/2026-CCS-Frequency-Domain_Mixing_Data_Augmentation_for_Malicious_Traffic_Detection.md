@@ -1,4 +1,5 @@
 ---
+paper_id: TP-00358
 type: paper
 title_original: Frequency-Domain Mixing Data Augmentation for Malicious Traffic Detection
 title_cn: 面向恶意流量检测的频域混合数据增强
@@ -154,11 +155,11 @@ D2 的 LSTM 在 Table 2 同时出现 F1 上升与 FPR 上升。Fig. 5 在 D1 的
 
 ## 10. 证据记录
 
-| 作者报告 | 实验条件 | 原文位置 | 候选 ID |
+| 作者报告 | 实验条件 | 原文位置 | 证据 ID |
 | --- | --- | --- | --- |
 | 0.9182 / 0.0045 | D2 人工 OOD，LSTM | PDF 第 10 页，§5.2，Table 2 | EV-20261207-0703 |
 
-[[09-claims/proposition-index]] 的 `CLM-0703` 待签审。
+[[09-claims/proposition-index]] 的 `CLM-0703` 已于 2026-12-28 按原文条件签审。[[signoff-20261228|核验依据]]。
 
 ## 11. 原始资料链接
 

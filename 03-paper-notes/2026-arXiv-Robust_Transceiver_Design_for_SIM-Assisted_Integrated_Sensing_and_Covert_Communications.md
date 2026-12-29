@@ -6,7 +6,7 @@ authors: ["Ahmed M. Benaya", "Ali A. Nasir", "Khaled M. Rabie", "A. Abdelaziz Sa
 year: 2026
 venue: arXiv
 doi: "10.48550/arXiv.2609.33266"
-url: "https://arxiv.org/abs/2609.33266"
+url: "https://arxiv.org/abs/2609.33266v1"
 pdf: "00-inbox/PDFs/2026-arXiv-Robust_Transceiver_Design_for_SIM-Assisted_Integrated_Sensing_and_Covert_Communications.pdf"
 mineru_md: "02-parsed-markdown/2026-arXiv-Robust_Transceiver_Design_for_SIM-Assisted_Integrated_Sensing_and_Covert_Communications.md"
 status: processed
@@ -18,7 +18,12 @@ dataset: ["多用户及多目标数值模型"]
 code: unknown
 relevance: medium
 created: "2026-09-29"
-updated: "2026-11-20"
+updated: "2026-12-28"
+citation_status: "preprint"
+citation_key: "unknown2026robust_3"
+publication_checked: "2026-12-28"
+archived_preprint_url: "https://arxiv.org/abs/2609.33266v1"
+paper_id: TP-00297
 ---
 
 # Robust Transceiver Design for SIM-Assisted Integrated Sensing and Covert Communications
@@ -29,8 +34,8 @@ updated: "2026-11-20"
 | 原文标题 | Robust Transceiver Design for SIM-Assisted Integrated Sensing and Covert Communications |
 | 年份 | 2026 |
 | 会议/期刊 | arXiv |
-| PDF | [[2026-arXiv-Robust_Transceiver_Design_for_SIM-Assisted_Integrated_Sensing_and_Covert_Communications.pdf]] |
-| MinerU Markdown | [[2026-arXiv-Robust_Transceiver_Design_for_SIM-Assisted_Integrated_Sensing_and_Covert_Communications.md]] |
+| PDF | [[00-inbox/PDFs/2026-arXiv-Robust_Transceiver_Design_for_SIM-Assisted_Integrated_Sensing_and_Covert_Communications.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2026-arXiv-Robust_Transceiver_Design_for_SIM-Assisted_Integrated_Sensing_and_Covert_Communications]] |
 | 作者 | Ahmed M. Benaya, Ali A. Nasir, Khaled M. Rabie, A. Abdelaziz Salem, Daniel B. da Costa |
 | DOI | [10.48550/arXiv.2609.33266](https://doi.org/10.48550/arXiv.2609.33266) |
 
@@ -56,7 +61,7 @@ updated: "2026-11-20"
 证据来自受控信道模型的数值实验，适用范围依赖设定的信道误差和功率约束。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态

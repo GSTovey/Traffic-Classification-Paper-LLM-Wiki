@@ -19,6 +19,7 @@ code: unknown
 relevance: medium
 created: "2026-08-17"
 updated: "2026-08-17"
+paper_id: TP-00156
 ---
 
 # FP-Rainbow: Fingerprint-Based Browser Configuration Identification
@@ -240,7 +241,7 @@ FP-Rainbow 采用三步流程（论文 Figure 1）：
 ### 6.5 关键实验结果
 
 | 任务/数据集 | 指标 | 本文方法 | 最优对比方法 | 提升 | 说明 |
-|---|---|---|---:|---:|---:|---|
+|---|---|---|---|---|---|
 | RQ1 全版本 | 影响 BOM 的开关数 | 32~56（视版本） | — | — | Headful 40~56 个；Headless 32~41 个；影响 FingerprintJS 的为 12~32 个 |
 | RQ1 最大影响开关 | 受影响属性数 | disable-3d-apis / disable-webgl / disable-software-rasterizer 各约 2,220~2,269 个属性 | — | — | enable-webgl-image-chromium 最高 2,269 个 |
 | RQ1 属性碰撞 | 被多个开关影响的属性 | window._length 被约 22 个开关影响；window.wgl_length 约 8 个 | — | — | 碰撞少是线性建库可行性的前提 |
@@ -319,7 +320,7 @@ FP-Rainbow 采用三步流程（论文 Figure 1）：
 
 ### 9.1 相关概念
 
-- [[website-fingerprinting]] —— 注意：本文属于**浏览器端指纹**（信号源为浏览器 API/BOM 属性），与知识库中流量侧信道 WF（信号源为网络流量）是同一主题下的不同信号源分支，仅概念相关、方法不通用。
+- [[04-concepts/website-fingerprinting]] —— 注意：本文属于**浏览器端指纹**（信号源为浏览器 API/BOM 属性），与知识库中流量侧信道 WF（信号源为网络流量）是同一主题下的不同信号源分支，仅概念相关、方法不通用。
 
 （其余概念页如 encrypted-traffic-analysis、traffic-classification 等均为网络流量域，与本文无关，不链接。）
 
@@ -329,7 +330,7 @@ FP-Rainbow 采用三步流程（论文 Figure 1）：
 
 ### 9.3 相关任务
 
-- [[website-fingerprinting]] —— 任务层面相关但信号源不同：本文任务为"从浏览器指纹识别配置参数"，是浏览器指纹任务的逆任务，与流量 WF 任务无直接重叠。
+- [[06-tasks/website-fingerprinting]] —— 任务层面相关但信号源不同：本文任务为"从浏览器指纹识别配置参数"，是浏览器指纹任务的逆任务，与流量 WF 任务无直接重叠。
 
 ### 9.4 可更新的综述页面
 

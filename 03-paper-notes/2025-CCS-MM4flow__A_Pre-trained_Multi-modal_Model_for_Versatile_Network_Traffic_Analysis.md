@@ -27,6 +27,7 @@ citation_impact: 1.2
 composite_weight: 0.78
 citation_count_scope: "verified DOI or normalized complete titles in vault References; lower bound"
 citation_count_verified: "2026-11-18"
+paper_id: TP-00025
 ---
 
 # MM4flow: A Pre-trained Multi-modal Model for Versatile Network Traffic Analysis
@@ -775,3 +776,12 @@ MM4flow 的多模态有效性源于以下几个层面：
 | §6 Table 3 | 用单视图、预训练与组合对照检验任务差异。 | DataCon2021-p2 与 Browser 的单视图排序分开。 |
 
 可迁移的写法是先解释两种观测各自能保留什么，再用受控消融展示哪些任务真正受益。
+
+## 2026-12-28　跨论文机制对读
+
+以下为复核建议，比较范围以链接的原表为准。
+
+- **融合时机**。本篇 [[00-inbox/PDFs/2025-CCS-MM4flow__A_Pre-trained_Multi-modal_Model_for_Versatile_Network_Traffic_Analysis.pdf#page=12|p. 12]] 与 [[03-paper-notes/2026-TNSM-HyTMTC__A_Pre-Training_Method_for_Multi-Scenario_Network_Traffic_Classification_With_Hybrid_Transformer-Mamba|HyTMTC]] [[00-inbox/PDFs/2026-TNSM-HyTMTC__A_Pre-Training_Method_for_Multi-Scenario_Network_Traffic_Classification_With_Hybrid_Transformer-Mamba.pdf#page=11|p. 11]]。单视图排序改变与不同模型端到端排序都不能确定融合时机。保持骨干和输入不变后再换融合层。 [[matched-ablation]]
+- **融合增益**。本篇 [[00-inbox/PDFs/2025-CCS-MM4flow__A_Pre-trained_Multi-modal_Model_for_Versatile_Network_Traffic_Analysis.pdf#page=12|p. 12]] 与 [[03-paper-notes/2026-TIFS-BPF-DAG__Byte-Packet-Flow_Features_Fusion_via_Dynamic_Attributed_Graph_for_Reliable_Encrypted_Traffic_Classification|BPF-DAG]] [[00-inbox/PDFs/2026-TIFS-BPF-DAG__Byte-Packet-Flow_Features_Fusion_via_Dynamic_Attributed_Graph_for_Reliable_Encrypted_Traffic_Classification.pdf#page=11|p. 11]]。先核最强单视图，再看拼接和平均基线。两文所用任务、F1 和 accuracy 不直接横排。 [[matched-ablation]]
+
+[[16-research-problems/feature-invariance|重组到交互单元能否缓解分段变化？]] · [[09-claims/mechanism-comparisons|机制对读索引]]

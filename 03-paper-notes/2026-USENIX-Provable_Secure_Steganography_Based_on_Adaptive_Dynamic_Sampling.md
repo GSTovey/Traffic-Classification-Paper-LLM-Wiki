@@ -19,6 +19,7 @@ code: "https://zenodo.org/records/18152848(artifact 归档,非论文 DOI)"
 relevance: low
 created: "2026-09-19"
 updated: "2026-10-10"
+paper_id: TP-00234
 ---
 
 # Provable Secure Steganography Based on Adaptive Dynamic Sampling

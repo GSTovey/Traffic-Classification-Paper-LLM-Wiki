@@ -4,9 +4,9 @@ title_original: "Chameleon: Robust Defense Against Tor Website Fingerprinting vi
 title_cn: "Chameleon：基于多对多流量变形的 Tor 网站指纹鲁棒防御"
 authors: ["Yuwen Cui", "Kai Wei", "Kehan Shen", "Ning Wang", "Zhuo Lu", "Yao Liu", "Guangjing Wang"]
 year: 2026
-venue: "arXiv 2026"
-doi: unknown
-url: "https://arxiv.org/abs/2608.20160"
+venue: "arXiv"
+doi: "10.48550/arXiv.2608.20160"
+url: "https://arxiv.org/abs/2608.20160v1"
 pdf: "00-inbox/PDFs/2026-arXiv-Chameleon__Robust_Defense_Against_Tor_Website_Fingerprinting_via_Many-to-Many_Traffic_Morphing.pdf"
 mineru_md: "02-parsed-markdown/2026-arXiv-Chameleon__Robust_Defense_Against_Tor_Website_Fingerprinting_via_Many-to-Many_Traffic_Morphing.md"
 status: processed
@@ -18,7 +18,12 @@ dataset: ["DF", "DS-19", "GTT23", "Tranco"]
 code: unknown
 relevance: high
 created: "2026-09-19"
-updated: "2026-09-19"
+updated: "2026-12-28"
+citation_status: "preprint"
+citation_key: "cui2026chameleon"
+publication_checked: "2026-12-28"
+archived_preprint_url: "https://arxiv.org/abs/2608.20160v1"
+paper_id: TP-00242
 ---
 
 # Chameleon: Robust Defense Against Tor Website Fingerprinting via Many-to-Many Traffic Morphing
@@ -299,10 +304,10 @@ unknown。论文称 "we will release the implementation later, including trace p
 ### 7.5 对我的研究有什么启发？
 
 1. **"抗 X 不蕴含抗 Y"是防御论文的高价值切入点**：本文的核心贡献一半来自评测视角的翻转——只看 AT 会高估 Palette/Tamaraw，加入 DAAE 后结论反转。任何防御类工作都应显式构造"对手知道防御存在"的自适应评测。
-2. **把防御设计目标从"改变分布"改为"破坏映射"**：与 [[2024-S&P-Real-Time_Website_Fingerprinting_Defense_via_Traffic_Cluster_Anonymization]] 的聚类匿名化相比，Chameleon 的 many-to-many 思路更进一步——不仅让类内相似，还让候选跨类共享。
+2. **把防御设计目标从"改变分布"改为"破坏映射"**：与 [[03-paper-notes/2024-S&P-Real-Time_Website_Fingerprinting_Defense_via_Traffic_Cluster_Anonymization]] 的聚类匿名化相比，Chameleon 的 many-to-many 思路更进一步——不仅让类内相似，还让候选跨类共享。
 3. **同步开销是双端防御的隐性成本**：用数据面自然信号（包方向前缀）承载控制信息是一个可复用的工程技巧。
 4. **理论部分要谨慎标注适用范围**：作者在 Appendix F 主动声明理想化分析不构成系统安全界，这种"自限"写法值得在写防御论文时借鉴，可显著降低被质疑的风险。
-5. 与 KB 中 [[2025-CCS-GAPDiS__Gradient-Assisted_Perturbation_Design_via_Sequence_Editing_for_Website_Fingerprinting_Defense]]、[[2026-NDSS-Cease_at_the_Ultimate_Goodness__Towards_Efficient_Website_Fingerprinting_Defense_via_Iterative_Mutual_Information_Minimization]] 的对照显示：现有高效防御多聚焦"扰动强度"，Chameleon 提示"扰动的可逆性"同样关键。
+5. 与 KB 中 [[03-paper-notes/2025-CCS-GAPDiS__Gradient-Assisted_Perturbation_Design_via_Sequence_Editing_for_Website_Fingerprinting_Defense]]、[[03-paper-notes/2026-NDSS-Cease_at_the_Ultimate_Goodness__Towards_Efficient_Website_Fingerprinting_Defense_via_Iterative_Mutual_Information_Minimization]] 的对照显示：现有高效防御多聚焦"扰动强度"，Chameleon 提示"扰动的可逆性"同样关键。
 
 ---
 
@@ -326,7 +331,7 @@ unknown。论文称 "we will release the implementation later, including trace p
 
 ### 9.1 相关概念
 
-- [[website-fingerprinting]]
+- [[04-concepts/website-fingerprinting]]
 - [[encrypted-traffic-analysis]]
 - [[anonymous-traffic-identification]]
 
@@ -337,7 +342,7 @@ unknown。论文称 "we will release the implementation later, including trace p
 
 ### 9.3 相关任务
 
-- [[website-fingerprinting]]
+- [[06-tasks/website-fingerprinting]]
 
 ### 9.4 可更新的综述页面
 

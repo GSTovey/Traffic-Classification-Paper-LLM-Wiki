@@ -6,7 +6,7 @@ authors: ["Mahmoud Abbasi"]
 year: 2026
 venue: arXiv
 doi: "10.48550/arXiv.2609.31141"
-url: "https://doi.org/10.48550/arXiv.2609.31141"
+url: "https://arxiv.org/abs/2609.31141v1"
 pdf: "00-inbox/PDFs/2026-arXiv-Unknown-Traffic_Detection_Calibration_and_Shortcut_Reliance_in_Distilled_Encrypted-Traffic_Classifiers_over_One_Year.pdf"
 mineru_md: "02-parsed-markdown/2026-arXiv-Unknown-Traffic_Detection_Calibration_and_Shortcut_Reliance_in_Distilled_Encrypted-Traffic_Classifiers_over_One_Year.md"
 status: processed
@@ -18,7 +18,12 @@ dataset: ["CESNET-TLS-Year22 S 子集"]
 code: unknown
 relevance: medium
 created: "2026-09-29"
-updated: "2026-11-20"
+updated: "2026-12-28"
+citation_status: "preprint"
+citation_key: "unknown2026unknown"
+publication_checked: "2026-12-28"
+archived_preprint_url: "https://arxiv.org/abs/2609.31141v1"
+paper_id: TP-00299
 ---
 
 # Unknown-Traffic Detection, Calibration and Shortcut Reliance in Distilled Encrypted-Traffic Classifiers over One Year
@@ -29,8 +34,8 @@ updated: "2026-11-20"
 | 原文标题 | Unknown-Traffic Detection, Calibration and Shortcut Reliance in Distilled Encrypted-Traffic Classifiers over One Year |
 | 年份 | 2026 |
 | 会议/期刊 | arXiv |
-| PDF | [[2026-arXiv-Unknown-Traffic_Detection_Calibration_and_Shortcut_Reliance_in_Distilled_Encrypted-Traffic_Classifiers_over_One_Year.pdf]] |
-| MinerU Markdown | [[2026-arXiv-Unknown-Traffic_Detection_Calibration_and_Shortcut_Reliance_in_Distilled_Encrypted-Traffic_Classifiers_over_One_Year.md]] |
+| PDF | [[00-inbox/PDFs/2026-arXiv-Unknown-Traffic_Detection_Calibration_and_Shortcut_Reliance_in_Distilled_Encrypted-Traffic_Classifiers_over_One_Year.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2026-arXiv-Unknown-Traffic_Detection_Calibration_and_Shortcut_Reliance_in_Distilled_Encrypted-Traffic_Classifiers_over_One_Year]] |
 | 作者 | Mahmoud Abbasi |
 | DOI | [10.48550/arXiv.2609.31141](https://doi.org/10.48550/arXiv.2609.31141) |
 
@@ -56,7 +61,7 @@ updated: "2026-11-20"
 未知服务通过留出模拟，样本来自同一网络的一年数据。输入移除 SNI 等字段的设置需要与实际 ECH 测试分开。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态

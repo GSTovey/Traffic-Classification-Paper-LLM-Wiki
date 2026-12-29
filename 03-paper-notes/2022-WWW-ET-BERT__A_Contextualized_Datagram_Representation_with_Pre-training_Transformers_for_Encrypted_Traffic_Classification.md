@@ -36,6 +36,7 @@ internal_citation_count: 74
 citation_count_scope: "verified DOI or normalized complete titles in vault References; lower bound"
 citation_count_verified: "2026-11-18"
 citation_update_source: "2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traffic_with_Factorized_Decisions"
+paper_id: TP-00014
 ---
 
 # ET-BERT: A Contextualized Datagram Representation with Pre-training Transformers for Encrypted Traffic Classification
@@ -323,7 +324,7 @@ ET-BERT 是加密流量分类领域**首个针对流量特性设计预训练任�
 Sweet Danger (SIGCOMM 2025) 对 ET-BERT 提出了以下关键质疑：
 
 1. **数据泄漏问题**：ET-BERT 使用 per-packet split，同一流的包同时出现在训练集和测试集。模型可通过 implicit flow ID（TCP SeqNo/AckNo/Timestamp）将测试包关联到训练集中的类标签，这是一种 shortcut learning
-2. **预训练几乎无贡献**：用随机初始化的权重替代 ET-BERT 的预训练权重，fine-tuning 后仍达到 97.1% 准确率（vs 预训练的 97.4%），说明预训练表征对最终性能的贡献微乎其微
+2. **复核的适用条件**。TLS-120 按包划分且允许微调时，随机初始化与预训练的准确率为 97.1% 与 97.4%。不能外推到按流留出或其他数据集。
 3. **加密 payload 上的 MAE 不成立**：强加密算法下 payload 字节之间没有语义关联，对加密 payload 做 masked autoencoder 预训练在理论上就不可行
 4. **Frozen encoder 表征质量差**：在 per-flow split + frozen encoder 设置下，ET-BERT 在 VPN-app (16类) 上仅 43.7% F1，在 TLS-120 上仅 6.7% F1
 5. **性能暴跌**：从 per-packet split 切换到 per-flow split，ET-BERT 在 TLS-120 上的准确率从 97.4% 暴跌至 28.0%（下降约 70%）
@@ -412,7 +413,7 @@ Sweet Danger (SIGCOMM 2025) 对 ET-BERT 提出了以下关键质疑：
 2. **BURST 结构的价值**（-1.37%）：虽然提升不大，但 BURST 结构提供了有意义的传输上下文，优于随机包输入
 3. **Flow vs Packet fine-tuning**（-20.08%）：flow-level 的输入信息量更大但性能反而更差，可能是因为 flow 中的噪声包干扰了分类
 4. **Concatenated-flow 的劣势**（-24.34%）：PERT 的方式（分别编码后拼接）破坏了包之间的依赖关系，不如直接将拼接 datagram 作为整体输入
-5. **预训练的巨大贡献**（-37.57%）：无预训练时 F1 仅 56.38%，预训练带来 37.57% 的绝对提升。**但 Sweet Danger 的后续实验质疑了这一结论**：用随机初始化权重替代预训练权重后，fine-tuning 仍达 97.1% 准确率，说明在 per-packet split 设置下，预训练的贡献可能被高估
+5. **初始化消融**。ISCX-VPN-App 的 packet 模型 F1 为 93.95%，去预训练为 56.38%，差 37.57 个百分点。Sweet Danger 表 6 另测 TLS-120。
 
 ### 6.5 可解释性分析
 
@@ -480,7 +481,7 @@ Sweet Danger (SIGCOMM 2025) 对 ET-BERT 提出了以下关键质疑：
 
 **Sweet Danger (SIGCOMM 2025) 揭示的深层问题**：
 1. **数据泄漏**：per-packet split 导致同一流的包同时出现在训练集和测试集，模型可通过 implicit flow ID（SeqNo/AckNo/Timestamp）作为 shortcut
-2. **预训练贡献存疑**：随机初始化权重 fine-tuning 后仍达 97.1% 准确率，预训练的实际贡献可能被高估
+2. TLS-120 按包划分且允许微调时，随机初始化与预训练的准确率为 97.1% 与 97.4%。不能外推到按流留出或其他数据集。
 3. **加密 payload 上的 MAE 不可行**：强加密算法下 payload 字节之间没有语义关联
 4. **Frozen encoder 表征质量差**：在 per-flow split + frozen encoder 设置下，F1 仅 6.7%（TLS-120）到 43.7%（VPN-app）
 
@@ -534,10 +535,10 @@ ET-BERT 是加密流量分类领域首个针对流量特性设计预训练任务
 
 ### 知识库中的后续论文（对 ET-BERT 的引用/批评）
 
-- **YaTC** (2023)：继承 ET-BERT 的预训练范式，改用 ViT 架构并引入 packet length 模态，[[2023-AAAI-Yet_Another_Traffic_Classifier_a_Masked_Autoencoder_Based_Traffic_Transformer_With_Multi-level_Flow_Representation]]
-- **MM4flow** (CCS 2025)：指出 ET-BERT 的 2-gram tokenization 缺陷和数据规模不足，使用 77.6 TB 数据 + byte tokenization + 多模态融合，[[2025-CCS-MM4flow__A_Pre-trained_Multi-modal_Model_for_Versatile_Network_Traffic_Analysis]]
-- **Sweet Danger** (SIGCOMM 2025)：系统性揭示 ET-BERT 的数据泄漏问题和评估方法缺陷，证明 per-packet split 导致虚假高准确率，[[2025-SIGCOMM-The_Sweet_Danger_of_Sugar_Debunking_Representation_Learning_for_Encrypted_Traffic_Classification]]
-- **SoK** (S&P 2025)：对 ET-BERT 进行 348 次特征遮蔽实验，揭示过拟合问题和遗留数据集的未加密流量问题，[[2025-S&P-SoK_Decoding_the_Enigma_of_Encrypted_Network_Traffic_Classifiers]]
+- **YaTC** (2023)：继承 ET-BERT 的预训练范式，改用 ViT 架构并引入 packet length 模态，[[03-paper-notes/2023-AAAI-Yet_Another_Traffic_Classifier_a_Masked_Autoencoder_Based_Traffic_Transformer_With_Multi-level_Flow_Representation]]
+- **MM4flow** (CCS 2025)：指出 ET-BERT 的 2-gram tokenization 缺陷和数据规模不足，使用 77.6 TB 数据 + byte tokenization + 多模态融合，[[03-paper-notes/2025-CCS-MM4flow__A_Pre-trained_Multi-modal_Model_for_Versatile_Network_Traffic_Analysis]]
+- **Sweet Danger** (SIGCOMM 2025)：系统性揭示 ET-BERT 的数据泄漏问题和评估方法缺陷，证明 per-packet split 导致虚假高准确率，[[03-paper-notes/2025-SIGCOMM-The_Sweet_Danger_of_Sugar_Debunking_Representation_Learning_for_Encrypted_Traffic_Classification]]
+- **SoK** (S&P 2025)：对 ET-BERT 进行 348 次特征遮蔽实验，揭示过拟合问题和遗留数据集的未加密流量问题，[[03-paper-notes/2025-S&P-SoK_Decoding_the_Enigma_of_Encrypted_Network_Traffic_Classifiers]]
 
 ### 概念关联
 
@@ -569,7 +570,7 @@ ET-BERT 是加密流量分类领域首个针对流量特性设计预训练任务
 - ET-BERT 在 VPN-app (16类) 上 frozen encoder F1：43.7%
 - ET-BERT 在 TLS-120 上 frozen encoder F1：6.7%
 - ET-BERT 从 per-packet split 切换到 per-flow split 后 TLS-120 准确率：97.4% → 28.0%（-69.4%）
-- 随机初始化权重 fine-tuning 后仍达 97.1% 准确率（vs 预训练的 97.4%）
+- TLS-120 按包划分且允许微调时，随机初始化与预训练的准确率为 97.1% 与 97.4%。不能外推到按流留出或其他数据集。
 - 移除 implicit flow ID（SeqNo/AckNo/Timestamp）后准确率暴跌至 19.5%
 
 ### 值得注意的细节
@@ -626,7 +627,7 @@ ET-BERT 是加密流量分类领域首个针对流量特性设计预训练任务
 
 | 假设 | 支撑/反驳 | 关键实验证据 | 位置 |
 |---|---|---|---|
-| H1（字节级上下文可被捕获） | 部分支撑（论文声称完全支撑，但后续研究质疑） | 消融：去除 MBM F1 从 93.95% 降至 84.62%（-9.33%）；密码分析：5 种密码均未达完美随机性；**但 Sweet Danger 指出**：随机初始化权重 fine-tuning 后仍达 97.1% 准确率，预训练贡献被高估；MM4flow 指出 2-gram tokenization 导致被 mask 的 token 可被直接推断 | §4.3 Table 4 (model 2) + §4.4 Table 5 + Sweet Danger §4 |
+| H1（字节级上下文可被捕获） | 部分支撑（论文声称完全支撑，但后续研究质疑） | 消融：去除 MBM F1 从 93.95% 降至 84.62%（-9.33%）；密码分析：5 种密码均未达完美随机性；**但 Sweet Danger 指出**：TLS-120 按包划分、允许微调时随机初始化为 97.1% accuracy，仅限该条件；MM4flow 指出 2-gram tokenization 导致被 mask 的 token 可被直接推断 | §4.3 Table 4 (model 2) + §4.4 Table 5 + Sweet Danger §4 |
 | H2（BURST 结构有价值） | 部分支撑 | 消融：去除 BURST 用随机包替代 F1 从 93.95% 降至 92.58%（-1.37%），提升有限；去除 SBP F1 降至 89.98%（-3.97%） | §4.3 Table 4 (model 1, 3) |
 | H3（Datagram2Token 有效） | 部分支撑（论文声称完全支撑，但后续研究质疑） | 5 个任务全面 SOTA；**但 Sweet Danger 指出**：per-flow split 下性能暴跌（97.4% → 28.0%），per-packet split 存在数据泄漏；MM4flow 指出 2-gram tokenizer 的根本缺陷 | §4.2 Tables 2-3 + Sweet Danger |
 
@@ -720,3 +721,11 @@ ET-BERT 是加密流量分类领域首个针对流量特性设计预训练任务
 | 论文 | 动机起点 | 转化为科学问题的方式 | 核心假设 |
 |---|---|---|---|
 | ET-BERT | NLP 预训练范式成功 + 加密流量标注数据稀缺 + PERT 直接迁移失败 | 建立 NLP 与加密流量的结构类比，设计流量特定预训练任务（MBM + SBP），而非直接迁移 NLP 模型 | 从大规模无标注加密流量中预训练的 datagram-level 表示可迁移到多种下游分类任务 |
+
+## 2026-12-28　跨论文机制对读
+
+以下为复核建议，比较范围以链接的原表为准。
+
+- **划分与初始化**。[[03-paper-notes/2025-SIGCOMM-The_Sweet_Danger_of_Sugar_Debunking_Representation_Learning_for_Encrypted_Traffic_Classification|Sweet Danger]] [[00-inbox/PDFs/2025-SIGCOMM-The_Sweet_Danger_of_Sugar_Debunking_Representation_Learning_for_Encrypted_Traffic_Classification.pdf#page=10|p. 10]] 与 本篇 [[00-inbox/PDFs/2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification.pdf#page=7|p. 7]]。ISCX-VPN-App 的预训练消融和 TLS-120 的字段干预改变了不同因素。禁止跨表相减，复核先固定训练状态。 [[split-independence]]
+
+[[13-datasets/iscx-vpn|ISCX-VPN 2016 的服务、应用和隧道标签]] · [[14-evaluation-protocols/matched-ablation|消融实验的可归因范围]] · [[09-claims/mechanism-comparisons|机制对读索引]]

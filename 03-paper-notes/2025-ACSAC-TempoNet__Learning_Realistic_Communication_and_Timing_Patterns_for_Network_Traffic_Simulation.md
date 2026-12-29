@@ -19,6 +19,7 @@ code: unknown
 relevance: medium
 created: "2026-09-19"
 updated: "2026-11-20"
+paper_id: TP-00173
 ---
 
 # TempoNet: Learning Realistic Communication and Timing Patterns for Network Traffic Simulation
@@ -308,17 +309,17 @@ Realism（EMD 数值 / JSD 类别 / PCD 数值相关 / CMD 类别依赖，越低
 
 ### 9.1 相关概念
 
-- [[anomaly-detection]]（本文 §6.6 以异常检测 IDS 为下游任务验证合成背景流量的效用）
+- [[04-concepts/anomaly-detection]]（本文 §6.6 以异常检测 IDS 为下游任务验证合成背景流量的效用）
 
 ### 9.2 相关方法
 
-- [[2022-S&P-Surakav__Generating_Realistic_Traces_for_a_Strong_Website_Fingerprinting_Defense]]（库内「真实流量轨迹生成」同主题笔记；未被本文引用，为延伸阅读）
-- [[2026-JCN-GMM-cGAN__Mitigating_data_scarcity_and_label_noise_for_robust_encrypted_malicious_traffic_classification]]（数据稀缺场景的生成式方法；未被本文引用，为延伸阅读）
-- [[2024-arXiv-TrafficGPT__Breaking_the_Token_Barrier_for_Efficient_Long_Traffic_Analysis_and_Generation]]（流量生成方向的 LLM 路线；未被本文引用，为延伸阅读）
+- [[03-paper-notes/2022-S&P-Surakav__Generating_Realistic_Traces_for_a_Strong_Website_Fingerprinting_Defense]]（库内「真实流量轨迹生成」同主题笔记；未被本文引用，为延伸阅读）
+- [[03-paper-notes/2026-JCN-GMM-cGAN__Mitigating_data_scarcity_and_label_noise_for_robust_encrypted_malicious_traffic_classification]]（数据稀缺场景的生成式方法；未被本文引用，为延伸阅读）
+- [[03-paper-notes/2024-arXiv-TrafficGPT__Breaking_the_Token_Barrier_for_Efficient_Long_Traffic_Analysis_and_Generation]]（流量生成方向的 LLM 路线；未被本文引用，为延伸阅读）
 
 ### 9.3 相关任务
 
-- 库内暂无与「流量生成/仿真」对应的任务页；本文与 [[anomaly-detection]] 的关联来自下游应用而非任务本身。
+- 库内暂无与「流量生成/仿真」对应的任务页；本文与 [[06-tasks/anomaly-detection]] 的关联来自下游应用而非任务本身。
 
 ### 9.4 可更新的综述页面
 

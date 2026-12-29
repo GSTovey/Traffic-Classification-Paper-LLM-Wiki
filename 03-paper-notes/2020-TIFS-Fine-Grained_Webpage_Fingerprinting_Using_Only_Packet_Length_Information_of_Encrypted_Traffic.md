@@ -3,10 +3,10 @@ type: paper
 title_original: "Fine-Grained Webpage Fingerprinting Using Only Packet Length Information of Encrypted Traffic"
 title_cn: "仅使用加密流量包长度信息的细粒度网页指纹识别"
 authors: [Meng Shen, Yiting Liu, Liehuang Zhu, Xiaojiang Du, Jiankun Hu]
-year: 2020
+year: 2021
 venue: "TIFS"
 doi: "10.1109/TIFS.2020.3046876"
-url: "unknown"
+url: "https://doi.org/10.1109/tifs.2020.3046876"
 pdf: "00-inbox/PDFs/2020-TIFS-Fine-Grained_Webpage_Fingerprinting_Using_Only_Packet_Length_Information_of_Encrypted_Traffic.pdf"
 mineru_md: "02-parsed-markdown/2020-TIFS-Fine-Grained_Webpage_Fingerprinting_Using_Only_Packet_Length_Information_of_Encrypted_Traffic.md"
 status: processed
@@ -18,7 +18,15 @@ dataset: [JD-Dataset, YH-Dataset]
 code: "unknown"
 relevance: high
 created: "2026-06-03"
-updated: "2026-06-03"
+updated: "2026-12-28"
+citation_status: "published"
+citation_key: "shen2020fine"
+publication_checked: "2026-12-28"
+publication_title: "Fine-Grained Webpage Fingerprinting Using Only Packet Length Information of Encrypted Traffic"
+publication_container: "IEEE Transactions on Information Forensics and Security"
+volume: "16"
+pages: "2046-2059"
+paper_id: TP-00052
 ---
 
 ## §0 基础信息
@@ -28,7 +36,7 @@ updated: "2026-06-03"
 | 论文全称 | Fine-Grained Webpage Fingerprinting Using Only Packet Length Information of Encrypted Traffic |
 | 作者 | Meng Shen, Yiting Liu, Liehuang Zhu, Xiaojiang Du, Jiankun Hu |
 | 机构 | 北京理工大学, Temple University, UNSW Canberra |
-| 发表时间 | 2020 |
+| 发表时间 | 2020 年在线发表，2021 年编入第 16 卷 |
 | 期刊/会议 | IEEE Transactions on Information Forensics and Security (TIFS) |
 | DOI | 10.1109/TIFS.2020.3046876 |
 
@@ -178,10 +186,10 @@ Step 4: 训练分类器
 
 ## §9 知识链接
 
-- [[website-fingerprinting]] - 网站指纹识别核心技术
+- [[04-concepts/website-fingerprinting]] - 网站指纹识别核心技术
 - [[encrypted-traffic-analysis]] - 加密流量分析方法
 - packet-length-features - 包长度特征提取
-- [[traffic-classification]] - 流量分类基础方法
+- [[04-concepts/traffic-classification]] - 流量分类基础方法
 - machine-learning - 传统机器学习方法
 - feature-engineering - 特征工程方法
 - privacy-preservation - 隐私保护研究
@@ -208,3 +216,7 @@ Step 4: 训练分类器
 3. 在不同网络环境（高延迟、丢包）下的泛化能力如何？
 4. 是否可以结合深度学习方法进一步提升准确率？
 5. 如何防御此类细粒度指纹识别攻击？
+
+## 2026-12-28　出版题录
+
+[IEEE Transactions on Information Forensics and Security](https://doi.org/10.1109/tifs.2020.3046876)，2021, 16, 2046–2059。

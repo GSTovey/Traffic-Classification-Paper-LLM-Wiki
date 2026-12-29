@@ -19,6 +19,7 @@ dataset: ["self-collected Tor datasets (100 monitored + 10000 non-monitored)", "
 code: ""
 created: "2026-06-21"
 updated: "2026-06-21"
+paper_id: TP-00137
 ---
 
 # WFCAT: Augmenting Website Fingerprinting With Channel-Wise Attention on Timing Features
@@ -416,7 +417,7 @@ IAT 直方图 + 通道注意力 CNN 利用时序泄漏突破 WF 防御。
 
 ### 9.1 相关概念
 
-- [[website-fingerprinting]] - 网站指纹攻击
+- [[04-concepts/website-fingerprinting]] - 网站指纹攻击
 - [[encrypted-traffic-analysis]] - 加密流量分析
 - [[survey-website-fingerprinting]] - 网站指纹综述
 - [[traffic-representation-learning]] - 流量表示学习

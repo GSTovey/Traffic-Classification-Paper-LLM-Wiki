@@ -22,6 +22,7 @@ updated: "2026-11-03"
 deep_analysis_verified: "2026-11-03"
 deep_analysis_sources: ["03-paper-notes/2025-NDSS-SketchFeature__High-Quality_Per-Flow_Feature_Extractor_Towards_Security-Aware_Data_Plane.md", "02-parsed-markdown/2025-NDSS-SketchFeature__High-Quality_Per-Flow_Feature_Extractor_Towards_Security-Aware_Data_Plane.md"]
 evidence_audit: "source-linked; existing numerical claims remain subject to source-location review"
+paper_id: TP-00151
 ---
 
 # SketchFeature: High-Quality Per-Flow Feature Extractor Towards Security-Aware Data Plane
@@ -245,7 +246,7 @@ WMRE（分布特征质量）、AUC、Accuracy、F1、FPR、FNR（端到端检测
 **端到端检测（Table II）**：
 
 | 场景 | 方案 | AUC | Acc. | F1 | FPR | FNR |
-|---|---|---|---|---:|---:|---:|---:|---:|
+|---|---|---|---|---|---|---|
 | CSC | Perfect Measure | 0.999 | 0.999 | 0.981 | 0.0 | 0.020 |
 | CSC | Baseline | 0.986 | 0.999 | 0.978 | 0.0 | 0.027 |
 | CSC | NetBeacon | 0.995 | 0.981 | 0.983 | 0.018 | 0.018 |
@@ -344,20 +345,20 @@ unknown。论文全文（摘要、正文、脚注、参考文献）均未给出�
 
 ### 9.1 相关概念
 
-- [[malicious-traffic-detection]]
-- [[anomaly-detection]]
-- [[traffic-classification]]
+- [[04-concepts/malicious-traffic-detection]]
+- [[04-concepts/anomaly-detection]]
+- [[04-concepts/traffic-classification]]
 
 ### 9.2 相关方法
 
-- [[malicious-traffic-detection]]（数据面内检测：FlowLens/NetWarden/NetBeacon 的演进）
-- [[anomaly-detection]]（隐蔽信道与 DDoS 检测）
+- [[04-concepts/malicious-traffic-detection]]（数据面内检测：FlowLens/NetWarden/NetBeacon 的演进）
+- [[04-concepts/anomaly-detection]]（隐蔽信道与 DDoS 检测）
 
 ### 9.3 相关任务
 
-- [[malicious-traffic-detection]]
-- [[anomaly-detection]]
-- [[traffic-classification]]
+- [[06-tasks/malicious-traffic-detection]]
+- [[06-tasks/anomaly-detection]]
+- [[06-tasks/traffic-classification]]
 
 ### 9.4 可更新的综述页面
 
@@ -453,5 +454,5 @@ unknown。论文全文（摘要、正文、脚注、参考文献）均未给出�
 - **复核范围**：按 L3 深度分析要求核对方法动机、输入→处理→输出、公式/算法、方法对比、实验设计与指标、局限性、复现条件和迁移价值；详细内容保留在本文 §3–§13。
 - **证据基线**：本文现有分析与 `02-parsed-markdown/2025-NDSS-SketchFeature__High-Quality_Per-Flow_Feature_Extractor_Towards_Security-Aware_Data_Plane.md` 配对使用；未在 MinerU 原文中明确的内容继续标为“论文未明确说明”，不补造代码、数据划分或额外结果。
 - **证据边界**：本次更新只提升分析等级、补充可追溯入口并同步索引；本文已有数字和作者结论仍以 MinerU 原文定位为准，不自动升级为领域共识。
-- **知识层入口**：[[malicious-traffic-detection]]、[[anomaly-detection]]、[[traffic-classification]]、[[survey-malicious-traffic-detection]]、[[method-comparison-table]]、[[dataset-comparison-table]]
+- **知识层入口**：[[04-concepts/malicious-traffic-detection]]、[[04-concepts/anomaly-detection]]、[[04-concepts/traffic-classification]]、[[survey-malicious-traffic-detection]]、[[method-comparison-table]]、[[dataset-comparison-table]]
 - **状态**：`status: deep-analyzed`，`reading_level: L3`；如需把单条结论写入 Claims 或研究前沿，须另行完成来源定位、条件核验和反证检查。

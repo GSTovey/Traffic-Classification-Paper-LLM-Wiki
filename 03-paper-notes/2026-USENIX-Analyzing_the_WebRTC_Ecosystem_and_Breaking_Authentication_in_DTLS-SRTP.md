@@ -19,6 +19,7 @@ code: "artifact: https://doi.org/10.5281/zenodo.17880120（DMS 测试框架开�
 relevance: low
 created: "2026-09-19"
 updated: "2026-10-10"
+paper_id: TP-00226
 ---
 
 # Analyzing the WebRTC Ecosystem and Breaking Authentication in DTLS-SRTP

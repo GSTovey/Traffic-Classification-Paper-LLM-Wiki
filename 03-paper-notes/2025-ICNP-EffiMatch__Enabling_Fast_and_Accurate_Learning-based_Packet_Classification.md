@@ -19,6 +19,7 @@ code: "unknown"
 relevance: low
 created: "2026-09-19"
 updated: "2026-11-20"
+paper_id: TP-00176
 ---
 
 # EffiMatch: Enabling Fast and Accurate Learning-based Packet Classification
@@ -311,9 +312,9 @@ EffiMatch 针对基于学习的包分类中“RMI 复杂度 vs 线性搜索范�
 | E5 | 每包平均偏移较 NeuTree −33.80%/−19.82%/−26.90%；较 NuevoMatch 1k 时 −17.10% | §IV-C Exp#4，Fig. 11 | 实测 |
 | E6 | 规则访问较 NeuTree −8.77%/−2.71%/持平 | §IV-C Exp#5，Fig. 12 | 实测 |
 | E7 | RBIMI 单次查找偏移较 RBMI −33.80%/−19.82%/−26.90%，略高于浮点 RMI | §IV-C Exp#6，Fig. 13（与 Exp#4 同组百分比） | 实测 |
-| E8 | BI 误差界：单值 ≤ 2⁻³⁰；仿射输出 ≤ (|x|+1)·2⁻³⁰；推理 = 1 乘 + 2 加 + 2 移位 | §III-C Eq. 20–21、§III-C 分析段 | 理论 |
+| E8 | BI 误差界：单值 ≤ 2⁻³⁰；仿射输出 ≤ (\|x\|+1)·2⁻³⁰；推理 = 1 乘 + 2 加 + 2 移位 | §III-C Eq. 20–21、§III-C 分析段 | 理论 |
 | E9 | 极端倾斜下吞吐适度下降，内存/构建时间稳定，误差与规则访问有界 | §IV-C Exp#7，Fig. 15 | 实测 |
-| E10 | DDP 约束：ε ≤ ε_max = 10⁻⁷、|S| ≤ M；段内 RuleGroup 通常 <20 条规则 | §III-B、§III-A | 设计说明 |
+| E10 | DDP 约束：ε ≤ ε_max = 10⁻⁷、\|S\| ≤ M；段内 RuleGroup 通常 <20 条规则 | §III-B、§III-A | 设计说明 |
 
 ## 11. 原始资料链接
 

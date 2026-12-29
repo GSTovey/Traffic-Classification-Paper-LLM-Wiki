@@ -26,6 +26,7 @@ code: ""
 relevance: "medium"
 created: "2026-06-21"
 updated: "2026-06-21"
+paper_id: TP-00115
 ---
 
 # 0. 基础信息表格
@@ -428,7 +429,7 @@ Step 7: 训练优化
 
 ## 关键概念
 
-- [[website-fingerprinting]]：通过分析加密/匿名网络流量推断用户访问的网站
+- [[04-concepts/website-fingerprinting]]：通过分析加密/匿名网络流量推断用户访问的网站
 - [[graph-neural-network]]：处理图结构数据的神经网络，包括GCN、GAT、GraphSAGE等
 - [[encrypted-traffic-analysis]]：在不解密的情况下分析加密网络流量的特征
 - **Spatio-Temporal Correlation**：流之间在时间维度（起始时间差）和空间维度（目的网络）上的关联
@@ -445,8 +446,8 @@ Step 7: 训练优化
 
 ## 跨论文链接
 
-- **GNN-based流量分类**：[[2021-TIFS-Accurate_Decentralized_Application_Identification_via_Encrypted_Traffic_Analysis_Using_Graph_Neural_Networks]] -- GraphDApp同样使用GNN进行加密流量分类，但面向DApp指纹识别，图结构为单流TIG而非多流STCG
-- **网站指纹识别**：[[2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]] -- Deep Fingerprinting使用CNN对单流包方向序列进行分类
+- **GNN-based流量分类**：[[03-paper-notes/2021-TIFS-Accurate_Decentralized_Application_Identification_via_Encrypted_Traffic_Analysis_Using_Graph_Neural_Networks]] -- GraphDApp同样使用GNN进行加密流量分类，但面向DApp指纹识别，图结构为单流TIG而非多流STCG
+- **网站指纹识别**：[[03-paper-notes/2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]] -- Deep Fingerprinting使用CNN对单流包方向序列进行分类
 - **GAP-WF**：[6] Lu et al., IJCNN 2021 -- 同样使用GNN进行网站指纹识别，但图结构无边权重，本文的主要改进对象
 - **FlowPrint**：[7] van Ede et al., NDSS 2020 -- 使用时空关联进行移动应用指纹识别，本文的空间关联定义参考了FlowPrint
 - **综述**：[[survey-website-fingerprinting]]

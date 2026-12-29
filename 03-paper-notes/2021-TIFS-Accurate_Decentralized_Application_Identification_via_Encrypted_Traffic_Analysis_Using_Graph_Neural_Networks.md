@@ -24,6 +24,7 @@ code: ""
 relevance: "high"
 created: "2026-05-27"
 updated: "2026-05-27"
+paper_id: TP-00008
 ---
 
 # 0. 基础信息表格
@@ -590,9 +591,9 @@ GraphDApp在移动应用分类上准确率接近1.0，证明其泛化能力。
 
 ## 跨论文链接
 
-- **Graph-based方法**：[[2023-NDSS-Detecting_unknown_encrypted_malicious_traffic_in_real_time_via_flow_interaction_graph_analysis]] - HyperVision同样使用图结构（流交互图）进行流量分析，但采用无监督方法检测未知恶意流量
-- **加密流量分类**：[[2023-SIGKDD-A_lightweight__efficient_and_explainable__by__design_convolutional_neural_network_for_internet_traffic_classification]] - LEXNet使用CNN进行流量分类，但采用prototype-based方法实现可解释性
-- **隧道流量检测**：[[2024-CCS-Detecting_tunneled_flooding_traffic_via_deep_semantic_analysis_of_packet_length_patterns]] - Exosphere使用包长度模式进行隧道洪泛检测，与GraphDApp的图结构方法形成对比
+- **Graph-based方法**：[[03-paper-notes/2023-NDSS-Detecting_unknown_encrypted_malicious_traffic_in_real_time_via_flow_interaction_graph_analysis]] - HyperVision同样使用图结构（流交互图）进行流量分析，但采用无监督方法检测未知恶意流量
+- **加密流量分类**：[[03-paper-notes/2023-SIGKDD-A_lightweight__efficient_and_explainable__by__design_convolutional_neural_network_for_internet_traffic_classification]] - LEXNet使用CNN进行流量分类，但采用prototype-based方法实现可解释性
+- **隧道流量检测**：[[03-paper-notes/2024-CCS-Detecting_tunneled_flooding_traffic_via_deep_semantic_analysis_of_packet_length_patterns]] - Exosphere使用包长度模式进行隧道洪泛检测，与GraphDApp的图结构方法形成对比
 - **GNN理论基础**：Xu et al., "How Powerful Are Graph Neural Networks?", ICLR 2019 - GraphDApp的理论基础来源（WL test, Theorem 1）
 - **前置工作**：Shen et al., "Encrypted Traffic Classification of Decentralized Applications on Ethereum Using Feature Fusion," IWQoS 2019 - GraphDApp的会议版前置工作
 

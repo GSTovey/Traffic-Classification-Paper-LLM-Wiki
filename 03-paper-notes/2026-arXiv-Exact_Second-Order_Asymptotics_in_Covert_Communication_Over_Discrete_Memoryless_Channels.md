@@ -6,7 +6,7 @@ authors: ["Qiaosheng Zhang", "Lin Zhou", "Xuelong Li"]
 year: 2026
 venue: arXiv
 doi: "10.48550/arXiv.2609.24675"
-url: "https://doi.org/10.48550/arXiv.2609.24675"
+url: "https://arxiv.org/abs/2609.24675v1"
 pdf: "00-inbox/PDFs/2026-arXiv-Exact_Second-Order_Asymptotics_in_Covert_Communication_Over_Discrete_Memoryless_Channels.pdf"
 mineru_md: "02-parsed-markdown/2026-arXiv-Exact_Second-Order_Asymptotics_in_Covert_Communication_Over_Discrete_Memoryless_Channels.md"
 status: processed
@@ -18,7 +18,12 @@ dataset: ["二元输入离散无记忆信道模型"]
 code: unknown
 relevance: medium
 created: "2026-09-29"
-updated: "2026-11-20"
+updated: "2026-12-28"
+citation_status: "preprint"
+citation_key: "unknown2026exact"
+publication_checked: "2026-12-28"
+archived_preprint_url: "https://arxiv.org/abs/2609.24675v1"
+paper_id: TP-00293
 ---
 
 # Exact Second-Order Asymptotics for Covert Communication over DMCs with Variational Distance Constraints
@@ -29,8 +34,8 @@ updated: "2026-11-20"
 | 原文标题 | Exact Second-Order Asymptotics for Covert Communication over DMCs with Variational Distance Constraints |
 | 年份 | 2026 |
 | 会议/期刊 | arXiv |
-| PDF | [[2026-arXiv-Exact_Second-Order_Asymptotics_in_Covert_Communication_Over_Discrete_Memoryless_Channels.pdf]] |
-| MinerU Markdown | [[2026-arXiv-Exact_Second-Order_Asymptotics_in_Covert_Communication_Over_Discrete_Memoryless_Channels.md]] |
+| PDF | [[00-inbox/PDFs/2026-arXiv-Exact_Second-Order_Asymptotics_in_Covert_Communication_Over_Discrete_Memoryless_Channels.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2026-arXiv-Exact_Second-Order_Asymptotics_in_Covert_Communication_Over_Discrete_Memoryless_Channels]] |
 | 作者 | Qiaosheng Zhang, Lin Zhou, Xuelong Li |
 | DOI | [10.48550/arXiv.2609.24675](https://doi.org/10.48550/arXiv.2609.24675) |
 
@@ -56,7 +61,7 @@ We determine the exact second-order asymptotics of covert communication over bin
 结论适用于论文规定的输入、信道和覆盖性度量。本文为理论推导，数据集与实测吞吐不适用。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态

@@ -19,6 +19,7 @@ code: unknown
 relevance: medium
 created: "2026-08-17"
 updated: "2026-08-17"
+paper_id: TP-00152
 ---
 
 # QuicCourier: Leveraging the Dynamics of QUIC-Based Website Browsing Behaviors Through Proxy for Covert Communication
@@ -335,7 +336,7 @@ QuicCourier 以可插拔传输层方式集成进代理系统（Socks5）。用�
 
 ### 7.5 对我的研究有什么启发？
 
-1. "用生成模型刻画载体统计模式、再按模式操纵"是构造低可检测性隐蔽信道的通用范式，可对比现有隧道检测方法（如 [[tunnel-detection]] 相关研究）的失效点。
+1. "用生成模型刻画载体统计模式、再按模式操纵"是构造低可检测性隐蔽信道的通用范式，可对比现有隧道检测方法（如 [[04-concepts/tunnel-detection]] 相关研究）的失效点。
 2. 评估方法论值得借鉴：区分"不知道信道存在"与"知道信道存在且有标注样本"两档对抗能力，比单档评估更能说明隐蔽性。
 3. 注意点：论文的"不可检测性"结论建立在自采小规模数据集（5 网站）上，且最优检测器 NeuTic 对低动态网站（ACM/Facebook）的检测准确率已到 60%+，推广到更大规模/更动态场景时结论需谨慎（合理推断）。
 
@@ -362,8 +363,8 @@ QuicCourier 以可插拔传输层方式集成进代理系统（Socks5）。用�
 ### 9.1 相关概念
 
 - [[encrypted-traffic-analysis]] - 加密流量分析
-- [[traffic-classification]] - 流量分类（本论文的反向利用：躲避分类）
-- [[tunnel-detection]] - 隧道检测（隐蔽信道检测的对偶问题）
+- [[04-concepts/traffic-classification]] - 流量分类（本论文的反向利用：躲避分类）
+- [[04-concepts/tunnel-detection]] - 隧道检测（隐蔽信道检测的对偶问题）
 - [[censorship-circumvention]] - 审查规避（隐蔽信道的应用背景之一）
 
 ### 9.2 相关方法
@@ -373,8 +374,8 @@ QuicCourier 以可插拔传输层方式集成进代理系统（Socks5）。用�
 
 ### 9.3 相关任务
 
-- [[tunnel-detection]] - 隧道/隐蔽信道检测
-- [[traffic-classification]] - 流量分类（作为 warden 的检测工具）
+- [[06-tasks/tunnel-detection]] - 隧道/隐蔽信道检测
+- [[06-tasks/traffic-classification]] - 流量分类（作为 warden 的检测工具）
 - [[encrypted-traffic-detection]] - 加密流量检测
 
 ### 9.4 可更新的综述页面
@@ -394,13 +395,13 @@ QuicCourier 以可插拔传输层方式集成进代理系统（Socks5）。用�
 | 关键观点 | 论文依据 | 位置 |
 |---|---|---|
 | QuicCourier 隐蔽流量被 5 个分类器识别为原网站类别的比例与合法流量几乎持平 | AppS SER 0.997 vs ODR 0.998；NeuTic SER 0.996 vs ODR 0.996 | Table VI |
-| QuicVanilla 被 FS-Net/EBSNN/NeuTic 显著检测（平均 SER 0.684/0.701/0.535） | Table VI |
+| QuicVanilla 被 FS-Net/EBSNN/NeuTic 显著检测（平均 SER 0.684/0.701/0.535） | — | Table VI |
 | 能力最大化模型下检测准确率接近随机猜测 | AppS 平均 0.514（合法对照 0.499）、NeuTic 平均 0.624（对照 0.493） | Table VII |
 | NeuTic 是检测能力最强的分类器，但对多数网站 <65% | 除 ACM、Facebook 外均低于 65%；ACM/Facebook 动态性低 | §V-D |
-| NetBeacon/FlowLens AUC 约 0.56（接近随机） | Fig. 7 |
-| 平均隐蔽传输速率 4 字节/包 | Abstract、§V |
-| N_I=25、N_P=15 为最终参数 | Table IV/V |
-| 与 QuicMarkov/QuicVanilla 相比，不可检测性提升归因于生成模型对动态冗余的刻画 | §V-C/D |
+| NetBeacon/FlowLens AUC 约 0.56（接近随机） | — | Fig. 7 |
+| 平均隐蔽传输速率 4 字节/包 | — | Abstract、§V |
+| N_I=25、N_P=15 为最终参数 | — | Table IV/V |
+| 与 QuicMarkov/QuicVanilla 相比，不可检测性提升归因于生成模型对动态冗余的刻画 | — | §V-C/D |
 
 ## 11. 原始资料链接
 

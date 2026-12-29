@@ -19,6 +19,7 @@ code: unknown
 relevance: high
 created: "2026-08-17"
 updated: "2026-08-17"
+paper_id: TP-00154
 ---
 
 # DTPN: A Diffusion-based Traffic Purification Network for Tor Website Fingerprinting
@@ -360,9 +361,9 @@ Website Fingerprinting attack is a type of method used to classify network traff
 
 ### 9.1 相关概念
 
-- [[website-fingerprinting]] - 网站指纹识别（本文攻击目标）
+- [[04-concepts/website-fingerprinting]] - 网站指纹识别（本文攻击目标）
 - [[encrypted-traffic-analysis]] - 加密流量分析
-- [[traffic-classification]] - 流量分类
+- [[04-concepts/traffic-classification]] - 流量分类
 - [[anonymous-traffic-identification]] - 匿名流量识别（Tor 场景）
 - [[censorship-circumvention]] - 审查规避（Tor 匿名通信背景）
 
@@ -374,8 +375,8 @@ Website Fingerprinting attack is a type of method used to classify network traff
 
 ### 9.3 相关任务
 
-- [[website-fingerprinting]] - WF 攻击任务
-- [[traffic-classification]] - 流量分类任务
+- [[06-tasks/website-fingerprinting]] - WF 攻击任务
+- [[06-tasks/traffic-classification]] - 流量分类任务
 
 ### 9.4 可更新的综述页面
 

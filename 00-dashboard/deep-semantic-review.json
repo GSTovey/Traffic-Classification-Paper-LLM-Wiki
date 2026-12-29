@@ -1,0 +1,1100 @@
+{
+  "TP-00021": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "d7d4cdcc866b441f335ac567bda2b66f6faa9e8667b09d7de382237d96587262",
+    "page": 10,
+    "location": "表 3",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成（原文复核）",
+      "13": "§13 写作叙事与故事线分析"
+    },
+    "original_flags": [
+      "3.4",
+      "3.5"
+    ],
+    "supplement": [
+      "3.4",
+      "3.5"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00026": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "67f75e2fc3b0b0220eadb3dbca31fab62436cad9101aef0bad7258d14670567c",
+    "page": 18,
+    "location": "表 8–9，另见第 14 页表 3",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成（原文复核）",
+      "13": "13 写作叙事与故事线分析（原文复核）"
+    },
+    "original_flags": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "supplement": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00027": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "5e71757386e76ce55d62611e861574c10f74cea8e610aa39ae361348f88612a0",
+    "page": 9,
+    "location": "表 3，对照第 8 页 §5.2 与第 12 页表 4",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成（原文复核）",
+      "13": "13 写作叙事与故事线分析（原文复核）"
+    },
+    "original_flags": [
+      "3.5",
+      "13"
+    ],
+    "supplement": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00032": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "58002c61cea63ab8579de4eaab372bf676454f4ff96687d3108238d970bd708b",
+    "page": 5,
+    "location": "表 1，参见第 3、8 页",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成（原文复核）",
+      "13": "13 写作叙事与故事线分析（原文复核）"
+    },
+    "original_flags": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "supplement": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00033": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "191e297a87f02f6f9e4ab43d68eeacd04b2750f5a557b1be8a2062c64ccb767a",
+    "page": 13,
+    "location": "§5.3.8，另见第 8–9 页图 2",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成（原文复核）",
+      "13": "13 写作叙事与故事线分析（原文复核）"
+    },
+    "original_flags": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "supplement": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00066": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "7610b5c779dd30aff203576996b5aaca93b990cec357eeb34813f4e317688d4e",
+    "page": 13,
+    "location": "图 7 及相邻字节示例",
+    "headings": {
+      "3.4": "3.3 问题发现路径",
+      "3.5": "3.4 科学假设形成",
+      "13": "§13 写作叙事与故事线分析"
+    },
+    "original_flags": [
+      "3.5"
+    ],
+    "supplement": [],
+    "previous_lines": {}
+  },
+  "TP-00069": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "800d39bcafd31a9105eb011cb6fa856f086be7d245522214b64105b9aa852a91",
+    "page": 10,
+    "location": "图 6，参见第 11 页图 7",
+    "headings": {
+      "3.4": "§3.3 问题发现路径",
+      "3.5": "§3.4 科学假设形成",
+      "13": "§13 写作叙事与故事线分析"
+    },
+    "original_flags": [
+      "3.5"
+    ],
+    "supplement": [],
+    "previous_lines": {}
+  },
+  "TP-00087": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "d1c6194f267489ca167c9e5cf33b6a4a4968366004b7c0fe1ce094095847078d",
+    "page": 5,
+    "location": "模型输入配置，另见第 1 页",
+    "headings": {
+      "3.4": "3.4 问题发现路径",
+      "3.5": "3.5 科学假设形成",
+      "13": "14. 写作叙事与故事线分析"
+    },
+    "original_flags": [],
+    "supplement": [],
+    "previous_lines": {}
+  },
+  "TP-00096": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "eb83909343619489dcd154e6dd132b506415f8efe057920e9e036ef57dfa2687",
+    "page": 10,
+    "location": "表 3–4",
+    "headings": {
+      "3.4": "3.2 问题发现路径 (Problem Discovery)",
+      "3.5": "3.3 研究假设 (Hypotheses)",
+      "13": "13. 叙事分析"
+    },
+    "original_flags": [
+      "3.4",
+      "3.5"
+    ],
+    "supplement": [],
+    "previous_lines": {}
+  },
+  "TP-00098": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "b776bbcdfbb1bfb63e6180013fb8168d6956d6ad6a6c7268ec2abd34f41576e9",
+    "page": 7,
+    "location": "样本讨论，参见第 6 页",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成（原文复核）",
+      "13": "11. 叙事结构分析"
+    },
+    "original_flags": [],
+    "supplement": [
+      "3.4",
+      "3.5"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00099": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "388dbb7e6ea55848e9b5cf9d426e92316794a2c00c00119776ef813a3669004b",
+    "page": 8,
+    "location": "表 4，另见第 7 页表 3",
+    "headings": {
+      "3.4": "3.4 问题发现路径",
+      "3.5": "3.5 科学假设形成",
+      "13": "13 写作叙事与故事线分析（原文复核）"
+    },
+    "original_flags": [],
+    "supplement": [
+      "13"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00102": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "adb8623f36270e1039b7ce8ed461a6e0422ebf3446db49a6934e363d550ce736",
+    "page": 4,
+    "location": "图 1 及相邻正文，另见第 2 页",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成（原文复核）",
+      "13": "13 写作叙事与故事线分析（原文复核）"
+    },
+    "original_flags": [
+      "3.4",
+      "3.5"
+    ],
+    "supplement": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00107": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "c1d44bd006633c7612efe5fbfbd7c546aa85a0a7ed121bb89e79829c5c39eeab",
+    "page": 11,
+    "location": "跨网络条件比较，参见第 10 页",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成（原文复核）",
+      "13": "13 写作叙事与故事线分析（原文复核）"
+    },
+    "original_flags": [],
+    "supplement": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00109": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "9941ee04d394f6ccfa7d2f6caf1758d4926087f67c4955a98f05d9d0d12c23ae",
+    "page": 11,
+    "location": "表 III–IV",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成（原文复核）",
+      "13": "13 写作叙事与故事线分析（原文复核）"
+    },
+    "original_flags": [
+      "3.4",
+      "3.5"
+    ],
+    "supplement": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00120": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "123029f87999cea71f97534b125a3f5182e2f0ab755c9fb6202312706c1e5dba",
+    "page": 12,
+    "location": "训练页面数与样本袋数量",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成（原文复核）",
+      "13": "13 写作叙事与故事线分析（原文复核）"
+    },
+    "original_flags": [],
+    "supplement": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00123": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "6e888c62201a80e5c101eede7784e31d1f0ae944aef83dbe52a7d665eda64998",
+    "page": 7,
+    "location": "表 II–IV",
+    "headings": {
+      "3.4": "3.4 问题发现路径",
+      "3.5": "3.5 科学假设形成",
+      "13": "13 写作叙事与故事线分析（原文复核）"
+    },
+    "original_flags": [
+      "13"
+    ],
+    "supplement": [
+      "13"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00130": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "f6bd0bdafd28a4d0b8ccf508f65664efcaf652fc6ad4651aa79bcda61883195a",
+    "page": 10,
+    "location": "误报率讨论与第 12 页表 7",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成（原文复核）",
+      "13": "13 写作叙事与故事线分析（原文复核）"
+    },
+    "original_flags": [
+      "3.4",
+      "3.5"
+    ],
+    "supplement": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00132": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "58ad6835b7b544668a168f05c24dd892c07a630da442c892891cb81c41dd05c7",
+    "page": 10,
+    "location": "表 I–II",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成（原文复核）",
+      "13": "13 写作叙事与故事线分析（原文复核）"
+    },
+    "original_flags": [],
+    "supplement": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00134": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "c7f266c16e2577278a1fd85a871770db4e5c5a6bbebbe3dd6ef2a6f155a657f6",
+    "page": 10,
+    "location": "图 6–7，另见第 13 页图 8",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成（原文复核）",
+      "13": "13 写作叙事与故事线分析（原文复核）"
+    },
+    "original_flags": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "supplement": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00136": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "7afff2eb8a3d81de070cbae1548906e228c4b6368198277347d940bb68d1605a",
+    "page": 13,
+    "location": "表 V 和图 6",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成（原文复核）",
+      "13": "13 写作叙事与故事线分析（原文复核）"
+    },
+    "original_flags": [],
+    "supplement": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00202": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "e8d936e900975fbdb1b90acdf8b787c4db3a79bacf61684f4cc9ede864ed1a52",
+    "page": 11,
+    "location": "图 7、9，参见第 12 页图 10–11",
+    "headings": {
+      "3.4": "3.4 问题发现路径",
+      "3.5": "3.5 科学假设形成",
+      "13": "13 写作叙事与故事线分析（原文复核）"
+    },
+    "original_flags": [
+      "13"
+    ],
+    "supplement": [
+      "13"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00227": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "e1e1cbe6373b2ea8f4879e1a7f8c4e7411ec296dcfcfb22f0fe6fcffc221badc",
+    "page": 11,
+    "location": "表 3 与相邻测试说明",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成",
+      "13": "13. 写作叙事与故事线分析"
+    },
+    "original_flags": [
+      "3.4"
+    ],
+    "supplement": [
+      "3.4"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00228": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "0a3573ae62899e4618eb5ea8f59d6d031c9699dc9a141c20419e0cef670b9aab",
+    "page": 15,
+    "location": "表 3",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成",
+      "13": "13. 写作叙事与故事线分析"
+    },
+    "original_flags": [
+      "3.4"
+    ],
+    "supplement": [
+      "3.4"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00229": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "f2a4414f058a5ccb717d07329a633a80edef7a09671b4f5a7eca7dde401361da",
+    "page": 14,
+    "location": "表 1 与第 15 页表 2",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成",
+      "13": "13. 写作叙事与故事线分析"
+    },
+    "original_flags": [
+      "3.4"
+    ],
+    "supplement": [
+      "3.4"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00230": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "1ae144713273a62fae7eef82e1f5b60575ae7a02503b9dc326332236116f365f",
+    "page": 13,
+    "location": "图 6–7，另见第 14 页图 8",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成（原文复核）",
+      "13": "13. 写作叙事与故事线分析"
+    },
+    "original_flags": [
+      "3.4",
+      "3.5"
+    ],
+    "supplement": [
+      "3.4",
+      "3.5"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00240": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "95eef9bc6b519665e9658edbcde61b558cd7a6988a0f0bc68bd2608dccd0322d",
+    "page": 10,
+    "location": "应用覆盖讨论与第 18 页表 3",
+    "headings": {
+      "3.4": "3.4 问题发现路径",
+      "3.5": "3.5 科学假设形成",
+      "13": "13 写作叙事与故事线分析（原文复核）"
+    },
+    "original_flags": [
+      "13"
+    ],
+    "supplement": [
+      "13"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00262": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "55a08fcc56e20f9879424698eb37824ab440f111e6aa8b8c5694507ea71553d7",
+    "page": 7,
+    "location": "表 2 与第 8 页表 4",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成（原文复核）",
+      "13": "13 写作叙事与故事线分析（原文复核）"
+    },
+    "original_flags": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "supplement": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00263": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "8559e16e66f942cde8a120bc04b63ac353bbfa64c177889c61126513e8c5a450",
+    "page": 8,
+    "location": "图 6 和表 2",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成（原文复核）",
+      "13": "13 写作叙事与故事线分析（原文复核）"
+    },
+    "original_flags": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "supplement": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00264": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "0381ef52cedc7aa3c79229ccaed1568e06163a5b2a0add13661b5057415c4cd1",
+    "page": 7,
+    "location": "跨域 AUC、ACC 和 F1 对照",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成（原文复核）",
+      "13": "13 写作叙事与故事线分析（原文复核）"
+    },
+    "original_flags": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "supplement": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00265": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "f3ac25feb961e930d9faa52de714d49df7fe75b0d7cb86a224209d816fc6fb3f",
+    "page": 8,
+    "location": "图 3–4",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成（原文复核）",
+      "13": "13 写作叙事与故事线分析（原文复核）"
+    },
+    "original_flags": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "supplement": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00266": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "13cf01086f496ed667be278ae63bf171238af26c398a816f1588128825c08053",
+    "page": 4,
+    "location": "图 3、5，另见第 3 页图 2",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成（原文复核）",
+      "13": "13 写作叙事与故事线分析（原文复核）"
+    },
+    "original_flags": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "supplement": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00275": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "3468c555be4607e771f1e956f3dd9c7c73f829b8d008e107b594f3fe9d5a07c2",
+    "page": 11,
+    "location": "表 2",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成（原文复核）",
+      "13": "13 写作叙事与故事线分析（原文复核）"
+    },
+    "original_flags": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "supplement": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00279": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "b1dea8211f74b9de850ad46a828244e74474c68e63db3f725a939fcd09a188ac",
+    "page": 6,
+    "location": "超级传播者比较",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成（原文复核）",
+      "13": "13 写作叙事与故事线分析（原文复核）"
+    },
+    "original_flags": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "supplement": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00280": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "8361c9c843b0d23534012cd159522fca88b6d97f3e6066fdc40bd537c728c028",
+    "page": 7,
+    "location": "表 4 与测试环境说明",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成（原文复核）",
+      "13": "13. 写作叙事与故事线分析"
+    },
+    "original_flags": [
+      "3.4",
+      "3.5"
+    ],
+    "supplement": [
+      "3.4",
+      "3.5"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00281": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "06ef0fc232e44cabc758cd8fe525658af45f912dbe83957fe019dbaf1d3d0986",
+    "page": 6,
+    "location": "表 2，另见第 7 页表 3",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成（原文复核）",
+      "13": "13. 写作叙事与故事线分析"
+    },
+    "original_flags": [
+      "3.4",
+      "3.5"
+    ],
+    "supplement": [
+      "3.4",
+      "3.5"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00282": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "53528d27380885ee9d1a0338a5f38b267b6930eb90cf5ee91b7fce33c8bb2300",
+    "page": 7,
+    "location": "表 2",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成（原文复核）",
+      "13": "13. 写作叙事与故事线分析"
+    },
+    "original_flags": [
+      "3.4",
+      "3.5"
+    ],
+    "supplement": [
+      "3.4",
+      "3.5"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00283": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "1894af25120f74d21eb247550a4909b219ace673bc85df754021a180f9b4593a",
+    "page": 6,
+    "location": "流内抖动结果，定义见第 2 页",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成（原文复核）",
+      "13": "13 写作叙事与故事线分析（原文复核）"
+    },
+    "original_flags": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "supplement": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00284": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "fe2ac0ace2959dbb96e3ad370ab33b1cc9547a472eb4ea3348375215b0c1b2db",
+    "page": 5,
+    "location": "表 1–2",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成（原文复核）",
+      "13": "13 写作叙事与故事线分析（原文复核）"
+    },
+    "original_flags": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "supplement": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00285": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "31daf7bf6ca93b2fdbdb0e5937116ac1ba32866718a9fa09c12e977020e17840",
+    "page": 7,
+    "location": "表 2–4，参见第 4 页",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成（原文复核）",
+      "13": "13 写作叙事与故事线分析（原文复核）"
+    },
+    "original_flags": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "supplement": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00286": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "42c543b6aa4a575d923eed7c0a7587dd82aed35f596e1f9351e0ffcd5bec8b13",
+    "page": 8,
+    "location": "表 3，另见第 7 页表 2",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成（原文复核）",
+      "13": "13 写作叙事与故事线分析（原文复核）"
+    },
+    "original_flags": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "supplement": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00287": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "34065062839900378d1fb76745ce82db22fdae079d2e52587025d9fa6ebeeaf1",
+    "page": 6,
+    "location": "表 1–2，另见第 7 页汇总",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成（原文复核）",
+      "13": "13 写作叙事与故事线分析（原文复核）"
+    },
+    "original_flags": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "supplement": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00288": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "abe5787c060c5323b21a11ef143ecf82ae3fab924fb4ee7002bf39103a4d9f2e",
+    "page": 5,
+    "location": "图 3–4，附录第 11 页表 3",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成（原文复核）",
+      "13": "13 写作叙事与故事线分析（原文复核）"
+    },
+    "original_flags": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "supplement": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00289": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "a4f9c29435c40d2bf4148b68240ed751405434605e40fce6580d6bff40905dda",
+    "page": 4,
+    "location": "文本分类核验与第 5 页统计",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成（原文复核）",
+      "13": "13. 写作叙事与故事线分析"
+    },
+    "original_flags": [
+      "3.4",
+      "3.5"
+    ],
+    "supplement": [
+      "3.4",
+      "3.5"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00290": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "a217cd457e1a7a41f21d69ecce320eba7fe364926b48b2777c8a912e7852bebe",
+    "page": 8,
+    "location": "CFM 与 DDPM 对照",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成（原文复核）",
+      "13": "13 写作叙事与故事线分析（原文复核）"
+    },
+    "original_flags": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "supplement": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00348": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "9d83488d6f95a437f0aca009be5820466c63b87bc0a04cb4356e5df7579e0552",
+    "page": 4,
+    "location": "图 2，另见第 2 页",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成（原文复核）",
+      "13": "13 写作叙事与故事线分析（原文复核）"
+    },
+    "original_flags": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "supplement": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00349": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "f694a5c826e5cae9bd1df3c6cc167e0b9a68110057ad75836944a8daa4e2fded",
+    "page": 12,
+    "location": "表 5，参见第 11 页表 4",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成（原文复核）",
+      "13": "13 写作叙事与故事线分析（原文复核）"
+    },
+    "original_flags": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "supplement": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00350": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "87b12dbc3082615bf18fc0dd94ddd62dba9ad88ecdd560a8d059ee1d5184c558",
+    "page": 12,
+    "location": "图 9–10",
+    "headings": {
+      "3.4": "3.2 问题发现路径",
+      "3.5": "3.3 核心假设及验证状态",
+      "13": "13 写作叙事与故事线分析（原文复核）"
+    },
+    "original_flags": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "supplement": [
+      "13"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00351": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "0f22dfbebf69d10cd06ad7c66017888027f29474dd25b3e11487a422221261b6",
+    "page": 10,
+    "location": "图 6、表 3 与第 13 页图 12",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成（原文复核）",
+      "13": "13 写作叙事与故事线分析（原文复核）"
+    },
+    "original_flags": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "supplement": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00352": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "46f113c39d14a55b5f38cb0ea95a6933e5ead5b59894b2450561a9fe6914d502",
+    "page": 11,
+    "location": "图 8–9，参见第 5 页图 2 和第 13 页图 12",
+    "headings": {
+      "3.4": "3.2 问题发现路径",
+      "3.5": "3.3 核心假设及验证状态",
+      "13": "13 写作叙事与故事线分析（原文复核）"
+    },
+    "original_flags": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "supplement": [
+      "13"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00353": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "61946085bbc2837c510680ac60cea6d5fd715f8ca6cab29c6813f27d1f8ca401",
+    "page": 13,
+    "location": "图 3",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成（原文复核）",
+      "13": "13 写作叙事与故事线分析（原文复核）"
+    },
+    "original_flags": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "supplement": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00354": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "870b4404e4c92008295f8cb56aa92ce2e93534694cc3fa6d6323dea1440d2ddb",
+    "page": 11,
+    "location": "图 6–7，参见第 14 页图 15",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成（原文复核）",
+      "13": "13. 写作叙事与故事线分析"
+    },
+    "original_flags": [
+      "3.4",
+      "3.5"
+    ],
+    "supplement": [
+      "3.4",
+      "3.5"
+    ],
+    "previous_lines": {}
+  },
+  "TP-00355": {
+    "reviewed_by": "Codex",
+    "reviewed_on": "2026-12-29",
+    "pdf_sha256": "aefafb519eb65bca38596ae2b2fb2fd5093da1a4b73a2972eb7dbfc263b8a09e",
+    "page": 11,
+    "location": "表 2，第 12 页表 3–5",
+    "headings": {
+      "3.4": "3.4 问题发现路径（原文复核）",
+      "3.5": "3.5 科学假设形成（原文复核）",
+      "13": "13 写作叙事与故事线分析（原文复核）"
+    },
+    "original_flags": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "supplement": [
+      "3.4",
+      "3.5",
+      "13"
+    ],
+    "previous_lines": {}
+  }
+}

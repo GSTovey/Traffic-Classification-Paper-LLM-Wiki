@@ -4,7 +4,7 @@ title_original: "Where Do Flow Semantics Reside? A Protocol-Native Tabular Pretr
 title_cn: "流语义何在：面向加密流量分类的协议原生表格预训练范式"
 authors: ["Sizhe Huang", "Zitong Li", "Shujie Yang"]
 year: 2026
-venue: "arXiv 2026"
+venue: "arXiv"
 doi: "10.48550/arXiv.2603.10051"
 url: "https://arxiv.org/abs/2603.10051v2"
 pdf: "00-inbox/PDFs/2026-arXiv-Where_Do_Flow_Semantics_Reside__A_Protocol-Native_Tabular_Pretraining_Paradigm_for_Encrypted_Traffic_Classification.pdf"
@@ -18,8 +18,12 @@ dataset: ["MAWI", "ISCX-VPN", "CSTNET-TLS 1.3 (TLS-120)"]
 code: unknown
 relevance: high
 created: "2026-06-21"
-updated: "2026-12-08"
+updated: "2026-12-28"
 archived_preprint_url: "https://arxiv.org/abs/2603.10051v2"
+citation_status: "preprint"
+citation_key: "huang2026where"
+publication_checked: "2026-12-28"
+paper_id: TP-00147
 ---
 
 # Where Do Flow Semantics Reside? A Protocol-Native Tabular Pretraining Paradigm for Encrypted Traffic Classification
@@ -372,7 +376,7 @@ FlowSem-MAE 由四个核心组件构成：（1）FSU 提取——将原始流量
 ### 9.1 相关概念
 
 - [[encrypted-traffic-analysis]]
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[traffic-representation-learning]]
 - [[traffic-foundation-model]]
 - [[pre-training-finetuning]]
@@ -389,7 +393,7 @@ FlowSem-MAE 由四个核心组件构成：（1）FSU 提取——将原始流量
 ### 9.3 相关任务
 
 - [[encrypted-traffic-analysis]]
-- [[traffic-classification]]
+- [[06-tasks/traffic-classification]]
 - Website Fingerprinting
 - VPN Traffic Analysis
 - Few-Shot Traffic Classification
@@ -452,3 +456,11 @@ FlowSem-MAE 由四个核心组件构成：（1）FSU 提取——将原始流量
 ## 2026-12-08　引文与研读版本
 
 当前引文指向已核对的公开预印本 [arXiv:2603.10051v2](https://arxiv.org/abs/2603.10051v2)。本地原稿对应的观察与实验定位沿用原记录。
+
+## 2026-12-28　跨论文机制对读
+
+以下为复核建议，比较范围以链接的原表为准。
+
+- **冻结特征的增量**。[[03-paper-notes/2025-SIGCOMM-The_Sweet_Danger_of_Sugar_Debunking_Representation_Learning_for_Encrypted_Traffic_Classification|Sweet Danger]] [[00-inbox/PDFs/2025-SIGCOMM-The_Sweet_Danger_of_Sugar_Debunking_Representation_Learning_for_Encrypted_Traffic_Classification.pdf#page=9|p. 9]] 与 本篇 [[00-inbox/PDFs/2026-arXiv-Where_Do_Flow_Semantics_Reside__A_Protocol-Native_Tabular_Pretraining_Paradigm_for_Encrypted_Traffic_Classification.pdf#page=6|p. 6]]。都报告 TLS-120 冻结读出，但 ET-BERT 的参考值不同。先回核输入字段和划分，再在同一训练集重算差值。 [[cstnet-tls13]]
+
+[[13-datasets/cstnet-tls13|CSTNET-TLS 1.3 与 TLS-120]] · [[09-claims/mechanism-comparisons|机制对读索引]]

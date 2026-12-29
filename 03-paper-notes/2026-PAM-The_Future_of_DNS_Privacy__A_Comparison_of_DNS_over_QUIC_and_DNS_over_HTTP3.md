@@ -19,6 +19,7 @@ code: "https://doi.org/10.5281/zenodo.17860118"
 relevance: medium
 created: "2026-09-19"
 updated: "2026-11-20"
+paper_id: TP-00204
 ---
 
 # The Future of DNS Privacy: A Comparison of DNS over QUIC and DNS over HTTP/3

@@ -19,6 +19,7 @@ code: "artifact/代码归档 DOI（非论文 DOI）：https://doi.org/10.5281/ze
 relevance: high
 created: "2026-09-19"
 updated: "2026-11-20"
+paper_id: TP-00199
 ---
 
 # TIPSO-GAN: Malicious Network Traffic Detection Using a Novel Optimized Generative Adversarial Network
@@ -296,10 +297,10 @@ Adam β1=0.5；学习率 2e-4；batch 256；每 G 步 5 次 D 更新；WGAN-GP �
 
 ### 9.1 相关概念
 
-- [[malicious-traffic-detection]]
-- [[anomaly-detection]]
+- [[04-concepts/malicious-traffic-detection]]
+- [[04-concepts/anomaly-detection]]
 - [[encrypted-traffic-analysis]]
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 
 ### 9.2 相关方法
 
@@ -308,8 +309,8 @@ Adam β1=0.5；学习率 2e-4；batch 256；每 G 步 5 次 D 更新；WGAN-GP �
 
 ### 9.3 相关任务
 
-- [[malicious-traffic-detection]]
-- [[anomaly-detection]]
+- [[06-tasks/malicious-traffic-detection]]
+- [[06-tasks/anomaly-detection]]
 
 ### 9.4 可更新的综述页面
 
@@ -330,7 +331,7 @@ Adam β1=0.5；学习率 2e-4；batch 256；每 G 步 5 次 D 更新；WGAN-GP �
 |---|---|---|
 | 两阶段框架：PSOGAN 仅用正常流量训练 → DeePred 无监督微调 | 方法总览与 Algorithm 1 | §III、Fig.2 |
 | 增强 PSO 四机制：自适应 Sigmoid 惯性权重、适应度共享、停滞重初始化、β·randn() 扰动 | 公式 1–5、Algorithm 2 | §III-C |
-| DeePred 的 MHSA + 时间衰减 γ_t=exp(−λ|t−i|) | 公式 6–8 | §III-D |
+| DeePred 的 MHSA + 时间衰减 γ_t=exp(−λ\|t−i\|) | 公式 6–8 | §III-D |
 | 三数据集统计（311,940 主机/2.83M 流；0.93% 正常等） | 数据集描述 | §V-B、Table I |
 | 合成质量 PR-F1 0.867 优于 SGAN-IDS 0.806 | 合成质量对比 | §VI、Table IV |
 | 收敛稳定性 MMD 0.063 / 覆盖率 96%，50 epoch 收敛 | 稳定性实验 | Table III |
@@ -358,7 +359,7 @@ Adam β1=0.5；学习率 2e-4；batch 256；每 G 步 5 次 D 更新；WGAN-GP �
 - 正文 99.1% F1 与 Table VII 98.7% 的差异是排版错误还是不同实验设置？（需要核对 PDF）
 - Table VII 的 CIC-DDoS2019 区块重复数字是否意味着该行结果缺失？
 - 跨数据集 F1 79–83 的下降中，特征空间差异与分布漂移各占多少？（解析稿未做归因）
-- 与库内 [[2025-SIGCOMM-The_Sweet_Danger_of_Sugar_Debunking_Representation_Learning_for_Encrypted_Traffic_Classification]] 的浅层模型结论如何对齐？本文未与随机森林/梯度提升在**同口径**下做不平衡场景对比。
+- 与库内 [[03-paper-notes/2025-SIGCOMM-The_Sweet_Danger_of_Sugar_Debunking_Representation_Learning_for_Encrypted_Traffic_Classification]] 的浅层模型结论如何对齐？本文未与随机森林/梯度提升在**同口径**下做不平衡场景对比。
 
 ---
 ## 13. 写作叙事与故事线分析

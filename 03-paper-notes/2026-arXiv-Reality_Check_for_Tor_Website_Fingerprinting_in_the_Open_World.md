@@ -7,7 +7,7 @@ authors:
   - Khashayar Khajavi
   - Tao Wang
 year: 2026
-venue: "arXiv 2026"
+venue: "arXiv"
 doi: "10.48550/arXiv.2603.07412"
 url: "https://arxiv.org/abs/2603.07412v1"
 pdf: "00-inbox/PDFs/2026-arXiv-Reality_Check_for_Tor_Website_Fingerprinting_in_the_Open_World.pdf"
@@ -24,8 +24,12 @@ research_area: ["网站指纹", "Tor流量分析", "隐私与匿名"]
 task: ["开放世界网站指纹", "Conflux流量分析", "Guard节点攻击"]
 method: ["DF (CNN)", "RF (TAM)", "k-FP", "Tik-Tok", "Holmes"]
 created: "2026-06-21"
-updated: "2026-12-08"
+updated: "2026-12-28"
 archived_preprint_url: "https://arxiv.org/abs/2603.07412v1"
+citation_status: "preprint"
+citation_key: "shadbeh2026reality"
+publication_checked: "2026-12-28"
+paper_id: TP-00143
 ---
 
 # Reality Check for Tor Website Fingerprinting in the Open World
@@ -296,7 +300,7 @@ $$F_1 = 2 \cdot \frac{\pi_r \cdot TPR}{\pi_r + TPR}$$
 
 ## 9. 关联知识（与已读论文的关系、领域定位）
 
-### 与 [[website-fingerprinting]] 领域的关系
+### 与 [[04-concepts/website-fingerprinting]] 领域的关系
 
 - **延续 DF 系列**：直接使用 Sirinam et al. (CCS 2018) 的 Deep Fingerprinting 作为主要评估对象，验证其在真实场景中的有效性
 - **回应 Cherubin 质疑**：反驳 Cherubin et al. (USENIX Security 2022) 关于"WF 在实际中无效"的结论，通过改进方法论证明 WF 仍然有效
@@ -396,3 +400,11 @@ $$F_1 = 2 \cdot \frac{\pi_r \cdot TPR}{\pi_r + TPR}$$
 ## 2026-12-08　引文与研读版本
 
 当前引文指向已核对的公开预印本 [arXiv:2603.07412v1](https://arxiv.org/abs/2603.07412v1)。本地原稿对应的观察与实验定位沿用原记录。
+
+## 2026-12-28　跨论文机制对读
+
+以下为复核建议，比较范围以链接的原表为准。
+
+- **开放世界精度**。[[03-paper-notes/2022-USENIX-Online_Website_Fingerprinting__Evaluating_Website_Fingerprinting_Attacks_on_Tor_in_the_Real_World|Online WF]] [[00-inbox/PDFs/2022-USENIX-Online_Website_Fingerprinting__Evaluating_Website_Fingerprinting_Attacks_on_Tor_in_the_Real_World.pdf#page=12|p. 12]] 与 本篇 [[00-inbox/PDFs/2026-arXiv-Reality_Check_for_Tor_Website_Fingerprinting_in_the_Open_World.pdf#page=13|p. 13]]。站点数、监控集合和基率定义不同。把 precision 与 π₁₀ 的负类权重统一后才可比较。 [[open-world-budget]]
+
+[[09-claims/mechanism-comparisons|机制对读索引]]

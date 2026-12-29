@@ -27,7 +27,7 @@ updated: "2026-12-07"
   - Clustering-based FDM (Few-shot Descriptor Mapping)：基于聚类的少样本描述符映射
   - MAML (Model-Agnostic Meta-Learning)：模型无关的元学习框架
   - 核心创新：多任务表示增强 + 聚类辅助的少样本描述
-  - 论文笔记：`[[2023-ComputerNetworks-Few-shot_encrypted_traffic_classification_via_multi-task_representation_enhanced_meta-learning]]`
+  - 论文笔记：`[[03-paper-notes/2023-ComputerNetworks-Few-shot_encrypted_traffic_classification_via_multi-task_representation_enhanced_meta-learning]]`
 
 ### 3.2 基于对比学习的方法
 
@@ -35,13 +35,13 @@ updated: "2026-12-07"
   - 利用网络拓扑结构（host-flow 关系）构建正负样本对
   - Crossmodal Attention 融合 packet/flow/host 三模态特征
   - 仅需 0.1% 标注数据达 99.82% 准确率
-  - 论文笔记：`[[2025-CCS-Training_with_Only_1.0 ‰_Samples__Malicious_Traffic_Detection_via_Cross-Modality_Feature_Fusion]]`
+  - 论文笔记：`[[03-paper-notes/2025-CCS-Training_with_Only_1.0 ‰_Samples__Malicious_Traffic_Detection_via_Cross-Modality_Feature_Fusion]]`
 
 - **SmartDetector**：SAM + InfoNCE 对比学习
   - Semantic Attribute Matrix (SAM) 表示流量语义属性
   - InfoNCE loss 学习语义级表示
   - 在对抗逃举场景下 F1 > 93%
-  - 论文笔记：`[[2025-TIFS-Robust_Detection_of_Malicious_Encrypted_Traffic_via_Contrastive_Learning]]`
+  - 论文笔记：`[[03-paper-notes/2025-TIFS-Robust_Detection_of_Malicious_Encrypted_Traffic_via_Contrastive_Learning]]`
 
 ### 3.3 基于原型学习的方法
 
@@ -50,7 +50,7 @@ updated: "2026-12-07"
   - 微调：SUP (Supervised Uniformity loss) + SSCT (Self-Supervised Contrastive loss)
   - 原型对齐：将已知类和未知类映射到统一的原型空间
   - H-score 达 94.77
-  - 论文笔记：`[[2026-JCN-A_prototypical_alignment_approach_to_unknown_traffic_classification_using_BERT]]`
+  - 论文笔记：`[[03-paper-notes/2026-JCN-A_prototypical_alignment_approach_to_unknown_traffic_classification_using_BERT]]`
 
 ### 3.4 基于跨模态检索的方法
 
@@ -58,7 +58,7 @@ updated: "2026-12-07"
   - 将流量和网站逻辑内容映射到同一语义空间
   - 零样本能力：无需目标网站的流量训练样本
   - Zero-shot top-1 准确率 87.9%，AUC 0.963
-  - 论文笔记：`[[2025-INFOCOM-STAR__Semantic-Traffic_Alignment_and_Retrieval_for_Zero-Shot_HTTPS_Website_Fingerprinting]]`
+  - 论文笔记：`[[03-paper-notes/2025-INFOCOM-STAR__Semantic-Traffic_Alignment_and_Retrieval_for_Zero-Shot_HTTPS_Website_Fingerprinting]]`
 
 ### 3.5 基于开放集半监督学习的方法
 
@@ -67,7 +67,7 @@ updated: "2026-12-07"
   - CViT + TAGCN 提取多粒度流量特征
   - 自适应深度聚类发现未知攻击模式
   - 99.60% AC
-  - 论文笔记：`[[2026-TIFS-End-to-End_Open-Set_Semi-Supervised_Learning_for_Fine-Grained_Encrypted_Traffic_Classification]]`
+  - 论文笔记：`[[03-paper-notes/2026-TIFS-End-to-End_Open-Set_Semi-Supervised_Learning_for_Fine-Grained_Encrypted_Traffic_Classification]]`
 
 ### 3.6 基于预训练微调的方法
 
@@ -81,7 +81,7 @@ updated: "2026-12-07"
   - BYOL (Bootstrap Your Own Latent) 自监督学习框架
   - 学习跨环境一致的交互特征，避免依赖虚假模式
   - RobustAugment 数据增强模拟真实网络变化
-  - 论文笔记：`[[2025-CCS-Swallow__A_Transfer-Robust_Website_Fingerprinting_Attack_via_Consistent_Feature_Learning]]`
+  - 论文笔记：`[[03-paper-notes/2025-CCS-Swallow__A_Transfer-Robust_Website_Fingerprinting_Attack_via_Consistent_Feature_Learning]]`
 
 ## 4. 发展脉络
 
@@ -96,20 +96,20 @@ updated: "2026-12-07"
 
 ## 5. 代表论文列表
 
-- MetaMRE (Computer Networks 2023)：元学习 + 多任务表示增强 — `[[2023-ComputerNetworks-Few-shot_encrypted_traffic_classification_via_multi-task_representation_enhanced_meta-learning]]`
-- tFusion (CCS 2025)：拓扑对比学习，0.1% 数据 99.82% — `[[2025-CCS-Training_with_Only_1.0 ‰_Samples__Malicious_Traffic_Detection_via_Cross-Modality_Feature_Fusion]]`
-- SmartDetector (TIFS 2025)：SAM + InfoNCE 对比学习 — `[[2025-TIFS-Robust_Detection_of_Malicious_Encrypted_Traffic_via_Contrastive_Learning]]`
-- UT-PAB (JCN 2026)：BERT 预训练 + 原型对齐，H-score 94.77 — `[[2026-JCN-A_prototypical_alignment_approach_to_unknown_traffic_classification_using_BERT]]`
-- STAR (INFOCOM 2026)：跨模态检索，零样本 WF — `[[2025-INFOCOM-STAR__Semantic-Traffic_Alignment_and_Retrieval_for_Zero-Shot_HTTPS_Website_Fingerprinting]]`
-- FEC-OSL (TIFS 2026)：开放集半监督学习，99.60% AC — `[[2026-TIFS-End-to-End_Open-Set_Semi-Supervised_Learning_for_Fine-Grained_Encrypted_Traffic_Classification]]`
-- Swallow (CCS 2025)：BYOL + CIF，迁移鲁棒 WF — `[[2025-CCS-Swallow__A_Transfer-Robust_Website_Fingerprinting_Attack_via_Consistent_Feature_Learning]]`
-- YaTC (AAAI 2023)：MAE 预训练，少样本微调 — `[[2023-AAAI-Yet_Another_Traffic_Classifier_a_Masked_Autoencoder_Based_Traffic_Transformer_With_Multi-level_Flow_Representation]]`
-- CDWF (IWQoS 2026)：三阶段跨域少样本多标签页 WF（增强自监督预训练 + 对抗域适配 + 少样本适配），5-tab 闭世界 P@5 相对超 SOTA 19.65% — `[[2026-IWQoS-CDWF__Few-Shot_Learning_for_Cross-Domain_Multi-Tab_Website_Fingerprinting]]`
-- CBR (JCN 2026)：检索式加密流量分类（HNSW 最近邻 + 单一全局距离阈值检 OOD），macro F1 0.923 与 RF 持平而增类快 2–3 个数量级 — `[[2026-JCN-Ultra_fast_encrypted_network_traffic_classification_based_on_classification_by_retrieval_powered_by_out-of-distribution]]`
-- BPF-DAG (TIFS 2026)：包头字节 Transformer 表示动态写为 IP 有向图边属性 + DiESAGE 有向边嵌入插值融合，免预训练达成六设定 SOTA — `[[2026-TIFS-BPF-DAG__Byte-Packet-Flow_Features_Fusion_via_Dynamic_Attributed_Graph_for_Reliable_Encrypted_Traffic_Classification]]`
-- UDA-WF (TIFS 2026)：预训练 + softmatch 无监督域适配 + 少样本微调的跨域 WF，20-shot 97.37%、辅助数据相对 NetCLR 减少 95% — `[[2026-TIFS-Data-Efficient_Cross-Domain_Few-Shot_Website_Fingerprinting_With_Unsupervised_Domain_Adaptation]]`
-- HyTMTC (TNSM 2026)：字节/包长/方向统一多模态 token 序列 + 3 层 Mamba + 1 层 Transformer 混合骨干 MLM 预训练，7 数据集平均 F1 95.03% — `[[2026-TNSM-HyTMTC__A_Pre-Training_Method_for_Multi-Scenario_Network_Traffic_Classification_With_Hybrid_Transformer-Mamba]]`
-- MMF (USENIX 2026)：support 引导逐类存在性检测的少样本多标签页 WF，5-shot Novel P@k 最高提升 300%、推理无需标签页数先验 — `[[2026-USENIX-Towards_Practical_Few-shot_Multi-tab_Website_Fingerprinting]]`
+- MetaMRE (Computer Networks 2023)：元学习 + 多任务表示增强 — `[[03-paper-notes/2023-ComputerNetworks-Few-shot_encrypted_traffic_classification_via_multi-task_representation_enhanced_meta-learning]]`
+- tFusion (CCS 2025)：拓扑对比学习，机构实验标注约 1‰，作者对 25 种人工构造攻击报告 99.82% 准确率 — `[[03-paper-notes/2025-CCS-Training_with_Only_1.0 ‰_Samples__Malicious_Traffic_Detection_via_Cross-Modality_Feature_Fusion]]`
+- SmartDetector (TIFS 2025)：SAM + InfoNCE 对比学习 — `[[03-paper-notes/2025-TIFS-Robust_Detection_of_Malicious_Encrypted_Traffic_via_Contrastive_Learning]]`
+- UT-PAB (JCN 2026)：BERT 预训练 + 原型对齐，H-score 94.77 — `[[03-paper-notes/2026-JCN-A_prototypical_alignment_approach_to_unknown_traffic_classification_using_BERT]]`
+- STAR (INFOCOM 2026)：跨模态检索，零样本 WF — `[[03-paper-notes/2025-INFOCOM-STAR__Semantic-Traffic_Alignment_and_Retrieval_for_Zero-Shot_HTTPS_Website_Fingerprinting]]`
+- FEC-OSL (TIFS 2026)：开放集半监督学习，99.60% AC — `[[03-paper-notes/2026-TIFS-End-to-End_Open-Set_Semi-Supervised_Learning_for_Fine-Grained_Encrypted_Traffic_Classification]]`
+- Swallow (CCS 2025)：BYOL + CIF，迁移鲁棒 WF — `[[03-paper-notes/2025-CCS-Swallow__A_Transfer-Robust_Website_Fingerprinting_Attack_via_Consistent_Feature_Learning]]`
+- YaTC (AAAI 2023)：MAE 预训练，少样本微调 — `[[03-paper-notes/2023-AAAI-Yet_Another_Traffic_Classifier_a_Masked_Autoencoder_Based_Traffic_Transformer_With_Multi-level_Flow_Representation]]`
+- CDWF (IWQoS 2026)：三阶段跨域少样本多标签页 WF（增强自监督预训练 + 对抗域适配 + 少样本适配），5-tab 闭世界 P@5 相对超 SOTA 19.65% — `[[03-paper-notes/2026-IWQoS-CDWF__Few-Shot_Learning_for_Cross-Domain_Multi-Tab_Website_Fingerprinting]]`
+- CBR (JCN 2026)：检索式加密流量分类（HNSW 最近邻 + 单一全局距离阈值检 OOD），macro F1 0.923 与 RF 持平而增类快 2–3 个数量级 — `[[03-paper-notes/2026-JCN-Ultra_fast_encrypted_network_traffic_classification_based_on_classification_by_retrieval_powered_by_out-of-distribution]]`
+- BPF-DAG (TIFS 2026)：包头字节 Transformer 表示动态写为 IP 有向图边属性 + DiESAGE 有向边嵌入插值融合，免预训练达成六设定 SOTA — `[[03-paper-notes/2026-TIFS-BPF-DAG__Byte-Packet-Flow_Features_Fusion_via_Dynamic_Attributed_Graph_for_Reliable_Encrypted_Traffic_Classification]]`
+- UDA-WF (TIFS 2026)：预训练 + softmatch 无监督域适配 + 少样本微调的跨域 WF，20-shot 97.37%、辅助数据相对 NetCLR 减少 95% — `[[03-paper-notes/2026-TIFS-Data-Efficient_Cross-Domain_Few-Shot_Website_Fingerprinting_With_Unsupervised_Domain_Adaptation]]`
+- HyTMTC (TNSM 2026)：字节/包长/方向统一多模态 token 序列 + 3 层 Mamba + 1 层 Transformer 混合骨干 MLM 预训练，7 数据集平均 F1 95.03% — `[[03-paper-notes/2026-TNSM-HyTMTC__A_Pre-Training_Method_for_Multi-Scenario_Network_Traffic_Classification_With_Hybrid_Transformer-Mamba]]`
+- MMF (USENIX 2026)：support 引导逐类存在性检测的少样本多标签页 WF，5-shot Novel P@k 最高提升 300%、推理无需标签页数先验 — `[[03-paper-notes/2026-USENIX-Towards_Practical_Few-shot_Multi-tab_Website_Fingerprinting]]`
 
 ## 6. 当前趋势
 
@@ -164,10 +164,14 @@ updated: "2026-12-07"
 
 | 年份 | 论文 | venue | 笔记 | 关联说明 |
 |---:|---|---|---|---|
-| 2026 | PP-OpenNet: Privacy-Preserved Open Set Classification for Network Traffic | INFOCOM | [[2026-INFOCOM-PP-OpenNet__Privacy-Preserved_Open_Set_Classification_for_Network_Traffic]] | DOI: 10.1109/INFOCOM59046.2026.11571190；摘要/正文候选证据待审核 |
-| 2026 | Fooling Multi-Tab Browsing: Few-Shot Website Fingerprinting Attacks and Lightweight Obfuscation Defenses | TDSC | [[2026-TDSC-Fooling_Multi-Tab_Browsing__Few-Shot_Website_Fingerprinting_Attacks_and_Lightweight_Obfuscation_Defenses]] | DOI: 10.1109/TDSC.2026.3722663；摘要/正文候选证据待审核 |
-| 2026 | When Pre-Training Meets Contrast Learning: Few-Shot Encrypted Traffic Classification With Novelty Detection | TON | [[2026-TON-When_Pre-Training_Meets_Contrast_Learning__Few-Shot_Encrypted_Traffic_Classification_With_Novelty_Detection]] | DOI: 10.1109/TON.2026.3674624；摘要/正文候选证据待审核 |
+| 2026 | PP-OpenNet: Privacy-Preserved Open Set Classification for Network Traffic | INFOCOM | [[03-paper-notes/2026-INFOCOM-PP-OpenNet__Privacy-Preserved_Open_Set_Classification_for_Network_Traffic]] | DOI: 10.1109/INFOCOM59046.2026.11571190；摘要/正文候选证据待审核 |
+| 2026 | Fooling Multi-Tab Browsing: Few-Shot Website Fingerprinting Attacks and Lightweight Obfuscation Defenses | TDSC | [[03-paper-notes/2026-TDSC-Fooling_Multi-Tab_Browsing__Few-Shot_Website_Fingerprinting_Attacks_and_Lightweight_Obfuscation_Defenses]] | DOI: 10.1109/TDSC.2026.3722663；摘要/正文候选证据待审核 |
+| 2026 | When Pre-Training Meets Contrast Learning: Few-Shot Encrypted Traffic Classification With Novelty Detection | TON | [[03-paper-notes/2026-TON-When_Pre-Training_Meets_Contrast_Learning__Few-Shot_Encrypted_Traffic_Classification_With_Novelty_Detection]] | DOI: 10.1109/TON.2026.3674624；摘要/正文候选证据待审核 |
 
 ## 2026-12-07　新入库论文
 
-- [[03-paper-notes/2026-TON-Learning_Invariant_Website_Fingerprints_Across_Heterogeneous_Encrypted_Proxy_Environments|X-EPRINT]]（TON 2026）。X-EPRINT 在 CE-450×6 的目标环境完全留出实验中报告平均 F1 0.783，较该实验最强对照高 16.2%。 PDF 第 13 页，§V-D，Table VI。候选 `EV-20261207-0705`。
+- [[03-paper-notes/2026-TON-Learning_Invariant_Website_Fingerprints_Across_Heterogeneous_Encrypted_Proxy_Environments|X-EPRINT]]（TON 2026）。X-EPRINT 在 CE-450×6 的目标环境完全留出实验中报告平均 F1 0.783，较该实验最强对照高 16.2%。 PDF 第 13 页，§V-D，Table VI。已核验 `EV-20261207-0705`。
+
+## 关联研究问题与对照
+
+[[14-evaluation-protocols/target-access|跨域时允许使用哪些信息]] · [[14-evaluation-protocols/environment-holdout|环境混杂与留出]] · [[00-dashboard/research-workbench|研究工作台]]

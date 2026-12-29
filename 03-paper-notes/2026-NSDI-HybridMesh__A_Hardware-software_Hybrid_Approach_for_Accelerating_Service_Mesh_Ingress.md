@@ -19,6 +19,7 @@ code: unknown
 relevance: high
 created: "2026-09-29"
 updated: "2026-10-10"
+paper_id: TP-00348
 ---
 
 # THE ADVANCED COMPUTING SYSTEMS ASSOCIATION
@@ -29,8 +30,8 @@ updated: "2026-10-10"
 | 原文标题 | THE ADVANCED COMPUTING SYSTEMS ASSOCIATION |
 | 年份 | 2026 |
 | 会议/期刊 | NSDI |
-| PDF | [[2026-NSDI-HybridMesh__A_Hardware-software_Hybrid_Approach_for_Accelerating_Service_Mesh_Ingress.pdf]] |
-| MinerU Markdown | [[2026-NSDI-HybridMesh__A_Hardware-software_Hybrid_Approach_for_Accelerating_Service_Mesh_Ingress.md]] |
+| PDF | [[00-inbox/PDFs/2026-NSDI-HybridMesh__A_Hardware-software_Hybrid_Approach_for_Accelerating_Service_Mesh_Ingress.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2026-NSDI-HybridMesh__A_Hardware-software_Hybrid_Approach_for_Accelerating_Service_Mesh_Ingress]] |
 
 ## 1. 一句话总结
 > 基于 MinerU 提取结果的待深读论文记录；具体贡献需结合全文核验。
@@ -53,7 +54,7 @@ Service meshes have become essential for enabling microservice communication in 
 - 先核验数据来源、代码状态、划分和指标，再决定复现等级。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态
@@ -120,8 +121,8 @@ HybridMesh 针对服务网格入口网关的集中式瓶颈：L7 解析/正则�
 
 论文使用 Istio/Nginx 服务网格、HTTP 请求和多条 ingress policy，平台为 BlueField-2 SmartNIC 与主机 CPU；评估端到端吞吐/时延、微基准、策略扩展、成本功耗和治理功能，并与现有软件网关、硬件-only 与软件-only 设计比较。
 
-| 结果 | 证据 |
-|---|---|
+| 指标或场景 | 结果 | 证据 |
+|---|---|---|
 | 入口网关瓶颈 | 单规则吞吐下降 4.3×；256 URL 规则吞吐下降 6.5×、时延上升 18×；流量分析占 Istio ingress CPU 39.22% | §2.2, Fig. 2, Table 1 |
 | 端到端性能 | HybridMesh HTTP 吞吐最高提升 4.4×、时延最高降低约 2× | Abstract, §5.2 |
 | 成本/功耗 | 相对软件-only/硬件-only 设计，成本效益 2.3×、功耗效率 2.8× | Abstract, §5.5 |
@@ -139,3 +140,58 @@ SmartNIC 依赖 BlueField-2、DOCA/DPDK、kTLS 和 eBPF，策略更新与硬件�
 
 - 本笔记前部的自动入库、摘要级或待核验段落是入库时的历史快照，按规范保留以避免删除原始记录。
 - 本次新增的深度分析段落、证据记录和局限说明优先；历史段落中的“待深读/待核验”状态不代表当前分析尚未完成。
+
+## 2026-12-29　动机与叙事复核
+
+### 3.4 问题发现路径（原文复核）
+
+| 阶段 | 内容 | 证据来源 |
+| --- | --- | --- |
+| 现象观察 | 网关规则扩展会改变吞吐和时延。 | 原文问题背景，[[00-inbox/PDFs/2026-NSDI-HybridMesh__A_Hardware-software_Hybrid_Approach_for_Accelerating_Service_Mesh_Ingress.pdf#page=2\|PDF 2]] |
+| 痛点提炼 | 分析算子的开销与整个入口链路的开销并不相同。 | 分析推断 |
+| 问题转化 | 先定位瓶颈，再对照软硬件协同后的完整路径。 | 据图 2，另见第 2 页重构 |
+| 文献定位 | 最大增益须与具体负载绑定，不能由局部 CPU 占比直接推算。 | 分析推断，范围限本研究 |
+
+### 3.5 科学假设形成（原文复核）
+
+| 假设 | 具体内容 | 推导依据 | 验证方式 |
+| --- | --- | --- | --- |
+| 可检验解释 | 若主要代价来自入口流量处理，分担该部分应改善端到端吞吐。 | 分析算子的开销与整个入口链路的开销并不相同（分析推断） | 先定位瓶颈，再对照软硬件协同后的完整路径 |
+
+| 假设 | 支撑范围 | 关键证据 | 位置 |
+| --- | --- | --- | --- |
+| 上述解释 | 最大增益须与具体负载绑定，不能由局部 CPU 占比直接推算。 | 图 2 按规则数比较基础性能，文中报告特定设置下最高 4.4 倍吞吐。 | [[00-inbox/PDFs/2026-NSDI-HybridMesh__A_Hardware-software_Hybrid_Approach_for_Accelerating_Service_Mesh_Ingress.pdf#page=4\|PDF 4]] 图 2，另见第 2 页 |
+
+### 13 写作叙事与故事线分析（原文复核）
+
+#### 13.1 论文主线故事线
+
+网关规则扩展会改变吞吐和时延。分析算子的开销与整个入口链路的开销并不相同。作者的转折在于先定位瓶颈，再对照软硬件协同后的完整路径。以下按论证功能归纳，属于分析推断。
+
+#### 13.2 章节叙事功能
+
+| 章节 | 叙事功能 | 承担的角色 | 关键转折点 |
+| --- | --- | --- | --- |
+| 开篇 | 确定问题范围 | 需求驱动 | 网关规则扩展会改变吞吐和时延 |
+| 方法与论证 | 建立判断标准 | 工程型 | 先定位瓶颈，再对照软硬件协同后的完整路径 |
+| 结果与讨论 | 界定可引用范围 | 检查外推 | 最大增益须与具体负载绑定，不能由局部 CPU 占比直接推算 |
+
+#### 13.3 Gap 展开方式
+
+| 缺口 | 具体内容 | 论证方式 | 位置 |
+| --- | --- | --- | --- |
+| 需求驱动 | 分析算子的开销与整个入口链路的开销并不相同 | 从问题条件定位比较对象 | [[00-inbox/PDFs/2026-NSDI-HybridMesh__A_Hardware-software_Hybrid_Approach_for_Accelerating_Service_Mesh_Ingress.pdf#page=2\|PDF 2]]，分析推断 |
+
+#### 13.4 实验叙事方式
+
+| 实验环节 | 叙事功能 | 与主线的关系 |
+| --- | --- | --- |
+| [[00-inbox/PDFs/2026-NSDI-HybridMesh__A_Hardware-software_Hybrid_Approach_for_Accelerating_Service_Mesh_Ingress.pdf#page=4\|PDF 4]] 图 2，另见第 2 页 | 原文观察 | 图 2 按规则数比较基础性能，文中报告特定设置下最高 4.4 倍吞吐。 |
+
+#### 13.5 写作风格与可迁移写法
+
+| 维度 | 本文做法 | 可迁移的写作模式 |
+| --- | --- | --- |
+| 证据组织 | 图 2，另见第 2 页 | 原 §8.6 可从瓶颈证据进入设计，再验证功能覆盖与资源成本。 |
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

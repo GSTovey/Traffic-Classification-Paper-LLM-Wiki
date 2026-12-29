@@ -19,6 +19,7 @@ code: unknown
 relevance: medium
 created: "2026-09-29"
 updated: "2026-11-20"
+paper_id: TP-00263
 ---
 
 # Do Not Trust What They Tell: Exposing Malicious Accomplices in Tor via Anomalous Circuit Detection
@@ -29,8 +30,8 @@ updated: "2026-11-20"
 | 原文标题 | Do Not Trust What They Tell: Exposing Malicious Accomplices in Tor via Anomalous Circuit Detection |
 | 年份 | 2025 |
 | 会议/期刊 | WWW |
-| PDF | [[2025-WWW-Do_Not_Trust_What_They_Tell__Exposing_Malicious_Accomplices_in_Tor_via_Anomalous_Circuit_Detection.pdf]] |
-| MinerU Markdown | [[2025-WWW-Do_Not_Trust_What_They_Tell__Exposing_Malicious_Accomplices_in_Tor_via_Anomalous_Circuit_Detection.md]] |
+| PDF | [[00-inbox/PDFs/2025-WWW-Do_Not_Trust_What_They_Tell__Exposing_Malicious_Accomplices_in_Tor_via_Anomalous_Circuit_Detection.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2025-WWW-Do_Not_Trust_What_They_Tell__Exposing_Malicious_Accomplices_in_Tor_via_Anomalous_Circuit_Detection]] |
 | 作者 | Yixuan Yao, Ming Yang, Zixia Liu, Kai Dong, Xiaodan Gu, Chunmian Wang |
 | DOI | [10.1145/3696410.3714767](https://doi.org/10.1145/3696410.3714767) |
 
@@ -56,7 +57,7 @@ The Tor network, while ofering anonymity through trafic routing across volunteer
 异常和统计聚类只能给出需进一步核实的线索。不同异常节点集合有重叠，无法按类别简单求和。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态
@@ -225,3 +226,58 @@ dataset: []
 - 当前分析等级：L2→深度补充；所有未被正文片段直接支持的判断均保留为待核验。
 
 ```
+
+## 2026-12-29　动机与叙事复核
+
+### 3.4 问题发现路径（原文复核）
+
+| 阶段 | 内容 | 证据来源 |
+| --- | --- | --- |
+| 现象观察 | 电路类型集中与节点对异常共现是不同现象。 | 原文问题背景，[[00-inbox/PDFs/2025-WWW-Do_Not_Trust_What_They_Tell__Exposing_Malicious_Accomplices_in_Tor_via_Anomalous_Circuit_Detection.pdf#page=1\|PDF 1]] |
+| 痛点提炼 | 节点角色和共同在线时间也会改变共现率。 | 分析推断 |
+| 问题转化 | 在相同电路用途和可见期内比较观测。 | 据图 6 和表 2重构 |
+| 文献定位 | 共现不能直接确认共同控制或恶意意图。 | 分析推断，范围限本研究 |
+
+### 3.5 科学假设形成（原文复核）
+
+| 假设 | 具体内容 | 推导依据 | 验证方式 |
+| --- | --- | --- | --- |
+| 可检验解释 | 如果异常仅由共同在线时间解释，分层后差异应减弱。 | 节点角色和共同在线时间也会改变共现率（分析推断） | 在相同电路用途和可见期内比较观测 |
+
+| 假设 | 支撑范围 | 关键证据 | 位置 |
+| --- | --- | --- | --- |
+| 上述解释 | 共现不能直接确认共同控制或恶意意图。 | 图 6 给出电路组成，表 2 单列异常节点对。 | [[00-inbox/PDFs/2025-WWW-Do_Not_Trust_What_They_Tell__Exposing_Malicious_Accomplices_in_Tor_via_Anomalous_Circuit_Detection.pdf#page=8\|PDF 8]] 图 6 和表 2 |
+
+### 13 写作叙事与故事线分析（原文复核）
+
+#### 13.1 论文主线故事线
+
+电路类型集中与节点对异常共现是不同现象。节点角色和共同在线时间也会改变共现率。作者的转折在于在相同电路用途和可见期内比较观测。以下按论证功能归纳，属于分析推断。
+
+#### 13.2 章节叙事功能
+
+| 章节 | 叙事功能 | 承担的角色 | 关键转折点 |
+| --- | --- | --- | --- |
+| 开篇 | 确定问题范围 | 现象驱动 | 电路类型集中与节点对异常共现是不同现象 |
+| 方法与论证 | 建立判断标准 | 填补型 | 在相同电路用途和可见期内比较观测 |
+| 结果与讨论 | 界定可引用范围 | 检查外推 | 共现不能直接确认共同控制或恶意意图 |
+
+#### 13.3 Gap 展开方式
+
+| 缺口 | 具体内容 | 论证方式 | 位置 |
+| --- | --- | --- | --- |
+| 现象驱动 | 节点角色和共同在线时间也会改变共现率 | 从问题条件定位比较对象 | [[00-inbox/PDFs/2025-WWW-Do_Not_Trust_What_They_Tell__Exposing_Malicious_Accomplices_in_Tor_via_Anomalous_Circuit_Detection.pdf#page=1\|PDF 1]]，分析推断 |
+
+#### 13.4 实验叙事方式
+
+| 实验环节 | 叙事功能 | 与主线的关系 |
+| --- | --- | --- |
+| [[00-inbox/PDFs/2025-WWW-Do_Not_Trust_What_They_Tell__Exposing_Malicious_Accomplices_in_Tor_via_Anomalous_Circuit_Detection.pdf#page=8\|PDF 8]] 图 6 和表 2 | 原文观察 | 图 6 给出电路组成，表 2 单列异常节点对。 |
+
+#### 13.5 写作风格与可迁移写法
+
+| 维度 | 本文做法 | 可迁移的写作模式 |
+| --- | --- | --- |
+| 证据组织 | 图 6 和表 2 | 先给背景构成，再讨论个案和归因限制，避免把个案比例外推到全网。 |
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

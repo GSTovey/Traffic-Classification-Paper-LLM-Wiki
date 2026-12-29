@@ -5,6 +5,9 @@ created: "2026-11-18"
 
 # 命题索引
 
+> [!warning] 2026-12-28 引用暂停
+> CLM-0003 与 EV-V2-SWEET-SPLIT 的旧签审误读表 5。历史状态仅供追溯。[[09-claims/evidence-review-20261228#四格复核|核对表 4–6]]，另见 [[09-claims/review-history-20261228|修订依据]]。CLM-0801 已正式替代原判断。
+
 正式命题区供综述、研究前沿和下游知识页引用。按维护者授权核对原文后签审；结论以表中实验和理论条件为限。历史材料见 [[claims-index|旧 Claims]]、[[claim-migration-map|迁移清单]] 和 [[contradictions|跨论文关系]]。
 
 ## 正式命题
@@ -13,7 +16,7 @@ created: "2026-11-18"
 | --- | --- | --- | --- | --- | --- |
 | CLM-0001 | SoK 的 E1–E3 对照中，ET-BERT 的平均准确率均约 0.12，范围为论文所测分类器、语料与输入变换。 | supported | EV-V2-SOK-CIPHERTEXT | Codex（维护者授权按原文核验） | 2026-11-18 |
 | CLM-0002 | 二元语义侧信道定理在指定先验、语义区分、映射非退化和连续性条件下给出观测轨迹的正互信息下界。 | supported | EV-V2-LEAKAGE-THEOREM | Codex（维护者授权按原文核验） | 2026-11-18 |
-| CLM-0003 | Sweet Danger 的 TLS-120 冻结 ET-BERT 按包划分和按流划分的 macro-F1 分别是 97.0% 和 6.7%。原文另设未冻结模型的隐式流标识对照。 | supported | EV-V2-SWEET-SPLIT | Codex（维护者授权按原文核验） | 2026-11-18 |
+| CLM-0003 | 暂停引用。表 5 的 VPN-app 未冻结列被误读为 TLS-120 冻结列，采用 CLM-0801。 | superseded | EV-V2-SWEET-SPLIT | 维护者（本轮明确批准），Codex 核对原文 | 2026-12-28 |
 | CLM-0004 | SoK §5.1.3 Fig. 2a 报告所核查 ISCXVPN2016 与 USTC-TFC2016 中的未加密会话比例为 98.9% 与 94.7%。 | supported | EV-V2-SOK-CORPUS | Codex（维护者授权按原文核验） | 2026-11-18 |
 | CLM-0005 | CryptoFormer Fig. 8 在明密文协议混合的完整 18 种资产数据上报告，去掉包内容模块后的 accuracy 与 F1 下降最大。 | supported | EV-V2-CRYPTO-CONTENT | Codex（维护者授权按原文核验） | 2026-11-18 |
 | CLM-0006 | IMC 复核在所测试的密文统计特征中发现会话划分和序列长度混杂，受控比较未支持所复核的稳定判别信号。 | supported | EV-V2-IMC-REPLICATION | Codex（维护者授权按原文核验） | 2026-11-18 |
@@ -46,29 +49,36 @@ created: "2026-11-18"
 | CLM-0607 | COSINT 报告第 27 页 Table IV 在最低展示基率 λ≈1.24×10⁻⁶ 处报告 DHOR 总体精确率 81.94%、FPR 1.43×10⁻⁶。四个目标类各 160 个正样本，整体微平均，逐轮计算后对五轮取均值。仅对幻灯片所载结果签审。 | supported | EV-V2-COSINT-DHOR | Codex（维护者授权按原文核验） | 2026-11-19 |
 | CLM-0608 | COSINT 报告第 48 页 Table 2 在每侧 20,000 条流表示的规模下报告关联精确率 99.33%、TPR 84.85%、FPR 2.9×10⁻⁷；第 49 页在另设的每侧 23,312 条流、5 秒设定报告约 5.4×10⁸ 候选对和 1.1×10⁸ 对/秒。仅对幻灯片所载结果签审。 | supported | EV-V2-COSINT-DHBCORR | Codex（维护者授权按原文核验） | 2026-11-19 |
 | CLM-0609 | 固定阈值的预定低误报工作点能否跨代理、负类来源、独立采集域和观测窗口维持，现有审定材料证据不足。 | insufficient_evidence | — | Codex（维护者授权按原文核验） | 2026-11-18 |
+| CLM-0701 | FlowETC 在 Appsniffer 原始侧的 F1 为 0.9242（表 V），分别去掉 PSD、FR 后为 0.9150 和 0.9196（表 VII）。 | supported | EV-20261207-0701 | 维护者（本轮明确批准），Codex 核对原文 | 2026-12-28 |
+| CLM-0702 | 在 AURORA-ETC Table III 的共享表征纵向对照中，ISCX-VPN 和 ISCX-Tor 于 W24 的 macro-F1 分别为 93.8% 和 89.5%。 | supported | EV-20261207-0702 | 维护者（本轮明确批准），Codex 核对原文 | 2026-12-28 |
+| CLM-0703 | 在频域混合论文 D2 的 LSTM 试验中，相较 NoAug，增强提高 F1（0.3865 至 0.9182）并提高实测 FPR（0.0006 至 0.0045）。 | supported | EV-20261207-0703 | 维护者（本轮明确批准），Codex 核对原文 | 2026-12-28 |
+| CLM-0704 | RT-MD 在 GraphTunnel 混合背景、目标 FPR 0.001 的校准条件下，Table 2 报告主机级 TPR 0.9474 与实测 FPR 0.0007。 | supported | EV-20261207-0704 | 维护者（本轮明确批准），Codex 核对原文 | 2026-12-28 |
+| CLM-0705 | X-EPRINT 在 CE-450×6 的目标环境完全留出实验中报告平均 F1 0.783，较该实验最强对照高 16.2%。 | supported | EV-20261207-0705 | 维护者（本轮明确批准），Codex 核对原文 | 2026-12-28 |
+| CLM-0706 | 按 Firefox 发布遥测和 Fingerprint Pro 模型，Firefox 143 对应防护把截面唯一客户端比例从约 75% 降至 46%。 | supported | EV-20261207-0706 | 维护者（本轮明确批准），Codex 核对原文 | 2026-12-28 |
+| CLM-0707 | sPAR Table 5 在当前 TFHE 后端对 20/100 客户端测得每轮 251.7/6087.9 秒，13.1/318.9 秒为换用 GPU 自举算子的投影值。 | supported | EV-20261207-0707 | 维护者（本轮明确批准），Codex 核对原文 | 2026-12-28 |
+| CLM-0708 | OceanWhisper 在 Table III 的 Rayleigh 仿真消融中报告索引认证使替换检测率由 0.503 增为 1.000，替换评价使用 300 次独立试次。 | supported | EV-20261207-0708 | 维护者（本轮明确批准），Codex 核对原文 | 2026-12-28 |
+| CLM-0709 | ESPRESSO 在 GTTCorr-All 的 ROC 上于候选对 FPR 10⁻⁵ 处报告 TPR 0.660（阈值协议）和 0.880（MLP 协议），该测试入口侧为转换轨迹。 | supported | EV-20261207-0709 | 维护者（本轮明确批准），Codex 核对原文 | 2026-12-28 |
+| CLM-0710 | Snowflake 论文在 2025 年 5–6 月 48 天有界测量中累计观测到超过 21,000 个代理 IP，涉及近 1,000 个 AS。 | supported | EV-20261207-0710 | 维护者（本轮明确批准），Codex 核对原文 | 2026-12-28 |
+| CLM-0711 | PhantomChannel 在受控实验中分别比较发射端实现（表 1）及五个 BLE 对端的兼容性（表 2）。 | supported | EV-20261207-0711 | 维护者（本轮明确批准），Codex 核对原文 | 2026-12-28 |
+| CLM-0712 | PVParser Table 4 在明文 SWaT/WADI、35 分钟训练窗及 historian 确认规则下，字段 F1 分别为 0.9859 和 0.9630。 | supported | EV-20261207-0712 | 维护者（本轮明确批准），Codex 核对原文 | 2026-12-28 |
+| CLM-0713 | LearnedFP 图 4 在 1,022 设备图库中用 270 台匹配回访设备比较，11.5 秒内 Top-1 为 12.59%，DRAWNAPART 为 4.44%。 | supported | EV-20261207-0713 | 维护者（本轮明确批准），Codex 核对原文 | 2026-12-28 |
+| CLM-0714 | 6Falcon 在 D1 取 100 个标注 IPv6 地址适配、D5 测试时报告地址对 Recall 0.9134、F1 0.9201，真值依赖既有可标注子集。 | supported | EV-20261207-0714 | 维护者（本轮明确批准），Codex 核对原文 | 2026-12-28 |
+| CLM-0801 | Sweet Danger 表 4–5，TLS-120 单包预测。ET-BERT 按包、按流划分的 macro-F1 在冻结时为 10.2% 和 6.7%，允许微调时为 96.8% 和 21.5%。 | supported | EV-20261228-0801-F、EV-20261228-0801-U | 维护者（本轮明确批准），Codex 核对原文 | 2026-12-28 |
+| CLM-0802 | 全称表述已排除。Browser 上字节优于包长，采用 CLM-0401 的分条件结果。 | superseded | EV-20261228-0802-A、EV-20261228-0802-B | 维护者（本轮明确批准），Codex 核对原文 | 2026-12-28 |
+| CLM-0803 | 全称表述已排除。v2 上 GraphIDS 的 PR-AUC 均值略低，采用 CLM-0104 的分条件结果。 | superseded | EV-20261228-0803-A、EV-20261228-0803-B | 维护者（本轮明确批准），Codex 核对原文 | 2026-12-28 |
+| CLM-0804 | 全称表述已排除。Trojan 留出折校准后下降，采用 CLM-0603 的分条件结果。 | superseded | EV-20261228-0804-A、EV-20261228-0804-B | 维护者（本轮明确批准），Codex 核对原文 | 2026-12-28 |
+| CLM-0805 | FlowETC 在校园部署表 VIII 的三个参数设置下，未标注流的 UB-FPR 依次为 4.6%、0.9%、0.6%。仅按作者上界定义解释。 | supported | EV-20261228-0805 | 维护者（本轮明确批准），Codex 核对原文 | 2026-12-28 |
+| CLM-0806 | Sweet Danger 表 6，TLS-120 未冻结、按包划分时，原始、仅测试端和训练测试两端处理标识字段的 accuracy 依次为 97.4%、19.5%、52.2%。 | supported | EV-20261228-0806 | 维护者（本轮明确批准），Codex 核对原文 | 2026-12-28 |
+| CLM-0807 | MET-LLM 表 4，CSTNET 2023 的标准 BPE 与领域编码 F1 为 0.8839 和 0.9610，对应长度 2,847 与 1,247。未分离长度效应。 | supported | EV-20261228-0807 | 维护者（本轮明确批准），Codex 核对原文 | 2026-12-28 |
+
+2026-12-28 维护者签审。[[signoff-20261228|证据与反例]] · [[signoff-history-20261228|变更前原文]]。
 
 本轮核验出处及修订记录见 [[front-review-2026-11-18|七条前沿原文复核]]。
 
 ## 待签审命题
 
-2026-11-18 批次的 v2 记录已处置。COSINT 两条命题的签审范围为报告所载结果，原实验的完整配置缺口见 [[2026-COSINT-北邮时金桥]]。
-
 | 命题 ID | 待复核命题及适用条件 | 关联前沿 |
 | --- | --- | --- |
-| CLM-0701 | FlowETC 在 Appsniffer 原始侧流量 Table V 的 F1 为 0.9242，去掉包大小分布或流复用特征分别为 0.9150 和 0.9196。 | [[representation-vs-shallow]] |
-| CLM-0702 | 在 AURORA-ETC Table III 的共享表征纵向对照中，ISCX-VPN 和 ISCX-Tor 于 W24 的 macro-F1 分别为 93.8% 和 89.5%。 | [[pretraining-necessity]]、[[representation-vs-shallow]] |
-| CLM-0703 | 在频域混合论文 D2 的 LSTM 试验中，相较 NoAug，增强提高 F1（0.3865 至 0.9182）并提高实测 FPR（0.0006 至 0.0045）。 | [[representation-vs-shallow]] |
-| CLM-0704 | RT-MD 在 GraphTunnel 混合背景、目标 FPR 0.001 的校准条件下，Table 2 报告主机级 TPR 0.9474 与实测 FPR 0.0007。 | — |
-| CLM-0705 | X-EPRINT 在 CE-450×6 的目标环境完全留出实验中报告平均 F1 0.783，较该实验最强对照高 16.2%。 | [[wf-attack-defense-limit]] |
-| CLM-0706 | 按 Firefox 发布遥测和 Fingerprint Pro 模型，Firefox 143 对应防护把截面唯一客户端比例从约 75% 降至 46%。 | — |
-| CLM-0707 | sPAR Table 5 在当前 TFHE 后端对 20/100 客户端测得每轮 251.7/6087.9 秒，13.1/318.9 秒为换用 GPU 自举算子的投影值。 | — |
-| CLM-0708 | OceanWhisper 在 Table III 的 Rayleigh 仿真消融中报告索引认证使替换检测率由 0.503 增为 1.000，替换评价使用 300 次独立试次。 | — |
-| CLM-0709 | ESPRESSO 在 GTTCorr-All 的 ROC 上于候选对 FPR 10⁻⁵ 处报告 TPR 0.660（阈值协议）和 0.880（MLP 协议），该测试入口侧为转换轨迹。 | [[tor-over-proxy-low-fpr-detection]] |
-| CLM-0710 | Snowflake 论文在 2025 年 5–6 月 48 天有界测量中累计观测到超过 21,000 个代理 IP，涉及近 1,000 个 AS。 | — |
-| CLM-0711 | PhantomChannel 的观测差异在事先控制底层发射的受控试验中得到评估，Table 2 按实现和模式分别覆盖五个 BLE 对端。 | — |
-| CLM-0712 | PVParser Table 4 在明文 SWaT/WADI、35 分钟训练窗及 historian 确认规则下，字段 F1 分别为 0.9859 和 0.9630。 | — |
-| CLM-0713 | LearnedFP 在 Fig. 4 的匹配跨期对照及 1,022 设备图库上报告 Top-1 12.59%，DRAWNAPART 为 4.44%。 | — |
-| CLM-0714 | 6Falcon 在 D1 取 100 个标注 IPv6 地址适配、D5 测试时报告地址对 Recall 0.9134、F1 0.9201，真值依赖既有可标注子集。 | [[pretraining-necessity]] |
 
 ## COSINT 报告签审前状态
 
@@ -121,5 +131,7 @@ created: "2026-11-18"
 | CLM-0609 | 预先指定的 ToP 低误报工作点在固定阈值下可跨代理、负类来源、采集域与观测窗口维持。 | [[tor-over-proxy-low-fpr-detection]] |
 
 ## 签审历史
+
+2026-12-28 维护者明确批准。25 条新核验读数对应 18 条范围内支持和 3 条全称命题的替代。CLM-0003 由 CLM-0801 替代。审核日期、原文与证据 ID 见 [[signoff-20261228]]、[[signoff-history-20261228]]。
 
 按版本追加上一版判断、修改原因、证据 ID、审核人和日期。初始命题与其历史出处见 [[claim-migration-map]]。

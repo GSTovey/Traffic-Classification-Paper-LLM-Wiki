@@ -4,9 +4,9 @@ title_original: "CipherSight: Robust Website Fingerprinting via Record-Resource 
 title_cn: "CipherSight：基于 TLS 记录-资源语义监督的分布偏移下鲁棒网站指纹"
 authors: ["Runhan Song", "Qiqi Liu", "Chuanzhou Pan", "Zhenquan Ding", "Youquan Xian", "Chongru Fan", "Lei Cui", "Wei Wang", "Zhiyu Hao"]
 year: 2026
-venue: "arXiv 2026"
-doi: unknown
-url: "https://arxiv.org/abs/2608.13905"
+venue: "arXiv"
+doi: "10.48550/arXiv.2608.13905"
+url: "https://arxiv.org/abs/2608.13905v1"
 pdf: "00-inbox/PDFs/2026-arXiv-CipherSight__Robust_Website_Fingerprinting_via_Record-Resource_Semantic_Supervision_under_Distribution_Shifts.pdf"
 mineru_md: "02-parsed-markdown/2026-arXiv-CipherSight__Robust_Website_Fingerprinting_via_Record-Resource_Semantic_Supervision_under_Distribution_Shifts.md"
 status: processed
@@ -18,7 +18,12 @@ dataset: ["us0304", "us0320", "us0409", "fr0409", "sg0409"]
 code: unknown
 relevance: high
 created: "2026-09-19"
-updated: "2026-09-19"
+updated: "2026-12-28"
+citation_status: "preprint"
+citation_key: "song2026ciphersight"
+publication_checked: "2026-12-28"
+archived_preprint_url: "https://arxiv.org/abs/2608.13905v1"
+paper_id: TP-00243
 ---
 
 # CipherSight: Robust Website Fingerprinting via Record-Resource Semantic Supervision under Distribution Shifts
@@ -168,7 +173,7 @@ CipherSight 分三段：(1) 表示构建——把 PCAP 重建为 TCP 流，再�
 
 ### 5.1 与主流方法的本质区别
 
-与 Tor-oriented 扁平包序列方法（[[2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]] 的 DF、VarCNN、TikTok）相比，本文换掉了建模单元（包→TLS 记录）并显式分层建模多流；与 HTTPS-native 方法相比，[[2025-WWW-HOLMES&WATSON__A_Robust_and_Lightweight_HTTPS_Website_Fingerprinting_through_HTTP_Version_Parallelism]] 只利用 HTTP 版本并行性这一应用层信号、[[2024-TIFS-Inter-Flow_Spatio-Temporal_Correlation_Analysis_Based_Website_Fingerprinting_Using_Graph_Neural_Network]]（STC-WF）用图神经网络建模流间时空相关、[[2024-TON-Website_Fingerprinting_on_Encrypted_Proxies__A_Flow-Context-Aware_Approach_and_Countermeasures]]（CTX-Aware）面向加密代理的流上下文，均未在统一层级中联合编码多种记录属性；与语义路线相比，[[2025-INFOCOM-STAR__Semantic-Traffic_Alignment_and_Retrieval_for_Zero-Shot_HTTPS_Website_Fingerprinting]]（STAR 用爬取期语义画像做零样本检索）与 [[2026-arXiv-ResAware__Cross-Environment_Website_Fingerprinting_via_Resource-Privileged_Distillation]]、[[2026-arXiv-More_Than_Meets_the_Eye__A_Semantics-Aware_Traffic_Augmentation_Framework_for_Generalizable_Website_Fingerprinting]] 的资源语义蒸馏最接近，区别在于 CipherSight 把"TLS 记录与资源 span 的细粒度对齐"本身当作特权信息，同时叠加记录级与资源级监督（LUPI，引 Vapnik & Vashist 2009）。
+与 Tor-oriented 扁平包序列方法（[[03-paper-notes/2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]] 的 DF、VarCNN、TikTok）相比，本文换掉了建模单元（包→TLS 记录）并显式分层建模多流；与 HTTPS-native 方法相比，[[03-paper-notes/2025-WWW-HOLMES&WATSON__A_Robust_and_Lightweight_HTTPS_Website_Fingerprinting_through_HTTP_Version_Parallelism]] 只利用 HTTP 版本并行性这一应用层信号、[[03-paper-notes/2024-TIFS-Inter-Flow_Spatio-Temporal_Correlation_Analysis_Based_Website_Fingerprinting_Using_Graph_Neural_Network]]（STC-WF）用图神经网络建模流间时空相关、[[03-paper-notes/2024-TON-Website_Fingerprinting_on_Encrypted_Proxies__A_Flow-Context-Aware_Approach_and_Countermeasures]]（CTX-Aware）面向加密代理的流上下文，均未在统一层级中联合编码多种记录属性；与语义路线相比，[[03-paper-notes/2025-INFOCOM-STAR__Semantic-Traffic_Alignment_and_Retrieval_for_Zero-Shot_HTTPS_Website_Fingerprinting]]（STAR 用爬取期语义画像做零样本检索）与 [[03-paper-notes/2026-arXiv-ResAware__Cross-Environment_Website_Fingerprinting_via_Resource-Privileged_Distillation]]、[[03-paper-notes/2026-arXiv-More_Than_Meets_the_Eye__A_Semantics-Aware_Traffic_Augmentation_Framework_for_Generalizable_Website_Fingerprinting]] 的资源语义蒸馏最接近，区别在于 CipherSight 把"TLS 记录与资源 span 的细粒度对齐"本身当作特权信息，同时叠加记录级与资源级监督（LUPI，引 Vapnik & Vashist 2009）。
 
 ### 5.2 创新点分析
 
@@ -216,7 +221,7 @@ CipherSight 分三段：(1) 表示构建——把 PCAP 重建为 TCP 流，再�
 
 ### 6.3 Baseline
 
-Tor-oriented：AWF（Rimmer 2018）、DF（[[2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]]）、VarCNN（Bhat 2019）、TikTok（Rahman 2020）、TF（Sirinam 2019 Triple）、RF（[[2023-USENIX-Subverting_Website_Fingerprinting_Defenses_with_Robust_Traffic_Representation]]）、ARES（[[2023-S&P-Robust_Multi-tab_Website_Fingerprinting_Attacks_in_the_Wild]]）。HTTPS-native：H&W、STC-WF、CTX-Aware。Tor baseline 使用 5,000 包序列（截断或补零，含方向/长度/时序），缺失的预处理或开世界评测按原文定义实现且不改模型架构。
+Tor-oriented：AWF（Rimmer 2018）、DF（[[03-paper-notes/2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]]）、VarCNN（Bhat 2019）、TikTok（Rahman 2020）、TF（Sirinam 2019 Triple）、RF（[[03-paper-notes/2023-USENIX-Subverting_Website_Fingerprinting_Defenses_with_Robust_Traffic_Representation]]）、ARES（[[03-paper-notes/2023-S&P-Robust_Multi-tab_Website_Fingerprinting_Attacks_in_the_Wild]]）。HTTPS-native：H&W、STC-WF、CTX-Aware。Tor baseline 使用 5,000 包序列（截断或补零，含方向/长度/时序），缺失的预处理或开世界评测按原文定义实现且不改模型架构。
 
 ### 6.4 评价指标
 
@@ -277,7 +282,7 @@ top-1 accuracy、macro-F1、top-5 accuracy（baseline 支持时）；开世界�
 
 - 记录级 tokenization 可迁移到任何有明确协议数据单元边界的加密协议（QUIC/TLS 1.3 记录、DNS-over-HTTPS 等），前提是重组后能恢复单元边界。
 - block-diagonal 流内注意力 + 流摘要 L2 的结构，可直接用于"多流/多连接聚合"类任务（应用指纹、隧道检测、多标签页场景）。
-- LUPI 式特权监督（训练期用可解密信息，推理期零开销）与 [[2026-arXiv-ResAware__Cross-Environment_Website_Fingerprinting_via_Resource-Privileged_Distillation]] 同路线，可迁移到任何能获得"训练期特权标注"的流量理解任务。
+- LUPI 式特权监督（训练期用可解密信息，推理期零开销）与 [[03-paper-notes/2026-arXiv-ResAware__Cross-Environment_Website_Fingerprinting_via_Resource-Privileged_Distillation]] 同路线，可迁移到任何能获得"训练期特权标注"的流量理解任务。
 - 评测协议（同日跨地区采集 + 16 天时移 + 源域 holdout 选 checkpoint）值得复用到漂移鲁棒性对比实验。
 
 ### 7.5 对我的研究有什么启发？
@@ -306,7 +311,7 @@ top-1 accuracy、macro-F1、top-5 accuracy（baseline 支持时）；开世界�
 
 ### 9.1 相关概念
 
-- [[website-fingerprinting]]
+- [[04-concepts/website-fingerprinting]]
 - [[encrypted-traffic-analysis]]
 - [[traffic-representation-learning]]
 
@@ -318,7 +323,7 @@ top-1 accuracy、macro-F1、top-5 accuracy（baseline 支持时）；开世界�
 
 ### 9.3 相关任务
 
-- [[website-fingerprinting]]
+- [[06-tasks/website-fingerprinting]]
 
 ### 9.4 可更新的综述页面
 
@@ -363,4 +368,4 @@ top-1 accuracy、macro-F1、top-5 accuracy（baseline 支持时）；开世界�
 - 记录级表示对 TLS 1.3 记录填充、ECH 普及后的影响未讨论；HTTP/3 (QUIC) 下"记录"边界如何定义？
 - 2,008 类的闭世界规模下训练成本与推理延迟未报告，无法与 CTX-Aware/STC-WF 做效率维度对比。
 - STC-WF 的随机性（seed 52 差 7.47 pp）是否意味着 Table 1 中所有 baseline 的单 seed 结果方差被低估？复现时应对 baseline 也用多种子重测。
-- 与 [[2026-arXiv-ResAware__Cross-Environment_Website_Fingerprinting_via_Resource-Privileged_Distillation]] 的对照需澄清：两者都做资源级特权蒸馏，但 ResAware 的增益（150 天漂移 +8.72 F1）远大于本文（16 天漂移 +0.30 pp 至 +1.83 pp），差异来自数据集/漂移幅度还是监督粒度？
+- 与 [[03-paper-notes/2026-arXiv-ResAware__Cross-Environment_Website_Fingerprinting_via_Resource-Privileged_Distillation]] 的对照需澄清：两者都做资源级特权蒸馏，但 ResAware 的增益（150 天漂移 +8.72 F1）远大于本文（16 天漂移 +0.30 pp 至 +1.83 pp），差异来自数据集/漂移幅度还是监督粒度？

@@ -19,6 +19,7 @@ code: unknown
 relevance: medium
 created: "2026-09-29"
 updated: "2026-11-20"
+paper_id: TP-00277
 ---
 
 # Robust and Invisible Flow Watermarking With Invertible Neural Network for Traffic Tracking
@@ -29,8 +30,8 @@ updated: "2026-11-20"
 | 原文标题 | Robust and Invisible Flow Watermarking With Invertible Neural Network for Traffic Tracking |
 | 年份 | 2026 |
 | 会议/期刊 | TNSM |
-| PDF | [[2026-TNSM-Robust_and_Invisible_Flow_Watermarking_With_Invertible_Neural_Network_for_Traffic_Tracking.pdf]] |
-| MinerU Markdown | [[2026-TNSM-Robust_and_Invisible_Flow_Watermarking_With_Invertible_Neural_Network_for_Traffic_Tracking.md]] |
+| PDF | [[00-inbox/PDFs/2026-TNSM-Robust_and_Invisible_Flow_Watermarking_With_Invertible_Neural_Network_for_Traffic_Tracking.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2026-TNSM-Robust_and_Invisible_Flow_Watermarking_With_Invertible_Neural_Network_for_Traffic_Tracking]] |
 | 作者 | Yali Yuan, Ruolin Ma, Jian Ge, Guang Cheng |
 | DOI | [10.1109/tnsm.2025.3645079](https://doi.org/10.1109/tnsm.2025.3645079) |
 
@@ -56,7 +57,7 @@ updated: "2026-11-20"
 K–S 检验针对作者用的统计量。较高 p 值只能按该检验的样本规模和假设解读。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态

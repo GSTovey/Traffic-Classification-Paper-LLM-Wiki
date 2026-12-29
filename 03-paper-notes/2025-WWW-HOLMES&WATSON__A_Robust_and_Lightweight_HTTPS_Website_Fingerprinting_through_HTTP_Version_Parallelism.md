@@ -19,6 +19,7 @@ code: "https://github.com/2654400439/H123-Website-Fingerprinting"
 relevance: high
 created: "2026-08-17"
 updated: "2026-08-17"
+paper_id: TP-00157
 ---
 
 # HOLMES & WATSON: A Robust and Lightweight HTTPS Website Fingerprinting through HTTP Version Parallelism
@@ -362,10 +363,10 @@ Website Fingerprinting (WF) is a traffic analysis technique that aims to identif
 
 ### 9.1 相关概念
 
-- [[website-fingerprinting]] - 网站指纹识别（HTTPS 场景）
+- [[04-concepts/website-fingerprinting]] - 网站指纹识别（HTTPS 场景）
 - [[encrypted-traffic-analysis]] - 加密流量分析
 - [[traffic-representation-learning]] - 流量表示学习（H123 指纹属于应用层表示）
-- [[traffic-classification]] - 流量分类（协议语义推断角度）
+- [[04-concepts/traffic-classification]] - 流量分类（协议语义推断角度）
 
 ### 9.2 相关方法
 
@@ -373,8 +374,8 @@ Website Fingerprinting (WF) is a traffic analysis technique that aims to identif
 
 ### 9.3 相关任务
 
-- [[website-fingerprinting]] - WF 攻击（closed-world / open-world）
-- [[traffic-classification]] - 加密流量分类任务
+- [[06-tasks/website-fingerprinting]] - WF 攻击（closed-world / open-world）
+- [[06-tasks/traffic-classification]] - 加密流量分类任务
 
 ### 9.4 可更新的综述页面
 

@@ -19,6 +19,7 @@ code: "https://zenodo.org/records/17905407"
 relevance: low
 created: "2026-09-19"
 updated: "2026-10-10"
+paper_id: TP-00239
 ---
 
 # TrojPix: Electromagnetic Covert Channels via Imperceptible Pixel Modulation

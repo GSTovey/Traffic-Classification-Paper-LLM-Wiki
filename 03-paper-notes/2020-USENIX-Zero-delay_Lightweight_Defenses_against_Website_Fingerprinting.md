@@ -40,6 +40,7 @@ related_papers:
   - "2024-S&P-Real-Time_Website_Fingerprinting_Defense_via_Traffic_Cluster_Anonymization"
 created: "2026-06-21"
 updated: "2026-06-21"
+paper_id: TP-00099
 ---
 
 # Zero-delay Lightweight Defenses against Website Fingerprinting
@@ -599,11 +600,11 @@ $$
 
 ### 13.1 Wikilinks
 
-- [[website-fingerprinting]]：本文研究的核心问题
+- [[04-concepts/website-fingerprinting]]：本文研究的核心问题
 - [[website-fingerprinting-defense]]：本文提出的 FRONT 和 GLUE 均属此类
 - [[encrypted-traffic-analysis]]：WF 攻击是加密流量分析的特例
 - [[survey-website-fingerprinting]]：本文 Table 1 系统对比了所有 WF 防御
-- [[tunnel-detection]]：WF 攻击针对 Tor 隧道流量
+- [[04-concepts/tunnel-detection]]：WF 攻击针对 Tor 隧道流量
 
 ### 13.2 相关论文
 
@@ -616,3 +617,43 @@ $$
 | kFP (USENIX 2016) | 攻击者 | 最精确的攻击，FRONT 将其 F1 降至 0.46 |
 | TrafficSliver (CCS 2020) | 同期工作 | 同为 2020 年 WF 防御，采用流量分割策略 |
 | Palette (S&P 2024) | 后续工作 | 基于流量聚类匿名化的防御，引用本文 FRONT |
+
+## 2026-12-29　动机与叙事复核
+
+原有分析沿用 [[#3.4 问题发现路径|3.4 问题发现路径]] · [[#3.5 科学假设形成|3.5 科学假设形成]]。
+
+**复核边界**　明确 F1 越低表示防护越强，零人为延迟不意味着零带宽开销。
+
+### 13 写作叙事与故事线分析（原文复核）
+
+#### 13.1 论文主线故事线
+
+前段轨迹和访问边界都可能保留站点线索。降低等待时间与减少流量开销是不同目标。作者的转折在于分别评估前段保护和访问边界干预。以下按论证功能归纳，属于分析推断。
+
+#### 13.2 章节叙事功能
+
+| 章节 | 叙事功能 | 承担的角色 | 关键转折点 |
+| --- | --- | --- | --- |
+| 开篇 | 确定问题范围 | 需求驱动 | 前段轨迹和访问边界都可能保留站点线索 |
+| 方法与论证 | 建立判断标准 | 工程型 | 分别评估前段保护和访问边界干预 |
+| 结果与讨论 | 界定可引用范围 | 检查外推 | 明确 F1 越低表示防护越强，零人为延迟不意味着零带宽开销 |
+
+#### 13.3 Gap 展开方式
+
+| 缺口 | 具体内容 | 论证方式 | 位置 |
+| --- | --- | --- | --- |
+| 需求驱动 | 降低等待时间与减少流量开销是不同目标 | 从问题条件定位比较对象 | [[00-inbox/PDFs/2020-USENIX-Zero-delay_Lightweight_Defenses_against_Website_Fingerprinting.pdf#page=2\|PDF 2]]，分析推断 |
+
+#### 13.4 实验叙事方式
+
+| 实验环节 | 叙事功能 | 与主线的关系 |
+| --- | --- | --- |
+| [[00-inbox/PDFs/2020-USENIX-Zero-delay_Lightweight_Defenses_against_Website_Fingerprinting.pdf#page=8\|PDF 8]] 表 4，另见第 7 页表 3 | 原文观察 | 表 3 记录防护设置和开销，表 4 比较 DS-19 上的识别 F1。 |
+
+#### 13.5 写作风格与可迁移写法
+
+| 维度 | 本文做法 | 可迁移的写作模式 |
+| --- | --- | --- |
+| 证据组织 | 表 4，另见第 7 页表 3 | 先建立代价表再呈现识别效果，避免读者把两个零成本概念混为一谈。 |
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

@@ -4,9 +4,9 @@ title_original: "Mitigating Proxy-Induced Traffic Drift in Website Fingerprintin
 title_cn: "PA3：基于模型无关流量裁剪缓解网站指纹中的代理诱导流量漂移"
 authors: ["Linxiao Yu", "Tianyu Cui", "Xinhao Deng", "Yuqi Qing", "Jun Tao", "Ke Xu", "Qi Li"]
 year: 2026
-venue: "arXiv 2026"
-doi: unknown
-url: "https://arxiv.org/abs/2608.20692"
+venue: "arXiv"
+doi: "10.48550/arXiv.2608.20692"
+url: "https://arxiv.org/abs/2608.20692v1"
 pdf: "00-inbox/PDFs/2026-arXiv-Mitigating_Proxy-Induced_Traffic_Drift_in_Website_Fingerprinting_via_Model-Agnostic_Traffic_Tailoring.pdf"
 mineru_md: "02-parsed-markdown/2026-arXiv-Mitigating_Proxy-Induced_Traffic_Drift_in_Website_Fingerprinting_via_Model-Agnostic_Traffic_Tailoring.md"
 status: processed
@@ -18,7 +18,12 @@ dataset: ["PA3 proxied website traffic dataset", "Firefox 132-141 BIH dataset"]
 code: "https://github.com/wesly2000/PA3"
 relevance: high
 created: "2026-09-19"
-updated: "2026-11-20"
+updated: "2026-12-28"
+citation_status: "preprint"
+citation_key: "yu2026mitigating"
+publication_checked: "2026-12-28"
+archived_preprint_url: "https://arxiv.org/abs/2608.20692v1"
+paper_id: TP-00248
 ---
 
 # Mitigating Proxy-Induced Traffic Drift in Website Fingerprinting via Model-Agnostic Traffic Tailoring
@@ -286,7 +291,7 @@ PA3 分两阶段（Fig. 2）：
 ### 7.4 能否迁移到其他任务？
 
 - **输入分布漂移的通用范式**：任何"训练/部署中间层不一致"导致漂移的分类任务（时间漂移、环境漂移、协议版本升级）都可复用"少量可控探针建立 ground truth → 编译成只依赖可观测元数据的对齐规则"的两阶段结构。
-- **协议/隧道识别**：PHT 的 n-gram 异常词典与多数投票机制本身就是一个高精度代理协议/隧道分类器（flow-level ≤0.6% 错误），可直接迁移到 [[tunnel-detection]] 类任务。
+- **协议/隧道识别**：PHT 的 n-gram 异常词典与多数投票机制本身就是一个高精度代理协议/隧道分类器（flow-level ≤0.6% 错误），可直接迁移到 [[06-tasks/tunnel-detection]] 类任务。
 - **粒度选择技巧**：用互信息目标 J(v) = I(Q_v(W); Y) − γ log v 选择离散化粒度，可迁移到任意"分桶/词表大小"决策（如 tokenization 粒度）。
 - **反向启发（推断）**：若防御方知道攻击方依赖 BIH/handshake/BSM 三类指纹，可针对性地扰动这三处（例如伪装 BIH 大小模式或改变握手排布）；论文未讨论此对抗场景，属笔者推断。
 
@@ -294,8 +299,8 @@ PA3 分两阶段（Fig. 2）：
 
 1. **"不改模型"是一种高性价比定位**：PA3 把全部创新放在预处理层，因此能在 6 个不同架构上统一验证，说服力强且工程可插拔——做鲁棒性/泛化类研究时，先问"能否在输入侧解决"。
 2. **把痛点拆到生命周期阶段**：三模块对应访问的初始化/握手/传输三阶段，每个模块都由独立测量（Fig. 3–7）支撑，这种"测量 → 指纹 → 规则"的写法值得借鉴。
-3. **与 KB 中同题工作的关系**：与 [[2026-NDSS-Enhancing_Website_Fingerprinting_Attacks_against_Traffic_Drift]]、[[2025-INFOCOM-Cross-Environmental_Website_Fingerprinting]] 同属"攻击侧抗漂移"支线；与 [[2026-arXiv-ResAware__Cross-Environment_Website_Fingerprinting_via_Resource-Privileged_Distillation]] 共享"训练/探针期特权信息 + 部署期无模型改动"的思路（ResAware 蒸馏进模型，PA3 编译成显式规则）。
-4. **代理环境是 WF 的现实默认**：[[2024-TON-Website_Fingerprinting_on_Encrypted_Proxies__A_Flow-Context-Aware_Approach_and_Countermeasures]] 之后，PA3 把"代理协议多样性"这一维度正式引入评测协议；后续跨环境评测应显式声明协议集合是否重叠。
+3. **与 KB 中同题工作的关系**：与 [[03-paper-notes/2026-NDSS-Enhancing_Website_Fingerprinting_Attacks_against_Traffic_Drift]]、[[03-paper-notes/2025-INFOCOM-Cross-Environmental_Website_Fingerprinting]] 同属"攻击侧抗漂移"支线；与 [[03-paper-notes/2026-arXiv-ResAware__Cross-Environment_Website_Fingerprinting_via_Resource-Privileged_Distillation]] 共享"训练/探针期特权信息 + 部署期无模型改动"的思路（ResAware 蒸馏进模型，PA3 编译成显式规则）。
+4. **代理环境是 WF 的现实默认**：[[03-paper-notes/2024-TON-Website_Fingerprinting_on_Encrypted_Proxies__A_Flow-Context-Aware_Approach_and_Countermeasures]] 之后，PA3 把"代理协议多样性"这一维度正式引入评测协议；后续跨环境评测应显式声明协议集合是否重叠。
 5. **可复用的开源资产**：1 TB 带密钥的代理流量数据集对做流量对齐/协议指纹的研究价值高于模型本身，值得纳入 [[dataset-comparison-table]]。
 
 ---
@@ -320,10 +325,10 @@ PA3 分两阶段（Fig. 2）：
 
 ### 9.1 相关概念
 
-- [[website-fingerprinting]]
+- [[04-concepts/website-fingerprinting]]
 - [[encrypted-traffic-analysis]]
 - [[censorship-circumvention]]（代理协议是审查规避的实际载体，本文以此为威胁模型前提）
-- [[tunnel-detection]]（PHT 的 n-gram 异常词典同时充当代理协议/隧道识别器，flow-level 错误率 ≤0.6%）
+- [[04-concepts/tunnel-detection]]（PHT 的 n-gram 异常词典同时充当代理协议/隧道识别器，flow-level 错误率 ≤0.6%）
 
 ### 9.2 相关方法
 
@@ -331,7 +336,7 @@ PA3 分两阶段（Fig. 2）：
 
 ### 9.3 相关任务
 
-- [[website-fingerprinting]]
+- [[06-tasks/website-fingerprinting]]
 
 ### 9.4 可更新的综述页面
 

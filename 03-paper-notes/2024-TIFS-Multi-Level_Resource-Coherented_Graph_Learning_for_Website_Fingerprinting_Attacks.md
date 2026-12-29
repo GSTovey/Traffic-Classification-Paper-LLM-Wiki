@@ -8,8 +8,8 @@ authors:
   - Guangjie Liu
   - Fengyuan Nie
   - Jianan Huang
-year: 2024
-venue: "IEEE TIFS 2024"
+year: 2025
+venue: "IEEE TIFS"
 doi: "10.1109/TIFS.2024.3520014"
 url: "https://ieeexplore.ieee.org/document/10791048"
 pdf: "00-inbox/PDFs/2024-TIFS-Multi-Level_Resource-Coherented_Graph_Learning_for_Website_Fingerprinting_Attacks.pdf"
@@ -35,10 +35,18 @@ method:
   - "图核函数"
   - "图聚类"
 created: "2026-06-21"
-updated: "2026-06-21"
+updated: "2026-12-28"
 related_papers:
-  - "[[2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]]"
-  - "[[2021-TIFS-Accurate_Decentralized_Application_Identification_via_Encrypted_Traffic_Analysis_Using_Graph_Neural_Networks]]"
+  - "[[03-paper-notes/2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]]"
+  - "[[03-paper-notes/2021-TIFS-Accurate_Decentralized_Application_Identification_via_Encrypted_Traffic_Analysis_Using_Graph_Neural_Networks]]"
+citation_status: "published"
+citation_key: "gao2024multi"
+publication_checked: "2026-12-28"
+publication_title: "Multi-Level Resource-Coherented Graph Learning for Website Fingerprinting Attacks"
+publication_container: "IEEE Transactions on Information Forensics and Security"
+volume: "20"
+pages: "693-708"
+paper_id: TP-00117
 ---
 
 # Multi-Level Resource-Coherented Graph Learning for Website Fingerprinting Attacks
@@ -388,7 +396,7 @@ MRCGCN 的表示构建时间（Trc）接近第一梯队（D-PACK+, FS-GAN+），
 
 ### 10.1 相关概念
 
-- [[website-fingerprinting]]：本文的核心任务领域
+- [[04-concepts/website-fingerprinting]]：本文的核心任务领域
 - [[graph-neural-network]]：本文使用 GCN 作为分类器架构
 - [[encrypted-traffic-analysis]]：本文处理加密 HTTPS 流量
 
@@ -428,3 +436,7 @@ MRCGCN 的表示构建时间（Trc）接近第一梯队（D-PACK+, FS-GAN+），
 - PDF：IEEE Xplore (DOI: 10.1109/TIFS.2024.3520014)
 - MinerU Markdown：`02-parsed-markdown/2024-TIFS-Multi-Level_Resource-Coherented_Graph_Learning_for_Website_Fingerprinting_Attacks.md`
 - 代码仓库：未开源
+
+## 2026-12-28　出版题录
+
+[IEEE Transactions on Information Forensics and Security](https://ieeexplore.ieee.org/document/10791048)，2025, 20, 693–708。

@@ -19,6 +19,7 @@ code: "unknown"
 relevance: medium
 created: "2026-09-19"
 updated: "2026-09-19"
+paper_id: TP-00210
 ---
 
 # DQSA: Dynamic Quantized Self-Attention for Multi-Task Encrypted Network Traffic Classification
@@ -327,7 +328,7 @@ DQSA 把每个时间戳视为一个 instance、表示为特征嵌入，整体为
 ### 9.1 相关概念
 
 - [[encrypted-traffic-analysis]]
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[traffic-representation-learning]]（相关：论文讨论 payload/包级多模态表征与预训练表征模型作为基线）
 
 ### 9.2 相关方法
@@ -337,9 +338,9 @@ DQSA 把每个时间戳视为一个 instance、表示为特征嵌入，整体为
 
 ### 9.3 相关任务
 
-- [[traffic-classification]]
+- [[06-tasks/traffic-classification]]
 - [[app-fingerprinting]]（ISCX 应用识别 15 类 / DCI-LTE 应用识别 21 类）
-- [[tunnel-detection]]（ISCX T1 Encapsulation 即 VPN vs nonVPN 的封装/隧道判定）
+- [[06-tasks/tunnel-detection]]（ISCX T1 Encapsulation 即 VPN vs nonVPN 的封装/隧道判定）
 
 ### 9.4 可更新的综述页面
 

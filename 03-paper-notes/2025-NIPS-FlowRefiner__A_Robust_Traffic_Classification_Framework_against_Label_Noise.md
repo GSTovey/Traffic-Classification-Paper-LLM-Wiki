@@ -31,6 +31,7 @@ code: "https://github.com/NSSL-SJTU/FlowRefiner"
 relevance: high
 created: "2026-06-03"
 updated: "2026-11-20"
+paper_id: TP-00065
 ---
 
 # FlowRefiner: 抗标签噪声的鲁棒流量分类框架
@@ -298,8 +299,8 @@ $$\mathcal{L} = \mathcal{L}_{\text{CE}}^{\text{flow}} + \mathcal{L}_{\text{CE}}^
 
 ### 5.3 与相关工作的差异化
 
-- vs [[2024-NDSS-Low-quality_training_data_only__A_robust_framework_for_detecting_encrypted_malicious_network_traffic]]（低质量数据检测）：该工作仅针对恶意流量二分类，FlowRefiner 适用于通用多分类任务
-- vs [[2025-SIGCOMM-The_Sweet_Danger_of_Sugar_Debunking_Representation_Learning_for_Encrypted_Traffic_Classification]]（表示学习质疑）：该工作质疑表示学习的有效性，FlowRefiner 通过显式噪声处理提升表示质量
+- vs [[03-paper-notes/2024-NDSS-Low-quality_training_data_only__A_robust_framework_for_detecting_encrypted_malicious_network_traffic]]（低质量数据检测）：该工作仅针对恶意流量二分类，FlowRefiner 适用于通用多分类任务
+- vs [[03-paper-notes/2025-SIGCOMM-The_Sweet_Danger_of_Sugar_Debunking_Representation_Learning_for_Encrypted_Traffic_Classification]]（表示学习质疑）：该工作质疑表示学习的有效性，FlowRefiner 通过显式噪声处理提升表示质量
 
 ### 5.4 对比表：方法设计维度
 
@@ -496,7 +497,7 @@ FlowRefiner 的核心思想是利用预训练编码器提取的流量语义检�
 
 ### 9.1 概念链接
 
-- [[traffic-classification]]：本文的核心任务
+- [[04-concepts/traffic-classification]]：本文的核心任务
 - [[pre-training-finetuning]]：MAE 预训练方法
 - [[self-supervised-learning]]：MAE 的自监督学习范式
 - [[transformer]]：编码器架构
@@ -504,10 +505,10 @@ FlowRefiner 的核心思想是利用预训练编码器提取的流量语义检�
 
 ### 9.2 跨论文链接
 
-- [[2024-NDSS-Low-quality_training_data_only__A_robust_framework_for_detecting_encrypted_malicious_network_traffic]]：同为处理低质量训练数据的工作，但该工作仅针对恶意流量二分类，使用流量行为图而非语义聚类；FlowRefiner 适用于通用多分类，使用预训练语义空间
-- [[2025-SIGCOMM-The_Sweet_Danger_of_Sugar_Debunking_Representation_Learning_for_Encrypted_Traffic_Classification]]：质疑表示学习有效性的工作；FlowRefiner 通过显式噪声处理提升表示质量，可视为对表示学习质疑的一种回应
-- [[2025-KDD-Wedjat_Detecting_Sophisticated_Evasion_Attacks_via_Real-time_Causal_Analysis]]：使用因果分析检测逃逸攻击；FlowRefiner 的语义空间可能为逃逸攻击检测提供新的特征空间
-- [[2025-CCS-Training_Robust_Classifiers_for_Classifying_Encrypted_Traffic_under_Dynamic_Network_Conditions]]：处理动态网络条件下的鲁棒分类；FlowRefiner 处理标签噪声，两者互补
+- [[03-paper-notes/2024-NDSS-Low-quality_training_data_only__A_robust_framework_for_detecting_encrypted_malicious_network_traffic]]：同为处理低质量训练数据的工作，但该工作仅针对恶意流量二分类，使用流量行为图而非语义聚类；FlowRefiner 适用于通用多分类，使用预训练语义空间
+- [[03-paper-notes/2025-SIGCOMM-The_Sweet_Danger_of_Sugar_Debunking_Representation_Learning_for_Encrypted_Traffic_Classification]]：质疑表示学习有效性的工作；FlowRefiner 通过显式噪声处理提升表示质量，可视为对表示学习质疑的一种回应
+- [[03-paper-notes/2025-KDD-Wedjat_Detecting_Sophisticated_Evasion_Attacks_via_Real-time_Causal_Analysis]]：使用因果分析检测逃逸攻击；FlowRefiner 的语义空间可能为逃逸攻击检测提供新的特征空间
+- [[03-paper-notes/2025-CCS-Training_Robust_Classifiers_for_Classifying_Encrypted_Traffic_under_Dynamic_Network_Conditions]]：处理动态网络条件下的鲁棒分类；FlowRefiner 处理标签噪声，两者互补
 
 ## 10. 证据记录（Evidence）
 

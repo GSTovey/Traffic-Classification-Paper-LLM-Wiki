@@ -19,6 +19,7 @@ code: "https://github.com/PipHeap/PipHeap"
 relevance: medium
 created: "2026-09-19"
 updated: "2026-11-20"
+paper_id: TP-00179
 ---
 
 # PipHeap: Approximate Heap in the Pipeline Empowering Network Measurement
@@ -295,7 +296,7 @@ ARE（平均相对误差）、AAE（平均绝对误差）、Precision Rate、Rec
 
 ### 9.1 相关概念
 
-- [[anomaly-detection]]（网络测量是异常检测的前置步骤：`§1` 明确列出 anomaly detection 为下游网络功能之一）
+- [[04-concepts/anomaly-detection]]（网络测量是异常检测的前置步骤：`§1` 明确列出 anomaly detection 为下游网络功能之一）
 
 ### 9.2 相关方法
 
@@ -303,7 +304,7 @@ ARE（平均相对误差）、AAE（平均绝对误差）、Precision Rate、Rec
 
 ### 9.3 相关任务
 
-- [[anomaly-detection]]（重流检测等测量结果服务于异常/攻击检测）
+- [[06-tasks/anomaly-detection]]（重流检测等测量结果服务于异常/攻击检测）
 
 ### 9.4 可更新的综述页面
 
@@ -317,8 +318,8 @@ ARE（平均相对误差）、AAE（平均绝对误差）、Precision Rate、Rec
 
 ### 9.6 相关论文笔记（KB 已有）
 
-- [[2025-NDSS-SketchFeature__High-Quality_Per-Flow_Feature_Extractor_Towards_Security-Aware_Data_Plane]]（同属数据平面 sketch/测量方向；SketchFeature 主张全量逐流测量优于 top-K 选择式测量，与 PipHeap 的"重流优先"近似思路形成对照）
-- [[2025-EuroSys-SuperFE__A_Scalable_and_Flexible_Feature_Extractor_for_ML-based_Traffic_Analysis_Applications]]（ML 流量分析的在线特征提取系统，可作为 PipHeap 的下游应用场景）
+- [[03-paper-notes/2025-NDSS-SketchFeature__High-Quality_Per-Flow_Feature_Extractor_Towards_Security-Aware_Data_Plane]]（同属数据平面 sketch/测量方向；SketchFeature 主张全量逐流测量优于 top-K 选择式测量，与 PipHeap 的"重流优先"近似思路形成对照）
+- [[03-paper-notes/2025-EuroSys-SuperFE__A_Scalable_and_Flexible_Feature_Extractor_for_ML-based_Traffic_Analysis_Applications]]（ML 流量分析的在线特征提取系统，可作为 PipHeap 的下游应用场景）
 
 ---
 

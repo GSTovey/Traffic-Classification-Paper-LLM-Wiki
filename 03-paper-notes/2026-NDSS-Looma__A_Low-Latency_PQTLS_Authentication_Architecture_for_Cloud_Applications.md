@@ -19,6 +19,7 @@ code: "https://github.com/uoenoplab/looma"
 relevance: low
 created: "2026-09-19"
 updated: "2026-10-10"
+paper_id: TP-00197
 ---
 
 # Looma: A Low-Latency PQTLS Authentication Architecture for Cloud Applications

@@ -26,6 +26,7 @@ task: ["加密流量识别", "流量分类"]
 method: ["attention-based LSTM", "Bi-LSTM", "cost-sensitive learning"]
 created: "2026-05-27"
 updated: "2026-05-29"
+paper_id: TP-00013
 ---
 
 # 0. 元信息

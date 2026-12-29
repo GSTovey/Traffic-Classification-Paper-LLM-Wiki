@@ -114,3 +114,11 @@ related_methods:
 | --- | --- | --- | --- | --- | --- |
 | 2025 | [[03-paper-notes/2025-arXiv-Versatile_yet_Efficient_Network_Traffic_Analysis__Offloading_Network_Foundation_Model_to_SmartNIC\|Nepco]] | 中性 | 固定短包前缀与双字节嵌入结合；算子不同，仍需固定预算比较 token 方案 | §IV-B/C、附录 B | EV-20261118-NEPCO-BYTE · pending_review |
 <!-- evidence-governance:archive:end -->
+
+## 关联研究问题与对照
+
+[[15-features/token-coverage|切词与有效字节覆盖]] · [[14-evaluation-protocols/matched-ablation|消融实验的可归因范围]] · [[00-dashboard/research-workbench|研究工作台]]
+
+## 2026-12-28　签审后的对照
+
+CLM-0807 将序列长度作为并行变化记录。 [[experiment-register|原文与条件]]

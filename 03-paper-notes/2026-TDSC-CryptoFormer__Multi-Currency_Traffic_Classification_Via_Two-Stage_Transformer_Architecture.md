@@ -19,7 +19,7 @@ dataset: ["作者自建 18 种资产与公共业务背景的会话数据"]
 code: "unknown"
 relevance: "high"
 created: "2026-11-18"
-updated: "2026-11-18"
+updated: "2026-12-28"
 metadata_source: "Crossref"
 source_sha256: "6b6f6eedba459e754c65ed4f22a369fbfe935857b890171e2f454815a4cf038d"
 internal_citation_count: 0
@@ -27,6 +27,13 @@ citation_impact: 0.8
 composite_weight: 0.68
 citation_count_scope: "verified DOI or normalized complete titles in vault References; lower bound"
 citation_count_verified: "2026-11-18"
+citation_status: "early_access"
+citation_key: "guo2026cryptoformer"
+publication_checked: "2026-12-28"
+publication_title: "CryptoFormer: Multi-Currency Traffic Classification Via Two-Stage Transformer Architecture"
+publication_container: "IEEE Transactions on Dependable and Secure Computing"
+pages: "1-14"
+paper_id: TP-00343
 ---
 
 # CryptoFormer: Multi-Currency Traffic Classification Via Two-Stage Transformer Architecture
@@ -174,3 +181,16 @@ CryptoFormer 分别提取包内容和会话行为，再通过自适应门控预�
 ## 13. 写作叙事与故事线分析
 
 由明密文并存及多币种会话相似引出两级表示。主表对照总体效果，错误矩阵和消融定位信号来源，最后以训练时间讨论部署成本。
+
+## 2026-12-28　出版题录
+
+[IEEE Transactions on Dependable and Secure Computing](https://doi.org/10.1109/tdsc.2026.3736643)，2026, 1–14, Early Access。
+
+## 2026-12-28　跨论文机制对读
+
+以下为复核建议，比较范围以链接的原表为准。
+
+- **语料组成与模块贡献**。[[03-paper-notes/2025-S&P-SoK_Decoding_the_Enigma_of_Encrypted_Network_Traffic_Classifiers|SoK Enigma]] [[00-inbox/PDFs/2025-S&P-SoK_Decoding_the_Enigma_of_Encrypted_Network_Traffic_Classifiers.pdf#page=9|p. 9]] 与 本篇 [[00-inbox/PDFs/2026-TDSC-CryptoFormer__Multi-Currency_Traffic_Classification_Via_Two-Stage_Transformer_Architecture.pdf#page=13|p. 13]]。协议组成调查和混合语料的模块消融回答不同问题。按协议重新分层，明确未知比例。 [[ustc-tfc]]
+- **形式条件和实测预测**。[[03-paper-notes/2026-AES-The_Inevitability_of_Side-Channel_Leakage_in_Encrypted_Traffic|语义侧信道定理]] [[00-inbox/PDFs/2026-AES-The_Inevitability_of_Side-Channel_Leakage_in_Encrypted_Traffic.pdf#page=14|p. 14]] 与 本篇 [[00-inbox/PDFs/2026-TDSC-CryptoFormer__Multi-Currency_Traffic_Classification_Via_Two-Stage_Transformer_Architecture.pdf#page=13|p. 13]]。定理要求的观测条件未从模块消融得到验证。引用时区分形式命题和特定任务下的性能结果。 [[field-visibility]]
+
+[[09-claims/mechanism-comparisons|机制对读索引]]

@@ -18,12 +18,16 @@ dataset: ["PersonaChat", "C4", "IMDB"]
 code: "unknown"
 relevance: low
 created: "2026-09-19"
-updated: "2026-12-08"
+updated: "2026-12-28"
 citation_status: "published"
 citation_key: "xiong2026robust"
 publication_title: "Robust Coverless Linguistic Steganography via Sentence Embedding Space with Global Resynchronization"
 publication_container: "Proceedings of the 34th ACM International Conference on Multimedia"
 archived_preprint_url: "https://arxiv.org/abs/2609.04970v1"
+publication_checked: "2026-12-28"
+pages: "12339-12347"
+publication_authors: ["Lizhi Xiong", "Yuping Lu", "Jun Li", "Ziqiang Li", "Zhangjie Fu"]
+paper_id: TP-00253
 ---
 
 # Robust Coverless Linguistic Steganography via Sentence Embedding Space with Global Resynchronization
@@ -36,7 +40,7 @@ archived_preprint_url: "https://arxiv.org/abs/2609.04970v1"
 | 中文标题 | 基于句嵌入空间与全局重同步的鲁棒无载体语言隐写 |
 | 作者 | Lizhi Xiong, Yuping Lu, Ziqiang Li, Jun Li, Zhangjie Fu（南京信息工程大学） |
 | 年份 | 2026 |
-| 会议/期刊 | arXiv 2026（解析稿含 CCS Concepts 段，但首页无会议页眉；解析稿未见 DOI 与 arXiv 编号） |
+| 会议/期刊 | Proceedings of the 34th ACM International Conference on Multimedia |
 | 研究方向 | 文本隐写/隐蔽通信（非流量分析主题） |
 | 任务类型 | 语言隐写（信息隐藏与鲁棒提取） |
 | 方法关键词 | 句嵌入空间、层次聚类（HCM）、可证安全采样 SparSamp、LT 码全局重同步（GRM）、BP 译码 |

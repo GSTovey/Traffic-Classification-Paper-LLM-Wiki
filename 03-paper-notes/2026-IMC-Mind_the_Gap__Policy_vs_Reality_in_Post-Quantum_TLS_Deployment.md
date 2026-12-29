@@ -19,6 +19,7 @@ code: unknown
 relevance: medium
 created: "2026-09-29"
 updated: "2026-11-20"
+paper_id: TP-00267
 ---
 
 # Mind the Gap: Policy vs Reality in Post-Quantum TLS Deployment
@@ -29,8 +30,8 @@ updated: "2026-11-20"
 | 原文标题 | Mind the Gap: Policy vs Reality in Post-Quantum TLS Deployment |
 | 年份 | 2026 |
 | 会议/期刊 | IMC |
-| PDF | [[2026-IMC-Mind_the_Gap__Policy_vs_Reality_in_Post-Quantum_TLS_Deployment.pdf]] |
-| MinerU Markdown | [[2026-IMC-Mind_the_Gap__Policy_vs_Reality_in_Post-Quantum_TLS_Deployment.md]] |
+| PDF | [[00-inbox/PDFs/2026-IMC-Mind_the_Gap__Policy_vs_Reality_in_Post-Quantum_TLS_Deployment.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2026-IMC-Mind_the_Gap__Policy_vs_Reality_in_Post-Quantum_TLS_Deployment]] |
 | 作者 | Nimesha Wickramasinghe, Frank Li, Sanjay Jha, Arash Shaghaghi |
 | DOI | [10.1145/3777912.3839797](https://doi.org/10.1145/3777912.3839797) |
 
@@ -56,7 +57,7 @@ updated: "2026-11-20"
 结论限于作者使用的时期、受访端点、协商配置和可见证书链。数据带宽和覆盖范围按论文记。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态

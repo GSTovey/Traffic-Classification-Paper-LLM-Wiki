@@ -22,6 +22,7 @@ updated: "2026-11-20"
 deep_analysis_verified: "2026-11-03"
 deep_analysis_sources: ["03-paper-notes/2024-S&P-Real-Time_Website_Fingerprinting_Defense_via_Traffic_Cluster_Anonymization.md", "02-parsed-markdown/2024-S&P-Real-Time_Website_Fingerprinting_Defense_via_Traffic_Cluster_Anonymization.md"]
 evidence_audit: "source-linked; existing numerical claims remain subject to source-location review"
+paper_id: TP-00021
 ---
 
 # Real-Time Website Fingerprinting Defense via Traffic Cluster Anonymization
@@ -124,7 +125,7 @@ Palette 的防御框架分为三个阶段，对应 Figure 2 的三个模块：
 |---|---|---|---|
 | 1. TAM 构建 | 将最大加载时间 T 分为 N 个时间槽，统计每个槽的出/入包数 | T=80s, s=80ms, N=1000；矩阵 M ∈ R^(2xN)，M_ij 表示第 j 个时间槽内方向 i 的包数 | 离线 |
 | 2. 网站聚类 | 迭代构建至少包含 k 个高相似网站的 anonymity set | Algorithm 1：先选最远网站初始化新 set，再反复添加最近网站；距离 = super-matrix 间的欧氏距离 | 离线 |
-| 3. Super-Matrix 构建 | 对每个 anonymity set，取所有 trace 在各时间槽的最大值 | M^S_ij = max{M_ij | M ∈ S}，确保覆盖所有 trace（cover rate > 95%） | 离线 |
+| 3. Super-Matrix 构建 | 对每个 anonymity set，取所有 trace 在各时间槽的最大值 | M^S_ij = max{M_ij \| M ∈ S}，确保覆盖所有 trace（cover rate > 95%） | 离线 |
 | 4. Super-Matrix Shrinking | 用 sigmoid(w)*M - tau*sigmoid(b) 缩小各时间槽的值 | 梯度下降优化 w 和 b；损失函数 L 的 lambda=0.5 平衡 BOH 和 TOH；tau=10 控制调整范围 | 离线 |
 | 5. Super-Matrix Sampling | 估计 PMF，按概率采样时间槽直到累积概率达阈值 alpha | PMF 估计每个时间槽出现包的概率；alpha=0.16；保留采样时间槽的值，其余置零，再均匀扩散到后续空槽 | 离线 |
 | 6. 在线 Trace Regularization | 根据 refined super-matrix 每个时间槽的值决定发包或缓冲 | client 和 middle node 分别缓冲出/入包，下一时间槽按 Mr 值发送；real > matrix 时缓冲，real < matrix 时填充 | 在线 |
@@ -671,3 +672,36 @@ Palette 在 real-world 中的平均准确率 20.80%，甚至低于 Tamaraw（21.
 - **证据边界**：本次更新只提升分析等级、补充可追溯入口并同步索引；本文已有数字和作者结论仍以 MinerU 原文定位为准，不自动升级为领域共识。
 - **知识层入口**：论文现有 §9 链接；本次不创建空白页
 - **状态**：`status: deep-analyzed`，`reading_level: L3`；如需把单条结论写入 Claims 或研究前沿，须另行完成来源定位、条件核验和反证检查。
+
+## 2026-12-28　跨论文机制对读
+
+以下为复核建议，比较范围以链接的原表为准。
+
+- **防御成本**。[[03-paper-notes/2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning|Deep Fingerprinting]] [[00-inbox/PDFs/2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning.pdf#page=11|p. 11]] 与 本篇 [[00-inbox/PDFs/2024-S&P-Real-Time_Website_Fingerprinting_Defense_via_Traffic_Cluster_Anonymization.pdf#page=10|p. 10]]。DF 在两篇闭集设置中的准确率不能脱离防御参数、站点与开销解释，优先看各表内部同攻击列。 [[matched-ablation]]
+
+[[09-claims/mechanism-comparisons|机制对读索引]]
+
+## 2026-12-29　动机与叙事复核
+
+原有分析沿用 [[#§13 写作叙事与故事线分析|§13 写作叙事与故事线分析]]。
+
+### 3.4 问题发现路径（原文复核）
+
+| 阶段 | 内容 | 证据来源 |
+| --- | --- | --- |
+| 现象观察 | 压低网站识别率会增加带宽与等待。 | 原文问题背景，[[00-inbox/PDFs/2024-S&P-Real-Time_Website_Fingerprinting_Defense_via_Traffic_Cluster_Anonymization.pdf#page=1\|PDF 1]] |
+| 痛点提炼 | 跨预算比较可能把多付出的代价计作防护收益。 | 分析推断 |
+| 问题转化 | 把轨迹相似的访问归入共享模板的簇。 | 据表 3重构 |
+| 文献定位 | 固定开销和识别器再比较簇划分，不能仅从跨方案差值归因。 | 分析推断，范围限本研究 |
+
+### 3.5 科学假设形成（原文复核）
+
+| 假设 | 具体内容 | 推导依据 | 验证方式 |
+| --- | --- | --- | --- |
+| 可检验解释 | 簇内共享能在受限开销下减弱站点差异。 | 跨预算比较可能把多付出的代价计作防护收益（分析推断） | 把轨迹相似的访问归入共享模板的簇 |
+
+| 假设 | 支撑范围 | 关键证据 | 位置 |
+| --- | --- | --- | --- |
+| 上述解释 | 固定开销和识别器再比较簇划分，不能仅从跨方案差值归因。 | Palette 行 DF accuracy 20.27±0.14%，同一行带宽、时间开销为 84%、9%。 | [[00-inbox/PDFs/2024-S&P-Real-Time_Website_Fingerprinting_Defense_via_Traffic_Cluster_Anonymization.pdf#page=10\|PDF 10]] 表 3 |
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

@@ -19,6 +19,7 @@ code: "unknown"
 relevance: high
 created: "2026-06-03"
 updated: "2026-11-20"
+paper_id: TP-00072
 ---
 
 ## §0 基础信息
@@ -120,8 +121,8 @@ updated: "2026-11-20"
 
 ## §9 知识链接
 
-- [[malicious-traffic-detection]] — 恶意流量检测
-- [[traffic-classification]] — 流量分类
+- [[04-concepts/malicious-traffic-detection]] — 恶意流量检测
+- [[04-concepts/traffic-classification]] — 流量分类
 - [[convolutional-network]] — CNN特征提取器
 - [[traffic-representation-learning]] — 流量图像表示
 

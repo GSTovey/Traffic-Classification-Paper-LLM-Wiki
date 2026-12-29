@@ -19,6 +19,7 @@ code: "https://github.com/stanford-esrg/iris（Apache 2.0）"
 relevance: medium
 created: "2026-09-19"
 updated: "2026-10-10"
+paper_id: TP-00201
 ---
 
 # Iris: Expressive Traffic Analysis for the Modern Internet
@@ -298,8 +299,8 @@ ZLT（零丢包吞吐，丢包 <1% 约束下可处理的最大流量）、吞吐
 
 - [[encrypted-traffic-analysis]]
 - [[censorship-circumvention]]
-- [[tunnel-detection]]
-- [[traffic-classification]]
+- [[04-concepts/tunnel-detection]]
+- [[04-concepts/traffic-classification]]
 
 ### 9.2 相关方法
 
@@ -307,7 +308,7 @@ ZLT（零丢包吞吐，丢包 <1% 约束下可处理的最大流量）、吞吐
 
 ### 9.3 相关任务
 
-- [[tunnel-detection]]
+- [[06-tasks/tunnel-detection]]
 - [[encrypted-traffic-detection]]
 
 ### 9.4 可更新的综述页面
@@ -357,7 +358,7 @@ ZLT（零丢包吞吐，丢包 <1% 约束下可处理的最大流量）、吞吐
 - "all four use cases" 中的第四个用例是什么？（§6.3 只详述三个）
 - 在 400 Gbps 或非 DPDK 加速环境下，编译期融合的收益是否保持？（论文未测）
 - 谓词重排的搜索策略与最坏情况开销？（§5.1 提到"尽可能重排"，未给算法细节）
-- 与库内 [[2024-USENIX-OpenVPN_is_Open_to_VPN_Fingerprinting]] 的原实现相比，Iris 复刻版在**指纹准确率**上是否一致？（论文只报吞吐，未报准确率对比）
+- 与库内 [[03-paper-notes/2024-USENIX-OpenVPN_is_Open_to_VPN_Fingerprinting]] 的原实现相比，Iris 复刻版在**指纹准确率**上是否一致？（论文只报吞吐，未报准确率对比）
 - 能否把 Iris 用于网站指纹/流量分类的**多模型并发在线评测**？（框架能力可行，论文未涉及，属推断）
 
 ---

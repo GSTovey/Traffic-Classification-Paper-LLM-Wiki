@@ -27,6 +27,7 @@ internal_citation_count: 1
 citation_count_scope: "verified normalized-title matches in parsed References; lower bound"
 citation_count_verified: "2026-10-21"
 citation_update_source: "2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traffic_with_Factorized_Decisions"
+paper_id: TP-00001
 ---
 
 # Detection of Encrypted Tunnels across Network Boundaries
@@ -108,7 +109,7 @@ In this paper we propose an effective solution to this problem based on a statis
 | 3. 模式表示 | 将每个流表示为 2 x r 矩阵 | x = (s_1,...,s_r; delta_t_1,...,delta_t_r)，r 为流中的包数减1 |
 | 4. 指纹构建 | 用直方图方法对合法流量做非参数密度估计 | 1461 x 1001 的矩阵，假设连续 (s, delta_t) 对独立 |
 | 5. 高斯平滑 | 对直方图应用 Gaussian kernel 平滑 | 解决直方图的不连续性问题，处理噪声（如 RTT 变化） |
-| 6. 异常评分 | 计算待分类流相对于指纹的 anomaly score | 公式：S = sum(epsilon / p(x_i|w_1)) / min(r, L) |
+| 6. 异常评分 | 计算待分类流相对于指纹的 anomaly score | 公式：S = sum(epsilon / p(x_i\|w_1)) / min(r, L) |
 | 7. 分类决策 | anomaly score < T 则判定为合法，否则判定为 tunneling | 最优 T = 3/8，窗口 [6, 13] |
 
 ### 4.3 模型结构或系统模块（表格形式）

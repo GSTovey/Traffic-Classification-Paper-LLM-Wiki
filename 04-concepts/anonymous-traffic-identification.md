@@ -144,7 +144,11 @@ updated: "2026-12-07"
 
 ## 2026-12-07　新入库论文
 
-- [[03-paper-notes/2026-CCS-Brewing_Under_Pressure__More_Realistic_Tor_Flow_Correlation_Considering_Low_FPRs|ESPRESSO]]（CCS 2026）。ESPRESSO 在 GTTCorr-All 的 ROC 上于候选对 FPR 10⁻⁵ 处报告 TPR 0.660（阈值协议）和 0.880（MLP 协议），该测试入口侧为转换轨迹。 PDF 第 9 页，§7.2，Fig. 7(a)。候选 `EV-20261207-0709`。
-- [[03-paper-notes/2026-CCS-Evaluating_Practical_Enumeration_and_Blocking_Attacks_on_the_Snowflake_Circumvention_System|Snowflake 韧性测量]]（CCS 2026）。Snowflake 论文在 2025 年 5–6 月 48 天有界测量中累计观测到超过 21,000 个代理 IP，涉及近 1,000 个 AS。 000 个 AS。候选 `EV-20261207-0710`。
-- [[03-paper-notes/2026-CCS-sPAR__(Somewhat)Practical_Anonymous_Router|sPAR]]（CCS 2026）。sPAR Table 5 在当前 TFHE 后端对 20/100 客户端测得每轮 251.7/6087.9 秒，13.1/318.9 秒为换用 GPU 自举算子的投影值。 PDF 第 12 页，§5.1，Table 5。候选 `EV-20261207-0707`。
-- [[03-paper-notes/2026-TIFS-IPv6_Address_Correlation_Attacks_on_Encrypted_Traffic_via_Self-Supervised_Contrastive_Learning|6Falcon]]（TIFS 2026）。6Falcon 在 D1 取 100 个标注 IPv6 地址适配、D5 测试时报告地址对 Recall 0.9134、F1 0.9201，真值依赖既有可标注子集。 PDF 第 9–10 页，§VI-A–B，Tables V–VI。候选 `EV-20261207-0714`。
+- [[03-paper-notes/2026-CCS-Brewing_Under_Pressure__More_Realistic_Tor_Flow_Correlation_Considering_Low_FPRs|ESPRESSO]]（CCS 2026）。ESPRESSO 在 GTTCorr-All 的 ROC 上于候选对 FPR 10⁻⁵ 处报告 TPR 0.660（阈值协议）和 0.880（MLP 协议），该测试入口侧为转换轨迹。 PDF 第 9 页，§7.2，Fig. 7(a)。已核验 `EV-20261207-0709`。
+- [[03-paper-notes/2026-CCS-Evaluating_Practical_Enumeration_and_Blocking_Attacks_on_the_Snowflake_Circumvention_System|Snowflake 韧性测量]]（CCS 2026）。Snowflake 论文在 2025 年 5–6 月 48 天有界测量中累计观测到超过 21,000 个代理 IP，涉及近 1,000 个 AS。见 PDF 第 1–2、4 页。已核验 `EV-20261207-0710`。
+- [[03-paper-notes/2026-CCS-sPAR__(Somewhat)Practical_Anonymous_Router|sPAR]]（CCS 2026）。sPAR Table 5 在当前 TFHE 后端对 20/100 客户端测得每轮 251.7/6087.9 秒，13.1/318.9 秒为换用 GPU 自举算子的投影值。 PDF 第 12 页，§5.1，Table 5。已核验 `EV-20261207-0707`。
+- [[03-paper-notes/2026-TIFS-IPv6_Address_Correlation_Attacks_on_Encrypted_Traffic_via_Self-Supervised_Contrastive_Learning|6Falcon]]（TIFS 2026）。6Falcon 在 D1 取 100 个标注 IPv6 地址适配、D5 测试时报告地址对 Recall 0.9134、F1 0.9201，真值依赖既有可标注子集。 PDF 第 9–10 页，§VI-A–B，Tables V–VI。已核验 `EV-20261207-0714`。
+
+## 关联研究问题与对照
+
+[[14-evaluation-protocols/vantage-pairing|观测位置与活动配对]] · [[13-datasets/nesttor-benchmark|NestTor 的确认集、背景与后采集流]] · [[00-dashboard/research-workbench|研究工作台]]

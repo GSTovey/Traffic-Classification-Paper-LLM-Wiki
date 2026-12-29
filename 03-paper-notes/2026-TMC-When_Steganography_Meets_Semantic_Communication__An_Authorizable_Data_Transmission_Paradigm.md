@@ -19,6 +19,7 @@ code: "unknown"
 relevance: low
 created: "2026-09-19"
 updated: "2026-11-20"
+paper_id: TP-00219
 ---
 
 # When Steganography Meets Semantic Communication: An Authorizable Data Transmission Paradigm
@@ -330,9 +331,9 @@ PSNR（dB）、SSIM（%）、LPIPS（越低越好）用于重建质量；隐蔽�
 
 主题相近的现有论文笔记（**未被本文引用**，仅作知识库内横向关联）：
 
-- [[2026-TIFS-HookSteg__A_Truly_Lossless_Steganography_Based_on_Process_Hooking_for_Lossy_Network_Channels]]（同属"以隐写承载隐蔽传输"，但该工作走端侧进程 Hook 路线）
-- [[2026-CS-Hiding_the_Trees_in_the_Forest__Building_Network_Covert_Channels_with_Hash-Based_Covert_Carrier_Filtering]]（网络层隐蔽信道构造，与本文的语义层隐蔽形成对照）
-- [[2025-TDSC-QuicCourier__Leveraging_the_Dynamics_of_QUIC-_Based_Website_Browsing_Behaviors_Through_Proxy_for_Covert_Communication]]（协议行为层隐蔽信道）
+- [[03-paper-notes/2026-TIFS-HookSteg__A_Truly_Lossless_Steganography_Based_on_Process_Hooking_for_Lossy_Network_Channels]]（同属"以隐写承载隐蔽传输"，但该工作走端侧进程 Hook 路线）
+- [[03-paper-notes/2026-CS-Hiding_the_Trees_in_the_Forest__Building_Network_Covert_Channels_with_Hash-Based_Covert_Carrier_Filtering]]（网络层隐蔽信道构造，与本文的语义层隐蔽形成对照）
+- [[03-paper-notes/2025-TDSC-QuicCourier__Leveraging_the_Dynamics_of_QUIC-_Based_Website_Browsing_Behaviors_Through_Proxy_for_Covert_Communication]]（协议行为层隐蔽信道）
 
 ---
 

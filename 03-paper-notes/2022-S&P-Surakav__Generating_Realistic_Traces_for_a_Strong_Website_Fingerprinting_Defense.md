@@ -21,6 +21,7 @@ related_papers: ["2020-CCS-TrafficSliver-Fighting_Website_Fingerprinting_Attacks
 kb_read_only: true
 created: "2026-06-21"
 updated: "2026-11-20"
+paper_id: TP-00103
 ---
 
 # Surakav: Generating Realistic Traces for a Strong Website Fingerprinting Defense
@@ -34,7 +35,7 @@ updated: "2026-11-20"
 | 作者 | Jiajun Gong, Wuqi Zhang, Charles Zhang (HKUST), Tao Wang (SFU) |
 | 年份 | 2022 |
 | 会议/期刊 | IEEE Symposium on Security and Privacy (S&P) 2022 |
-| 研究方向 | [[website-fingerprinting]]、[[website-fingerprinting-defense]]、[[encrypted-traffic-analysis]]、匿名网络隐私 |
+| 研究方向 | [[04-concepts/website-fingerprinting]]、[[website-fingerprinting-defense]]、[[encrypted-traffic-analysis]]、匿名网络隐私 |
 | 任务类型 | [[website-fingerprinting-defense]]、流量轨迹生成、Tor 流量保护 |
 | 方法关键词 | GAN (WGAN-div)、burst sequence 生成、trace regulation、KDE 时间间隔建模、Random Response 机制 |
 | 数据集 | Rimmer 数据集（900 类各 2500 条）、Sirinam DS_95（95 类各 1000 条）、真实 Tor 网络采集的 Tranco Top 100+60000 |
@@ -144,9 +145,9 @@ Surakav 系统分为两个阶段：
 | Step 1: 数据预处理 | cell sequence (+1/-1) | 将连续同方向 cell 合并为 burst，计算 burst 大小和 t_{o→o} | burst sequence | 降低序列长度，便于 GAN 训练 |
 | Step 2: GAN 训练 | 100 类 × 1000 条 burst sequence | WGAN-div 训练：D 更新 n_critic 次后 G 更新一次，G 损失加入 Observer 交叉熵 | 训练好的 Generator G | 生成逼真的 burst sequence |
 | Step 3: 时间分布建模 | 2500 万+ 个 t_{o→o} 样本 | FFTKDE 估计 log(t_{o→o}) 的分布 | KDE 模型 | 采样逼真的 burst 间时间间隔 |
-| Step 4: 参考 trace 采样 | 随机噪声 z + 类别标签 c | G(z||c) 生成 burst sequence，在长度 l 处截断 | 参考 trace | 作为发送模式的模板 |
+| Step 4: 参考 trace 采样 | 随机噪声 z + 类别标签 c | G(z\|\|c) 生成 burst sequence，在长度 l 处截断 | 参考 trace | 作为发送模式的模板 |
 | Step 5: 时间间隔采样 | KDE 模型 | 采样 t_Δ，取 min(t_Δ, ρ) | 本轮发送间隔 | 控制发送节奏 |
-| Step 6: Burst Adjustment | 实际缓冲 b_c^{real} + 参考 burst b_c^{fake} | 计算软边界 [⊥, ⊤] = [(1-δ)|b_fake|, (1+δ)|b_fake|] | 调整后的 burst 大小 | 在安全性和开销间平衡 |
+| Step 6: Burst Adjustment | 实际缓冲 b_c^{real} + 参考 burst b_c^{fake} | 计算软边界 [⊥, ⊤] = [(1-δ)\|b_fake\|, (1+δ)\|b_fake\|] | 调整后的 burst 大小 | 在安全性和开销间平衡 |
 | Step 7: Random Response | 代理端缓冲状态 + 概率 q | 当 b_s^{real}=0 时以概率 q 跳过发送 | 是否发送 | 减少无用虚拟数据开销 |
 | Step 8: 数据包发送 | 调整后的 burst | 按 burst 大小发送真实+虚拟包，附带消息包指示代理响应量 | 网络流量 | 完成防御流量传输 |
 
@@ -379,7 +380,7 @@ $$|b_c| = \begin{cases} \max(1, \perp), & |b_c^{real}| < \perp \\ |b_c^{real}|, 
 
 ### 9.1 相关概念
 
-- [[website-fingerprinting]] — 本文防御的核心攻击类型
+- [[04-concepts/website-fingerprinting]] — 本文防御的核心攻击类型
 - [[website-fingerprinting-defense]] — 本文所属的防御方法类别
 - [[encrypted-traffic-analysis]] — 流量分析与隐私保护的基础问题
 - [[survey-website-fingerprinting]] — WF 领域综述，可引用本文作为 GAN 防御代表

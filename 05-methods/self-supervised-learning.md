@@ -102,7 +102,7 @@ updated: "2026-12-07"
 | HyTMTC (TNSM 2026) | 2026 | 统一多模态 token 序列 + 混合 Mamba-Transformer 骨干做 MLM 掩码预训练 | 7 个公开数据集平均 F1 95.03%；统一多模态序列优于 late fusion（平均 F1 0.9089→0.9456），混合骨干优于单骨干（0.9499 vs 0.8777/0.8701），参数共享后参数 14.49M→8.20M 且 F1 反升 |
 | CipherSight (arXiv 2026) | 2026 | 记录-资源特权监督（P1，LUPI 范式）+ MRM 掩码记录建模预训练，微调期用特权语义教师 P2 做特征/逻辑蒸馏（仅训练期可见） | 特权监督收益随漂移类型而变：时移下增益几乎全部来自预训练阶段 P1（92.69→92.99 饱和），地理漂移下需两阶段 + 语义蒸馏（+1.37/+1.55 pp，约为地理漂移总体退化量的 31%）；推理仅需密文可观测元数据 |
 | Pruned Traffic Trees (arXiv 2026) | 2026 | PTT-Full 预训练用流级 NT-Xent 自监督（同流两视图为正对、宏批次其他流为负对，同流内不同包永不互为负样本） | 自监督预训练同时产出字段显著性来源并驱动三级压缩链，0.186M 参数保留 Macro-F1 0.9325、有效 GFLOPs 降 98.85%；CSTNET-TLS1.3 上 ET-BERT 在 SII 掩蔽下 F1 仅 0.7759 |
-| TDDM-Melatt (arXiv 2026) | 2026 | 外部记忆库 + 竞争门控 LSTM 在匿名化特征上做"无捷径"预训练，抑制伪特征相关性，再以类条件扩散补长尾 | 记忆-扩散框架在严格流级划分下 TLS-120class F1 0.681、延迟 <12 ms；类条件扩散是唯一统计显著的生成式增强（F1 +9.98%/+5.56%），可迁移性取决于骨干（ET-BERT +14.12% vs YaTC −6.61%） |
+| TDDM-Melatt (CCS 2026) | 2026 | 外部记忆库 + 竞争门控 LSTM 在匿名化特征上做"无捷径"预训练，抑制伪特征相关性，再以类条件扩散补长尾 | 记忆-扩散框架在严格流级划分下 TLS-120class F1 0.681、延迟 <12 ms；类条件扩散是唯一统计显著的生成式增强（F1 +9.98%/+5.56%），可迁移性取决于骨干（ET-BERT +14.12% vs YaTC −6.61%） |
 | The Colossus with Feet of Clay (arXiv 2026) | 2026 | **反例**：检验自监督/预训练字节级表征（ET-BERT/YaTC）在 PQC 协议漂移下的跨域可靠性 | 预训练表征并非天然更鲁棒：Non-PQC→Hybrid-PQC 全部退化（YaTC 1.0000→0.3582、ET-BERT 0.9316→0.6255），且方向+长度+时序的融合在任何设置下都不优于方向+长度，说明增加特征模态换不来跨域鲁棒性 |
 
 ## 9. 与其他方法的比较
@@ -134,55 +134,55 @@ updated: "2026-12-07"
 - 自监督预训练模型的安全性：如何防御预训练数据中毒攻击？
 - 不同 SSL 范式（MLM、MAE、对比学习）在流量分析中的适用边界和最优组合方式尚需系统研究
 
-- [[2025-WWW-AdvTG__An_Adversarial_Traffic_Generation_Framework_to_Deceive_DL-Based_Malicious_Traffic_Detection_Models]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2025-WWW-AdvTG__An_Adversarial_Traffic_Generation_Framework_to_Deceive_DL-Based_Malicious_Traffic_Detection_Models]]（2026 批量深度分析；证据需正文复核）
 
-- [[2025-WWW-Facing_Anomalies_Head-On__Network_Traffic_Anomaly_Detection_via_Uncertainty_Inspired_Inter-Sample_Differences]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2025-WWW-Facing_Anomalies_Head-On__Network_Traffic_Anomaly_Detection_via_Uncertainty_Inspired_Inter-Sample_Differences]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-IMC-Mind_the_Gap__Policy_vs_Reality_in_Post-Quantum_TLS_Deployment]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-IMC-Mind_the_Gap__Policy_vs_Reality_in_Post-Quantum_TLS_Deployment]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-IMC-Quantifying_the_Privacy_Implications_of_High-Fidelity_Synthetic_Network_Traffic]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-IMC-Quantifying_the_Privacy_Implications_of_High-Fidelity_Synthetic_Network_Traffic]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-IMC-Replicability__Challenging_the_Myth_of_Randomness_Patterns_in_Encrypted_Traffic]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-IMC-Replicability__Challenging_the_Myth_of_Randomness_Patterns_in_Encrypted_Traffic]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-JCN-Towards_adaptive_and_robust_website_fingerprinting_defense_with_multi-agent_deep_reinforcement_learning]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-JCN-Towards_adaptive_and_robust_website_fingerprinting_defense_with_multi-agent_deep_reinforcement_learning]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-JCS-GAN-based_Tor_obfuscated_traffic_identification_on_imbalanced_datasets]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-JCS-GAN-based_Tor_obfuscated_traffic_identification_on_imbalanced_datasets]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-JCS-PacketPatch__Practical_generation_and_deployment_of_adversarial_packets_for_byte-feature-based_encrypted_traffic_classification]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-JCS-PacketPatch__Practical_generation_and_deployment_of_adversarial_packets_for_byte-feature-based_encrypted_traffic_classification]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-JCS-Uncovering_robot_joint-level_controller_actions_from_encrypted_network _traffic__Empirical_attacks_and_information-theoretic_bounds]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-JCS-Uncovering_robot_joint-level_controller_actions_from_encrypted_network _traffic__Empirical_attacks_and_information-theoretic_bounds]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-NSDI-SPLIDT__Partitioned_Decision_Trees_for_Scalable_Stateful_Inference_at_Line_Rate]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-NSDI-SPLIDT__Partitioned_Decision_Trees_for_Scalable_Stateful_Inference_at_Line_Rate]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-TNSM-Robust_and_Invisible_Flow_Watermarking_With_Invertible_Neural_Network_for_Traffic_Tracking]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-TNSM-Robust_and_Invisible_Flow_Watermarking_With_Invertible_Neural_Network_for_Traffic_Tracking]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-TNSM-TunnelEye_An_Explainable_Framework_for_Real-Time_Detection_of_Malicious_DoH_Traffic_in_High-Speed_Backbone_Networks]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-TNSM-TunnelEye_An_Explainable_Framework_for_Real-Time_Detection_of_Malicious_DoH_Traffic_in_High-Speed_Backbone_Networks]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-USENIX-DNS_Cache_Poisoning_Like_it’s_2006]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-USENIX-DNS_Cache_Poisoning_Like_it’s_2006]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-USENIX-DaLens__Charting_DNS_Self-Amplification_Threats_at_Large]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-USENIX-DaLens__Charting_DNS_Self-Amplification_Threats_at_Large]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-USENIX-Generating_Precise_Format_Specification_for_Network_Protocols_Through_Adversarial_LLM_Interactions]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-USENIX-Generating_Precise_Format_Specification_for_Network_Protocols_Through_Adversarial_LLM_Interactions]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-WWW-Cardinality_is_Not_Enough__Super_Host_Detection_via_Segmented_Cardinality_Estimation]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-WWW-Cardinality_is_Not_Enough__Super_Host_Detection_via_Segmented_Cardinality_Estimation]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-WWW-Eclipse_Attacks_on_Ethereum’s_Peer-to-Peer_Network]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-WWW-Eclipse_Attacks_on_Ethereum’s_Peer-to-Peer_Network]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-WWW-Forge__A_Robust_Multi-tab_Website_Fingerprinting_Attack_Via_Blind_Source_Separation]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-WWW-Forge__A_Robust_Multi-tab_Website_Fingerprinting_Attack_Via_Blind_Source_Separation]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-WWW-Robust_LLM-Based_Website_Fingerprinting_under_Dynamic_Real-World_Conditions]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-WWW-Robust_LLM-Based_Website_Fingerprinting_under_Dynamic_Real-World_Conditions]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-arXiv-Despite_Instructions__Frontier_Agents_Improvise_Covert_Channels_at_Test_Time]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-arXiv-Despite_Instructions__Frontier_Agents_Improvise_Covert_Channels_at_Test_Time]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-arXiv-Exact_Second-Order_Asymptotics_in_Covert_Communication_Over_Discrete_Memoryless_Channels]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-arXiv-Exact_Second-Order_Asymptotics_in_Covert_Communication_Over_Discrete_Memoryless_Channels]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-arXiv-Feedback_Coding_Enables_Inference-Time_Covert_Agentic_Communication]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-arXiv-Feedback_Coding_Enables_Inference-Time_Covert_Agentic_Communication]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-arXiv-Improving_the_Reliability_of_Anomaly_Detection_for_Encrypted_OPC_UA_Traffic_over_Private_5G]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-arXiv-Improving_the_Reliability_of_Anomaly_Detection_for_Encrypted_OPC_UA_Traffic_over_Private_5G]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-arXiv-Secrets_in_Radio_Waves__Towards_Practical_and_Protocol-Agnostic_PHY_Information_Hiding]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-arXiv-Secrets_in_Radio_Waves__Towards_Practical_and_Protocol-Agnostic_PHY_Information_Hiding]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-arXiv-Your_Model_Is_Leaking__Covert_Information_Transfer_through_LLM_Residual_Streams]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-arXiv-Your_Model_Is_Leaking__Covert_Information_Transfer_through_LLM_Residual_Streams]]（2026 批量深度分析；证据需正文复核）
 
 
 ## 2026-11-18　新论文证据
@@ -193,5 +193,9 @@ updated: "2026-12-07"
 
 ## 2026-12-07　新入库论文
 
-- [[03-paper-notes/2026-TDSC-AURORA-ETC__Lifelong_Encrypted_Traffic_Classification_Through_Self-Supervised_Pretraining_and_AutoML-Guided_Adaptation|AURORA-ETC]]（TDSC 2026）。在 AURORA-ETC Table III 的共享表征纵向对照中，ISCX-VPN 和 ISCX-Tor 于 W24 的 macro-F1 分别为 93.8% 和 89.5%。 PDF 第 13 页，§VI-A，Table III。候选 `EV-20261207-0702`。
-- [[03-paper-notes/2026-TIFS-IPv6_Address_Correlation_Attacks_on_Encrypted_Traffic_via_Self-Supervised_Contrastive_Learning|6Falcon]]（TIFS 2026）。6Falcon 在 D1 取 100 个标注 IPv6 地址适配、D5 测试时报告地址对 Recall 0.9134、F1 0.9201，真值依赖既有可标注子集。 PDF 第 9–10 页，§VI-A–B，Tables V–VI。候选 `EV-20261207-0714`。
+- [[03-paper-notes/2026-TDSC-AURORA-ETC__Lifelong_Encrypted_Traffic_Classification_Through_Self-Supervised_Pretraining_and_AutoML-Guided_Adaptation|AURORA-ETC]]（TDSC 2026）。在 AURORA-ETC Table III 的共享表征纵向对照中，ISCX-VPN 和 ISCX-Tor 于 W24 的 macro-F1 分别为 93.8% 和 89.5%。 PDF 第 13 页，§VI-A，Table III。已核验 `EV-20261207-0702`。
+- [[03-paper-notes/2026-TIFS-IPv6_Address_Correlation_Attacks_on_Encrypted_Traffic_via_Self-Supervised_Contrastive_Learning|6Falcon]]（TIFS 2026）。6Falcon 在 D1 取 100 个标注 IPv6 地址适配、D5 测试时报告地址对 Recall 0.9134、F1 0.9201，真值依赖既有可标注子集。 PDF 第 9–10 页，§VI-A–B，Tables V–VI。已核验 `EV-20261207-0714`。
+
+## 关联研究问题与对照
+
+[[14-evaluation-protocols/matched-ablation|消融实验的可归因范围]] · [[13-datasets/cstnet-tls13|CSTNET-TLS 1.3 与 TLS-120]] · [[00-dashboard/research-workbench|研究工作台]]

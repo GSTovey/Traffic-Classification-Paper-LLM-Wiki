@@ -19,6 +19,7 @@ code: unknown
 relevance: high
 created: "2026-09-19"
 updated: "2026-09-19"
+paper_id: TP-00214
 ---
 
 # Robust Malicious Network Traffic Detection Framework With Automated Drift Detection, Identification, and Adaptation
@@ -297,8 +298,8 @@ Acc / Rec / Pre / F1（Table II、Table III）；漂移比率 DRAll / Normal / M
 
 ### 9.1 相关概念
 
-- [[malicious-traffic-detection]]：论文主任务，面向演化的攻击流量做检测与自适应。
-- [[anomaly-detection]]：漂移识别环节本质是"无标注下的异常群体发现"。
+- [[04-concepts/malicious-traffic-detection]]：论文主任务，面向演化的攻击流量做检测与自适应。
+- [[04-concepts/anomaly-detection]]：漂移识别环节本质是"无标注下的异常群体发现"。
 - [[traffic-representation-learning]]：ACLearner 的对比学习自编码器属于表征学习路线。
 
 ### 9.2 相关方法
@@ -309,8 +310,8 @@ Acc / Rec / Pre / F1（Table II、Table III）；漂移比率 DRAll / Normal / M
 
 ### 9.3 相关任务
 
-- [[malicious-traffic-detection]]：主任务。
-- [[traffic-classification]]：分类精度是本框架的基础能力（C-D1/C-D2 上 Argus F1 分别为 97.46/96.41）。
+- [[06-tasks/malicious-traffic-detection]]：主任务。
+- [[06-tasks/traffic-classification]]：分类精度是本框架的基础能力（C-D1/C-D2 上 Argus F1 分别为 97.46/96.41）。
 
 ### 9.4 可更新的综述页面
 
@@ -324,16 +325,16 @@ Acc / Rec / Pre / F1（Table II、Table III）；漂移比率 DRAll / Normal / M
 
 ### 9.6 引用的已有论文笔记
 
-- [[2019-INFOCOM-FS-Net__A_Flow_Sequence_Network_For_Encrypted_Traffic_Classification]]：作为监督基线被复现对比（参考文献 [4]）。
-- [[2021-CCS-Realtime_Robust_Malicious_Traffic_Detection_via_Frequency_Domain_Analysis]]：被引为频域检测代表工作（参考文献 [2]）。
-- [[2023-TNET-Frequency_Domain_Feature_Based_Robust_Malicious_Traffic_Detection]]：同上，参考文献 [13]。
-- [[2025-KDD-Wedjat_Detecting_Sophisticated_Evasion_Attacks_via_Real-time_Causal_Analysis]]：被引为实时因果分析检测工作（参考文献 [12]）。
-- [[2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]]：参考文献 [14]。
-- [[2020-NDSS-Flowprint__Semi-Supervised_Mobile-App_Fingerprinting_on_Encrypted_Network_Traffic]]：参考文献 [44]。
-- [[2025-CCS-Training_with_Only_1.0 ‰_Samples__Malicious_Traffic_Detection_via_Cross-Modality_Feature_Fusion]]：参考文献 [22]。
-- [[2024-CCS-Detecting_tunneled_flooding_traffic_via_deep_semantic_analysis_of_packet_length_patterns]]：参考文献 [36]。
-- [[2023-NDSS-Detecting_unknown_encrypted_malicious_traffic_in_real_time_via_flow_interaction_graph_analysis]]：参考文献 [46]。
-- [[2024-TNET-Flow_Interaction_Graph_Analysis_Unknown_Encrypted_Malicious_Traffic_Detection]]：参考文献 [41]。
+- [[03-paper-notes/2019-INFOCOM-FS-Net__A_Flow_Sequence_Network_For_Encrypted_Traffic_Classification]]：作为监督基线被复现对比（参考文献 [4]）。
+- [[03-paper-notes/2021-CCS-Realtime_Robust_Malicious_Traffic_Detection_via_Frequency_Domain_Analysis]]：被引为频域检测代表工作（参考文献 [2]）。
+- [[03-paper-notes/2023-TNET-Frequency_Domain_Feature_Based_Robust_Malicious_Traffic_Detection]]：同上，参考文献 [13]。
+- [[03-paper-notes/2025-KDD-Wedjat_Detecting_Sophisticated_Evasion_Attacks_via_Real-time_Causal_Analysis]]：被引为实时因果分析检测工作（参考文献 [12]）。
+- [[03-paper-notes/2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]]：参考文献 [14]。
+- [[03-paper-notes/2020-NDSS-Flowprint__Semi-Supervised_Mobile-App_Fingerprinting_on_Encrypted_Network_Traffic]]：参考文献 [44]。
+- [[03-paper-notes/2025-CCS-Training_with_Only_1.0 ‰_Samples__Malicious_Traffic_Detection_via_Cross-Modality_Feature_Fusion]]：参考文献 [22]。
+- [[03-paper-notes/2024-CCS-Detecting_tunneled_flooding_traffic_via_deep_semantic_analysis_of_packet_length_patterns]]：参考文献 [36]。
+- [[03-paper-notes/2023-NDSS-Detecting_unknown_encrypted_malicious_traffic_in_real_time_via_flow_interaction_graph_analysis]]：参考文献 [46]。
+- [[03-paper-notes/2024-TNET-Flow_Interaction_Graph_Analysis_Unknown_Encrypted_Malicious_Traffic_Detection]]：参考文献 [41]。
 
 ---
 

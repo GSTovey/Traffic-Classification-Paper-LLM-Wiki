@@ -19,6 +19,7 @@ code: unknown
 relevance: medium
 created: "2026-09-29"
 updated: "2026-11-20"
+paper_id: TP-00266
 ---
 
 # ODNS Clustering: Unveiling Client-Side Dependency in Open DNS Infrastructure
@@ -29,8 +30,8 @@ updated: "2026-11-20"
 | 原文标题 | ODNS Clustering: Unveiling Client-Side Dependency in Open DNS Infrastructure |
 | 年份 | 2025 |
 | 会议/期刊 | WWW |
-| PDF | [[2025-WWW-ODNS_Clustering__Unveiling_Client-Side_Dependency_in_Open_DNS_Infrastructure.pdf]] |
-| MinerU Markdown | [[2025-WWW-ODNS_Clustering__Unveiling_Client-Side_Dependency_in_Open_DNS_Infrastructure.md]] |
+| PDF | [[00-inbox/PDFs/2025-WWW-ODNS_Clustering__Unveiling_Client-Side_Dependency_in_Open_DNS_Infrastructure.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2025-WWW-ODNS_Clustering__Unveiling_Client-Side_Dependency_in_Open_DNS_Infrastructure]] |
 | 作者 | Wenhao Wu, Zhaohua Wang, Qinxin Li, Zihan Li, Yi Li, Jin Yan, Zhenyu Li |
 | DOI | [10.1145/3696410.3714834](https://doi.org/10.1145/3696410.3714834) |
 
@@ -56,7 +57,7 @@ There are over a million open DNS servers in the wild. However, not all servers 
 结果受测量时间、短期地址波动及可达性影响，归因应按服务和上游链路的论文定义。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态
@@ -224,3 +225,58 @@ Results analysis: With the cache-snooping results, we classify all servers into 
 - 当前分析等级：L2→深度补充；所有未被正文片段直接支持的判断均保留为待核验。
 
 ```
+
+## 2026-12-29　动机与叙事复核
+
+### 3.4 问题发现路径（原文复核）
+
+| 阶段 | 内容 | 证据来源 |
+| --- | --- | --- |
+| 现象观察 | 多个开放 DNS 入口可能共享上游。 | 原文问题背景，[[00-inbox/PDFs/2025-WWW-ODNS_Clustering__Unveiling_Client-Side_Dependency_in_Open_DNS_Infrastructure.pdf#page=1\|PDF 1]] |
+| 痛点提炼 | 按地址数统计会高估独立观测覆盖。 | 分析推断 |
+| 问题转化 | 按解析依赖关系重新定义分组。 | 据图 3、5，另见第 3 页图 2重构 |
+| 文献定位 | 簇反映可观测依赖，不能直接推断运营主体身份。 | 分析推断，范围限本研究 |
+
+### 3.5 科学假设形成（原文复核）
+
+| 假设 | 具体内容 | 推导依据 | 验证方式 |
+| --- | --- | --- | --- |
+| 可检验解释 | 若上游共享显著，按簇和按地址加权的结果应不同。 | 按地址数统计会高估独立观测覆盖（分析推断） | 按解析依赖关系重新定义分组 |
+
+| 假设 | 支撑范围 | 关键证据 | 位置 |
+| --- | --- | --- | --- |
+| 上述解释 | 簇反映可观测依赖，不能直接推断运营主体身份。 | 图 2 解释依赖关系，图 3 和图 5 展示聚类及簇规模分布。 | [[00-inbox/PDFs/2025-WWW-ODNS_Clustering__Unveiling_Client-Side_Dependency_in_Open_DNS_Infrastructure.pdf#page=4\|PDF 4]] 图 3、5，另见第 3 页图 2 |
+
+### 13 写作叙事与故事线分析（原文复核）
+
+#### 13.1 论文主线故事线
+
+多个开放 DNS 入口可能共享上游。按地址数统计会高估独立观测覆盖。作者的转折在于按解析依赖关系重新定义分组。以下按论证功能归纳，属于分析推断。
+
+#### 13.2 章节叙事功能
+
+| 章节 | 叙事功能 | 承担的角色 | 关键转折点 |
+| --- | --- | --- | --- |
+| 开篇 | 确定问题范围 | 评估驱动 | 多个开放 DNS 入口可能共享上游 |
+| 方法与论证 | 建立判断标准 | 填补型 | 按解析依赖关系重新定义分组 |
+| 结果与讨论 | 界定可引用范围 | 检查外推 | 簇反映可观测依赖，不能直接推断运营主体身份 |
+
+#### 13.3 Gap 展开方式
+
+| 缺口 | 具体内容 | 论证方式 | 位置 |
+| --- | --- | --- | --- |
+| 评估驱动 | 按地址数统计会高估独立观测覆盖 | 从问题条件定位比较对象 | [[00-inbox/PDFs/2025-WWW-ODNS_Clustering__Unveiling_Client-Side_Dependency_in_Open_DNS_Infrastructure.pdf#page=1\|PDF 1]]，分析推断 |
+
+#### 13.4 实验叙事方式
+
+| 实验环节 | 叙事功能 | 与主线的关系 |
+| --- | --- | --- |
+| [[00-inbox/PDFs/2025-WWW-ODNS_Clustering__Unveiling_Client-Side_Dependency_in_Open_DNS_Infrastructure.pdf#page=4\|PDF 4]] 图 3、5，另见第 3 页图 2 | 原文观察 | 图 2 解释依赖关系，图 3 和图 5 展示聚类及簇规模分布。 |
+
+#### 13.5 写作风格与可迁移写法
+
+| 维度 | 本文做法 | 可迁移的写作模式 |
+| --- | --- | --- |
+| 证据组织 | 图 3、5，另见第 3 页图 2 | 用依赖关系示意图界定统计单位，再解释规模分布。 |
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

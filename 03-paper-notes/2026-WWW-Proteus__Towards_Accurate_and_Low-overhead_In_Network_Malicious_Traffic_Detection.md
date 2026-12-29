@@ -19,6 +19,7 @@ dataset: ["UNSW-NB15", "CICIDS2017", "CICDDoS2019"]
 code: unknown
 created: "2026-08-17"
 updated: "2026-08-17"
+paper_id: TP-00171
 ---
 
 # Proteus: Towards Accurate and Low-overhead In-Network Malicious Traffic Detection
@@ -314,7 +315,7 @@ Proteus 由三步组成（Fig. 3）：Step 1 决策树切分（§4.1）——按
 
 ### 9.1 相关概念
 
-- [[malicious-traffic-detection]]
+- [[04-concepts/malicious-traffic-detection]]
 - [[encrypted-traffic-analysis]]（网内检测的加密流量背景）
 
 ### 9.2 相关方法
@@ -323,8 +324,8 @@ Proteus 由三步组成（Fig. 3）：Step 1 决策树切分（§4.1）——按
 
 ### 9.3 相关任务
 
-- [[malicious-traffic-detection]]
-- [[traffic-classification]]
+- [[06-tasks/malicious-traffic-detection]]
+- [[06-tasks/traffic-classification]]
 
 ### 9.4 可更新的综述页面
 
@@ -347,7 +348,7 @@ Proteus 由三步组成（Fig. 3）：Step 1 决策树切分（§4.1）——按
 | Fat-Tree：stage −62.7%、xbar −65.3%、TCAM −74.5%、PHV −79.4%、跳数 −79.4%、时延 −18.4% | 附录实验 | §7.2、Fig. 9/11 |
 | 两阶段优化框架优于贪心启发式：xbar −48.9%、TCAM −60.2% | 消融实验 | §7.3、Fig. 12 |
 | MILP 求解 0.13s（Internet2）/0.16s（Fat-Tree） | 可扩展性讨论 | §7.5 |
-| Algorithm 1 复杂度 O(|B|·C·|V_test|) | 复杂度分析 | §4.1、§7.4 |
+| Algorithm 1 复杂度 O(\|B\|·C·\|V_test\|) | 复杂度分析 | §4.1、§7.4 |
 | 示例：4 层树、α=80%、关键子树层 1-3 达 85%、TCAM 冲突先加深后拆分 | 设计示例 | §3（Fig. 4） |
 
 ## 11. 原始资料链接

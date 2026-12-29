@@ -19,6 +19,7 @@ code: unknown
 relevance: low
 created: "2026-09-19"
 updated: "2026-11-20"
+paper_id: TP-00216
 ---
 
 # Time-Hopping Covert Communication With Random Slots and Dispersed Energy

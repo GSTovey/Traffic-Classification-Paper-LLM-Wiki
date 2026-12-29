@@ -39,6 +39,7 @@ code: "https://github.com/jzx-bupt/TMWF"
 relevance: high
 created: "2026-06-21"
 updated: "2026-06-21"
+paper_id: TP-00108
 ---
 
 # Transformer-based Model for Multi-tab Website Fingerprinting Attack
@@ -52,8 +53,8 @@ updated: "2026-06-21"
 | 作者 | Zhaoxin Jin, Tianbo Lu (通讯), Shuang Luo, Jiaze Shang |
 | 年份 | 2023 |
 | 会议/期刊 | ACM CCS 2023 |
-| 研究方向 | [[website-fingerprinting]]、[[encrypted-traffic-analysis]]、匿名网络隐私攻击 |
-| 任务类型 | [[website-fingerprinting]]、多标签页流量分类、集合预测 |
+| 研究方向 | [[04-concepts/website-fingerprinting]]、[[encrypted-traffic-analysis]]、匿名网络隐私攻击 |
+| 任务类型 | [[06-tasks/website-fingerprinting]]、多标签页流量分类、集合预测 |
 | 方法关键词 | [[transformer]]、自注意力机制、DFNet 特征提取、tab queries、集合预测、DETR 启发 |
 | 数据集 | Walkie-Talkie、BAPM 真实数据集、Chrome 开放世界数据集（50 监控网站 + 6900+ 非监控）、Tor Browser 数据集 |
 | 是否开源 | 是（代码 + 数据集） |
@@ -436,7 +437,7 @@ Basic 指标衡量"能否识别访问了哪些网站"，Advanced 指标额外衡
 
 ### 9.1 相关概念
 
-- [[website-fingerprinting]]
+- [[04-concepts/website-fingerprinting]]
 - [[encrypted-traffic-analysis]]
 - [[transformer]]
 
@@ -450,7 +451,7 @@ Basic 指标衡量"能否识别访问了哪些网站"，Advanced 指标额外衡
 
 ### 9.3 相关任务
 
-- [[website-fingerprinting]]（网站指纹攻击）
+- [[06-tasks/website-fingerprinting]]（网站指纹攻击）
 - 多标签页网站指纹攻击（multi-tab WF）
 - 流量重叠分离（overlapping trace separation）
 

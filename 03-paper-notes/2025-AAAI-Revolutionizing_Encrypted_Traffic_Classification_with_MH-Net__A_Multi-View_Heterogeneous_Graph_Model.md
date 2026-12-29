@@ -19,6 +19,7 @@ code: "https://github.com/ViktorAxelsen/MH-Net"
 relevance: high
 created: "2026-08-17"
 updated: "2026-08-17"
+paper_id: TP-00148
 ---
 
 # Revolutionizing Encrypted Traffic Classification with MH-Net: A Multi-View Heterogeneous Graph Model
@@ -243,7 +244,7 @@ Overall Accuracy (AC) 与 Macro F1-score (F1)；以 Avg. Rank（模型在所有�
 **流级任务（Table 1）**：
 
 | 数据集 | AC | F1 | 次优（TFE-GNN/YaTC）对比 |
-|---|---|---:|---:|---|
+|---|---|---|---|
 | CIC-IoT | 0.9900 | 0.9896 | TFE-GNN 0.9699/0.9666 |
 | ISCX-Tor | 0.9886 | 0.9886 | TFE-GNN 0.9886/0.9855（AC 并列，F1 胜） |
 | ISCX-nonTor | 0.9465 | 0.9453 | YaTC 0.9579/0.9522（此处非最优，靠 Avg. Rank 胜出） |
@@ -255,7 +256,7 @@ MH-Net 流级 Avg. Rank = 1（TFE-GNN=2，YaTC=3）。
 **包级任务（Table 2）**：
 
 | 数据集 | AC | F1 | 次优（EBSNN-LSTM）对比 |
-|---|---|---:|---:|---|
+|---|---|---|---|
 | CIC-IoT | 0.9806 | 0.9800 | 0.9759/0.9819（F1 略低） |
 | ISCX-Tor | 0.9916 | 0.9917 | 0.7663/0.7183 |
 | ISCX-nonTor | 0.9156 | 0.9122 | EBSNN-LSTM 0.9519/0.9484（此处非最优） |
@@ -359,7 +360,7 @@ MH-Net 包级 Avg. Rank = 1（EBSNN-LSTM=2，EBSNN-GRU=3）。
 ### 9.1 相关概念
 
 - [[encrypted-traffic-analysis]]
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[traffic-representation-learning]]
 
 ### 9.2 相关方法
@@ -371,7 +372,7 @@ MH-Net 包级 Avg. Rank = 1（EBSNN-LSTM=2，EBSNN-GRU=3）。
 
 ### 9.3 相关任务
 
-- [[traffic-classification]]
+- [[06-tasks/traffic-classification]]
 - [[encrypted-traffic-detection]]
 - [[app-fingerprinting]]
 

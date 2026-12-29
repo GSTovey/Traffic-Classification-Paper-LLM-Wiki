@@ -19,6 +19,7 @@ code: "unknown（解析稿未给出代码仓库 URL;artifact 归档版本见 htt
 relevance: low
 created: "2026-09-19"
 updated: "2026-10-10"
+paper_id: TP-00194
 ---
 
 # Breaking the Generative Steganography Trilemma: ANStega for Optimal Capacity, Efficiency, and Security

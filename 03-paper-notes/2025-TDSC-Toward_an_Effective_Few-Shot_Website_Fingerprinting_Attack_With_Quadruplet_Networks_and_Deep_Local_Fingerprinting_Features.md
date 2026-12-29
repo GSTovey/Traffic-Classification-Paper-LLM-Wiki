@@ -46,6 +46,7 @@ code: ""
 relevance: medium
 created: "2026-06-21"
 updated: "2026-06-21"
+paper_id: TP-00127
 ---
 
 # Toward an Effective Few-Shot Website Fingerprinting Attack With Quadruplet Networks and Deep Local Fingerprinting Features
@@ -59,7 +60,7 @@ updated: "2026-06-21"
 | 作者 | Hongcheng Zou, Jinshu Su (通讯), Ziling Wei (通讯), Shuhui Chen, Chunfang Yang, Mantun Chen |
 | 年份 | 2025 |
 | 会议/期刊 | IEEE Transactions on Dependable and Secure Computing (TDSC) 2025 |
-| 研究方向 | [[website-fingerprinting]]、[[few-shot-traffic-learning]]、[[encrypted-traffic-analysis]]、匿名网络隐私攻击 |
+| 研究方向 | [[04-concepts/website-fingerprinting]]、[[few-shot-traffic-learning]]、[[encrypted-traffic-analysis]]、匿名网络隐私攻击 |
 | 任务类型 | 低数据网站指纹攻击（LDWF）、少样本分类、Tor 流量分析 |
 | 方法关键词 | [[few-shot-traffic-learning]]、四元组网络（Quadruplet Networks）、度量学习（Metric Learning）、元学习（Meta Learning）、深度局部指纹特征（DLFFs）、修改四元组损失函数、半硬采样策略 |
 | 数据集 | AWF900/AWF100/AWF775/AWF775P/AWF200（Rimmer 数据集）、Wang-CW、DF95/DF10K（Sirinam 数据集）、AWF_400K（40 万非监控网站） |
@@ -461,7 +462,7 @@ $$sim(x_i, x_j) = \sum_{m=1}^{L} top_K \{\cos(o_{im}, o_{j1}), \dots, \cos(o_{im
 
 ### 9.1 相关概念
 
-- [[website-fingerprinting]]（网站指纹攻击）
+- [[04-concepts/website-fingerprinting]]（网站指纹攻击）
 - [[few-shot-traffic-learning]]（少样本流量学习）
 - [[encrypted-traffic-analysis]]（加密流量分析）
 
@@ -475,7 +476,7 @@ $$sim(x_i, x_j) = \sum_{m=1}^{L} top_K \{\cos(o_{im}, o_{j1}), \dots, \cos(o_{im
 
 ### 9.3 相关任务
 
-- [[website-fingerprinting]]（网站指纹攻击）
+- [[06-tasks/website-fingerprinting]]（网站指纹攻击）
 - 低数据网站指纹攻击（LDWF）
 - Tor 匿名网络流量分析
 

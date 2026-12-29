@@ -137,3 +137,7 @@ Traffic Foundation Model（流量基础模型）是指借鉴 NLP/CV 领域的预
 | 论文或报告 | 关联与适用条件 |
 | --- | --- |
 | [[03-paper-notes/2025-arXiv-Versatile_yet_Efficient_Network_Traffic_Analysis__Offloading_Network_Foundation_Model_to_SmartNIC\|Nepco]] | 前 5 包局部卷积预训练模型部署在 BlueField-3。按新流到达率统计完成流数和平均/P99 分析时延。 |
+
+## 关联研究问题与对照
+
+[[15-features/token-coverage|切词与有效字节覆盖]] · [[14-evaluation-protocols/matched-ablation|消融实验的可归因范围]] · [[00-dashboard/research-workbench|研究工作台]]

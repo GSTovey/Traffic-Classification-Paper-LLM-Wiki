@@ -6,7 +6,7 @@ authors: [Hengdi Ye, Bing Shui, Jielun Wu, Yufan Zhou, Baowen Xu, Qingkai Shi]
 year: 2026
 venue: "USENIX Security 2026"
 doi: unknown
-url: unknown
+url: "https://www.usenix.org/conference/usenixsecurity26/presentation/ye"
 pdf: "00-inbox/PDFs/2026-USENIX-Generating_Precise_Format_Specification_for_Network_Protocols_Through_Adversarial_LLM_Interactions.pdf"
 mineru_md: "02-parsed-markdown/2026-USENIX-Generating_Precise_Format_Specification_for_Network_Protocols_Through_Adversarial_LLM_Interactions.md"
 status: deep-analyzed
@@ -18,7 +18,14 @@ dataset: ["BFD", "BGPv4", "BABEL", "IGMPv3", "HTTP/2", "DNS", "NTP", "SCTP"]
 code: "MIT-licensed SPAR artifact; repository URL requires PDF/Artifact page verification"
 relevance: high
 created: "2026-09-29"
-updated: "2026-10-10"
+updated: "2026-12-28"
+citation_status: "published"
+citation_key: "ye2026generating"
+publication_checked: "2026-12-28"
+publication_title: "Generating Precise Format Specification for Network Protocols Through Adversarial LLM Interactions"
+publication_container: "35th USENIX Security Symposium (USENIX Security 26)"
+pages: "4069-4088"
+paper_id: TP-00355
 ---
 
 # THE ADVANCED COMPUTING SYSTEMS ASSOCIATION
@@ -29,8 +36,8 @@ updated: "2026-10-10"
 | 原文标题 | THE ADVANCED COMPUTING SYSTEMS ASSOCIATION |
 | 年份 | 2026 |
 | 会议/期刊 | USENIX |
-| PDF | [[2026-USENIX-Generating_Precise_Format_Specification_for_Network_Protocols_Through_Adversarial_LLM_Interactions.pdf]] |
-| MinerU Markdown | [[2026-USENIX-Generating_Precise_Format_Specification_for_Network_Protocols_Through_Adversarial_LLM_Interactions.md]] |
+| PDF | [[00-inbox/PDFs/2026-USENIX-Generating_Precise_Format_Specification_for_Network_Protocols_Through_Adversarial_LLM_Interactions.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2026-USENIX-Generating_Precise_Format_Specification_for_Network_Protocols_Through_Adversarial_LLM_Interactions]] |
 
 ## 1. 一句话总结
 > 基于 MinerU 提取结果的待深读论文记录；具体贡献需结合全文核验。
@@ -53,7 +60,7 @@ This paper aims to address a significant gap in inferring pre cise format specif
 - 先核验数据来源、代码状态、划分和指标，再决定复现等级。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态
@@ -123,3 +130,58 @@ SPAR 假设树形、非递归格式；path-cover 与一次否定一个约束不�
 
 - 本笔记前部的自动入库、摘要级或待核验段落是入库时的历史快照，按规范保留以避免删除原始记录。
 - 本次新增的深度分析段落、证据记录和局限说明优先；历史段落中的“待深读/待核验”状态不代表当前分析尚未完成。
+
+## 2026-12-29　动机与叙事复核
+
+### 3.4 问题发现路径（原文复核）
+
+| 阶段 | 内容 | 证据来源 |
+| --- | --- | --- |
+| 现象观察 | 协议格式说明同时涉及字段正确性和覆盖完整性。 | 原文问题背景，[[00-inbox/PDFs/2026-USENIX-Generating_Precise_Format_Specification_for_Network_Protocols_Through_Adversarial_LLM_Interactions.pdf#page=2\|PDF 2]] |
+| 痛点提炼 | 只比较生成条目数会忽略错误字段和缺漏。 | 分析推断 |
+| 问题转化 | 在同一参考规格下分开计算精确率与召回。 | 据表 2，第 12 页表 3–5重构 |
+| 文献定位 | 协议难度与人工参考质量可能不同，汇总数不可替代各协议的分项结果。 | 分析推断，范围限本研究 |
+
+### 3.5 科学假设形成（原文复核）
+
+| 假设 | 具体内容 | 推导依据 | 验证方式 |
+| --- | --- | --- | --- |
+| 可检验解释 | 反复复核若有增量，应在相同任务与预算下改善规格质量。 | 只比较生成条目数会忽略错误字段和缺漏（分析推断） | 在同一参考规格下分开计算精确率与召回 |
+
+| 假设 | 支撑范围 | 关键证据 | 位置 |
+| --- | --- | --- | --- |
+| 上述解释 | 协议难度与人工参考质量可能不同，汇总数不可替代各协议的分项结果。 | 表 2 覆盖八种协议，表 3–4 是消融，表 5 是运行资源。 | [[00-inbox/PDFs/2026-USENIX-Generating_Precise_Format_Specification_for_Network_Protocols_Through_Adversarial_LLM_Interactions.pdf#page=11\|PDF 11]] 表 2，第 12 页表 3–5 |
+
+### 13 写作叙事与故事线分析（原文复核）
+
+#### 13.1 论文主线故事线
+
+协议格式说明同时涉及字段正确性和覆盖完整性。只比较生成条目数会忽略错误字段和缺漏。作者的转折在于在同一参考规格下分开计算精确率与召回。以下按论证功能归纳，属于分析推断。
+
+#### 13.2 章节叙事功能
+
+| 章节 | 叙事功能 | 承担的角色 | 关键转折点 |
+| --- | --- | --- | --- |
+| 开篇 | 确定问题范围 | 评估驱动 | 协议格式说明同时涉及字段正确性和覆盖完整性 |
+| 方法与论证 | 建立判断标准 | 工程型 | 在同一参考规格下分开计算精确率与召回 |
+| 结果与讨论 | 界定可引用范围 | 检查外推 | 协议难度与人工参考质量可能不同，汇总数不可替代各协议的分项结果 |
+
+#### 13.3 Gap 展开方式
+
+| 缺口 | 具体内容 | 论证方式 | 位置 |
+| --- | --- | --- | --- |
+| 评估驱动 | 只比较生成条目数会忽略错误字段和缺漏 | 从问题条件定位比较对象 | [[00-inbox/PDFs/2026-USENIX-Generating_Precise_Format_Specification_for_Network_Protocols_Through_Adversarial_LLM_Interactions.pdf#page=2\|PDF 2]]，分析推断 |
+
+#### 13.4 实验叙事方式
+
+| 实验环节 | 叙事功能 | 与主线的关系 |
+| --- | --- | --- |
+| [[00-inbox/PDFs/2026-USENIX-Generating_Precise_Format_Specification_for_Network_Protocols_Through_Adversarial_LLM_Interactions.pdf#page=11\|PDF 11]] 表 2，第 12 页表 3–5 | 原文观察 | 表 2 覆盖八种协议，表 3–4 是消融，表 5 是运行资源。 |
+
+#### 13.5 写作风格与可迁移写法
+
+| 维度 | 本文做法 | 可迁移的写作模式 |
+| --- | --- | --- |
+| 证据组织 | 表 2，第 12 页表 3–5 | 原 §8.5 从参考规格比较进入模块消融，最后报告耗时和成本。 |
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

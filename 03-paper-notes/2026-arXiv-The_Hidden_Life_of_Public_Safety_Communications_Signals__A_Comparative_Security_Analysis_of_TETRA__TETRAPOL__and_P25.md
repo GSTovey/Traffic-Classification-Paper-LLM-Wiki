@@ -4,9 +4,9 @@ title_original: "The Hidden Life of Public Safety Communications Signals: A Comp
 title_cn: "公共安全通信信号的隐秘生活：TETRA、TETRAPOL 与 P25 的比较安全分析"
 authors: [Larry Hernandez, Sergey Bratus]
 year: 2026
-venue: "arXiv 2026"
-doi: "unknown"
-url: "https://arxiv.org/abs/2608.05247"
+venue: "arXiv"
+doi: "10.48550/arXiv.2608.05247"
+url: "https://arxiv.org/abs/2608.05247v1"
 pdf: "00-inbox/PDFs/2026-arXiv-The_Hidden_Life_of_Public_Safety_Communications_Signals__A_Comparative_Security_Analysis_of_TETRA__TETRAPOL__and_P25.pdf"
 mineru_md: "02-parsed-markdown/2026-arXiv-The_Hidden_Life_of_Public_Safety_Communications_Signals__A_Comparative_Security_Analysis_of_TETRA__TETRAPOL__and_P25.md"
 status: processed
@@ -18,7 +18,12 @@ dataset: ["TETRA 单部署语料（>1,600 万记录 / 36.25h）", "TETRAPOL 单�
 code: "unknown"
 relevance: low
 created: "2026-09-19"
-updated: "2026-11-20"
+updated: "2026-12-28"
+citation_status: "preprint"
+citation_key: "hernandez2026hidden"
+publication_checked: "2026-12-28"
+archived_preprint_url: "https://arxiv.org/abs/2608.05247v1"
+paper_id: TP-00259
 ---
 
 # The Hidden Life of Public Safety Communications Signals: A Comparative Security Analysis of TETRA, TETRAPOL, and P25

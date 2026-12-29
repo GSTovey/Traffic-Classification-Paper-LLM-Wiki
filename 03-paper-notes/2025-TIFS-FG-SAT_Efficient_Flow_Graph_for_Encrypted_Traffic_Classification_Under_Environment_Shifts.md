@@ -19,6 +19,7 @@ code: unknown
 relevance: high
 created: "2026-05-27"
 updated: "2026-05-27"
+paper_id: TP-00035
 ---
 
 # FG-SAT: Efficient Flow Graph for Encrypted Traffic Classification Under Environment Shifts
@@ -431,11 +432,11 @@ APP-SHIFTS 数据集统计：
 
 ### 9.6 论文交叉引用
 
-- [[2023-NDSS-Detecting_unknown_encrypted_malicious_traffic_in_real_time_via_flow_interaction_graph_analysis]] — Flow Interaction Graph，与本文 Flow Graph 构建思路相关
-- [[2021-TIFS-Accurate_Decentralized_Application_Identification_via_Encrypted_Traffic_Analysis_Using_Graph_Neural_Networks]] — GNN 用于加密流量分类的早期工作
-- [[2026-TIFS-MT-DEGCL_Multi-Task_Encrypted_Traffic_Classification_With_Dual_Embedding_and_Graph_Contrastive_Learning]] — MT-DEGCL，同为图结构流量分类方法
-- [[2026-TIFS-End-to-End_Open-Set_Semi-Supervised_Learning_for_Fine-Grained_Encrypted_Traffic_Classification]] — FEC-OSL，同为环境偏移/开放集场景
-- [[2025-TIFS-Bottom_Aggregating_Top_Separating_An_Aggregator_and_Separator_Network_for_Encrypted_Traffic_Understanding]] — ASNet，同为 Transformer-based 流量分类
+- [[03-paper-notes/2023-NDSS-Detecting_unknown_encrypted_malicious_traffic_in_real_time_via_flow_interaction_graph_analysis]] — Flow Interaction Graph，与本文 Flow Graph 构建思路相关
+- [[03-paper-notes/2021-TIFS-Accurate_Decentralized_Application_Identification_via_Encrypted_Traffic_Analysis_Using_Graph_Neural_Networks]] — GNN 用于加密流量分类的早期工作
+- [[03-paper-notes/2026-TIFS-MT-DEGCL_Multi-Task_Encrypted_Traffic_Classification_With_Dual_Embedding_and_Graph_Contrastive_Learning]] — MT-DEGCL，同为图结构流量分类方法
+- [[03-paper-notes/2026-TIFS-End-to-End_Open-Set_Semi-Supervised_Learning_for_Fine-Grained_Encrypted_Traffic_Classification]] — FEC-OSL，同为环境偏移/开放集场景
+- [[03-paper-notes/2025-TIFS-Bottom_Aggregating_Top_Separating_An_Aggregator_and_Separator_Network_for_Encrypted_Traffic_Understanding]] — ASNet，同为 Transformer-based 流量分类
 
 ## 10. 证据记录（表格形式）
 
@@ -520,3 +521,11 @@ APP-SHIFTS 数据集统计：
 | 效率叙事 | 用"0.03% of ET-BERT"的极端对比 | 极端数字驱动的效率论证 |
 | 实验设计 | 自采 APP-SHIFTS 数据集 + 人工偏移因子 | 可控偏移实验的设计范式 |
 | 最值得借鉴的写法 | "transport layer mechanisms produce more stable patterns than content features" — 从协议栈层次提炼不变性 | 不变性发现（invariance discovery）叙事 |
+
+## 2026-12-28　跨论文机制对读
+
+以下为复核建议，比较范围以链接的原表为准。
+
+- **环境留出**。本篇 [[00-inbox/PDFs/2025-TIFS-FG-SAT_Efficient_Flow_Graph_for_Encrypted_Traffic_Classification_Under_Environment_Shifts.pdf#page=8|p. 8]] 与 [[03-paper-notes/2025-CCS-Training_Robust_Classifiers_for_Classifying_Encrypted_Traffic_under_Dynamic_Network_Conditions|MetaTraffic]] [[00-inbox/PDFs/2025-CCS-Training_Robust_Classifiers_for_Classifying_Encrypted_Traffic_under_Dynamic_Network_Conditions.pdf#page=8|p. 8]]。一个通过变化因素划分，一个在多路径重放。重放减少业务变化，独立业务泛化仍需另留父流。 [[environment-holdout]]
+
+[[14-evaluation-protocols/environment-holdout|环境混杂与留出]] · [[09-claims/mechanism-comparisons|机制对读索引]]

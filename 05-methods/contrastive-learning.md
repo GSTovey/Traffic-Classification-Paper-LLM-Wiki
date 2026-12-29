@@ -88,9 +88,9 @@ Contrastive Learning（对比学习）是一种表示学习范式，其核心思
 | GCLC (TIFS 2026) | 2026 | 流量交互图上用 GraphSN 编码 + 监督对比损失与中心感知损失联合训练（L = L_supcon + η·L_center），再以 Mahalanobis 距离 + eigengap 谱聚类发现新类 | 闭世界 AC 96.84%（次优 FG-Net 93.67%），开放世界移除 3 类后新类识别 ACC 95.02%（Velatin 83.67%）；损失消融 SupCon-only 90.41 → 双损失合用 93.42 |
 | Argus (TIFS 2026) | 2026 | 对比学习自编码器（L = λr·Lr + λc·Lc，拉近同源、推远异源并保留 margin，CICIDD 上 λc=10/λr=0.01）学紧凑表征，其类条件重建损失分布用于细粒度漂移检测 | 极端概念漂移下 F1 保持 88.22%（监督式 FS-Net/ACID 崩至 31.55%/24.92%），跨子集波动仅 9.24%；"特征空间聚类 ∩ 物理空间宿主交互图"双空间一致性使漂移样本恶意性识别准确率 >97% |
 | Chameleon (arXiv 2026) | 2026 | —（方法本体为 many-to-many 随机流量变形，未使用对比学习；评测侧纳入 Holmes 早期阶段攻击与 DAAE 配对 trace 恢复攻击） | 揭示"对对抗训练鲁棒 ≠ 对防御感知自编码器鲁棒"：DAAE 复原后 Palette/Adaptive Tamaraw 的攻击 F1 从 7.76%/13.58% 回升到 83.67%/86.44%，而 Chameleon 把 DF/RF 限制在 23.86%/35.19% |
-| PERO (arXiv 2026) | 2026 | —（方法为 CVaR 式尾部样本选择性后训练，不含对比学习损失；以预训练骨干 ET-BERT/YaTC 为对象） | 轻量代理筛选 top-B 高损失样本后，USTC-TFC 上 F1_0.9 达 87.63%（MC-CVaR 75.73%、ERM 31.29%），GPU 显存 26.18→11.75 GB（−55.1%）、每轮 1.568→0.826 s |
+| PERO (CIKM 2026) | 2026 | —（方法为 CVaR 式尾部样本选择性后训练，不含对比学习损失；以预训练骨干 ET-BERT/YaTC 为对象） | 轻量代理筛选 top-B 高损失样本后，USTC-TFC 上 F1_0.9 达 87.63%（MC-CVaR 75.73%、ERM 31.29%），GPU 显存 26.18→11.75 GB（−55.1%）、每轮 1.568→0.826 s |
 | Pruned Traffic Trees (PTT) (arXiv 2026) | 2026 | 流级自监督对比（NT-Xent）：同流的两视图为正对、宏批次内其他流为负对，同流内不同包永不互为负样本 | 把压缩单元从权重换成协议树图：PTT-Lite 以 0.186M/0.481M 参数保留 Macro-F1 0.9325/0.9136，有效 GFLOPs 降 98.85%/98.78%、CPU 加速 8.75×/8.46×，超 GAT 0.0663/0.0821 |
-| Understanding the Privacy-Preserving Potential of HTTP/2 (arXiv 2026) | 2026 | —（防御本体为 HTTP/2 协议原语；评测攻击者之一 Holmes 的早期阶段采用对比学习） | 提出统一评测蓝图 BBQ：照搬 Tor 防御在 HTTP/2 上效果强依赖数据集；新防御 H2PC 在五个数据集保持攻击者 Macro-F1 ≤ 0.70 且 K* ≥ 7.3，延迟开销比 CL-Tamaraw 低 55–98%，H2PS 仅 1st-party 部署即达 K* ≥ 13.2 |
+| Understanding the Privacy-Preserving Potential of HTTP/2 (CCS 2026) | 2026 | —（防御本体为 HTTP/2 协议原语；评测攻击者之一 Holmes 的早期阶段采用对比学习） | 提出统一评测蓝图 BBQ：照搬 Tor 防御在 HTTP/2 上效果强依赖数据集；新防御 H2PC 在五个数据集保持攻击者 Macro-F1 ≤ 0.70 且 K* ≥ 7.3，延迟开销比 CL-Tamaraw 低 55–98%，H2PS 仅 1st-party 部署即达 K* ≥ 13.2 |
 
 ## 9. 与其他方法的比较
 
@@ -138,4 +138,8 @@ HAD 的训练距离、DHOR 的有监督嵌入邻域、DHBCorr 的匹配距离服
 
 ## 2026-12-07　新入库论文
 
-- [[03-paper-notes/2026-TIFS-IPv6_Address_Correlation_Attacks_on_Encrypted_Traffic_via_Self-Supervised_Contrastive_Learning|6Falcon]]（TIFS 2026）。6Falcon 在 D1 取 100 个标注 IPv6 地址适配、D5 测试时报告地址对 Recall 0.9134、F1 0.9201，真值依赖既有可标注子集。 PDF 第 9–10 页，§VI-A–B，Tables V–VI。候选 `EV-20261207-0714`。
+- [[03-paper-notes/2026-TIFS-IPv6_Address_Correlation_Attacks_on_Encrypted_Traffic_via_Self-Supervised_Contrastive_Learning|6Falcon]]（TIFS 2026）。6Falcon 在 D1 取 100 个标注 IPv6 地址适配、D5 测试时报告地址对 Recall 0.9134、F1 0.9201，真值依赖既有可标注子集。 PDF 第 9–10 页，§VI-A–B，Tables V–VI。已核验 `EV-20261207-0714`。
+
+## 关联研究问题与对照
+
+[[14-evaluation-protocols/split-independence|划分单位、预测单位与样本独立性]] · [[14-evaluation-protocols/environment-holdout|环境混杂与留出]] · [[00-dashboard/research-workbench|研究工作台]]

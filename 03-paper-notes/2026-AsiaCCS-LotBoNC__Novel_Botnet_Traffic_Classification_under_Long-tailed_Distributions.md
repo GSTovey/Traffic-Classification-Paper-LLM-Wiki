@@ -19,6 +19,7 @@ code: "https://github.com/watsonhuhpi/LotBoNC"
 relevance: high
 created: "2026-09-19"
 updated: "2026-09-19"
+paper_id: TP-00180
 ---
 
 # LotBoNC: Novel Botnet Traffic Classification under Long-tailed Distributions
@@ -300,9 +301,9 @@ Overall / Labelled / Unlabelled-Aware / Unlabelled-Agnostic 四项准确率（%�
 
 ### 9.1 相关概念
 
-- [[malicious-traffic-detection]]
+- [[04-concepts/malicious-traffic-detection]]
 - [[encrypted-traffic-analysis]]
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[traffic-representation-learning]]
 
 ### 9.2 相关方法
@@ -313,8 +314,8 @@ Overall / Labelled / Unlabelled-Aware / Unlabelled-Agnostic 四项准确率（%�
 
 ### 9.3 相关任务
 
-- [[malicious-traffic-detection]]
-- [[traffic-classification]]
+- [[06-tasks/malicious-traffic-detection]]
+- [[06-tasks/traffic-classification]]
 
 ### 9.4 可更新的综述页面
 
@@ -329,11 +330,11 @@ Overall / Labelled / Unlabelled-Aware / Unlabelled-Agnostic 四项准确率（%�
 
 ### 9.6 相关论文笔记（KB 已有）
 
-- [[2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]]（基线之一，ref [37]）
-- [[2024-ICNP-NetMamba__Efficient_Network_Traffic_Classification_via_Pre-training_Unidirectional_Mamba]]（基线之一，ref [61]）
-- [[2023-AAAI-Yet_Another_Traffic_Classifier_a_Masked_Autoencoder_Based_Traffic_Transformer_With_Multi-level_Flow_Representation]]（burst 级 tokenization 的设计参照，ref [72]）
-- [[2025-S&P-TrafficFormer_An_Efficient_Pre-trained_Model_for_Traffic_Data]]（预训练流量模型引用，ref [74]）
-- [[2022-TBD-Identification_of_Encrypted_Traffic_Through_Attention_Mechanism_Based_Long_Short_Term_Memory]]（LSTM-Att 基线，ref [70]）
+- [[03-paper-notes/2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]]（基线之一，ref [37]）
+- [[03-paper-notes/2024-ICNP-NetMamba__Efficient_Network_Traffic_Classification_via_Pre-training_Unidirectional_Mamba]]（基线之一，ref [61]）
+- [[03-paper-notes/2023-AAAI-Yet_Another_Traffic_Classifier_a_Masked_Autoencoder_Based_Traffic_Transformer_With_Multi-level_Flow_Representation]]（burst 级 tokenization 的设计参照，ref [72]）
+- [[03-paper-notes/2025-S&P-TrafficFormer_An_Efficient_Pre-trained_Model_for_Traffic_Data]]（预训练流量模型引用，ref [74]）
+- [[03-paper-notes/2022-TBD-Identification_of_Encrypted_Traffic_Through_Attention_Mechanism_Based_Long_Short_Term_Memory]]（LSTM-Att 基线，ref [70]）
 
 ---
 

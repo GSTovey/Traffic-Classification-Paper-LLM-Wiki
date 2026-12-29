@@ -23,6 +23,7 @@ deep_analysis_verified: "2026-11-03"
 deep_analysis_sources: ["03-paper-notes/2026-USENIX-Towards_Practical_Few-shot_Multi-tab_Website_Fingerprinting.md", "02-parsed-markdown/2026-USENIX-Towards_Practical_Few-shot_Multi-tab_Website_Fingerprinting.md"]
 evidence_audit: "source-linked; existing numerical claims remain subject to source-location review"
 pages: "3083--3102"
+paper_id: TP-00237
 ---
 
 # Towards Practical Few-shot Multi-tab Website Fingerprinting
@@ -77,11 +78,11 @@ pages: "3083--3102"
 
 | 方向 | 代表工作 | 局限 |
 |---|---|---|
-| 单标签页少样本 WF（metric-based） | Triplet/Quadruplet 系（[[2025-TDSC-Toward_an_Effective_Few-Shot_Website_Fingerprinting_Attack_With_Quadruplet_Networks_and_Deep_Local_Fingerprinting_Features]]）、分布校准（[[2025-TDSC-Few-Shot_Website_Fingerprinting_With_Distribution_Calibration]]）、DQF、MMD | 依赖全局一致的嵌入几何；混合 trace 落在所有单类原型之外；若为每种网站组合定义原型则组合数 C(N,T) 爆炸（Fig.1） |
+| 单标签页少样本 WF（metric-based） | Triplet/Quadruplet 系（[[03-paper-notes/2025-TDSC-Toward_an_Effective_Few-Shot_Website_Fingerprinting_Attack_With_Quadruplet_Networks_and_Deep_Local_Fingerprinting_Features]]）、分布校准（[[03-paper-notes/2025-TDSC-Few-Shot_Website_Fingerprinting_With_Distribution_Calibration]]）、DQF、MMD | 依赖全局一致的嵌入几何；混合 trace 落在所有单类原型之外；若为每种网站组合定义原型则组合数 C(N,T) 爆炸（Fig.1） |
 | 单标签页少样本 WF（optimization-based） | MAML 类 meta-bias 学习（Chen et al. [7]） | support（单标签页）与 query（多标签页）分布差异大，少量梯度步难以弥合；混合 trace 内多源证据共存使更新不稳定（§2.2） |
-| 多标签页 WF（全监督） | TMWF（[[2023-CCS-Transformer-based_Model_for_Multi-tab_Website_Fingerprinting_Attack]]）、BAPM | 无少样本能力；TMWF 未充分处理 tab-unknown 设置；依赖固定最大标签页数（默认 6）等结构性假设（§2.1, §5.2, Table 1） |
-| 多标签页 + 新类上线 | ARES（[[2026-TON-Toward_Robust_Multi-Tab_Website_Fingerprinting]]） | one-vs-all 需要为每个监控类维护独立二分类器，模型维护成本随监控集线性增长，且仍需非平凡的训练样本（§2.1, §5.10） |
-| 多标签页少样本 | FMWF（[[2025-WWW-Beyond_Single_Tabs__A_Transformative_Few-Shot_Approach_to_Multi-Tab_Website_Fingerprinting_Attacks]]） | 基于数据增强 + 迁移学习，缺乏面向多标签页场景的针对性设计，实验中被显著拉开（§2.1, §5.3） |
+| 多标签页 WF（全监督） | TMWF（[[03-paper-notes/2023-CCS-Transformer-based_Model_for_Multi-tab_Website_Fingerprinting_Attack]]）、BAPM | 无少样本能力；TMWF 未充分处理 tab-unknown 设置；依赖固定最大标签页数（默认 6）等结构性假设（§2.1, §5.2, Table 1） |
+| 多标签页 + 新类上线 | ARES（[[03-paper-notes/2026-TON-Toward_Robust_Multi-Tab_Website_Fingerprinting]]） | one-vs-all 需要为每个监控类维护独立二分类器，模型维护成本随监控集线性增长，且仍需非平凡的训练样本（§2.1, §5.10） |
+| 多标签页少样本 | FMWF（[[03-paper-notes/2025-WWW-Beyond_Single_Tabs__A_Transformative_Few-Shot_Approach_to_Multi-Tab_Website_Fingerprinting_Attacks]]） | 基于数据增强 + 迁移学习，缺乏面向多标签页场景的针对性设计，实验中被显著拉开（§2.1, §5.3） |
 
 ### 3.3 论文的研究假设或核心直觉
 
@@ -186,10 +187,10 @@ MMF 以 episodic 方式训练，每个 episode 的输入是"一条混合多标�
 | 方法 | 范式 | 多标签页 | 少样本 | tab 数未知 | 主要短板（本文实测口径） |
 |---|---|---|---|---|---|
 | BAPM（Guan et al. [18]，ACSAC 2021） | block attention profiling | ✓ | ✗ | ✗ | 少样本下 Novel P@k 最低（5-shot/5-tab 0.2460），且存在严重 base 类遗忘（§5.3） |
-| DF（[[2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]]） | 1D CNN 端到端 | ✗ | ✗ | ✗ | 单标签页方法；其编码器设计被 MMF 继承（trace encoder 的 DF 风格） |
-| TMWF（[[2023-CCS-Transformer-based_Model_for_Multi-tab_Website_Fingerprinting_Attack]]） | Transformer 多标签页分类 | ✓ | ✗ | ✗ | 固定最大 tab 数 6；无少样本能力，Novel P@k 0.055–0.317（Table 5/7） |
-| FMWF（[[2025-WWW-Beyond_Single_Tabs__A_Transformative_Few-Shot_Approach_to_Multi-Tab_Website_Fingerprinting_Attacks]]） | 数据增强 + 迁移 | ✓ | ✓ | ✗ | Novel P@k 0.06–0.19（Table 5/6）；论文指其缺乏多标签页针对性设计 |
-| ARES（[[2026-TON-Toward_Robust_Multi-Tab_Website_Fingerprinting]]） | one-vs-all 逐类二分类 | ✓ | ✗（需非平凡样本） | ✓ | CW 强（3-tab AUC 0.9887），但少样本 Novel P@k 0.1343–0.3918；维护成本随监控集线性增长；防御下 Novel P@k <0.25（§5.6, §5.10） |
+| DF（[[03-paper-notes/2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]]） | 1D CNN 端到端 | ✗ | ✗ | ✗ | 单标签页方法；其编码器设计被 MMF 继承（trace encoder 的 DF 风格） |
+| TMWF（[[03-paper-notes/2023-CCS-Transformer-based_Model_for_Multi-tab_Website_Fingerprinting_Attack]]） | Transformer 多标签页分类 | ✓ | ✗ | ✗ | 固定最大 tab 数 6；无少样本能力，Novel P@k 0.055–0.317（Table 5/7） |
+| FMWF（[[03-paper-notes/2025-WWW-Beyond_Single_Tabs__A_Transformative_Few-Shot_Approach_to_Multi-Tab_Website_Fingerprinting_Attacks]]） | 数据增强 + 迁移 | ✓ | ✓ | ✗ | Novel P@k 0.06–0.19（Table 5/6）；论文指其缺乏多标签页针对性设计 |
+| ARES（[[03-paper-notes/2026-TON-Toward_Robust_Multi-Tab_Website_Fingerprinting]]） | one-vs-all 逐类二分类 | ✓ | ✗（需非平凡样本） | ✓ | CW 强（3-tab AUC 0.9887），但少样本 Novel P@k 0.1343–0.3918；维护成本随监控集线性增长；防御下 Novel P@k <0.25（§5.6, §5.10） |
 | **MMF（本文）** | support 引导存在性检测 | ✓ | ✓ | ✓ | 唯一四项能力齐备（Table 1）；少样本与开放世界全面领先，但重加权计算随监控集增长（§6） |
 
 ### 5.3 定位分析
@@ -204,7 +205,7 @@ Table 1 用四列能力矩阵给出定位：DF/BAPM/MMD/NetCLR/DQF 全部或部�
 
 - 实现：PyTorch（§5.1）。关键超参（Table 2）：query 长度 $L_q$=20000、support 长度 $L_s$=10000、每类 shots K=5、输入 2 通道（direction, mask）、输出通道 D=256、DF blocks=4、Top-m self-attn 层数 L=2、cross-class attn 层数 L_x=2、dropout 0.15、Adam、lr 5e-5、weight decay 1e-4。
 - 自采集数据：50 个热门网站；对 {3,4,5} 每种 tab 数随机生成 20,000 个组合、每组合访问 3 次；另采集每站 30 次单标签页访问作为 support 来源；采集跨约 2 个月、服务器位于新加坡（§5.1）。扩展集：另选 25 个网站，每站仅 25 组合 × 20 次访问，构造数据受限场景（§5.1）。
-- 合成基准：基于 WFlib 单标签页数据（[[2024-CCS-Robust_and_reliable_early-stage_website_fingerprinting_attacks_via_spatial-temporal_distribution_analysis]]）合成 60 个 base 类的多标签页 trace；防御版用 WTF-PAD 与 Front（[[2020-USENIX-Zero-delay_Lightweight_Defenses_against_Website_Fingerprinting]]）；30 个 novel 网站仅合成少量样本（每条含 1 个 novel + 若干 base，novel 在 query pool 中恰好出现 K 次）；默认 $r_{\max}=0.4$（§5.1）。
+- 合成基准：基于 WFlib 单标签页数据（[[03-paper-notes/2024-CCS-Robust_and_reliable_early-stage_website_fingerprinting_attacks_via_spatial-temporal_distribution_analysis]]）合成 60 个 base 类的多标签页 trace；防御版用 WTF-PAD 与 Front（[[03-paper-notes/2020-USENIX-Zero-delay_Lightweight_Defenses_against_Website_Fingerprinting]]）；30 个 novel 网站仅合成少量样本（每条含 1 个 novel + 若干 base，novel 在 query pool 中恰好出现 K 次）；默认 $r_{\max}=0.4$（§5.1）。
 - 合成算法：基于 TMWF mixer 改进——去掉严格重叠约束、允许完全包含（§5.1, §5.8）。划分：base 训练 8:2；few-shot 阶段测试集为训练集 5 倍以稳定评估（附录 A.1）。
 - 采集环境（Table 10）：Ubuntu 22.04 Docker、Tor Browser 13.5（标准安全级）、Selenium + Geckodriver、tcpdump、Xvfb 无头、默认 Tor 电路；每次采集用全新浏览器 profile 保证统计独立，抓包仅过滤 TCP，截图校验页面加载成功后保留（附录 A.2）。
 - 指标（式 14–17）：macro ROC-AUC、P@k（按 query 排名取 top-$k_i$）、Novel P@k（只在 novel 类上算精度）、Novel R@k。
@@ -303,7 +304,7 @@ Table 1 用四列能力矩阵给出定位：DF/BAPM/MMD/NetCLR/DQF 全部或部�
 
 ### 9.1 相关概念
 
-- [[website-fingerprinting]] — 论文主问题域（Tor 加密流量上的网站识别）
+- [[04-concepts/website-fingerprinting]] — 论文主问题域（Tor 加密流量上的网站识别）
 - [[few-shot-traffic-learning]] — 支撑集引导、episodic meta-learning、novel-class onboarding 均属此概念
 - [[encrypted-traffic-analysis]] — 威胁模型底层：被动观测 Tor 客户端到入口节点的加密流量元数据
 
@@ -315,7 +316,7 @@ Table 1 用四列能力矩阵给出定位：DF/BAPM/MMD/NetCLR/DQF 全部或部�
 
 ### 9.3 相关任务
 
-- [[website-fingerprinting]] — 任务页同名概念；本文为多标签页 + 少样本变体，无更细任务页
+- [[06-tasks/website-fingerprinting]] — 任务页同名概念；本文为多标签页 + 少样本变体，无更细任务页
 
 ### 9.4 可更新的综述页面
 
@@ -433,5 +434,5 @@ WF 的实用化障碍被作者重新定义为"维护成本"：网站会变、监
 - **复核范围**：按 L3 深度分析要求核对方法动机、输入→处理→输出、公式/算法、方法对比、实验设计与指标、局限性、复现条件和迁移价值；详细内容保留在本文 §3–§13。
 - **证据基线**：本文现有分析与 `02-parsed-markdown/2026-USENIX-Towards_Practical_Few-shot_Multi-tab_Website_Fingerprinting.md` 配对使用；未在 MinerU 原文中明确的内容继续标为“论文未明确说明”，不补造代码、数据划分或额外结果。
 - **证据边界**：本次更新只提升分析等级、补充可追溯入口并同步索引；本文已有数字和作者结论仍以 MinerU 原文定位为准，不自动升级为领域共识。
-- **知识层入口**：[[website-fingerprinting]]、[[few-shot-traffic-learning]]、[[encrypted-traffic-analysis]]、[[convolutional-network]]、[[transformer]]、[[pre-training-finetuning]]、[[survey-website-fingerprinting]]、[[survey-few-shot-learning]]、[[method-comparison-table]]、[[dataset-comparison-table]]
+- **知识层入口**：[[04-concepts/website-fingerprinting]]、[[few-shot-traffic-learning]]、[[encrypted-traffic-analysis]]、[[convolutional-network]]、[[transformer]]、[[pre-training-finetuning]]、[[survey-website-fingerprinting]]、[[survey-few-shot-learning]]、[[method-comparison-table]]、[[dataset-comparison-table]]
 - **状态**：`status: deep-analyzed`，`reading_level: L3`；如需把单条结论写入 Claims 或研究前沿，须另行完成来源定位、条件核验和反证检查。

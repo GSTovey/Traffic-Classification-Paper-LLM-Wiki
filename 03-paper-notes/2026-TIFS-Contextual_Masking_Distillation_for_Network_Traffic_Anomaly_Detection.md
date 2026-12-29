@@ -19,6 +19,7 @@ code: "https://github.com/ikun0124/ConMD"
 relevance: high
 created: "2026-08-17"
 updated: "2026-08-17"
+paper_id: TP-00165
 ---
 
 # Contextual Masking Distillation for Network Traffic Anomaly Detection
@@ -226,7 +227,7 @@ AUC、Accuracy (ACC)、Macro F1、Precision (Pre)、Recall (Rec)；类别级实�
 **主结果（Table I，最优加粗、次优下划线）**：
 
 | 任务/数据集 | 指标 | 本文方法（ConMD） | 最优对比方法 | 提升 | 说明 |
-|---|---|---|---:|---:|---:|---|
+|---|---|---|---|---|---|
 | DataCon2020 | AUC | 86.03±0.1 | MFAD 83.16±1.9 | +2.8% | 对比方法中蒸馏类（STFPM 82.37）次之 |
 | DataCon2020 | F1 | 82.90±0.1 | STFPM 80.93±1.7 | +1.97 | — |
 | CIC-IDS2017 | AUC | 94.43±0.1 | MMR 89.26±1.2 | +5.1% | 提升幅度最大的场景 |
@@ -326,8 +327,8 @@ AUC、Accuracy (ACC)、Macro F1、Precision (Pre)、Recall (Rec)；类别级实�
 
 ### 9.1 相关概念
 
-- [[malicious-traffic-detection]] - 恶意流量检测（加密恶意流量是评估主体）
-- [[anomaly-detection]] - 异常检测（零正样本设定）
+- [[04-concepts/malicious-traffic-detection]] - 恶意流量检测（加密恶意流量是评估主体）
+- [[04-concepts/anomaly-detection]] - 异常检测（零正样本设定）
 - [[encrypted-traffic-analysis]] - 加密流量分析（加密导致重建失效的根因）
 - [[traffic-representation-learning]] - 流量表示学习（流级图像化表示）
 
@@ -340,10 +341,10 @@ AUC、Accuracy (ACC)、Macro F1、Precision (Pre)、Recall (Rec)；类别级实�
 
 ### 9.3 相关任务
 
-- [[anomaly-detection]] - 网络流量异常检测
-- [[malicious-traffic-detection]] - 恶意流量检测
+- [[06-tasks/anomaly-detection]] - 网络流量异常检测
+- [[06-tasks/malicious-traffic-detection]] - 恶意流量检测
 - [[encrypted-traffic-detection]] - 加密流量检测
-- [[traffic-classification]] - 流量分类（教师微调任务）
+- [[06-tasks/traffic-classification]] - 流量分类（教师微调任务）
 
 ### 9.4 可更新的综述页面
 

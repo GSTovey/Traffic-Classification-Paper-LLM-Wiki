@@ -28,6 +28,7 @@ internal_citation_count: 12
 citation_count_scope: "verified normalized-title matches in parsed References; lower bound"
 citation_count_verified: "2026-10-21"
 citation_update_source: "2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traffic_with_Factorized_Decisions"
+paper_id: TP-00097
 ---
 
 ## 0. Basic Information
@@ -42,7 +43,7 @@ citation_update_source: "2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traf
 | Keywords | Shadowsocks, Great Firewall, active probing, censorship circumvention, traffic analysis, replay attacks |
 | Dataset | 51,837 active probes collected over 4 months (Sept 2019 - Jan 2020); random-data sink/responding experiments |
 | Code | https://gfw.report/publications/imc20/en |
-| Research Area | [[censorship-circumvention]], [[tunnel-detection]], [[encrypted-traffic-analysis]] |
+| Research Area | [[censorship-circumvention]], [[04-concepts/tunnel-detection]], [[encrypted-traffic-analysis]] |
 | Confidence | high |
 
 ---
@@ -84,8 +85,8 @@ This paper reveals that China's Great Firewall detects Shadowsocks using passive
 
 - [[censorship-circumvention]] — The broader domain of circumventing internet censorship
 - [[encrypted-traffic-analysis]] — Passive analysis of encrypted traffic features (length, entropy)
-- [[tunnel-detection]] — Detecting encrypted tunnels/proxies
-- [[traffic-classification]] — General traffic classification techniques
+- [[04-concepts/tunnel-detection]] — Detecting encrypted tunnels/proxies
+- [[04-concepts/traffic-classification]] — General traffic classification techniques
 
 ### 3.2 Related Methods
 
@@ -96,8 +97,8 @@ This paper reveals that China's Great Firewall detects Shadowsocks using passive
 
 ### 3.3 Related Tasks
 
-- [[tunnel-detection]] — Primary task: detecting Shadowsocks encrypted proxy tunnels
-- [[traffic-classification]] — Broader task of classifying encrypted traffic types
+- [[04-concepts/tunnel-detection]] — Primary task: detecting Shadowsocks encrypted proxy tunnels
+- [[04-concepts/traffic-classification]] — Broader task of classifying encrypted traffic types
 
 ### 3.4 Built on These Papers
 
@@ -191,7 +192,7 @@ This paper reveals that China's Great Firewall detects Shadowsocks using passive
 
 ### 6.3 Relationship to Research Line
 
-> This paper is a foundational empirical study in [[censorship-circumvention]] and [[tunnel-detection]], providing ground-truth data on how a nation-state censorship system detects encrypted proxies. It informs both offensive (detection) and defensive (circumvention) research directions.
+> This paper is a foundational empirical study in [[censorship-circumvention]] and [[04-concepts/tunnel-detection]], providing ground-truth data on how a nation-state censorship system detects encrypted proxies. It informs both offensive (detection) and defensive (circumvention) research directions.
 
 ---
 
@@ -354,4 +355,4 @@ Mitigation: Brdgrd packet fragmentation defeats passive detection; AEAD ciphers 
 
 ### 13.2 Relevance to Traffic Classification Research
 
-This paper provides ground-truth data on how a real-world censorship system performs traffic classification on encrypted proxy traffic. The two-stage approach (passive + active) mirrors the broader pattern in [[traffic-classification]] where passive analysis narrows candidates and active probing confirms. The entropy and packet-length features identified here are the same features used in many ML-based traffic classifiers, making this paper a bridge between censorship research and traffic classification research.
+This paper provides ground-truth data on how a real-world censorship system performs traffic classification on encrypted proxy traffic. The two-stage approach (passive + active) mirrors the broader pattern in [[04-concepts/traffic-classification]] where passive analysis narrows candidates and active probing confirms. The entropy and packet-length features identified here are the same features used in many ML-based traffic classifiers, making this paper a bridge between censorship research and traffic classification research.

@@ -1,7 +1,7 @@
 ---
 type: research-front-index
 created: "2026-06-21"
-updated: "2026-12-08"
+updated: "2026-12-28"
 ---
 
 # Research Fronts Index
@@ -13,12 +13,18 @@ updated: "2026-12-08"
 | 前沿 | 状态 | 最新签审 |
 | --- | --- | --- |
 | [[multimodal-fusion-strategy]] | `conditional_support` | 2026-11-18 |
-| [[payload-learnability]] | `insufficient_evidence` | 2026-11-18 |
+| [[payload-learnability]] | `insufficient_evidence` | 2026-12-28 |
 | [[pretraining-necessity]] | `conditional_support` | 2026-11-18 |
 | [[representation-vs-shallow]] | `conditional_support` | 2026-11-18 |
 | [[tokenization-optimal]] | `conditional_support` | 2026-11-18 |
 | [[tor-over-proxy-low-fpr-detection]] | `insufficient_evidence` | 2026-11-18 |
 | [[wf-attack-defense-limit]] | `conditional_support` | 2026-11-18 |
+| [[dataset-shortcuts]] | `insufficient_evidence` | 2026-12-28 |
+| [[feature-stability]] | `insufficient_evidence` | 2026-12-28 |
+| [[observation-transfer]] | `insufficient_evidence` | 2026-12-28 |
+| [[domain-shift-adaptation]] | `insufficient_evidence` | 2026-12-28 |
+| [[open-world-calibration]] | `insufficient_evidence` | 2026-12-28 |
+| [[early-decision]] | `insufficient_evidence` | 2026-12-28 |
 
 状态由维护者签审后更新。`last_synthesized` 是签审日期。证据不足、结论分歧或范围未明均可签审。科研优先级取决于研究问题与验证可行性。命题及审核依据见 [[proposition-index|命题索引]]。
 

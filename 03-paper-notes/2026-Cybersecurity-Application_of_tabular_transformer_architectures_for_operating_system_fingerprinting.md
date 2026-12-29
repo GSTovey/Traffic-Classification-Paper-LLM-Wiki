@@ -35,7 +35,16 @@ dataset:
 code: "https://github.com/rubenpjove/tabularT-OSfingerprinting（GNU GPL v3.0；论文内另有带连字符写法 tabularT-OS-fingerprinting，见解析质量标注）"
 relevance: medium
 created: "2026-08-17"
-updated: "2026-08-17"
+updated: "2026-12-28"
+citation_status: "published"
+citation_key: "prezjove2026application"
+publication_checked: "2026-12-28"
+publication_title: "Application of tabular transformer architectures for operating system fingerprinting"
+publication_container: "Cybersecurity"
+volume: "9"
+issue: "1"
+article_number: "84"
+paper_id: TP-00160
 ---
 
 # Application of tabular transformer architectures for operating system fingerprinting
@@ -303,7 +312,7 @@ OS 指纹识别是"流量分类 → 设备/身份识别"链条上的具体任务
 ### 9.1 相关概念
 
 - [[encrypted-traffic-analysis]]
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 
 ### 9.2 相关方法
 

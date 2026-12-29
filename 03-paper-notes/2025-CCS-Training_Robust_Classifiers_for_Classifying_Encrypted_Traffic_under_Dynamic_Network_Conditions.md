@@ -55,6 +55,7 @@ internal_citation_count: 5
 citation_count_scope: "verified normalized-title matches in parsed References; lower bound"
 citation_count_verified: "2026-10-21"
 citation_update_source: "2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traffic_with_Factorized_Decisions"
+paper_id: TP-00063
 ---
 
 # MetaTraffic: 动态网络条件下加密流量分类的鲁棒分类器训练框架
@@ -299,9 +300,9 @@ $$\phi^e = \phi^{e-1} - \eta_2 \sum_{t=1}^{T} W^e[t] \cdot \nabla_\phi \mathcal{
 
 ### 5.3 跨论文差异化
 
-- vs [[2024-NDSS-Low-quality_training_data_only__A_robust_framework_for_detecting_encrypted_malicious_network_traffic]]：该工作处理低质量训练数据（标签噪声），MetaTraffic 处理动态网络条件（特征分布偏移），两者解决不同层面的鲁棒性问题
-- vs [[2025-USENIX-CertTA__Certified_Robustness_Made_Practical_for_Learning-Based_Traffic_Analysis]]：CertTA 提供认证鲁棒性（对抗特定扰动模型），MetaTraffic 提供条件鲁棒性（对抗网络条件变化），前者关注安全性，后者关注泛化性
-- vs [[2025-NIPS-FlowRefiner__A_Robust_Traffic_Classification_Framework_against_Label_Noise]]：FlowRefiner 处理标签噪声，MetaTraffic 处理特征分布偏移，两者互补
+- vs [[03-paper-notes/2024-NDSS-Low-quality_training_data_only__A_robust_framework_for_detecting_encrypted_malicious_network_traffic]]：该工作处理低质量训练数据（标签噪声），MetaTraffic 处理动态网络条件（特征分布偏移），两者解决不同层面的鲁棒性问题
+- vs [[03-paper-notes/2025-USENIX-CertTA__Certified_Robustness_Made_Practical_for_Learning-Based_Traffic_Analysis]]：CertTA 提供认证鲁棒性（对抗特定扰动模型），MetaTraffic 提供条件鲁棒性（对抗网络条件变化），前者关注安全性，后者关注泛化性
+- vs [[03-paper-notes/2025-NIPS-FlowRefiner__A_Robust_Traffic_Classification_Framework_against_Label_Noise]]：FlowRefiner 处理标签噪声，MetaTraffic 处理特征分布偏移，两者互补
 
 ### 5.4 对比表：方法设计维度
 
@@ -505,7 +506,7 @@ MetaTraffic 的核心思想是通过元学习帮助 DL 模型学习稳定特征�
 
 - encrypted-traffic-classification：本文的核心任务
 - [[pre-training-finetuning]]：元学习与预训练/微调的关系
-- [[traffic-classification]]：更广泛的任务类别
+- [[04-concepts/traffic-classification]]：更广泛的任务类别
 - [[transformer]]：DL 模型架构的背景
 - [[few-shot-traffic-learning]]：元学习在少样本场景的应用
 
@@ -600,10 +601,10 @@ MetaTraffic 的核心思想是通过元学习帮助 DL 模型学习稳定特征�
 
 ### 13.6 跨论文链接
 
-- [[2024-NDSS-Low-quality_training_data_only__A_robust_framework_for_detecting_encrypted_malicious_network_traffic]]：同为提升加密流量分类鲁棒性的工作，该工作处理低质量训练数据（标签噪声），MetaTraffic 处理动态网络条件（特征分布偏移），两者解决不同层面的鲁棒性问题
-- [[2025-USENIX-CertTA__Certified_Robustness_Made_Practical_for_Learning-Based_Traffic_Analysis]]：同为提升鲁棒性的工作，CertTA 提供认证鲁棒性（对抗特定扰动模型），MetaTraffic 提供条件鲁棒性（对抗网络条件变化），前者关注安全性，后者关注泛化性
-- [[2025-NIPS-FlowRefiner__A_Robust_Traffic_Classification_Framework_against_Label_Noise]]：同为提升分类鲁棒性的工作，FlowRefiner 处理标签噪声，MetaTraffic 处理特征分布偏移，两者互补
-- [[2025-KDD-Wedjat_Detecting_Sophisticated_Evasion_Attacks_via_Real-time_Causal_Analysis]]：同为加密流量分析，Wedjat 关注恶意流量检测中的逃逸鲁棒性（因果关系不可逃逸），MetaTraffic 关注动态条件下的分类鲁棒性（稳定特征表示），两者从不同角度提升鲁棒性
+- [[03-paper-notes/2024-NDSS-Low-quality_training_data_only__A_robust_framework_for_detecting_encrypted_malicious_network_traffic]]：同为提升加密流量分类鲁棒性的工作，该工作处理低质量训练数据（标签噪声），MetaTraffic 处理动态网络条件（特征分布偏移），两者解决不同层面的鲁棒性问题
+- [[03-paper-notes/2025-USENIX-CertTA__Certified_Robustness_Made_Practical_for_Learning-Based_Traffic_Analysis]]：同为提升鲁棒性的工作，CertTA 提供认证鲁棒性（对抗特定扰动模型），MetaTraffic 提供条件鲁棒性（对抗网络条件变化），前者关注安全性，后者关注泛化性
+- [[03-paper-notes/2025-NIPS-FlowRefiner__A_Robust_Traffic_Classification_Framework_against_Label_Noise]]：同为提升分类鲁棒性的工作，FlowRefiner 处理标签噪声，MetaTraffic 处理特征分布偏移，两者互补
+- [[03-paper-notes/2025-KDD-Wedjat_Detecting_Sophisticated_Evasion_Attacks_via_Real-time_Causal_Analysis]]：同为加密流量分析，Wedjat 关注恶意流量检测中的逃逸鲁棒性（因果关系不可逃逸），MetaTraffic 关注动态条件下的分类鲁棒性（稳定特征表示），两者从不同角度提升鲁棒性
 
 
 ## §14 深度分析复核与知识层同步（2026-11-03）
@@ -611,5 +612,14 @@ MetaTraffic 的核心思想是通过元学习帮助 DL 模型学习稳定特征�
 - **复核范围**：按 L3 深度分析要求核对方法动机、输入→处理→输出、公式/算法、方法对比、实验设计与指标、局限性、复现条件和迁移价值；详细内容保留在本文 §3–§13。
 - **证据基线**：本文现有分析与 `02-parsed-markdown/2025-CCS-Training_Robust_Classifiers_for_Classifying_Encrypted_Traffic_under_Dynamic_Network_Conditions.md` 配对使用；未在 MinerU 原文中明确的内容继续标为“论文未明确说明”，不补造代码、数据划分或额外结果。
 - **证据边界**：本次更新只提升分析等级、补充可追溯入口并同步索引；本文已有数字和作者结论仍以 MinerU 原文定位为准，不自动升级为领域共识。
-- **知识层入口**：[[pre-training-finetuning]]、[[traffic-classification]]、[[transformer]]、[[few-shot-traffic-learning]]
+- **知识层入口**：[[pre-training-finetuning]]、[[04-concepts/traffic-classification]]、[[transformer]]、[[few-shot-traffic-learning]]
 - **状态**：`status: deep-analyzed`，`reading_level: L3`；如需把单条结论写入 Claims 或研究前沿，须另行完成来源定位、条件核验和反证检查。
+
+## 2026-12-28　跨论文机制对读
+
+以下为复核建议，比较范围以链接的原表为准。
+
+- **环境留出**。[[03-paper-notes/2025-TIFS-FG-SAT_Efficient_Flow_Graph_for_Encrypted_Traffic_Classification_Under_Environment_Shifts|FG-SAT]] [[00-inbox/PDFs/2025-TIFS-FG-SAT_Efficient_Flow_Graph_for_Encrypted_Traffic_Classification_Under_Environment_Shifts.pdf#page=8|p. 8]] 与 本篇 [[00-inbox/PDFs/2025-CCS-Training_Robust_Classifiers_for_Classifying_Encrypted_Traffic_under_Dynamic_Network_Conditions.pdf#page=8|p. 8]]。一个通过变化因素划分，一个在多路径重放。重放减少业务变化，独立业务泛化仍需另留父流。 [[environment-holdout]]
+- **路径或软件迁移**。本篇 [[00-inbox/PDFs/2025-CCS-Training_Robust_Classifiers_for_Classifying_Encrypted_Traffic_under_Dynamic_Network_Conditions.pdf#page=8|p. 8]] 与 [[03-paper-notes/2026-TON-Learning_Invariant_Website_Fingerprints_Across_Heterogeneous_Encrypted_Proxy_Environments|X-EPRINT]] p. 13（本地存档）。留出一条路径、一个软件组合和从未出现的软件是三种测试，分别交代交叉覆盖。 [[ce450]]
+
+[[14-evaluation-protocols/environment-holdout|环境混杂与留出]] · [[09-claims/mechanism-comparisons|机制对读索引]]

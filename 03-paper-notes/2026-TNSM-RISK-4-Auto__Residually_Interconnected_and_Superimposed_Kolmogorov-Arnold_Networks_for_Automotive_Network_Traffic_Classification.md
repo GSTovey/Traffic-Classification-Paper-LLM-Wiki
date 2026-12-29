@@ -19,6 +19,7 @@ code: "https://github.com/Anurag-Dutta/RISK-4-Auto"
 relevance: low
 created: "2026-09-19"
 updated: "2026-09-19"
+paper_id: TP-00225
 ---
 
 # RISK-4-AUTO: Residually Interconnected and Superimposed Kolmogorov-Arnold Networks for Automotive Network Traffic Classification
@@ -226,7 +227,7 @@ Accuracy、Precision、Recall、F1-Score（分类）；TTTr（秒）、TTTe（�
 ### 6.5 关键实验结果
 
 | 任务/数据集 | 指标 | 本文最好模型 | 最优对比方法 | 提升 | 说明 |
-|---|---|---|---:|---:|---:|---|
+|---|---|---|---|---|---|
 | HCRL-CHD 全类（5 类） | Accuracy | 0.9976（RES-KAN^II；R/P/F1 = 0.9978） | LSTMIDS 0.9901 | +0.7576 pp（论文口径） | Table IV；LIN-KAN 0.9883、RES-KAN 0.9966、RES-KAN^BN 0.9917 |
 | HCRL-CAN-FD 全类（3 类） | Accuracy | 0.9992（RES-KAN^BN 与 RES-KAN^II） | GIDS 0.9947 | +0.4523 pp | Table V；LIN-KAN 0.9928、RES-KAN 0.9986 |
 | HCRL-B-CAN 全类（3 类） | Accuracy | 0.9303（RES-KAN^II） | LSTMIDS 0.9135 | +1.8398 pp | Table VI；LIN-KAN 0.9022、RES-KAN 0.9166、RES-KAN^BN 0.9202 |
@@ -295,7 +296,7 @@ Accuracy、Precision、Recall、F1-Score（分类）；TTTr（秒）、TTTe（�
 - **"序列→图像"表示的复用价值**：与 KB 中 FlowPic 系列一脉相承；若研究加密流量分类，可把该表示的"归一化 + 网格计数"当作轻量对照基线（但应警惕其信息损失）。
 - **KAN 的工程定位**：本文把 KAN 当作"替代固定激活的最后一层/中间层"，并在消融中给出"层数过深反而更差"的证据，可作为 KAN 相关实验的起点参照。
 - **评估补充**：聚焦单类检测（每类 vs 正常）在 WF/恶意检测中同样可用，能暴露"全类精度掩盖某类完全失效"的问题。
-- **与 KB 的接口**：其表示直接来自 [[2019-INFOCOM-FlowPic__Encrypted_Internet_Traffic_Classification_is_as_Easy_as_Image_Recognition]]（本文引用 [26]），可与 KB 中其他使用图像化表示的工作（如 BTRFormer 的分块表示、MM4flow 的多模态）横向比较表示策略。
+- **与 KB 的接口**：其表示直接来自 [[03-paper-notes/2019-INFOCOM-FlowPic__Encrypted_Internet_Traffic_Classification_is_as_Easy_as_Image_Recognition]]（本文引用 [26]），可与 KB 中其他使用图像化表示的工作（如 BTRFormer 的分块表示、MM4flow 的多模态）横向比较表示策略。
 - **需要警惕**：论文的"低开销"叙述与表格数据存在张力（见 §4.6），引用其开销结论前应回到 Table IV/XVI 核对。
 
 ---
@@ -320,9 +321,9 @@ Accuracy、Precision、Recall、F1-Score（分类）；TTTr（秒）、TTTe（�
 
 ### 9.1 相关概念
 
-- [[malicious-traffic-detection]]（车载总线入侵/注入检测属恶意流量检测的车载分支）
-- [[traffic-classification]]（多类/二类流量分类任务）
-- [[anomaly-detection]]（恶意注入帧的相对正常帧的偏离检测）
+- [[04-concepts/malicious-traffic-detection]]（车载总线入侵/注入检测属恶意流量检测的车载分支）
+- [[04-concepts/traffic-classification]]（多类/二类流量分类任务）
+- [[04-concepts/anomaly-detection]]（恶意注入帧的相对正常帧的偏离检测）
 
 ### 9.2 相关方法
 
@@ -330,8 +331,8 @@ Accuracy、Precision、Recall、F1-Score（分类）；TTTr（秒）、TTTe（�
 
 ### 9.3 相关任务
 
-- [[malicious-traffic-detection]]
-- [[traffic-classification]]
+- [[06-tasks/malicious-traffic-detection]]
+- [[06-tasks/traffic-classification]]
 
 ### 9.4 可更新的综述页面
 
@@ -345,7 +346,7 @@ Accuracy、Precision、Recall、F1-Score（分类）；TTTr（秒）、TTTe（�
 
 被本文引用的 KB 内论文笔记：
 
-- [[2019-INFOCOM-FlowPic__Encrypted_Internet_Traffic_Classification_is_as_Easy_as_Image_Recognition]]（参考文献 [26]，本文 64×64 直方图表示的源头之一；另引其期刊版 [25] 与 mini-FlowPic [27]，后两者不在 KB 内）
+- [[03-paper-notes/2019-INFOCOM-FlowPic__Encrypted_Internet_Traffic_Classification_is_as_Easy_as_Image_Recognition]]（参考文献 [26]，本文 64×64 直方图表示的源头之一；另引其期刊版 [25] 与 mini-FlowPic [27]，后两者不在 KB 内）
 
 ---
 

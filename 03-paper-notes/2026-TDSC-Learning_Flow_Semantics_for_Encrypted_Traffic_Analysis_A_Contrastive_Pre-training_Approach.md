@@ -24,6 +24,7 @@ number: "4"
 pages: "7864--7877"
 citation_key: "liu2026learning"
 code_availability: "code-and-weights-link"
+paper_id: TP-00094
 ---
 
 # Learning Flow Semantics for Encrypted Traffic Analysis: A Contrastive Pre-Training Approach
@@ -168,7 +169,7 @@ updated: "2026-06-15"
 | 方法关键词 | 对比学习、预训练、数据增强、流语义、包级预训练、流级预训练、后训练 |
 | 数据集 | USTC-TFC2016, ISCX-VPN, ISCX-Tor, CSTNET-TLS1.3, CIC-IDS2017, CSE-CIC-IDS2018 |
 | 是否开源 | unknown（论文未提供代码链接） |
-| PDF | [[2026-TDSC-Learning_Flow_Semantics_for_Encrypted_Traffic_Analysis_A_Contrastive_Pre-training_Approach.pdf]] |
+| PDF | [[00-inbox/PDFs/2026-TDSC-Learning_Flow_Semantics_for_Encrypted_Traffic_Analysis_A_Contrastive_Pre-training_Approach.pdf]] |
 | MinerU Markdown | [[02-parsed-markdown/2026-TDSC-Learning_Flow_Semantics_for_Encrypted_Traffic_Analysis_A_Contrastive_Pre-training_Approach]] |
 
 ---
@@ -607,13 +608,13 @@ unknown（论文未提供代码链接）
 
 ### 9.3 相关任务
 
-- [[traffic-classification]]
+- [[06-tasks/traffic-classification]]
 - [[encrypted-traffic-detection]]
 
 ### 9.4 可更新的综述页面
 
 - [[encrypted-traffic-analysis]]
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 
 ### 9.5 可加入的对比表
 
@@ -637,7 +638,7 @@ unknown（论文未提供代码链接）
 
 ## 11. 原始资料链接
 
-- PDF：[[2026-TDSC-Learning_Flow_Semantics_for_Encrypted_Traffic_Analysis_A_Contrastive_Pre-training_Approach.pdf]]
+- PDF：[[00-inbox/PDFs/2026-TDSC-Learning_Flow_Semantics_for_Encrypted_Traffic_Analysis_A_Contrastive_Pre-training_Approach.pdf]]
 - MinerU Markdown：[[02-parsed-markdown/2026-TDSC-Learning_Flow_Semantics_for_Encrypted_Traffic_Analysis_A_Contrastive_Pre-training_Approach]]
 
 ---

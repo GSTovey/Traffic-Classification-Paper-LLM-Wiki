@@ -19,6 +19,7 @@ code: "https://doi.org/10.5281/zenodo.10620520"
 relevance: high
 created: "2026-09-19"
 updated: "2026-11-20"
+paper_id: TP-00203
 ---
 
 # A Measurement of Genuine Tor Traces for Realistic Website Fingerprinting
@@ -301,7 +302,7 @@ GTT23 非公开下载：自 2024 年起向研究者**按需申请**、TRSB 建�
 
 ### 9.1 相关概念
 
-- [[website-fingerprinting]]
+- [[04-concepts/website-fingerprinting]]
 - [[anonymous-traffic-identification]]
 - [[encrypted-traffic-analysis]]
 
@@ -311,7 +312,7 @@ GTT23 非公开下载：自 2024 年起向研究者**按需申请**、TRSB 建�
 
 ### 9.3 相关任务
 
-- [[website-fingerprinting]]
+- [[06-tasks/website-fingerprinting]]
 
 ### 9.4 可更新的综述页面
 
@@ -321,7 +322,7 @@ GTT23 非公开下载：自 2024 年起向研究者**按需申请**、TRSB 建�
 
 - [[dataset-comparison-table]]（GTT23 是首个真实 Tor 踪迹数据集，应作为"真实 vs 合成"维度的核心条目；其 28 数据集综述（Table 3）可直接为该表补全 Year/Activity/User model/Software/Size/Availability 列）
 
-**相关论文（知识库内）**：[[2022-USENIX-Online_Website_Fingerprinting__Evaluating_Website_Fingerprinting_Attacks_on_Tor_in_the_Real_World]]（本文方法论的直接前身）、[[2026-NDSS-CELLSHIFT__RTT-Aware_Trace_Transduction_for_Real-World_Website_Fingerprinting]]、[[2023-S&P-Robust_Multi-tab_Website_Fingerprinting_Attacks_in_the_Wild]]、[[2023-S&P-SoK__A_Critical_Evaluation_of_Efficient_Website_Fingerprinting_Defenses]]（BigEnough）、[[2023-CCS-Realistic_Website_Fingerprinting_by_Augmenting_Network_Traces]]、[[2023-USENIX-Subverting_Website_Fingerprinting_Defenses_with_Robust_Traffic_Representation]]、[[2024-USENIX-Stop__Don't_Click_Here_Anymore__Boosting_Website_Fingerprinting_By_Considering_Sets_of_Subpages]]、[[2024-CCS-Towards_fine-grained_webpage_fingerprinting_at_scale]]、[[2025-S&P-Countmamba__A_Generalized_Website_Fingerprinting_Attack_via_Coarse-Grained_Representation_and_Fine-Grained_Prediction]]、[[2025-CCS-Swallow__A_Transfer-Robust_Website_Fingerprinting_Attack_via_Consistent_Feature_Learning]]、[[2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]]
+**相关论文（知识库内）**：[[03-paper-notes/2022-USENIX-Online_Website_Fingerprinting__Evaluating_Website_Fingerprinting_Attacks_on_Tor_in_the_Real_World]]（本文方法论的直接前身）、[[03-paper-notes/2026-NDSS-CELLSHIFT__RTT-Aware_Trace_Transduction_for_Real-World_Website_Fingerprinting]]、[[03-paper-notes/2023-S&P-Robust_Multi-tab_Website_Fingerprinting_Attacks_in_the_Wild]]、[[03-paper-notes/2023-S&P-SoK__A_Critical_Evaluation_of_Efficient_Website_Fingerprinting_Defenses]]（BigEnough）、[[03-paper-notes/2023-CCS-Realistic_Website_Fingerprinting_by_Augmenting_Network_Traces]]、[[03-paper-notes/2023-USENIX-Subverting_Website_Fingerprinting_Defenses_with_Robust_Traffic_Representation]]、[[03-paper-notes/2024-USENIX-Stop__Don't_Click_Here_Anymore__Boosting_Website_Fingerprinting_By_Considering_Sets_of_Subpages]]、[[03-paper-notes/2024-CCS-Towards_fine-grained_webpage_fingerprinting_at_scale]]、[[03-paper-notes/2025-S&P-Countmamba__A_Generalized_Website_Fingerprinting_Attack_via_Coarse-Grained_Representation_and_Fine-Grained_Prediction]]、[[03-paper-notes/2025-CCS-Swallow__A_Transfer-Robust_Website_Fingerprinting_Attack_via_Consistent_Feature_Learning]]、[[03-paper-notes/2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]]
 
 ---
 
@@ -355,7 +356,7 @@ GTT23 非公开下载：自 2024 年起向研究者**按需申请**、TRSB 建�
 
 - GTT23 的申请流程与使用条款细节（TRSB 受控发布）解析稿未给出入口，需查 ref [27] 的 Zenodo 页面。
 - 论文为 PAM 2026 会议论文的 full version；会议版与本文（含 Appendix A/Table 1/Listing 1）的差异未逐一核对。
-- 出口侧与客户端侧的差异修正由 CellShift/Retracer 系列完成，本笔记未展开其量化结论，待对应笔记（[[2026-NDSS-CELLSHIFT__RTT-Aware_Trace_Transduction_for_Real-World_Website_Fingerprinting]]）交叉阅读。
+- 出口侧与客户端侧的差异修正由 CellShift/Retracer 系列完成，本笔记未展开其量化结论，待对应笔记（[[03-paper-notes/2026-NDSS-CELLSHIFT__RTT-Aware_Trace_Transduction_for_Real-World_Website_Fingerprinting]]）交叉阅读。
 - "非同质 base rate 下的 precision/FPR 评测协议"是否有现成标准（如 Wang 2020 高精度开放世界论文）值得单独整理为方法页。
 - 可否用 GTT23 的统计特征（幂律参数、CV 分布）作为合成数据集生成的校准目标——作者未做，是可研究的空白。
 
@@ -407,3 +408,11 @@ WF 研究长期依赖合成数据，而合成数据已被反复批评为不真�
 | 实验组织逻辑 | 先自证（数据画像）→ 再横向证伪（综述）→ 再纵向证伪（对照） | "自证—横向—纵向"三段式评估结构 |
 | 局限性讨论方式 | 主动承认标签不可逆，并立刻给出"自监督预训练"的补救路径 | 局限 + 一份可执行的对策，而非只罗列缺点 |
 | 最值得借鉴的一句话/一段结构 | "It represents real Tor user behavior…larger…by at least an order of magnitude"——把贡献压成可核验的三段式宣言 | 数据集类论文的一句话定位模板：真实性 + 规模 + 可复现性 |
+
+## 2026-12-28　跨论文机制对读
+
+以下为复核建议，比较范围以链接的原表为准。
+
+- **出口实测与转换**。本篇 [[00-inbox/PDFs/2026-PAM-A_Measurement_of_Genuine_Tor_Traces_for_Realistic_Website_Fingerprinting.pdf#page=10|p. 10]] 与 [[03-paper-notes/2026-NDSS-CELLSHIFT__RTT-Aware_Trace_Transduction_for_Real-World_Website_Fingerprinting|CellShift]] [[00-inbox/PDFs/2026-NDSS-CELLSHIFT__RTT-Aware_Trace_Transduction_for_Real-World_Website_Fingerprinting.pdf#page=10|p. 10]]。同源 GTT23 上的派生序列共用父样本。转换质量看自有双侧真值，部署效果还需独立目标观测。 [[gtt23]]
+
+[[13-datasets/gtt23|GTT23 的真实出口与转换入口]] · [[16-research-problems/vantage-transfer|换观测点造成的损失来自样本消失还是信号改变？]] · [[09-claims/mechanism-comparisons|机制对读索引]]

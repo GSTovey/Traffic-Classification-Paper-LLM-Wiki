@@ -1,4 +1,5 @@
 ---
+paper_id: TP-00364
 type: paper
 title_original: 'sPAR: (Somewhat) Practical Anonymous Router'
 title_cn: sPAR：具备原型实测的单路由匿名通信系统
@@ -147,11 +148,11 @@ C++/TFHE 原型和论文参数复核说明。[作者产物](https://github.com/H
 
 ## 10. 证据记录
 
-| 作者报告 | 实验条件 | 原文位置 | 候选 ID |
+| 作者报告 | 实验条件 | 原文位置 | 证据 ID |
 | --- | --- | --- | --- |
 | 20 客户端 251.7 秒，100 客户端 6087.9 秒 | C++/TFHE 原型，4 个 OpenMP 线程 | PDF 第 12 页，§5.1，Table 5 | EV-20261207-0707 |
 
-[[09-claims/proposition-index]] 的 `CLM-0707` 待签审。
+[[09-claims/proposition-index]] 的 `CLM-0707` 已于 2026-12-28 按原文条件签审。[[signoff-20261228|核验依据]]。
 
 ## 11. 原始资料链接
 

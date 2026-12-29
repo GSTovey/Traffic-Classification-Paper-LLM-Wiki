@@ -4,7 +4,7 @@ title_original: "ResAware: Cross-Environment Website Fingerprinting via Resource
 title_cn: "ResAware: 基于资源特权蒸馏的跨环境网站指纹攻击"
 authors: ["Chongru Fan", "Wei Wang", "Wentao Huang", "Zhenquan Ding", "Jinqiao Shi", "Lei Cui", "Zhiyu Hao", "Xiaochun Yun"]
 year: 2026
-venue: "arXiv 2026"
+venue: "arXiv"
 doi: "10.48550/arXiv.2606.17462"
 url: "https://arxiv.org/abs/2606.17462v1"
 pdf: "00-inbox/PDFs/2026-arXiv-ResAware__Cross-Environment_Website_Fingerprinting_via_Resource-Privileged_Distillation.pdf"
@@ -18,8 +18,12 @@ dataset: ["self-collected (160K+ paired samples, 5 months, 6 vantage points, 100
 code: "https://github.com/aimafan123/ResAware"
 relevance: medium
 created: "2026-06-21"
-updated: "2026-12-08"
+updated: "2026-12-28"
 archived_preprint_url: "https://arxiv.org/abs/2606.17462v1"
+citation_status: "preprint"
+citation_key: "fan2026resaware"
+publication_checked: "2026-12-28"
+paper_id: TP-00144
 ---
 
 # ResAware: Cross-Environment Website Fingerprinting via Resource-Privileged Distillation
@@ -368,7 +372,7 @@ CESM_F(s,t) = 1 - Delta_same^F / Delta_diff^F，衡量特征 F 在跨环境条�
 
 ### 9.1 相关概念
 
-- [[website-fingerprinting]]
+- [[04-concepts/website-fingerprinting]]
 - [[encrypted-traffic-analysis]]
 - [[traffic-representation-learning]]
 
@@ -380,7 +384,7 @@ CESM_F(s,t) = 1 - Delta_same^F / Delta_diff^F，衡量特征 F 在跨环境条�
 
 ### 9.3 相关任务
 
-- [[website-fingerprinting]]
+- [[06-tasks/website-fingerprinting]]
 - cross-environment-generalization
 
 ### 9.4 可更新的综述页面
@@ -389,7 +393,7 @@ CESM_F(s,t) = 1 - Delta_same^F / Delta_diff^F，衡量特征 F 在跨环境条�
 
 ### 9.5 可加入的对比表
 
-- [[website-fingerprinting]] 跨环境鲁棒性对比表
+- [[04-concepts/website-fingerprinting]] 跨环境鲁棒性对比表
 
 ---
 

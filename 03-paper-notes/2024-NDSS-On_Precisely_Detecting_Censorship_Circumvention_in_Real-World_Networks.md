@@ -24,6 +24,7 @@ kb_read_only: true
 promoted_to: ""
 created: "2026-06-21"
 updated: "2026-11-20"
+paper_id: TP-00114
 ---
 
 # On Precisely Detecting Censorship Circumvention in Real-World Networks
@@ -42,8 +43,8 @@ updated: "2026-11-20"
 | 作者 | Ryan Wails, George Arnold Sullivan, Micah Sherr, Rob Jansen |
 | 年份 | 2024 |
 | 会议/期刊 | NDSS 2024 (Network and Distributed Systems Security Symposium) |
-| 研究方向 | [[censorship-circumvention]], [[encrypted-traffic-analysis]], [[tunnel-detection]] |
-| 任务类型 | [[tunnel-detection]], [[traffic-classification]] |
+| 研究方向 | [[censorship-circumvention]], [[encrypted-traffic-analysis]], [[04-concepts/tunnel-detection]] |
+| 任务类型 | [[06-tasks/tunnel-detection]], [[06-tasks/traffic-classification]] |
 | 方法关键词 | deep learning, CNN, SDAE, decision tree, host-based analysis, temporal accumulation, classification with rejection |
 | 数据集 | 大学校园 WiFi 网络数据集 (60,000,000+ 流, 600,000+ 目标主机) |
 | 是否开源 | unknown |
@@ -444,17 +445,17 @@ P(|p/m - FPR| > ε) ≤ 2·exp(-2ε²m)
 
 - [[censorship-circumvention]] — 审查规避系统设计与攻击
 - [[encrypted-traffic-analysis]] — 加密流量分析技术
-- [[tunnel-detection]] — 隧道/代理检测核心任务
-- [[traffic-classification]] — 流量分类通用框架
+- [[04-concepts/tunnel-detection]] — 隧道/代理检测核心任务
+- [[04-concepts/traffic-classification]] — 流量分类通用框架
 
 ### 9.2 相关方法
 
-- [[traffic-classification]] — 流量分类方法论（CNN、决策树等）
+- [[04-concepts/traffic-classification]] — 流量分类方法论（CNN、决策树等）
 - [[survey-encrypted-traffic-analysis]] — 加密流量分析综述背景
 
 ### 9.3 相关任务
 
-- [[tunnel-detection]] — 检测加密隧道/代理
+- [[06-tasks/tunnel-detection]] — 检测加密隧道/代理
 - [[censorship-circumvention]] — 审查规避系统评估
 
 ### 9.4 可更新的综述页面
@@ -463,7 +464,7 @@ P(|p/m - FPR| > ε) ≤ 2·exp(-2ε²m)
 
 ### 9.5 可加入的对比表
 
-- [[tunnel-detection]] — 与主动探测（Ensafi 2015、Frolov 2020）、被动流量分析（Wang 2015）形成对比
+- [[04-concepts/tunnel-detection]] — 与主动探测（Ensafi 2015、Frolov 2020）、被动流量分析（Wang 2015）形成对比
 
 ---
 
@@ -556,3 +557,11 @@ P(|p/m - FPR| > ε) ≤ 2·exp(-2ε²m)
 | 实验组织逻辑 | 先暴露问题（§IV）→ 尝试改进（§V）→ 提出新范式（§VI） | 三段式递进：问题→改进不足→范式转换 |
 | 局限性讨论方式 | 在 §VII 讨论中同时讨论攻击和防御的局限 | 攻防双视角的局限性讨论更具深度 |
 | 最值得借鉴的一句话/一段结构 | "our detection methods become more precise as they temporally accumulate information" | 将"随时间累积信息"表述为方法的核心优势，简洁有力 |
+
+## 2026-12-28　跨论文机制对读
+
+以下为复核建议，比较范围以链接的原表为准。
+
+- **采集设备控制**。本篇 [[00-inbox/PDFs/2024-NDSS-On_Precisely_Detecting_Censorship_Circumvention_in_Real-World_Networks.pdf#page=3|p. 3]] 与 [[03-paper-notes/2026-TNSM-TunnelEye_An_Explainable_Framework_for_Real-Time_Detection_of_Malicious_DoH_Traffic_in_High-Speed_Backbone_Networks|TunnelEye]] [[00-inbox/PDFs/2026-TNSM-TunnelEye_An_Explainable_Framework_for_Real-Time_Detection_of_Malicious_DoH_Traffic_in_High-Speed_Backbone_Networks.pdf#page=17|p. 17]]。同点镜像能控制部分采集链路，仍须检查爬虫和自然用户的终端差异。设备互换可排查标签绑定。 [[environment-holdout]]
+
+[[09-claims/mechanism-comparisons|机制对读索引]]

@@ -19,6 +19,7 @@ code: unknown
 relevance: medium
 created: "2026-09-29"
 updated: "2026-11-20"
+paper_id: TP-00287
 ---
 
 # SemFuzz: A Semantics-Aware Fuzzing Framework for Network Protocol Implementations
@@ -29,8 +30,8 @@ updated: "2026-11-20"
 | 原文标题 | SemFuzz: A Semantics-Aware Fuzzing Framework for Network Protocol Implementations |
 | 年份 | 2026 |
 | 会议/期刊 | WWW |
-| PDF | [[2026-WWW-SemFuzz__A_Semantics-Aware_Fuzzing_Framework_for_Network_Protocol_Implementations.pdf]] |
-| MinerU Markdown | [[2026-WWW-SemFuzz__A_Semantics-Aware_Fuzzing_Framework_for_Network_Protocol_Implementations.md]] |
+| PDF | [[00-inbox/PDFs/2026-WWW-SemFuzz__A_Semantics-Aware_Fuzzing_Framework_for_Network_Protocol_Implementations.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2026-WWW-SemFuzz__A_Semantics-Aware_Fuzzing_Framework_for_Network_Protocol_Implementations]] |
 | 作者 | Yanbang Sun, Quan Luo, Yuelin Wang, Qian Chen, Benjin Liu, Ruiqi Chen, Qing Huang, Xiaohong Li, Junjie Wang |
 | DOI | [10.1145/3774904.3792541](https://doi.org/10.1145/3774904.3792541) |
 
@@ -56,7 +57,7 @@ Network protocols are the foundation of modern communication, yet their implemen
 潜在、确认与获得编号是不同口径。测试覆盖取决于所选实现和规范规则。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态
@@ -188,3 +189,58 @@ dataset: []
 
 
 ```
+
+## 2026-12-29　动机与叙事复核
+
+### 3.4 问题发现路径（原文复核）
+
+| 阶段 | 内容 | 证据来源 |
+| --- | --- | --- |
+| 现象观察 | 消息格式可解析与实现符合规范是两个问题。 | 原文问题背景，[[00-inbox/PDFs/2026-WWW-SemFuzz__A_Semantics-Aware_Fuzzing_Framework_for_Network_Protocol_Implementations.pdf#page=1\|PDF 1]] |
+| 痛点提炼 | 实现差异有时来自规范允许的选择。 | 分析推断 |
+| 问题转化 | 按参考规范和人工确认分层审查。 | 据表 1–2，另见第 7 页汇总重构 |
+| 文献定位 | 确认数量还取决于样本与人工复核，不等于建模准确率。 | 分析推断，范围限本研究 |
+
+### 3.5 科学假设形成（原文复核）
+
+| 假设 | 具体内容 | 推导依据 | 验证方式 |
+| --- | --- | --- | --- |
+| 可检验解释 | 规则解释若更准确，应先改善独立参考上的质量。 | 实现差异有时来自规范允许的选择（分析推断） | 按参考规范和人工确认分层审查 |
+
+| 假设 | 支撑范围 | 关键证据 | 位置 |
+| --- | --- | --- | --- |
+| 上述解释 | 确认数量还取决于样本与人工复核，不等于建模准确率。 | 第 6 页列测试对象与建模评价，第 7 页单列实际确认结果。 | [[00-inbox/PDFs/2026-WWW-SemFuzz__A_Semantics-Aware_Fuzzing_Framework_for_Network_Protocol_Implementations.pdf#page=6\|PDF 6]] 表 1–2，另见第 7 页汇总 |
+
+### 13 写作叙事与故事线分析（原文复核）
+
+#### 13.1 论文主线故事线
+
+消息格式可解析与实现符合规范是两个问题。实现差异有时来自规范允许的选择。作者的转折在于按参考规范和人工确认分层审查。以下按论证功能归纳，属于分析推断。
+
+#### 13.2 章节叙事功能
+
+| 章节 | 叙事功能 | 承担的角色 | 关键转折点 |
+| --- | --- | --- | --- |
+| 开篇 | 确定问题范围 | 评估驱动 | 消息格式可解析与实现符合规范是两个问题 |
+| 方法与论证 | 建立判断标准 | 填补型 | 按参考规范和人工确认分层审查 |
+| 结果与讨论 | 界定可引用范围 | 检查外推 | 确认数量还取决于样本与人工复核，不等于建模准确率 |
+
+#### 13.3 Gap 展开方式
+
+| 缺口 | 具体内容 | 论证方式 | 位置 |
+| --- | --- | --- | --- |
+| 评估驱动 | 实现差异有时来自规范允许的选择 | 从问题条件定位比较对象 | [[00-inbox/PDFs/2026-WWW-SemFuzz__A_Semantics-Aware_Fuzzing_Framework_for_Network_Protocol_Implementations.pdf#page=1\|PDF 1]]，分析推断 |
+
+#### 13.4 实验叙事方式
+
+| 实验环节 | 叙事功能 | 与主线的关系 |
+| --- | --- | --- |
+| [[00-inbox/PDFs/2026-WWW-SemFuzz__A_Semantics-Aware_Fuzzing_Framework_for_Network_Protocol_Implementations.pdf#page=6\|PDF 6]] 表 1–2，另见第 7 页汇总 | 原文观察 | 第 6 页列测试对象与建模评价，第 7 页单列实际确认结果。 |
+
+#### 13.5 写作风格与可迁移写法
+
+| 维度 | 本文做法 | 可迁移的写作模式 |
+| --- | --- | --- |
+| 证据组织 | 表 1–2，另见第 7 页汇总 | 把规范质量和应用结果分表，保留归因条件。 |
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

@@ -19,6 +19,7 @@ code: "unknown"
 relevance: medium
 created: "2026-06-03"
 updated: "2026-06-03"
+paper_id: TP-00051
 ---
 
 ## §0 基础信息
@@ -169,7 +170,7 @@ SSL/TLS流量 → 提取消息类型序列 → 二阶马尔可夫链建模
 ## §9 知识链接
 
 - [[encrypted-traffic-analysis]] - 加密流量分析核心技术
-- [[traffic-classification]] - 流量分类基础方法
+- [[04-concepts/traffic-classification]] - 流量分类基础方法
 - markov-chain - 马尔可夫链建模方法
 - ssl-tls-protocol - SSL/TLS协议特征提取
 - statistical-fingerprinting - 统计指纹方法

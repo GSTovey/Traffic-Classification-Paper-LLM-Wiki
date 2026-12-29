@@ -4,7 +4,7 @@ title_original: "DEMUX: Boundary-Aware Multi-Scale Traffic Demixing for Multi-Ta
 title_cn: "DEMUX：面向多标签网站指纹的边界感知多尺度流量解混框架"
 authors: [Yali Yuan, Yaosheng Liu, Qianqi Niu, Guang Cheng]
 year: 2026
-venue: "arXiv 2026"
+venue: "arXiv"
 doi: "10.48550/arXiv.2604.15677"
 url: "https://arxiv.org/abs/2604.15677v1"
 pdf: "00-inbox/PDFs/2026-arXiv-DEMUX__Boundary-Aware_Multi-Scale_Traffic_Demixing_for_Multi-Tab_Website_Fingerprinting.pdf"
@@ -18,8 +18,12 @@ dataset: [ARES-closed-world, ARES-open-world, WTF-PAD, FRONT, TrafficSliver]
 code: "unknown"
 relevance: medium
 created: "2026-06-21"
-updated: "2026-12-08"
+updated: "2026-12-28"
 archived_preprint_url: "https://arxiv.org/abs/2604.15677v1"
+citation_status: "preprint"
+citation_key: "yuan2026demux"
+publication_checked: "2026-12-28"
+paper_id: TP-00139
 ---
 
 # 2026-arXiv DEMUX
@@ -351,7 +355,7 @@ $$\langle \tilde{\mathbf{Q}}_m^{(\ell)}, \tilde{\mathbf{K}}_n^{(\ell)} \rangle =
 
 ## §9 知识链接
 
-- [[website-fingerprinting]] — 网站指纹攻击与防御
+- [[04-concepts/website-fingerprinting]] — 网站指纹攻击与防御
 - [[encrypted-traffic-analysis]] — 加密流量分析
 - [[survey-website-fingerprinting]] — 网站指纹综述
 - [[traffic-representation-learning]] — 流量表示学习

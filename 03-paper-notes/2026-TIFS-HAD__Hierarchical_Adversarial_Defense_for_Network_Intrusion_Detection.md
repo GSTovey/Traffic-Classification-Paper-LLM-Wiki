@@ -19,7 +19,7 @@ dataset: ["NSL-KDD", "label-corrected CIC-IDS", "AnoShift / Kyoto-2006+"]
 code: "https://github.com/kalendsyang/HAD"
 relevance: "high"
 created: "2026-11-18"
-updated: "2026-11-18"
+updated: "2026-12-28"
 metadata_source: "Crossref"
 source_sha256: "cf7b4d058bd2ac697084dd0bd70b646c43702422d286b86294b2b709403e7b1f"
 internal_citation_count: 0
@@ -27,6 +27,14 @@ citation_impact: 0.8
 composite_weight: 0.68
 citation_count_scope: "verified DOI or normalized complete titles in vault References; lower bound"
 citation_count_verified: "2026-11-18"
+citation_status: "published"
+citation_key: "yang2026had"
+publication_checked: "2026-12-28"
+publication_title: "HAD: Hierarchical Adversarial Defense for Network Intrusion Detection"
+publication_container: "IEEE Transactions on Information Forensics and Security"
+volume: "21"
+pages: "9858-9873"
+paper_id: TP-00345
 ---
 
 # HAD: Hierarchical Adversarial Defense for Network Intrusion Detection
@@ -39,7 +47,7 @@ citation_count_verified: "2026-11-18"
 | 中文标题 | HAD：面向网络入侵检测的分层对抗防御 |
 | 作者 | Shuo Yang、Xinran Zheng、Jinze Li、Jinfeng Xu、Edith C. H. Ngai |
 | 年份 | 2026 |
-| 会议/期刊及版本 | IEEE TIFS 作者接收稿，正式页面以出版方更新为准。 |
+| 会议/期刊及版本 | IEEE TIFS 第 21 卷，9858–9873 页。本地为作者接收稿。 |
 | DOI | 10.1109/tifs.2026.3750723 |
 | 题录来源 | Crossref |
 | 研究方向 | 恶意流量检测、对抗防御、漂移 |
@@ -154,7 +162,7 @@ NSL-KDD 使用标准分区，修正标签的 CIC-IDS 使用 80/20，三次独立
 - 方法　[[05-methods/contrastive-learning]]、[[05-methods/factorized-detection]]。
 - 任务　[[06-tasks/malicious-traffic-detection]]、[[06-tasks/anomaly-detection]]。
 - 综述　[[survey-malicious-traffic-detection]]。
-- 对比与相邻资料　[[method-comparison-table]]、[[03-paper-notes/2026-COSINT-北邮时金桥]]、[[2026-TIFS-DualGuard__An_Adaptive_Detection_Framework_for_Concurrent_Malicious_and_Normality_Drifts_in_Network_Traffic]]。
+- 对比与相邻资料　[[method-comparison-table]]、[[03-paper-notes/2026-COSINT-北邮时金桥]]、[[03-paper-notes/2026-TIFS-DualGuard__An_Adaptive_Detection_Framework_for_Concurrent_Malicious_and_Normality_Drifts_in_Network_Traffic]]。
 
 ## 10. 证据记录
 
@@ -176,3 +184,7 @@ NSL-KDD 使用标准分区，修正标签的 CIC-IDS 使用 80/20，三次独立
 ## 13. 写作叙事与故事线分析
 
 论文先通过特征分区提出正常样本跨视角一致的假设，再用分层表示实现防御。独立防御、附加检测和时间漂移各用相应主结果，FAR 的恢复另列目标数据访问。
+
+## 2026-12-28　出版题录
+
+[IEEE Transactions on Information Forensics and Security](https://doi.org/10.1109/tifs.2026.3750723)，2026, 21, 9858–9873。

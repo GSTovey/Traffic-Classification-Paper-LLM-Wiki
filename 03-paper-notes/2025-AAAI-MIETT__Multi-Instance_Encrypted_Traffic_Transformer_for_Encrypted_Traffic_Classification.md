@@ -42,6 +42,7 @@ code: unknown
 relevance: high
 created: 2026-06-09
 updated: "2026-11-20"
+paper_id: TP-00088
 ---
 
 # MIETT: Multi-Instance Encrypted Traffic Transformer for Encrypted Traffic Classification

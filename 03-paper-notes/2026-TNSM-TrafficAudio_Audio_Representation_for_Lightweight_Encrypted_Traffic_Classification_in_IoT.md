@@ -19,6 +19,7 @@ code: unknown
 relevance: high
 created: "2026-05-27"
 updated: "2026-05-27"
+paper_id: TP-00049
 ---
 
 # TrafficAudio: Audio Representation for Lightweight Encrypted Traffic Classification in IoT

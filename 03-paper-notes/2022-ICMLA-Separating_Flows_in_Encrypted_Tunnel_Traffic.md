@@ -24,6 +24,7 @@ task: ["流分离", "数据包归属"]
 method: ["LSTM", "random projection", "Viterbi search"]
 created: "2026-05-27"
 updated: "2026-11-20"
+paper_id: TP-00012
 ---
 
 # Separating Flows in Encrypted Tunnel Traffic

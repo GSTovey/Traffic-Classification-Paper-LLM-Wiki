@@ -19,6 +19,7 @@ code: "unknown"
 relevance: medium
 created: "2026-09-19"
 updated: "2026-11-20"
+paper_id: TP-00205
 ---
 
 # Unpacking Internet Ossification: A Large-Scale Study of Path-Impairing Middleboxes Across IPv4 and IPv6
@@ -310,8 +311,8 @@ updated: "2026-11-20"
 
 （kb 概念白名单（anomaly-detection、anonymous-traffic-identification、censorship-circumvention、encrypted-traffic-analysis、few-shot-traffic-learning、malicious-traffic-detection、traffic-classification、traffic-foundation-model、traffic-representation-learning、tunnel-detection、website-fingerprinting）均为流量分析/分类/隐私方向，不含互联网测量与协议僵化（ossification）方向。为避免错列，本文 `research_area` 与本节概念链接留空；仅列出主题邻近的 A 表论文笔记。）
 
-- [[2025-CCS-Fingerprinting_Deep_Packet_Inspection_Devices_by_Their_Ambiguities]] — 主题邻近：对在途检测/干扰设备（DPI）的识别与刻画；本文则刻画在途"改写型"设备（未被本文引用）
-- [[2020-CCS-Censored_Planet__An_Internet-wide__Longitudinal_Censorship_Observatory]] — 主题邻近：互联网规模的路径干扰纵向观测方法论（未被本文引用）
+- [[03-paper-notes/2025-CCS-Fingerprinting_Deep_Packet_Inspection_Devices_by_Their_Ambiguities]] — 主题邻近：对在途检测/干扰设备（DPI）的识别与刻画；本文则刻画在途"改写型"设备（未被本文引用）
+- [[03-paper-notes/2020-CCS-Censored_Planet__An_Internet-wide__Longitudinal_Censorship_Observatory]] — 主题邻近：互联网规模的路径干扰纵向观测方法论（未被本文引用）
 
 ### 9.2 相关方法
 

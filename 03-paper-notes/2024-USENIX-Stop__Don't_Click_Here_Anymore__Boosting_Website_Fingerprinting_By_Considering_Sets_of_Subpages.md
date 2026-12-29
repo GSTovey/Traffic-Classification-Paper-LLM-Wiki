@@ -35,14 +35,15 @@ dataset:
 code: "https://www.informatik.tu-cottbus.de/~andriy/zwiebelfreunde/methods-usenix-sec-2024/"
 my_confidence: high
 related_papers:
-  - "[[2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]]"
-  - "[[2023-S&P-Robust_Multi-tab_Website_Fingerprinting_Attacks_in_the_Wild]]"
+  - "[[03-paper-notes/2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]]"
+  - "[[03-paper-notes/2023-S&P-Robust_Multi-tab_Website_Fingerprinting_Attacks_in_the_Wild]]"
   - "[[2020-CCS-TrafficSliver-Fighting_Website_Fingerprinting_Attacks_with_Traffic_Splitting]]"
-  - "[[2024-S&P-Real-Time_Website_Fingerprinting_Defense_via_Traffic_Cluster_Anonymization]]"
+  - "[[03-paper-notes/2024-S&P-Real-Time_Website_Fingerprinting_Defense_via_Traffic_Cluster_Anonymization]]"
 kb_read_only: true
 promoted_to: ""
 created: 2026-06-21
 updated: 2026-06-21
+paper_id: TP-00120
 ---
 
 # Stop! Don't Click Here Anymore: Boosting Website Fingerprinting By Considering Sets of Subpages
@@ -66,7 +67,7 @@ updated: 2026-06-21
 | 关键词 | Website Fingerprinting, Multiple Instance Learning, Voting Strategies, Tor, Traffic Analysis |
 | 数据集 | ALEXA-WSC-FG, TRANCO-WSC-FG, ALEXA-WSC-BG, ALEXA-WSC-HMM |
 | 代码仓库 | https://www.informatik.tu-cottbus.de/~andriy/zwiebelfreunde/methods-usenix-sec-2024/ |
-| 研究方向 | [[website-fingerprinting]], [[encrypted-traffic-analysis]] |
+| 研究方向 | [[04-concepts/website-fingerprinting]], [[encrypted-traffic-analysis]] |
 | Confidence | high |
 | 晋升状态 | 未晋升 |
 
@@ -96,8 +97,8 @@ updated: 2026-06-21
 
 | 已有工作 | 差异点 | 位置 |
 |---|---|---|
-| [[2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]] | DF 仅检测单个页面，本文扩展到网站级别检测 | §3, §4.2 |
-| [[2023-S&P-Robust_Multi-tab_Website_Fingerprinting_Attacks_in_the_Wild]] | Deng et al. 考虑多标签分类处理多标签页，本文聚焦同一网站内顺序浏览 | §3, §6.4 |
+| [[03-paper-notes/2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]] | DF 仅检测单个页面，本文扩展到网站级别检测 | §3, §4.2 |
+| [[03-paper-notes/2023-S&P-Robust_Multi-tab_Website_Fingerprinting_Attacks_in_the_Wild]] | Deng et al. 考虑多标签分类处理多标签页，本文聚焦同一网站内顺序浏览 | §3, §6.4 |
 | Cai et al. [7] 的 HMM 方法 | 仅分析两个网站，本文扩展到 100 个网站并分析页面数量影响 | §3, §4.3 |
 | GANDaLF [37] | GANDaLF 网站指纹精度仅 62%，本文方法在开放世界达到 F1=1.0 | §3, §6.2.3 |
 
@@ -107,24 +108,24 @@ updated: 2026-06-21
 
 ### 3.1 相关概念
 
-- [[website-fingerprinting]]
+- [[04-concepts/website-fingerprinting]]
 - [[encrypted-traffic-analysis]]
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 
 ### 3.2 相关方法
 
-- [[2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]] (DF)
+- [[03-paper-notes/2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]] (DF)
 - [[2020-CCS-TrafficSliver-Fighting_Website_Fingerprinting_Attacks_with_Traffic_Splitting]]
-- [[2024-S&P-Real-Time_Website_Fingerprinting_Defense_via_Traffic_Cluster_Anonymization]]
+- [[03-paper-notes/2024-S&P-Real-Time_Website_Fingerprinting_Defense_via_Traffic_Cluster_Anonymization]]
 
 ### 3.3 相关任务
 
-- [[website-fingerprinting]]
+- [[06-tasks/website-fingerprinting]]
 
 ### 3.4 基于哪些已有论文
 
-- [[2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]]
-- [[2023-S&P-Robust_Multi-tab_Website_Fingerprinting_Attacks_in_the_Wild]]
+- [[03-paper-notes/2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]]
+- [[03-paper-notes/2023-S&P-Robust_Multi-tab_Website_Fingerprinting_Attacks_in_the_Wild]]
 - [[2020-CCS-TrafficSliver-Fighting_Website_Fingerprinting_Attacks_with_Traffic_Splitting]]
 
 ### 3.5 与已有 Claims 的关系
@@ -209,7 +210,7 @@ updated: 2026-06-21
 
 ### 6.3 与我的研究主线的关系
 
-> 本文在我的研究轨迹中处于 [[website-fingerprinting]] 攻击方法演进的关键位置，展示了从单页面检测到网站级别检测的范式转变，对未来防御设计和攻击评估具有重要参考价值。
+> 本文在相关研究中处于 [[04-concepts/website-fingerprinting]] 攻击方法演进的关键位置，展示了从单页面检测到网站级别检测的范式转变，对未来防御设计和攻击评估具有重要参考价值。
 
 ---
 
@@ -404,3 +405,58 @@ updated: 2026-06-21
 - 网站级指纹比网页级指纹更具现实威胁
 - 多页面信息聚合是提升 WFP 攻击的有效途径
 - MIL 等机器学习方法在小数据集场景下具有优势
+
+## 2026-12-29　动机与叙事复核
+
+### 3.4 问题发现路径（原文复核）
+
+| 阶段 | 内容 | 证据来源 |
+| --- | --- | --- |
+| 现象观察 | 主页标签不代表站内任意页面分布。 | 原文问题背景，[[00-inbox/PDFs/2024-USENIX-Stop__Don’t_Click_Here_Anymore__Boosting_Website_Fingerprinting_By_Considering_Sets_of_Subpages.pdf#page=2\|PDF 2]] |
+| 痛点提炼 | 同时观测更多页面也会给一次判断增加信息。 | 分析推断 |
+| 问题转化 | 把监督和决策单位扩展到页面集合。 | 据训练页面数与样本袋数量重构 |
+| 文献定位 | 30 个页面和 30 个样本袋并非同一标注预算，另报每次判断所见页面数。 | 分析推断，范围限本研究 |
+
+### 3.5 科学假设形成（原文复核）
+
+| 假设 | 具体内容 | 推导依据 | 验证方式 |
+| --- | --- | --- | --- |
+| 可检验解释 | 若改善来自集合建模，固定训练页面总量后应仍有收益。 | 同时观测更多页面也会给一次判断增加信息（分析推断） | 把监督和决策单位扩展到页面集合 |
+
+| 假设 | 支撑范围 | 关键证据 | 位置 |
+| --- | --- | --- | --- |
+| 上述解释 | 30 个页面和 30 个样本袋并非同一标注预算，另报每次判断所见页面数。 | 原文分开改变训练页面数和训练袋数，两类横轴均出现 30。 | [[00-inbox/PDFs/2024-USENIX-Stop__Don’t_Click_Here_Anymore__Boosting_Website_Fingerprinting_By_Considering_Sets_of_Subpages.pdf#page=12\|PDF 12]] 训练页面数与样本袋数量 |
+
+### 13 写作叙事与故事线分析（原文复核）
+
+#### 13.1 论文主线故事线
+
+主页标签不代表站内任意页面分布。同时观测更多页面也会给一次判断增加信息。作者的转折在于把监督和决策单位扩展到页面集合。以下按论证功能归纳，属于分析推断。
+
+#### 13.2 章节叙事功能
+
+| 章节 | 叙事功能 | 承担的角色 | 关键转折点 |
+| --- | --- | --- | --- |
+| 开篇 | 确定问题范围 | 现象驱动 | 主页标签不代表站内任意页面分布 |
+| 方法与论证 | 建立判断标准 | 填补型 | 把监督和决策单位扩展到页面集合 |
+| 结果与讨论 | 界定可引用范围 | 检查外推 | 30 个页面和 30 个样本袋并非同一标注预算，另报每次判断所见页面数 |
+
+#### 13.3 Gap 展开方式
+
+| 缺口 | 具体内容 | 论证方式 | 位置 |
+| --- | --- | --- | --- |
+| 现象驱动 | 同时观测更多页面也会给一次判断增加信息 | 从问题条件定位比较对象 | [[00-inbox/PDFs/2024-USENIX-Stop__Don’t_Click_Here_Anymore__Boosting_Website_Fingerprinting_By_Considering_Sets_of_Subpages.pdf#page=2\|PDF 2]]，分析推断 |
+
+#### 13.4 实验叙事方式
+
+| 实验环节 | 叙事功能 | 与主线的关系 |
+| --- | --- | --- |
+| [[00-inbox/PDFs/2024-USENIX-Stop__Don’t_Click_Here_Anymore__Boosting_Website_Fingerprinting_By_Considering_Sets_of_Subpages.pdf#page=12\|PDF 12]] 训练页面数与样本袋数量 | 原文观察 | 原文分开改变训练页面数和训练袋数，两类横轴均出现 30。 |
+
+#### 13.5 写作风格与可迁移写法
+
+| 维度 | 本文做法 | 可迁移的写作模式 |
+| --- | --- | --- |
+| 证据组织 | 训练页面数与样本袋数量 | 先解释单页泛化落差，再将集合大小与训练规模分别列在坐标轴。 |
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

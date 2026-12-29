@@ -69,7 +69,7 @@ Few-shot Traffic Learning（少样本流量学习）是指在标注样本极少�
 | 论文 | 年份 | 核心贡献 | 局限 |
 |---|---:|---|---|
 | MetaMRE: Few-shot encrypted traffic classification via multi-task representation enhanced meta-learning | 2023 | 提出结合聚类增强与多任务元学习的框架 MetaMRE，在 unseen classes、cross-version、cross-domain 三种场景下均优于 SOTA，最高提升 10% | 辅助任务多样性影响泛化；聚类策略仅使用 k-means；未考虑 TLS 1.3 全加密场景 |
-| tFusion: Training with Only 1.0 Samples: Malicious Traffic Detection via Cross-Modality Feature Fusion | 2025 | 首次将流量视为多模态数据（packet/flow/host），通过 crossmodal attention 融合和拓扑驱动对比学习预训练，仅需千分之一标注即可达 99.82% 检测精度 | 预训练依赖外部无标注数据（MAWI 骨干网）；仅验证已知对抗攻击的鲁棒性 |
+| tFusion: Training with Only 1.0 Samples: Malicious Traffic Detection via Cross-Modality Feature Fusion | 2025 | 首次将流量视为多模态数据（packet/flow/host），通过 crossmodal attention 融合和拓扑驱动对比学习预训练，机构实验标注约 1‰，作者对 25 种人工构造攻击报告 99.82% 准确率 | 预训练依赖外部无标注数据（MAWI 骨干网）；仅验证已知对抗攻击的鲁棒性 |
 | STAR: Semantic-Traffic Alignment and Retrieval for Zero-Shot HTTPS Website Fingerprinting | 2025 | 首次将网站指纹定义为零样本跨模态检索问题，通过双编码器对齐加密流量与网页语义，在 1600 个未见网站上实现 87.9% top-1 准确率 | 仅评估 Chrome 浏览器；数据采集依赖 Selenium + 大规模 AWS 实例；未评估 VPN/Tor 场景 |
 | CoMask: A Semi-Supervised Learning Framework for Encrypted Traffic Classification Based on Supervised Contrastive Learning and Masked Sequence Prediction Tasks | 2025 | 首次整合监督对比学习与掩码序列预测的半监督框架，通过交替训练策略协同利用标注和未标注数据，平均 F1 提升 3.3% | 类别不平衡敏感；MSP 收敛慢；标注数据仅来自 8 个恶意软件类别 |
 | UT-PAB: A prototypical alignment approach to unknown traffic classification using BERT | 2026 | 结合 BERT 预训练（SLT+MixTMM）和原型对齐微调（SUP+SSCT），实现开放世界下未知流量的细粒度分类，H-score 最高提升 75.34% | 已知类准确率相对较低；62.6M 参数量较大；功能相似类别容易混淆 |
@@ -103,7 +103,7 @@ Few-shot Traffic Learning（少样本流量学习）是指在标注样本极少�
 ## 9. 对我研究的价值
 
 1. **方法论框架**：Meta-learning + 对比学习 + 半监督学习的技术组合为少样本流量分析提供了系统性的方法论框架，可根据具体任务选择和组合不同技术路线
-2. **数据效率启示**：tFusion 仅需千分之一标注即可达 99.82% 精度，表明通过有效的特征融合和预训练策略可以大幅降低数据需求，这对数据稀缺场景至关重要
+2. **数据效率启示**：tFusion 机构实验标注约 1‰，作者对 25 种人工构造攻击报告 99.82% 准确率，表明通过有效的特征融合和预训练策略可以大幅降低数据需求，这对数据稀缺场景至关重要
 3. **开放世界思维**：UT-PAB 和 FEC-OSL 的工作表明，真实网络环境中的未知流量不可避免，研究设计应将 open-world 问题纳入考量
 4. **跨模态对齐思路**：STAR 将网站指纹转化为跨模态检索问题的思路具有启发性，类似的跨模态对齐方法可推广到其他流量分析任务
 5. **工程实践参考**：各论文提供了详细的超参数设置、训练策略和消融实验结果，可作为工程实践的直接参考
@@ -125,11 +125,11 @@ Few-shot Traffic Learning（少样本流量学习）是指在标注样本极少�
 
 | 年份 | 论文 | venue | 笔记 | 关联说明 |
 |---:|---|---|---|---|
-| 2026 | PP-OpenNet: Privacy-Preserved Open Set Classification for Network Traffic | INFOCOM | [[2026-INFOCOM-PP-OpenNet__Privacy-Preserved_Open_Set_Classification_for_Network_Traffic]] | DOI: 10.1109/INFOCOM59046.2026.11571190；摘要/正文候选证据待审核 |
-| 2026 | Fooling Multi-Tab Browsing: Few-Shot Website Fingerprinting Attacks and Lightweight Obfuscation Defenses | TDSC | [[2026-TDSC-Fooling_Multi-Tab_Browsing__Few-Shot_Website_Fingerprinting_Attacks_and_Lightweight_Obfuscation_Defenses]] | DOI: 10.1109/TDSC.2026.3722663；摘要/正文候选证据待审核 |
-| 2026 | When Pre-Training Meets Contrast Learning: Few-Shot Encrypted Traffic Classification With Novelty Detection | TON | [[2026-TON-When_Pre-Training_Meets_Contrast_Learning__Few-Shot_Encrypted_Traffic_Classification_With_Novelty_Detection]] | DOI: 10.1109/TON.2026.3674624；摘要/正文候选证据待审核 |
+| 2026 | PP-OpenNet: Privacy-Preserved Open Set Classification for Network Traffic | INFOCOM | [[03-paper-notes/2026-INFOCOM-PP-OpenNet__Privacy-Preserved_Open_Set_Classification_for_Network_Traffic]] | DOI: 10.1109/INFOCOM59046.2026.11571190；摘要/正文候选证据待审核 |
+| 2026 | Fooling Multi-Tab Browsing: Few-Shot Website Fingerprinting Attacks and Lightweight Obfuscation Defenses | TDSC | [[03-paper-notes/2026-TDSC-Fooling_Multi-Tab_Browsing__Few-Shot_Website_Fingerprinting_Attacks_and_Lightweight_Obfuscation_Defenses]] | DOI: 10.1109/TDSC.2026.3722663；摘要/正文候选证据待审核 |
+| 2026 | When Pre-Training Meets Contrast Learning: Few-Shot Encrypted Traffic Classification With Novelty Detection | TON | [[03-paper-notes/2026-TON-When_Pre-Training_Meets_Contrast_Learning__Few-Shot_Encrypted_Traffic_Classification_With_Novelty_Detection]] | DOI: 10.1109/TON.2026.3674624；摘要/正文候选证据待审核 |
 
 ## 2026-12-07　新入库论文
 
-- [[03-paper-notes/2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffic_Classification|FlowETC]]（TON 2026）。FlowETC 在 Appsniffer 原始侧流量 Table V 的 F1 为 0.9242，去掉包大小分布或流复用特征分别为 0.9150 和 0.9196。 PDF 第 12 页，§V-D，Table V。候选 `EV-20261207-0701`。
-- [[03-paper-notes/2026-TON-Learning_Invariant_Website_Fingerprints_Across_Heterogeneous_Encrypted_Proxy_Environments|X-EPRINT]]（TON 2026）。X-EPRINT 在 CE-450×6 的目标环境完全留出实验中报告平均 F1 0.783，较该实验最强对照高 16.2%。 PDF 第 13 页，§V-D，Table VI。候选 `EV-20261207-0705`。
+- [[03-paper-notes/2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffic_Classification|FlowETC]]（TON 2026）。FlowETC 在 Appsniffer 原始侧流量 Table V 的 F1 为 0.9242，去掉包大小分布或流复用特征分别为 0.9150 和 0.9196。 PDF 第 12 页表 V、第 15 页表 VII。已核验 `EV-20261207-0701`。
+- [[03-paper-notes/2026-TON-Learning_Invariant_Website_Fingerprints_Across_Heterogeneous_Encrypted_Proxy_Environments|X-EPRINT]]（TON 2026）。X-EPRINT 在 CE-450×6 的目标环境完全留出实验中报告平均 F1 0.783，较该实验最强对照高 16.2%。 PDF 第 13 页，§V-D，Table VI。已核验 `EV-20261207-0705`。

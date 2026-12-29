@@ -18,7 +18,16 @@ dataset: ["ISCX-VPNnonVPN", "USTC-TFC"]
 code: "https://github.com/AnaY1115/FGFR_Net"
 relevance: medium
 created: "2026-05-27"
-updated: "2026-11-20"
+updated: "2026-12-28"
+citation_status: "published"
+citation_key: "zhang2026fgfr"
+publication_checked: "2026-12-28"
+publication_title: "FGFR-Net: An Improved Residual Network Encrypted Traffic Classification Model Based on Byte-Level Traffic Graphs"
+publication_container: "Journal of Network and Systems Management"
+volume: "34"
+issue: "2"
+article_number: "37"
+paper_id: TP-00046
 ---
 
 # FGFR-Net: An Improved Residual Network Encrypted Traffic Classification Model Based on Byte-Level Traffic Graphs

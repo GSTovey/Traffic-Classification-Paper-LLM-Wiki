@@ -1,4 +1,5 @@
 ---
+paper_id: TP-00332
 type: paper
 title_original: "QDCR: DNS–QUIC Cross-Protocol Traffic Amplification for Denial-of-Service Attacks"
 title_cn: "QDCR：DNS 与 QUIC 跨协议流量放大及拒绝服务风险"

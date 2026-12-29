@@ -19,6 +19,7 @@ code: unknown
 relevance: medium
 created: 2026-06-21
 updated: "2026-11-20"
+paper_id: TP-00131
 ---
 
 # Hiding the Trees in the Forest: Building Network Covert Channels with Hash-Based Covert Carrier Filtering
@@ -94,7 +95,7 @@ As an effective anti-censorship mechanism, network covert channels can provide d
 
 | 假设 | 具体内容 | 推导依据 | 验证方式 |
 |---|---|---|---|
-| 核心假设 | 基于密钥的伪随机载体子集选择可以将隐蔽性与密钥安全绑定，即使算法公开也能抵抗ML检测 | 信息论分析：I(D;K|C̃) ≈ H(K) | 实验：不同L值下ML分类器的AUC |
+| 核心假设 | 基于密钥的伪随机载体子集选择可以将隐蔽性与密钥安全绑定，即使算法公开也能抵抗ML检测 | 信息论分析：I(D;K\|C̃) ≈ H(K) | 实验：不同L值下ML分类器的AUC |
 | 辅助假设1 | 哈希函数的输入敏感性和均匀分布性适合构建密钥依赖的过滤规则 | 密码学性质推导 | 实验：过滤比例r = 1/2^L |
 | 辅助假设2 | 过滤策略引入的处理开销可接受（<8μs/包），不影响实际部署 | 算法复杂度分析 | 实验：Table 5处理时间测量 |
 
@@ -183,7 +184,7 @@ $$r = \frac{1}{2^L}$$
 | 创新点 | 具体内容 | 贡献度 | 是否可迁移 |
 |---|---|---|---|
 | 哈希载体过滤策略 | 将密钥控制的哈希过滤引入隐蔽信道构建，将安全性从算法转移到密钥 | 高 | 是（协议无关） |
-| 信息论安全性证明 | 证明I(D;K|C̃) ≈ H(K)，量化过滤策略的安全增益 | 高 | 是 |
+| 信息论安全性证明 | 证明I(D;K\|C̃) ≈ H(K)，量化过滤策略的安全增益 | 高 | 是 |
 | 双密钥设计 | Input Key（参与哈希）+ Filter Key（过滤决策）的分离设计 | 中 | 是 |
 | Bernoulli试验建模 | 将过滤过程建模为参数r=1/2^L的伯努利试验，简洁刻画统计特性 | 低 | 是 |
 
@@ -321,9 +322,9 @@ $$r = \frac{1}{2^L}$$
 ### 7.4 能否迁移到其他任务？
 
 - **正向迁移**：该策略是协议无关的过滤原语，理论上可应用于任何基于包的隐蔽信道（DNS隐蔽信道、ICMP隐蔽信道等）
-- **与[[tunnel-detection]]的关联**：过滤后的隐蔽流量统计特征趋近正常流量，可能使现有隧道检测方法失效
+- **与[[06-tasks/tunnel-detection]]的关联**：过滤后的隐蔽流量统计特征趋近正常流量，可能使现有隧道检测方法失效
 - **与[[encrypted-traffic-analysis]]的关联**：加密流量中的隐蔽信道检测是更具挑战性的场景，本文方法可能进一步增加检测难度
-- **与[[anomaly-detection]]的关联**：稀释策略本质上是利用大量正常样本掩盖少量异常样本，对基于统计分布的异常检测构成挑战
+- **与[[06-tasks/anomaly-detection]]的关联**：稀释策略本质上是利用大量正常样本掩盖少量异常样本，对基于统计分布的异常检测构成挑战
 
 ### 7.5 对我的研究有什么启发？
 
@@ -354,19 +355,19 @@ $$r = \frac{1}{2^L}$$
 
 ### 9.1 相关概念
 
-- [[tunnel-detection]] — 本文过滤策略可能使基于统计特征的隧道检测方法失效
+- [[04-concepts/tunnel-detection]] — 本文过滤策略可能使基于统计特征的隧道检测方法失效
 - [[encrypted-traffic-analysis]] — 加密流量中隐蔽信道的检测更具挑战
-- [[anomaly-detection]] — 稀疏载体选择策略对抗基于分布的异常检测
-- [[traffic-classification]] — 隐蔽信道流量与正常流量的分类边界模糊化
+- [[04-concepts/anomaly-detection]] — 稀疏载体选择策略对抗基于分布的异常检测
+- [[04-concepts/traffic-classification]] — 隐蔽信道流量与正常流量的分类边界模糊化
 
 ### 9.2 相关方法
 
-- [[traffic-classification]] — 本文使用SVM/RF/XGBoost作为检测对手进行评估
+- [[04-concepts/traffic-classification]] — 本文使用SVM/RF/XGBoost作为检测对手进行评估
 
 ### 9.3 相关任务
 
-- [[tunnel-detection]] — 隐蔽信道检测是隧道检测的子任务
-- [[anomaly-detection]] — 隐蔽流量本质上是异常流量的特殊形式
+- [[06-tasks/tunnel-detection]] — 隐蔽信道检测是隧道检测的子任务
+- [[06-tasks/anomaly-detection]] — 隐蔽流量本质上是异常流量的特殊形式
 
 ### 9.4 可更新的综述页面
 
@@ -374,7 +375,7 @@ $$r = \frac{1}{2^L}$$
 
 ### 9.5 可加入的对比表
 
-- [[tunnel-detection]] — 隐蔽信道检测方法对比表
+- [[04-concepts/tunnel-detection]] — 隐蔽信道检测方法对比表
 
 ---
 
@@ -386,7 +387,7 @@ $$r = \frac{1}{2^L}$$
 | L=6是隐蔽性显著提升的阈值 | "When the filter key size exceeds six bits, the impact on the detection effect of the classifier becomes quite significant" | Abstract |
 | 单包处理<8μs | "the processing delay for a single packet is less than 8 μs" | Abstract |
 | 过滤比例严格遵循r=1/2^L | "r = 1/2^L" | §4.2.2 Eq.4 |
-| 信息论安全性证明 | "I(D;K|C̃) ≈ H(K)" | §3.2 Eq.3 |
+| 信息论安全性证明 | "I(D;K\|C̃) ≈ H(K)" | §3.2 Eq.3 |
 | 存储信道L=6时AUC=0.73 | Fig.6数据 | §5.3.2 |
 | 时序信道L=5时AUC<0.6 | "When the L=5, the AUC of all three classifiers drops below 0.6" | §5.3.2 |
 | 过滤策略不影响鲁棒性 | "no significant differences are observed in either ETR or BER before and after introducing the filtering strategy" | §5.3.1 |

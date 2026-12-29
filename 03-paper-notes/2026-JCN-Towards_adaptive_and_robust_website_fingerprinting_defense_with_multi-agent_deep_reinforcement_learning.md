@@ -19,6 +19,7 @@ code: unknown
 relevance: medium
 created: "2026-09-29"
 updated: "2026-11-20"
+paper_id: TP-00271
 ---
 
 # Towards adaptive and robust website fingerprinting defense with multi-agent deep reinforcement learning
@@ -29,8 +30,8 @@ updated: "2026-11-20"
 | 原文标题 | Towards adaptive and robust website fingerprinting defense with multi-agent deep reinforcement learning |
 | 年份 | 2026 |
 | 会议/期刊 | JCN |
-| PDF | [[2026-JCN-Towards_adaptive_and_robust_website_fingerprinting_defense_with_multi-agent_deep_reinforcement_learning.pdf]] |
-| MinerU Markdown | [[2026-JCN-Towards_adaptive_and_robust_website_fingerprinting_defense_with_multi-agent_deep_reinforcement_learning.md]] |
+| PDF | [[00-inbox/PDFs/2026-JCN-Towards_adaptive_and_robust_website_fingerprinting_defense_with_multi-agent_deep_reinforcement_learning.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2026-JCN-Towards_adaptive_and_robust_website_fingerprinting_defense_with_multi-agent_deep_reinforcement_learning]] |
 | 作者 | Yufei Zhu, Le Tian, Yuxiang Hu, Xinglong Pei, Qi Zhan, Qilong Huang |
 | DOI | [10.1016/j.comnet.2026.112724](https://doi.org/10.1016/j.comnet.2026.112724) |
 
@@ -56,7 +57,7 @@ ed as a classifier, where the input is the passively observed traffic feature ve
 结果来自模拟环境与所选对手。真实链路、系统部署和外部自适应对手需要独立验证。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态

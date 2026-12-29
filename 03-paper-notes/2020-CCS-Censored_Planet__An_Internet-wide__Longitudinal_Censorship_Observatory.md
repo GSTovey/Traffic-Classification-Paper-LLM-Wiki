@@ -46,6 +46,7 @@ citation_impact: 1.2
 composite_weight: 0.351
 citation_count_scope: "verified DOI or normalized complete titles in vault References; lower bound"
 citation_count_verified: "2026-11-18"
+paper_id: TP-00095
 ---
 
 # Censored Planet: An Internet-wide, Longitudinal Censorship Observatory
@@ -59,7 +60,7 @@ citation_count_verified: "2026-11-18"
 | 作者 | Ram Sundara Raman, Prerana Shenoy, Katharina Kohls, Roya Ensafi |
 | 年份 | 2020 |
 | 会议/期刊 | ACM CCS 2020 |
-| 研究方向 | [[censorship-circumvention]]、互联网测量、[[anomaly-detection]]、网络监控 |
+| 研究方向 | [[censorship-circumvention]]、互联网测量、[[04-concepts/anomaly-detection]]、网络监控 |
 | 任务类型 | 审查检测、纵向分析、趋势检测、事件发现 |
 | 方法关键词 | 远程测量（Augur/Satellite/Quack/Hyperquack）、Bitmap异常检测、Mann-Kendall趋势检验、Nelder-Mead优化平滑、聚类去误报 |
 | 数据集 | Citizen Lab Global Test List + Alexa Top Domains；21.8亿次测量（2018.8-2020.3）；95,000+ 观测点覆盖221个国家 |
@@ -461,7 +462,7 @@ Input Scanner (CLTL+Alexa + 观测点选择)
 ### 相关概念
 
 - [[censorship-circumvention]]：审查规避技术领域
-- [[anomaly-detection]]：Bitmap异常检测方法
+- [[04-concepts/anomaly-detection]]：Bitmap异常检测方法
 - [[encrypted-traffic-analysis]]：远程测量检测HTTPS阻断
 
 ### 相关方法
@@ -474,8 +475,8 @@ Input Scanner (CLTL+Alexa + 观测点选择)
 
 ### 相关任务
 
-- [[tunnel-detection]]：相关但不同——Censored Planet检测审查而非隧道
-- [[traffic-classification]]：数据预处理中的分类思想可借鉴
+- [[06-tasks/tunnel-detection]]：相关但不同——Censored Planet检测审查而非隧道
+- [[06-tasks/traffic-classification]]：数据预处理中的分类思想可借鉴
 
 ### 相关领域
 

@@ -1,4 +1,5 @@
 ---
+paper_id: TP-00321
 type: paper
 title_original: "Feign East, Strike West! Constructing Covert Channel on TLS 1.3"
 title_cn: "声东击西：TLS 1.3 隐蔽信道研究"

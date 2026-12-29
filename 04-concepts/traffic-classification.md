@@ -39,8 +39,8 @@ Traffic Classification（流量分类）是指将网络流量按照应用类型�
 | **深度学习（RNN/GRU）** | 将流量序列（包长度序列、消息类型序列等）输入 RNN/GRU/LSTM 网络，端到端学习特征并分类 | 自动特征提取、建模长期依赖、端到端训练避免分段优化 | 训练较慢、难以并行化、对超长序列存在梯度问题 | FS-Net (Liu et al., INFOCOM 2019) |
 | **深度学习（CNN/轻量网络）** | 将流量表示为 1D 序列或 2D 图像，利用 CNN 自动提取局部特征；通过轻量化设计适配边缘设备 | 局部模式捕获能力强、可通过残差连接和原型网络实现可解释设计 | 感受野有限、可能忽略全局上下文信息 | LEXNet (Fauvel et al., SIGKDD 2023) |
 | **深度学习（Transformer/注意力机制）** | 利用 Self-Attention 机制捕获全局依赖，支持多视图特征融合（时间序列视图 + 字节视图） | 全局依赖建模能力强、多头注意力支持多视图融合 | 二次复杂度导致长序列计算开销大、参数量较高 | ByteDance (Xu et al., JNCA 2026) |
-| **预训练模型（Foundation Model）** | 在大规模无标注流量数据上进行自监督预训练（如 MAE），学习通用流量表示，再在下游任务上微调 | 强大的少样本学习能力、通用表示可迁移到多种任务 | 预训练计算开销大（需多块 GPU）、对分布偏移仍较敏感 | NetMamba+ (Wang et al., ICNP 2024/arXiv 2026); ET-BERT (Lin et al., 2022) |
-| **高效序列建模（State Space Model）** | 使用 Mamba 等线性复杂度的状态空间模型替代 Transformer，在保持序列建模能力的同时大幅降低计算开销 | 线性时间复杂度、推理吞吐量高、内存占用低 | 在网络流量领域的验证尚不充分、对分布偏移的鲁棒性有待提升 | NetMamba+ (Wang et al., ICNP 2024/arXiv 2026) |
+| **预训练模型（Foundation Model）** | 在大规模无标注流量数据上进行自监督预训练（如 MAE），学习通用流量表示，再在下游任务上微调 | 强大的少样本学习能力、通用表示可迁移到多种任务 | 预训练计算开销大（需多块 GPU）、对分布偏移仍较敏感 | NetMamba+ (Wang et al., TON 2026); ET-BERT (Lin et al., 2022) |
+| **高效序列建模（State Space Model）** | 使用 Mamba 等线性复杂度的状态空间模型替代 Transformer，在保持序列建模能力的同时大幅降低计算开销 | 线性时间复杂度、推理吞吐量高、内存占用低 | 在网络流量领域的验证尚不充分、对分布偏移的鲁棒性有待提升 | NetMamba+ (Wang et al., TON 2026) |
 | **多视图学习** | 同时利用时间序列视图（T-view：包长度/方向/时间戳）和字节视图（B-view：协议头字节），通过梯度平衡策略解决视图间抑制问题 | 互补特征融合提升分类精度 | 视图间梯度竞争导致弱视图被抑制、需要协议格式先验知识 | ByteDance (Xu et al., JNCA 2026) |
 | **图像化表示 + CNN** | 将流量的包大小和到达时间转化为二维直方图图像（FlowPic），利用 CNN 进行图像分类 | 开创性地将流量分类转化为图像分类问题；对 VPN/Tor 流量同样有效 | 固定图像尺寸限制灵活性；对超长/超短流适应性有限 | FlowPic (Shapira et al., INFOCOM 2019) |
 | **多实例 Transformer** | 将 flow 中每个 packet 视为独立实例，通过 Two-Level Attention（Packet Attention + Flow Attention）同时捕获 token 级和 packet 级关系 | 显式建模 packet 间交互；PRPP+FCL 预训练任务适配流量数据特性 | 计算开销较高；对 packet 数量敏感 | MIETT (Chen et al., AAAI 2025) |
@@ -79,7 +79,7 @@ Traffic Classification（流量分类）是指将网络流量按照应用类型�
 - Network Anomaly Detection -- 网络异常检测，包括 DoS/DDoS 和零日攻击识别
 - Few-Shot Traffic Classification -- 少样本场景下的流量分类
 - OOD Traffic Detection -- 开放世界中未知应用/攻击的检测
-- Continual Learning for Traffic Classification -- 持续学习，解决类别变化下的模型更新问题（[[2025-JPDC-Multi-ARCL__Multimodal_adaptive_relay-based_distributed_continual_learning_for_encrypted_traffic_classification]]）
+- Continual Learning for Traffic Classification -- 持续学习，解决类别变化下的模型更新问题（[[03-paper-notes/2025-JPDC-Multi-ARCL__Multimodal_adaptive_relay-based_distributed_continual_learning_for_encrypted_traffic_classification]]）
 
 ## 6. 代表论文
 
@@ -170,29 +170,29 @@ Traffic Classification（流量分类）是指将网络流量按照应用类型�
 - 对抗性攻击（如流量混淆、虚拟包注入）下模型的鲁棒性如何保证？
 - 如何自动确定不同协议的有效字节数和最优包数量，减少对先验知识的依赖？
 
-- [[2026-JCN-SaGNN__Encrypted_traffic_classification_with_semantic-aware_heterogeneous_graph_neural_network]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-JCN-SaGNN__Encrypted_traffic_classification_with_semantic-aware_heterogeneous_graph_neural_network]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-JCN-Towards_adaptive_and_robust_website_fingerprinting_defense_with_multi-agent_deep_reinforcement_learning]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-JCN-Towards_adaptive_and_robust_website_fingerprinting_defense_with_multi-agent_deep_reinforcement_learning]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-JCS-GAN-based_Tor_obfuscated_traffic_identification_on_imbalanced_datasets]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-JCS-GAN-based_Tor_obfuscated_traffic_identification_on_imbalanced_datasets]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-JCS-PacketPatch__Practical_generation_and_deployment_of_adversarial_packets_for_byte-feature-based_encrypted_traffic_classification]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-JCS-PacketPatch__Practical_generation_and_deployment_of_adversarial_packets_for_byte-feature-based_encrypted_traffic_classification]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-JCS-Uncovering_robot_joint-level_controller_actions_from_encrypted_network _traffic__Empirical_attacks_and_information-theoretic_bounds]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-JCS-Uncovering_robot_joint-level_controller_actions_from_encrypted_network _traffic__Empirical_attacks_and_information-theoretic_bounds]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-NSDI-FENIX__Enabling_In-Network_DNN_Inference_with_FPGA-Enhanced_Programmable_Switches]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-NSDI-FENIX__Enabling_In-Network_DNN_Inference_with_FPGA-Enhanced_Programmable_Switches]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-NSDI-SPLIDT__Partitioned_Decision_Trees_for_Scalable_Stateful_Inference_at_Line_Rate]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-NSDI-SPLIDT__Partitioned_Decision_Trees_for_Scalable_Stateful_Inference_at_Line_Rate]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-TDSC-Ultimate_Encrypted_Traffic_Feature_Engineering_HTTPS_Encrypted_Traffic_Classification_Using_Restored_Application_Data_Unit_Length]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-TDSC-Ultimate_Encrypted_Traffic_Feature_Engineering_HTTPS_Encrypted_Traffic_Classification_Using_Restored_Application_Data_Unit_Length]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-TNSM-Robust_and_Invisible_Flow_Watermarking_With_Invertible_Neural_Network_for_Traffic_Tracking]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-TNSM-Robust_and_Invisible_Flow_Watermarking_With_Invertible_Neural_Network_for_Traffic_Tracking]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-arXiv-A_Priority-Aware_Dual-Channel_Feature_Fusion_Method_for_Urban_Rail_Service_Traffic_Classification]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-arXiv-A_Priority-Aware_Dual-Channel_Feature_Fusion_Method_for_Urban_Rail_Service_Traffic_Classification]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-arXiv-Improving_the_Reliability_of_Anomaly_Detection_for_Encrypted_OPC_UA_Traffic_over_Private_5G]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-arXiv-Improving_the_Reliability_of_Anomaly_Detection_for_Encrypted_OPC_UA_Traffic_over_Private_5G]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-arXiv-Unknown-Traffic_Detection_Calibration_and_Shortcut_Reliance_in_Distilled_Encrypted-Traffic_Classifiers_over_One_Year]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-arXiv-Unknown-Traffic_Detection_Calibration_and_Shortcut_Reliance_in_Distilled_Encrypted-Traffic_Classifiers_over_One_Year]]（2026 批量深度分析；证据需正文复核）
 
 ## 2026-10-21：NestTor 的复合标签设计
 
@@ -204,21 +204,21 @@ Traffic Classification（流量分类）是指将网络流量按照应用类型�
 
 | 年份 | 论文 | venue | 笔记 | 关联说明 |
 |---:|---|---|---|---|
-| 2026 | HF-Transformer: A Non-Pretrained Encrypted Network Traffic Classification Model Based on Packet Header Fields | INFOCOM | [[2026-INFOCOM-HF-Transformer__A_Non-Pretrained_Encrypted_Network_Traffic_Classification_Model_Based_on_Packet_Header_Fields]] | DOI: 10.1109/INFOCOM59046.2026.11571583；摘要/正文候选证据待审核 |
-| 2026 | PP-OpenNet: Privacy-Preserved Open Set Classification for Network Traffic | INFOCOM | [[2026-INFOCOM-PP-OpenNet__Privacy-Preserved_Open_Set_Classification_for_Network_Traffic]] | DOI: 10.1109/INFOCOM59046.2026.11571190；摘要/正文候选证据待审核 |
-| 2026 | PacketLoom: A Unified Preprocessing Framework for Multi-Modal Network Traffic Analysis | INFOCOM | [[2026-INFOCOM-PacketLoom__A_Unified_Preprocessing_Framework_for_Multi-Modal_Network_Traffic_Analysis]] | DOI: 10.1109/INFOCOM59046.2026.11571397；摘要/正文候选证据待审核 |
-| 2026 | Practical VPN Fingerprinting using Coarse Inference of Field Specifications in Data Channels | INFOCOM | [[2026-INFOCOM-Practical_VPN_Fingerprinting_using_Coarse_Inference_of_Field_Specifications_in_Data_Channels]] | DOI: 10.1109/INFOCOM59046.2026.11571535；摘要/正文候选证据待审核 |
-| 2026 | Synecdoche: Efficient and Accurate In-Network Traffic Classification via Direct Packet Sequential Pattern Matching | INFOCOM | [[2026-INFOCOM-Synecdoche__Efficient_and_Accurate_In-Network_Traffic_Classification_via_Direct_Packet_Sequential_Pattern_Matching]] | DOI: 10.1109/INFOCOM59046.2026.11571501；摘要/正文候选证据待审核 |
-| 2026 | Behavioral Evidence-Based Hierarchical Decision Refinement for Encrypted Malicious Traffic Classification in Decentralized Data Circulation | TDSC | [[2026-TDSC-Behavioral_Evidence-Based_Hierarchical_Decision_Refinement_for_Encrypted_Malicious_Traffic_Classification_in_Decentralized_Data_Circulation]] | DOI: 10.1109/TDSC.2026.3731286；摘要/正文候选证据待审核 |
-| 2026 | Drift-Aware Adaptive Website Fingerprinting | TDSC | [[2026-TDSC-Drift-Aware_Adaptive_Website_Fingerprinting]] | DOI: 10.1109/TDSC.2026.3723526；摘要/正文候选证据待审核 |
-| 2026 | Fooling Multi-Tab Browsing: Few-Shot Website Fingerprinting Attacks and Lightweight Obfuscation Defenses | TDSC | [[2026-TDSC-Fooling_Multi-Tab_Browsing__Few-Shot_Website_Fingerprinting_Attacks_and_Lightweight_Obfuscation_Defenses]] | DOI: 10.1109/TDSC.2026.3722663；摘要/正文候选证据待审核 |
-| 2026 | GenETC: Dynamic Graph-enhanced Fine-tuning for Encrypted Traffic Classification | TDSC | [[2026-TDSC-GenETC__Dynamic_Graph-enhanced_Fine-tuning_for_Encrypted_Traffic_Classification]] | DOI: 10.1109/TDSC.2026.3741875；摘要/正文候选证据待审核 |
-| 2026 | Is the Data Really Noisy? Rethinking Traffic Filtering for Encrypted Traffic Classification | TDSC | [[2026-TDSC-Is_the_Data_Really_Noisy_Rethinking_Traffic_Filtering_for_Encrypted_Traffic_Classification]] | DOI: 10.1109/TDSC.2026.3725472；摘要/正文候选证据待审核 |
-| 2026 | Encrypted Network Traffic Classification Using Generative and Contrastive Self-Supervised Learning | TON | [[2026-TON-Encrypted_Network_Traffic_Classification_Using_Generative_and_Contrastive_Self-Supervised_Learning]] | DOI: 10.1109/TON.2026.3737411；摘要/正文候选证据待审核 |
-| 2026 | Fighting the Enemy Within: Traffic Semantics-Driven Framework Against Noisy Labels for Robust Traffic Classification | TON | [[2026-TON-Fighting_the_Enemy_Within__Traffic_Semantics-Driven_Framework_Against_Noisy_Labels_for_Robust_Traffic_Classification]] | DOI: 10.1109/TON.2026.3739909；摘要/正文候选证据待审核 |
-| 2026 | KAN-Vis: Efficient and Lightweight Visual Technique for Network Traffic Classification Using Kolmogorov–Arnold Network | TON | [[2026-TON-KAN-Vis__Efficient_and_Lightweight_Visual_Technique_for_Network_Traffic_Classification_Using_KolmogorovArnold_Network]] | DOI: 10.1109/TON.2026.3722338；摘要/正文候选证据待审核 |
-| 2026 | SRViT: A Robust Online Encrypted Traffic Classification Based on Vision Transformer | TON | [[2026-TON-SRViT__A_Robust_Online_Encrypted_Traffic_Classification_Based_on_Vision_Transformer]] | DOI: 10.1109/TON.2026.3699540；摘要/正文候选证据待审核 |
-| 2026 | When Pre-Training Meets Contrast Learning: Few-Shot Encrypted Traffic Classification With Novelty Detection | TON | [[2026-TON-When_Pre-Training_Meets_Contrast_Learning__Few-Shot_Encrypted_Traffic_Classification_With_Novelty_Detection]] | DOI: 10.1109/TON.2026.3674624；摘要/正文候选证据待审核 |
+| 2026 | HF-Transformer: A Non-Pretrained Encrypted Network Traffic Classification Model Based on Packet Header Fields | INFOCOM | [[03-paper-notes/2026-INFOCOM-HF-Transformer__A_Non-Pretrained_Encrypted_Network_Traffic_Classification_Model_Based_on_Packet_Header_Fields]] | DOI: 10.1109/INFOCOM59046.2026.11571583；摘要/正文候选证据待审核 |
+| 2026 | PP-OpenNet: Privacy-Preserved Open Set Classification for Network Traffic | INFOCOM | [[03-paper-notes/2026-INFOCOM-PP-OpenNet__Privacy-Preserved_Open_Set_Classification_for_Network_Traffic]] | DOI: 10.1109/INFOCOM59046.2026.11571190；摘要/正文候选证据待审核 |
+| 2026 | PacketLoom: A Unified Preprocessing Framework for Multi-Modal Network Traffic Analysis | INFOCOM | [[03-paper-notes/2026-INFOCOM-PacketLoom__A_Unified_Preprocessing_Framework_for_Multi-Modal_Network_Traffic_Analysis]] | DOI: 10.1109/INFOCOM59046.2026.11571397；摘要/正文候选证据待审核 |
+| 2026 | Practical VPN Fingerprinting using Coarse Inference of Field Specifications in Data Channels | INFOCOM | [[03-paper-notes/2026-INFOCOM-Practical_VPN_Fingerprinting_using_Coarse_Inference_of_Field_Specifications_in_Data_Channels]] | DOI: 10.1109/INFOCOM59046.2026.11571535；摘要/正文候选证据待审核 |
+| 2026 | Synecdoche: Efficient and Accurate In-Network Traffic Classification via Direct Packet Sequential Pattern Matching | INFOCOM | [[03-paper-notes/2026-INFOCOM-Synecdoche__Efficient_and_Accurate_In-Network_Traffic_Classification_via_Direct_Packet_Sequential_Pattern_Matching]] | DOI: 10.1109/INFOCOM59046.2026.11571501；摘要/正文候选证据待审核 |
+| 2026 | Behavioral Evidence-Based Hierarchical Decision Refinement for Encrypted Malicious Traffic Classification in Decentralized Data Circulation | TDSC | [[03-paper-notes/2026-TDSC-Behavioral_Evidence-Based_Hierarchical_Decision_Refinement_for_Encrypted_Malicious_Traffic_Classification_in_Decentralized_Data_Circulation]] | DOI: 10.1109/TDSC.2026.3731286；摘要/正文候选证据待审核 |
+| 2026 | Drift-Aware Adaptive Website Fingerprinting | TDSC | [[03-paper-notes/2026-TDSC-Drift-Aware_Adaptive_Website_Fingerprinting]] | DOI: 10.1109/TDSC.2026.3723526；摘要/正文候选证据待审核 |
+| 2026 | Fooling Multi-Tab Browsing: Few-Shot Website Fingerprinting Attacks and Lightweight Obfuscation Defenses | TDSC | [[03-paper-notes/2026-TDSC-Fooling_Multi-Tab_Browsing__Few-Shot_Website_Fingerprinting_Attacks_and_Lightweight_Obfuscation_Defenses]] | DOI: 10.1109/TDSC.2026.3722663；摘要/正文候选证据待审核 |
+| 2026 | GenETC: Dynamic Graph-enhanced Fine-tuning for Encrypted Traffic Classification | TDSC | [[03-paper-notes/2026-TDSC-GenETC__Dynamic_Graph-enhanced_Fine-tuning_for_Encrypted_Traffic_Classification]] | DOI: 10.1109/TDSC.2026.3741875；摘要/正文候选证据待审核 |
+| 2026 | Is the Data Really Noisy? Rethinking Traffic Filtering for Encrypted Traffic Classification | TDSC | [[03-paper-notes/2026-TDSC-Is_the_Data_Really_Noisy_Rethinking_Traffic_Filtering_for_Encrypted_Traffic_Classification]] | DOI: 10.1109/TDSC.2026.3725472；摘要/正文候选证据待审核 |
+| 2026 | Encrypted Network Traffic Classification Using Generative and Contrastive Self-Supervised Learning | TON | [[03-paper-notes/2026-TON-Encrypted_Network_Traffic_Classification_Using_Generative_and_Contrastive_Self-Supervised_Learning]] | DOI: 10.1109/TON.2026.3737411；摘要/正文候选证据待审核 |
+| 2026 | Fighting the Enemy Within: Traffic Semantics-Driven Framework Against Noisy Labels for Robust Traffic Classification | TON | [[03-paper-notes/2026-TON-Fighting_the_Enemy_Within__Traffic_Semantics-Driven_Framework_Against_Noisy_Labels_for_Robust_Traffic_Classification]] | DOI: 10.1109/TON.2026.3739909；摘要/正文候选证据待审核 |
+| 2026 | KAN-Vis: Efficient and Lightweight Visual Technique for Network Traffic Classification Using Kolmogorov–Arnold Network | TON | [[03-paper-notes/2026-TON-KAN-Vis__Efficient_and_Lightweight_Visual_Technique_for_Network_Traffic_Classification_Using_KolmogorovArnold_Network]] | DOI: 10.1109/TON.2026.3722338；摘要/正文候选证据待审核 |
+| 2026 | SRViT: A Robust Online Encrypted Traffic Classification Based on Vision Transformer | TON | [[03-paper-notes/2026-TON-SRViT__A_Robust_Online_Encrypted_Traffic_Classification_Based_on_Vision_Transformer]] | DOI: 10.1109/TON.2026.3699540；摘要/正文候选证据待审核 |
+| 2026 | When Pre-Training Meets Contrast Learning: Few-Shot Encrypted Traffic Classification With Novelty Detection | TON | [[03-paper-notes/2026-TON-When_Pre-Training_Meets_Contrast_Learning__Few-Shot_Encrypted_Traffic_Classification_With_Novelty_Detection]] | DOI: 10.1109/TON.2026.3674624；摘要/正文候选证据待审核 |
 
 
 ## 2026-11-18　新论文证据
@@ -230,4 +230,8 @@ Traffic Classification（流量分类）是指将网络流量按照应用类型�
 
 ## 2026-12-07　新入库论文
 
-- [[03-paper-notes/2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffic_Classification|FlowETC]]（TON 2026）。FlowETC 在 Appsniffer 原始侧流量 Table V 的 F1 为 0.9242，去掉包大小分布或流复用特征分别为 0.9150 和 0.9196。 PDF 第 12 页，§V-D，Table V。候选 `EV-20261207-0701`。
+- [[03-paper-notes/2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffic_Classification|FlowETC]]（TON 2026）。FlowETC 在 Appsniffer 原始侧流量 Table V 的 F1 为 0.9242，去掉包大小分布或流复用特征分别为 0.9150 和 0.9196。 PDF 第 12 页表 V、第 15 页表 VII。已核验 `EV-20261207-0701`。
+
+## 关联研究问题与对照
+
+[[14-evaluation-protocols/split-independence|划分单位、预测单位与样本独立性]] · [[14-evaluation-protocols/prefix-budget|有限前缀与提前决策]] · [[00-dashboard/research-workbench|研究工作台]]

@@ -19,6 +19,7 @@ code: "https://github.com/Amanda-HuaDing/Criss-cross Traffic Transformer"
 relevance: high
 created: "2026-05-27"
 updated: "2026-11-20"
+paper_id: TP-00050
 ---
 
 # Time Will Tell: Criss-cross Transformer for Encrypted Traffic Analysis

@@ -19,6 +19,7 @@ code: "https://github.com/wusongyang02-blip/HiFi-WF"
 relevance: medium
 created: "2026-09-29"
 updated: "2026-11-20"
+paper_id: TP-00282
 ---
 
 # HiFi-WF: Toward Realistic Website Fingerprinting with Multi-tab and Subpage Recognition
@@ -91,9 +92,9 @@ Website Fingerprinting (WF) is an emerging trafic analysis technique that enable
 - 复现需下载作者 GitHub 与数据集，固定 50 站点/10 子页采集规则、2/3-tab 连续访问顺序、层级标签和统一 Hierarchical Focal Loss。
 
 ## 6. 知识链接
-- [[website-fingerprinting]]
+- [[04-concepts/website-fingerprinting]]
 - [[encrypted-traffic-analysis]]
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 
 ## 7. 证据状态
 - 正文证据已核对至 §1–§5、Tables 1–6、Figures 1–3/5 与附录 A–E。
@@ -221,3 +222,28 @@ HiFi-WF 将“更细粒度标签”与“更高隐私风险”同时写入问题
 4. **跨环境边界**：Chrome 与 Tor 分开采集，Tor 样本少且 F1 明显下降；跨浏览器、跨日期和更广泛网络条件留给 future work。
 5. **指标边界**：homepage F1=92.1% 和 subpage F1=81.9% 是摘要/2-tab 口径；3-tab、Tor、open-world 和 defenses 的指标需按表格单独引用。
 6. **复现依赖**：GitHub 代码、50×10 页面选择、连续导航、两行预处理、Hierarchical Focal Loss、动态 mask 与数据采集环境必须一起记录。
+
+## 2026-12-29　动机与叙事复核
+
+原有分析沿用 [[#13. 写作叙事与故事线分析|13. 写作叙事与故事线分析]]。
+
+### 3.4 问题发现路径（原文复核）
+
+| 阶段 | 内容 | 证据来源 |
+| --- | --- | --- |
+| 现象观察 | 多标签页和站内子页会引入两种偏移。 | 原文问题背景，[[00-inbox/PDFs/2026-WWW-HiFi-WF__Toward_Realistic_Website_Fingerprinting_with_Multi-tab_and_Subpage_Recognition.pdf#page=1\|PDF 1]] |
+| 痛点提炼 | 同时改变两者无法定位性能来源。 | 分析推断 |
+| 问题转化 | 固定标签页数量后比较主页与子页。 | 据表 2重构 |
+| 文献定位 | 还需核实子页与训练页面的重合范围。 | 分析推断，范围限本研究 |
+
+### 3.5 科学假设形成（原文复核）
+
+| 假设 | 具体内容 | 推导依据 | 验证方式 |
+| --- | --- | --- | --- |
+| 可检验解释 | 若页面层级影响单独存在，同样并发度下仍有差异。 | 同时改变两者无法定位性能来源（分析推断） | 固定标签页数量后比较主页与子页 |
+
+| 假设 | 支撑范围 | 关键证据 | 位置 |
+| --- | --- | --- | --- |
+| 上述解释 | 还需核实子页与训练页面的重合范围。 | 二标签页主页和子页 F1 分别为 0.915 和 0.819，相差 9.6 个百分点。 | [[00-inbox/PDFs/2026-WWW-HiFi-WF__Toward_Realistic_Website_Fingerprinting_with_Multi-tab_and_Subpage_Recognition.pdf#page=7\|PDF 7]] 表 2 |
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

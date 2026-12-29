@@ -19,6 +19,7 @@ code: "GitHub 仓库 Mercuriuzz(解析稿未保留完整 URL);artifact 归档 ht
 relevance: low
 created: "2026-09-19"
 updated: "2026-10-10"
+paper_id: TP-00196
 ---
 
 # Identifying Logical Vulnerabilities in QUIC Implementations

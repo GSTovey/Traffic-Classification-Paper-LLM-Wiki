@@ -19,6 +19,7 @@ code: "yes: https://github.com/tsinghua-fib-lab/FNFM"
 relevance: medium
 created: "2026-09-29"
 updated: "2026-11-20"
+paper_id: TP-00290
 ---
 
 # Zero-Shot Forecasting of Network Dynamics through Weight Flow Matching
@@ -29,8 +30,8 @@ updated: "2026-11-20"
 | 原文标题 | Zero-Shot Forecasting of Network Dynamics through Weight Flow Matching |
 | 年份 | 2026 |
 | 会议/期刊 | WWW |
-| PDF | [[2026-WWW-Zero-Shot_Forecasting_of_Network_Dynamics_through_Weight_Flow_Matching.pdf]] |
-| MinerU Markdown | [[2026-WWW-Zero-Shot_Forecasting_of_Network_Dynamics_through_Weight_Flow_Matching.md]] |
+| PDF | [[00-inbox/PDFs/2026-WWW-Zero-Shot_Forecasting_of_Network_Dynamics_through_Weight_Flow_Matching.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2026-WWW-Zero-Shot_Forecasting_of_Network_Dynamics_through_Weight_Flow_Matching]] |
 
 ## 1. 一句话总结
 > 基于 MinerU 提取结果的待深读论文记录；具体贡献需结合全文核验。
@@ -53,7 +54,7 @@ F<sub>orecas</sub>ti<sub>ng s</sub>t<sub>a</sub>t<sub>e evo</sub>l<sub>u</sub>ti
 - 先核验数据来源、代码状态、划分和指标，再决定复现等级。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态
@@ -108,7 +109,7 @@ FNFM 研究的是网络化动态系统在环境系数变化下的 zero-shot 多�
 |---|---|---|---|
 | 1. 专家权重收集 | 每个 seen environment 的轨迹、拓扑、系数 | 为每个环境独立训练 STGCN（或兼容的 forecaster），用多步 MSE 得到 `θ^(e)` | 专家权重—环境系数配对集合 |
 | 2. Weight tokenizer | 各层卷积/线性权重 | 卷积层按输出 channel 展平为 token；线性层按输出 neuron 连同 bias 形成 token；按层保持顺序 | 结构化 weight-token sequence |
-| 3. Weight VAE | token sequence | 层级 MLP 映射到统一 `d_model`，Transformer encoder 得到 `qφ(z|w)`；decoder 重建原 token，ELBO 同时优化重建和 KL | 32 维 latent（配置见 Appendix F） |
+| 3. Weight VAE | token sequence | 层级 MLP 映射到统一 `d_model`，Transformer encoder 得到 `qφ(z\|w)`；decoder 重建原 token，ELBO 同时优化重建和 KL | 32 维 latent（配置见 Appendix F） |
 | 4. Conditional Flow Matching | latent `z^(e)`、环境系数 `e` | 从高斯 `z0` 到目标 latent 学习条件向量场，AdaLN 将系数注入 Transformer | `vξ(z,t,e)` |
 | 5. Zero-shot synthesis | 新系数 `e_new` | 解 `dz/dt=vξ(z,t,e_new)` 的 ODE（前向 Euler），VAE decoder 把 `z_N` 还原为预测器权重 | 未见环境的专用 `ŵ_new` |
 | 6. Forecasting | 历史窗口、拓扑 | 用生成权重运行 STGCN，输出未来 50 步状态 | 网络动态轨迹预测 |
@@ -180,3 +181,58 @@ Weight tokenizer 保留网络层和输出单元的结构归纳偏置：卷积核
 
 - 本笔记前部的自动入库、摘要级或待核验段落是入库时的历史快照，按规范保留以避免删除原始记录。
 - 本次新增的深度分析段落、证据记录和局限说明优先；历史段落中的“待深读/待核验”状态不代表当前分析尚未完成。
+
+## 2026-12-29　动机与叙事复核
+
+### 3.4 问题发现路径（原文复核）
+
+| 阶段 | 内容 | 证据来源 |
+| --- | --- | --- |
+| 现象观察 | 未见动力学参数与全新网络拓扑是两类外推。 | 原文问题背景，[[00-inbox/PDFs/2026-WWW-Zero-Shot_Forecasting_of_Network_Dynamics_through_Weight_Flow_Matching.pdf#page=1\|PDF 1]] |
+| 痛点提炼 | 域内拟合好未必能在域外保持优势。 | 分析推断 |
+| 问题转化 | 把生成方法与参数留出分栏。 | 据CFM 与 DDPM 对照重构 |
+| 文献定位 | 该格只支持域内比较，不能推出零样本流量分类能力。 | 分析推断，范围限本研究 |
+
+### 3.5 科学假设形成（原文复核）
+
+| 假设 | 具体内容 | 推导依据 | 验证方式 |
+| --- | --- | --- | --- |
+| 可检验解释 | 相同步数下先比较权重生成方法，再检查域外误差。 | 域内拟合好未必能在域外保持优势（分析推断） | 把生成方法与参数留出分栏 |
+
+| 假设 | 支撑范围 | 关键证据 | 位置 |
+| --- | --- | --- | --- |
+| 上述解释 | 该格只支持域内比较，不能推出零样本流量分类能力。 | 50 步时 Hill 域内 RMSE 为 13.8942 与 18.5735。 | [[00-inbox/PDFs/2026-WWW-Zero-Shot_Forecasting_of_Network_Dynamics_through_Weight_Flow_Matching.pdf#page=8\|PDF 8]] CFM 与 DDPM 对照 |
+
+### 13 写作叙事与故事线分析（原文复核）
+
+#### 13.1 论文主线故事线
+
+未见动力学参数与全新网络拓扑是两类外推。域内拟合好未必能在域外保持优势。作者的转折在于把生成方法与参数留出分栏。以下按论证功能归纳，属于分析推断。
+
+#### 13.2 章节叙事功能
+
+| 章节 | 叙事功能 | 承担的角色 | 关键转折点 |
+| --- | --- | --- | --- |
+| 开篇 | 确定问题范围 | 技术驱动 | 未见动力学参数与全新网络拓扑是两类外推 |
+| 方法与论证 | 建立判断标准 | 填补型 | 把生成方法与参数留出分栏 |
+| 结果与讨论 | 界定可引用范围 | 检查外推 | 该格只支持域内比较，不能推出零样本流量分类能力 |
+
+#### 13.3 Gap 展开方式
+
+| 缺口 | 具体内容 | 论证方式 | 位置 |
+| --- | --- | --- | --- |
+| 技术驱动 | 域内拟合好未必能在域外保持优势 | 从问题条件定位比较对象 | [[00-inbox/PDFs/2026-WWW-Zero-Shot_Forecasting_of_Network_Dynamics_through_Weight_Flow_Matching.pdf#page=1\|PDF 1]]，分析推断 |
+
+#### 13.4 实验叙事方式
+
+| 实验环节 | 叙事功能 | 与主线的关系 |
+| --- | --- | --- |
+| [[00-inbox/PDFs/2026-WWW-Zero-Shot_Forecasting_of_Network_Dynamics_through_Weight_Flow_Matching.pdf#page=8\|PDF 8]] CFM 与 DDPM 对照 | 原文观察 | 50 步时 Hill 域内 RMSE 为 13.8942 与 18.5735。 |
+
+#### 13.5 写作风格与可迁移写法
+
+| 维度 | 本文做法 | 可迁移的写作模式 |
+| --- | --- | --- |
+| 证据组织 | CFM 与 DDPM 对照 | 先解释为何生成专家权重，再用固定步数与域外列分别检验效率和迁移。 |
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

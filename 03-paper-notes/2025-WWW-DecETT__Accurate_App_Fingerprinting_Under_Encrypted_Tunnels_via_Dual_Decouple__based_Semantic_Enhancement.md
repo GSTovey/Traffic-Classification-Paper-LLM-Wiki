@@ -27,6 +27,7 @@ internal_citation_count: 1
 citation_count_scope: "verified normalized-title matches in parsed References; lower bound"
 citation_count_verified: "2026-10-21"
 citation_update_source: "2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traffic_with_Factorized_Decisions"
+paper_id: TP-00037
 ---
 
 # DecETT: Accurate App Fingerprinting Under Encrypted Tunnels via Dual Decouple-based Semantic Enhancement
@@ -536,7 +537,7 @@ $$\mathcal{L}_{DecETT} = \mathcal{L}_{FRD} + \mathcal{L}_{AFA} = \lambda_1\mathc
 
 ### 13.6 跨论文链接
 
-- [[2022-ICMLA-Separating_Flows_in_Encrypted_Tunnel_Traffic]]：同为加密隧道流量分析工作，关注流分离而非应用指纹识别，DecETT 的解耦思想可为流分离提供特征层面的参考
-- [[2024-USENIX-OpenVPN_is_Open_to_VPN_Fingerprinting]]：VPN 指纹识别工作，DecETT 的隧道特征解耦思想可迁移至 VPN 流量下的应用识别场景
-- [[2025-KDD-Wedjat_Detecting_Sophisticated_Evasion_Attacks_via_Real-time_Causal_Analysis]]：同为加密流量分析，Wedjat 关注恶意流量检测中的逃逸鲁棒性，DecETT 关注隧道下的应用指纹识别，两者互补
-- [[2025-NIPS-FlowRefiner__A_Robust_Traffic_Classification_Framework_against_Label_Noise]]：同为提升分类鲁棒性的工作，FlowRefiner 处理标签噪声，DecETT 处理隧道混淆，两者解决不同层面的鲁棒性问题
+- [[03-paper-notes/2022-ICMLA-Separating_Flows_in_Encrypted_Tunnel_Traffic]]：同为加密隧道流量分析工作，关注流分离而非应用指纹识别，DecETT 的解耦思想可为流分离提供特征层面的参考
+- [[03-paper-notes/2024-USENIX-OpenVPN_is_Open_to_VPN_Fingerprinting]]：VPN 指纹识别工作，DecETT 的隧道特征解耦思想可迁移至 VPN 流量下的应用识别场景
+- [[03-paper-notes/2025-KDD-Wedjat_Detecting_Sophisticated_Evasion_Attacks_via_Real-time_Causal_Analysis]]：同为加密流量分析，Wedjat 关注恶意流量检测中的逃逸鲁棒性，DecETT 关注隧道下的应用指纹识别，两者互补
+- [[03-paper-notes/2025-NIPS-FlowRefiner__A_Robust_Traffic_Classification_Framework_against_Label_Noise]]：同为提升分类鲁棒性的工作，FlowRefiner 处理标签噪声，DecETT 处理隧道混淆，两者解决不同层面的鲁棒性问题

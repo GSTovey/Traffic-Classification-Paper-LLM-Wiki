@@ -135,10 +135,10 @@ Traffic Representation Learning 是指将原始网络流量数据（字节序列
 
 ## 8. 争议与矛盾
 
-1. **预训练是否真的有用？** ET-BERT 消融实验显示去除预训练 F1 下降 37.57%，但 Sweet Danger 发现用随机初始化替代预训练权重后仍达 97.1%（在 per-packet split 下），说明预训练的贡献可能被高估。在 per-flow split + frozen encoder 下，已有模型（ET-BERT, YaTC, NetMamba）的 F1 仅 4.5%-54.4%，远低于浅层模型的 78%-82%。
+1. **预训练收益是否可迁移？** ISCX-VPN-App 的 packet 消融与 TLS-120 的初始化对照任务不同。TLS-120 按包划分且允许微调时，随机初始化与预训练的准确率为 97.1% 与 97.4%。不能外推到按流留出或其他数据集。
 2. **NLP 范式 vs CV 范式**：ET-BERT 将流量视为"语言"（BERT-style），YaTC 认为流量更像"图像"（MAE-style）。两种范式的优劣尚无定论，但 Sweet Danger 的评估表明两者在 frozen encoder 下表现均不佳。
 3. **加密 payload 能否提取有意义信息？** ET-BERT 认为加密不完美随机，存在隐式模式；Sweet Danger 证明 Pcap-Encoder 仅用协议头就能达到更好效果，且移除 payload 后性能不变。这一矛盾的核心在于：加密 payload 中的"模式"是真实存在的判别信息，还是模型学到的 shortcut？
-4. **表征学习 vs 浅层模型**：在正确的评估设置下（per-flow split），浅层模型 + 手工特征（RF: 82.4%）优于所有表征学习模型（Pcap-Encoder: 63.7%，其他 <24%），引发了"表征学习在流量分类中是否真的有价值"的根本性质疑。
+4. **表征和手工特征**。Sweet Danger 表 7–8 在 TLS-120 按流划分的 base 条件下，RF、LightGBM 与冻结 Pcap-Encoder 的 macro-F1 分别为 78.0%、82.4% 和 63.7%。去 IP 后依次为 39.4%、40.6% 和 13.0%。见 [[representation-vs-shallow#当前研究认识]]。
 5. **同质性建模 vs 异质性建模**：TrafficMoE (He et al., 2026) 指出将 header（确定性协议逻辑）和 payload（随机加密噪声）强制纳入统一处理管道是现有框架的根本性局限，双分支稀疏 MoE 解耦建模在 6 个数据集上一致超越 SOTA。但 MoE 路由的可解释性和计算开销仍需权衡。
 6. **单模态表示 vs 跨模态对齐表示**：STAR (Cheng et al., 2025) 将流量表示从单模态编码扩展到跨模态语义对齐（加密流量 <-> 网页语义逻辑），零样本 top-1 准确率 87.9% 表明跨模态表示具有独特优势，但依赖辅助模态数据采集的可行性是关键限制。
 
@@ -177,12 +177,12 @@ Traffic Representation Learning 是指将原始网络流量数据（字节序列
 
 | 年份 | 论文 | venue | 笔记 | 关联说明 |
 |---:|---|---|---|---|
-| 2026 | HF-Transformer: A Non-Pretrained Encrypted Network Traffic Classification Model Based on Packet Header Fields | INFOCOM | [[2026-INFOCOM-HF-Transformer__A_Non-Pretrained_Encrypted_Network_Traffic_Classification_Model_Based_on_Packet_Header_Fields]] | DOI: 10.1109/INFOCOM59046.2026.11571583；摘要/正文候选证据待审核 |
-| 2026 | GenETC: Dynamic Graph-enhanced Fine-tuning for Encrypted Traffic Classification | TDSC | [[2026-TDSC-GenETC__Dynamic_Graph-enhanced_Fine-tuning_for_Encrypted_Traffic_Classification]] | DOI: 10.1109/TDSC.2026.3741875；摘要/正文候选证据待审核 |
-| 2026 | Encrypted Network Traffic Classification Using Generative and Contrastive Self-Supervised Learning | TON | [[2026-TON-Encrypted_Network_Traffic_Classification_Using_Generative_and_Contrastive_Self-Supervised_Learning]] | DOI: 10.1109/TON.2026.3737411；摘要/正文候选证据待审核 |
-| 2026 | KAN-Vis: Efficient and Lightweight Visual Technique for Network Traffic Classification Using Kolmogorov–Arnold Network | TON | [[2026-TON-KAN-Vis__Efficient_and_Lightweight_Visual_Technique_for_Network_Traffic_Classification_Using_KolmogorovArnold_Network]] | DOI: 10.1109/TON.2026.3722338；摘要/正文候选证据待审核 |
-| 2026 | SRViT: A Robust Online Encrypted Traffic Classification Based on Vision Transformer | TON | [[2026-TON-SRViT__A_Robust_Online_Encrypted_Traffic_Classification_Based_on_Vision_Transformer]] | DOI: 10.1109/TON.2026.3699540；摘要/正文候选证据待审核 |
-| 2026 | When Pre-Training Meets Contrast Learning: Few-Shot Encrypted Traffic Classification With Novelty Detection | TON | [[2026-TON-When_Pre-Training_Meets_Contrast_Learning__Few-Shot_Encrypted_Traffic_Classification_With_Novelty_Detection]] | DOI: 10.1109/TON.2026.3674624；摘要/正文候选证据待审核 |
+| 2026 | HF-Transformer: A Non-Pretrained Encrypted Network Traffic Classification Model Based on Packet Header Fields | INFOCOM | [[03-paper-notes/2026-INFOCOM-HF-Transformer__A_Non-Pretrained_Encrypted_Network_Traffic_Classification_Model_Based_on_Packet_Header_Fields]] | DOI: 10.1109/INFOCOM59046.2026.11571583；摘要/正文候选证据待审核 |
+| 2026 | GenETC: Dynamic Graph-enhanced Fine-tuning for Encrypted Traffic Classification | TDSC | [[03-paper-notes/2026-TDSC-GenETC__Dynamic_Graph-enhanced_Fine-tuning_for_Encrypted_Traffic_Classification]] | DOI: 10.1109/TDSC.2026.3741875；摘要/正文候选证据待审核 |
+| 2026 | Encrypted Network Traffic Classification Using Generative and Contrastive Self-Supervised Learning | TON | [[03-paper-notes/2026-TON-Encrypted_Network_Traffic_Classification_Using_Generative_and_Contrastive_Self-Supervised_Learning]] | DOI: 10.1109/TON.2026.3737411；摘要/正文候选证据待审核 |
+| 2026 | KAN-Vis: Efficient and Lightweight Visual Technique for Network Traffic Classification Using Kolmogorov–Arnold Network | TON | [[03-paper-notes/2026-TON-KAN-Vis__Efficient_and_Lightweight_Visual_Technique_for_Network_Traffic_Classification_Using_KolmogorovArnold_Network]] | DOI: 10.1109/TON.2026.3722338；摘要/正文候选证据待审核 |
+| 2026 | SRViT: A Robust Online Encrypted Traffic Classification Based on Vision Transformer | TON | [[03-paper-notes/2026-TON-SRViT__A_Robust_Online_Encrypted_Traffic_Classification_Based_on_Vision_Transformer]] | DOI: 10.1109/TON.2026.3699540；摘要/正文候选证据待审核 |
+| 2026 | When Pre-Training Meets Contrast Learning: Few-Shot Encrypted Traffic Classification With Novelty Detection | TON | [[03-paper-notes/2026-TON-When_Pre-Training_Meets_Contrast_Learning__Few-Shot_Encrypted_Traffic_Classification_With_Novelty_Detection]] | DOI: 10.1109/TON.2026.3674624；摘要/正文候选证据待审核 |
 
 ## 2026-11-17　2026-COSINT-北邮时金桥 学术报告线索
 
@@ -200,6 +200,10 @@ Traffic Representation Learning 是指将原始网络流量数据（字节序列
 
 ## 2026-12-07　新入库论文
 
-- [[03-paper-notes/2026-CCS-Frequency-Domain_Mixing_Data_Augmentation_for_Malicious_Traffic_Detection|Frequency-Domain Mixing]]（CCS 2026）。在频域混合论文 D2 的 LSTM 试验中，相较 NoAug，增强提高 F1（0.3865 至 0.9182）并提高实测 FPR（0.0006 至 0.0045）。 PDF 第 10 页，§5.2，Table 2。候选 `EV-20261207-0703`。
-- [[03-paper-notes/2026-TDSC-AURORA-ETC__Lifelong_Encrypted_Traffic_Classification_Through_Self-Supervised_Pretraining_and_AutoML-Guided_Adaptation|AURORA-ETC]]（TDSC 2026）。在 AURORA-ETC Table III 的共享表征纵向对照中，ISCX-VPN 和 ISCX-Tor 于 W24 的 macro-F1 分别为 93.8% 和 89.5%。 PDF 第 13 页，§VI-A，Table III。候选 `EV-20261207-0702`。
-- [[03-paper-notes/2026-TIFS-IPv6_Address_Correlation_Attacks_on_Encrypted_Traffic_via_Self-Supervised_Contrastive_Learning|6Falcon]]（TIFS 2026）。6Falcon 在 D1 取 100 个标注 IPv6 地址适配、D5 测试时报告地址对 Recall 0.9134、F1 0.9201，真值依赖既有可标注子集。 PDF 第 9–10 页，§VI-A–B，Tables V–VI。候选 `EV-20261207-0714`。
+- [[03-paper-notes/2026-CCS-Frequency-Domain_Mixing_Data_Augmentation_for_Malicious_Traffic_Detection|Frequency-Domain Mixing]]（CCS 2026）。在频域混合论文 D2 的 LSTM 试验中，相较 NoAug，增强提高 F1（0.3865 至 0.9182）并提高实测 FPR（0.0006 至 0.0045）。 PDF 第 10 页，§5.2，Table 2。已核验 `EV-20261207-0703`。
+- [[03-paper-notes/2026-TDSC-AURORA-ETC__Lifelong_Encrypted_Traffic_Classification_Through_Self-Supervised_Pretraining_and_AutoML-Guided_Adaptation|AURORA-ETC]]（TDSC 2026）。在 AURORA-ETC Table III 的共享表征纵向对照中，ISCX-VPN 和 ISCX-Tor 于 W24 的 macro-F1 分别为 93.8% 和 89.5%。 PDF 第 13 页，§VI-A，Table III。已核验 `EV-20261207-0702`。
+- [[03-paper-notes/2026-TIFS-IPv6_Address_Correlation_Attacks_on_Encrypted_Traffic_via_Self-Supervised_Contrastive_Learning|6Falcon]]（TIFS 2026）。6Falcon 在 D1 取 100 个标注 IPv6 地址适配、D5 测试时报告地址对 Recall 0.9134、F1 0.9201，真值依赖既有可标注子集。 PDF 第 9–10 页，§VI-A–B，Tables V–VI。已核验 `EV-20261207-0714`。
+
+## 关联研究问题与对照
+
+[[16-research-problems/feature-invariance|重组到交互单元能否缓解分段变化？]] · [[15-features/token-coverage|切词与有效字节覆盖]] · [[14-evaluation-protocols/matched-ablation|消融实验的可归因范围]] · [[00-dashboard/research-workbench|研究工作台]]

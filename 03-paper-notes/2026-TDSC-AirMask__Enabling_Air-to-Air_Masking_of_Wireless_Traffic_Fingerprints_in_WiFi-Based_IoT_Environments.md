@@ -19,6 +19,7 @@ code: "https://github.com/smith0818/AirMask"
 relevance: medium
 created: "2026-09-19"
 updated: "2026-11-20"
+paper_id: TP-00207
 ---
 
 # AirMask: Enabling Air-to-Air Masking of Wireless Traffic Fingerprints in WiFi-Based IoT Environments
@@ -317,7 +318,7 @@ AirMask 部署在被保护 IoT 设备的 WiFi 覆盖范围内，以"预测-注�
 
 ### 9.1 相关概念
 
-- [[website-fingerprinting]]（弱相关：论文引用 WF 防御文献 [22]–[25] 作为"流量指纹防御"的同源问题域，但本文对象是 802.11 无线旁路指纹，知识库现有概念页无对应主题）
+- [[04-concepts/website-fingerprinting]]（弱相关：论文引用 WF 防御文献 [22]–[25] 作为"流量指纹防御"的同源问题域，但本文对象是 802.11 无线旁路指纹，知识库现有概念页无对应主题）
 
 ### 9.2 相关方法
 

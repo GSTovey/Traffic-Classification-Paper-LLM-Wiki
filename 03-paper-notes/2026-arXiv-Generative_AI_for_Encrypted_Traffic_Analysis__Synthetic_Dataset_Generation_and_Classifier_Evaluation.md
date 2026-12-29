@@ -4,7 +4,7 @@ title_original: "Generative AI for Encrypted Traffic Analysis: Synthetic Dataset
 title_cn: "面向加密流量分析的生成式 AI：合成数据集生成与分类器评估"
 authors: ["Harshil Patel", "Himanshu Garg", "Aswani Kumar Cherukuri"]
 year: 2026
-venue: "arXiv 2026"
+venue: "arXiv"
 doi: "10.48550/arXiv.2608.09852"
 url: "https://arxiv.org/abs/2608.09852"
 pdf: "00-inbox/PDFs/2026-arXiv-Generative_AI_for_Encrypted_Traffic_Analysis__Synthetic_Dataset_Generation_and_Classifier_Evaluation.pdf"
@@ -18,8 +18,12 @@ dataset: ["CICIDS2017", "Darknet traffic data"]
 code: "https://github.com/harshilpatel22/Synthetic-Traffic-Generator"
 relevance: medium
 created: "2026-09-19"
-updated: "2026-12-08"
+updated: "2026-12-28"
 archived_preprint_url: "https://arxiv.org/abs/2608.09852"
+citation_status: "preprint"
+citation_key: "patel2026generative"
+publication_checked: "2026-12-28"
+paper_id: TP-00246
 ---
 
 # Generative AI for Encrypted Traffic Analysis: Synthetic Dataset Generation and Classifier Evaluation
@@ -284,8 +288,8 @@ archived_preprint_url: "https://arxiv.org/abs/2608.09852"
 ### 9.1 相关概念
 
 - [[encrypted-traffic-analysis]]
-- [[anomaly-detection]]
-- [[traffic-classification]]
+- [[04-concepts/anomaly-detection]]
+- [[04-concepts/traffic-classification]]
 
 ### 9.2 相关方法
 
@@ -293,8 +297,8 @@ archived_preprint_url: "https://arxiv.org/abs/2608.09852"
 
 ### 9.3 相关任务
 
-- [[traffic-classification]]
-- [[anomaly-detection]]
+- [[06-tasks/traffic-classification]]
+- [[06-tasks/anomaly-detection]]
 
 ### 9.4 可更新的综述页面
 

@@ -19,6 +19,7 @@ code: "https://github.com/koumajos/isp-forecasting-benchmark"
 relevance: medium
 created: "2026-09-19"
 updated: "2026-11-20"
+paper_id: TP-00221
 ---
 
 # Comparative Analysis of Deep Learning Models for Real-World ISP Network Traffic Forecasting
@@ -298,7 +299,7 @@ RMSE（Eq. 1）、R²（Eq. 2）、Harmonic-Score（Eq. 3，RMSE 截断 11、R²
 
 ### 9.1 相关概念
 
-- [[anomaly-detection]]：流量预测被明确用于异常缓解与资源规划，是该任务的支撑性时序技术。
+- [[04-concepts/anomaly-detection]]：流量预测被明确用于异常缓解与资源规划，是该任务的支撑性时序技术。
 
 ### 9.2 相关方法
 
@@ -306,7 +307,7 @@ RMSE（Eq. 1）、R²（Eq. 2）、Harmonic-Score（Eq. 3，RMSE 截断 11、R²
 
 ### 9.3 相关任务
 
-- [[anomaly-detection]]：本文预测服务的目标场景之一（作者把异常检测列为后续方向）。
+- [[06-tasks/anomaly-detection]]：本文预测服务的目标场景之一（作者把异常检测列为后续方向）。
 
 ### 9.4 可更新的综述页面
 

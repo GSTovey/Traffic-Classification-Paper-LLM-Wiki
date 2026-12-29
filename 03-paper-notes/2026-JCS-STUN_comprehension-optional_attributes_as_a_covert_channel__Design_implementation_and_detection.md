@@ -19,6 +19,7 @@ code: "unknown"
 relevance: medium
 created: "2026-09-19"
 updated: "2026-11-20"
+paper_id: TP-00193
 ---
 
 # STUN comprehension-optional attributes as a covert channel: Design, implementation, and detection
@@ -304,9 +305,9 @@ TP / FP / Recall / Precision（检测侧）；吞吐 Mbps（MTU 扫描 30 runs �
 
 ### 9.1 相关概念
 
-- [[tunnel-detection]] — 隐蔽隧道（L2 over STUN）的构造与检测构成本文主线
-- [[anomaly-detection]] — 以熵阈值区分隐蔽与合法信令，属统计异常检测范式
-- [[malicious-traffic-detection]] — C2 隐蔽信道检测归属恶意流量检测范畴
+- [[04-concepts/tunnel-detection]] — 隐蔽隧道（L2 over STUN）的构造与检测构成本文主线
+- [[04-concepts/anomaly-detection]] — 以熵阈值区分隐蔽与合法信令，属统计异常检测范式
+- [[04-concepts/malicious-traffic-detection]] — C2 隐蔽信道检测归属恶意流量检测范畴
 
 ### 9.2 相关方法
 
@@ -314,8 +315,8 @@ TP / FP / Recall / Precision（检测侧）；吞吐 Mbps（MTU 扫描 30 runs �
 
 ### 9.3 相关任务
 
-- [[tunnel-detection]] — 主任务：隐蔽信道设计与识别
-- [[anomaly-detection]] — 无监督式的统计异常判别
+- [[06-tasks/tunnel-detection]] — 主任务：隐蔽信道设计与识别
+- [[06-tasks/anomaly-detection]] — 无监督式的统计异常判别
 
 ### 9.4 可更新的综述页面
 

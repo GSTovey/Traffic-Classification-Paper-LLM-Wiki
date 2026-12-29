@@ -1,4 +1,5 @@
 ---
+paper_id: TP-00338
 type: "paper"
 title_original: "A Context Is Worth a Thousand Lies: Evading Intrusion Detectors via Intelligent Context Distortion"
 title_cn: "溯源入侵检测的上下文失真风险"
@@ -49,8 +50,8 @@ source_access: local-vault
 | 方法关键词 | 上下文完整性评估、图表示风险分析 |
 | 数据集 | DARPA Transparent Computing E3；OpTC；UNICORN；StreamSpot |
 | 开源状态 | 开源实现状态为 unknown。 |
-| PDF | [[00-inbox/PDFs/2026-S&P-A_Context_Is_Worth_a_Thousand_Lies__Evading_Intrusion_Detectors_via_Intelligent_Context_Distortion.pdf]] |
-| MinerU Markdown | [[02-parsed-markdown/2026-S&P-A_Context_Is_Worth_a_Thousand_Lies__Evading_Intrusion_Detectors_via_Intelligent_Context_Distortion.md]] |
+| PDF | 原文（本地存档） |
+| MinerU Markdown | 本地解析（本地存档） |
 
 题录核验见 [出版记录](https://doi.org/10.1109/sp63933.2026.00202)。
 
@@ -62,7 +63,7 @@ source_access: local-vault
 
 ### 2.1 摘要原文
 
-见 [[00-inbox/PDFs/2026-S&P-A_Context_Is_Worth_a_Thousand_Lies__Evading_Intrusion_Detectors_via_Intelligent_Context_Distortion.pdf]] 第 1 页 Abstract。
+见 原文（本地存档） 第 1 页 Abstract。
 
 ### 2.2 摘要中文翻译
 
@@ -187,8 +188,8 @@ source_access: local-vault
 
 ## 11. 原始资料链接
 
-- PDF　[[00-inbox/PDFs/2026-S&P-A_Context_Is_Worth_a_Thousand_Lies__Evading_Intrusion_Detectors_via_Intelligent_Context_Distortion.pdf]]
-- MinerU Markdown　[[02-parsed-markdown/2026-S&P-A_Context_Is_Worth_a_Thousand_Lies__Evading_Intrusion_Detectors_via_Intelligent_Context_Distortion.md]]
+- PDF　原文（本地存档）
+- MinerU Markdown　本地解析（本地存档）
 - MinerU 原始归档　[[01-mineru-output/2026-S&P-A_Context_Is_Worth_a_Thousand_Lies__Evading_Intrusion_Detectors_via_Intelligent_Context_Distortion/full.md]]
 
 ## 12. 后续问题

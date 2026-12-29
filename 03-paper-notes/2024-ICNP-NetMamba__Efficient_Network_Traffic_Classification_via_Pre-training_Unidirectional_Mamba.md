@@ -41,7 +41,7 @@ dataset:
 code: "available (link in paper)"
 relevance: high
 created: 2026-06-09
-updated: "2026-10-21"
+updated: "2026-12-28"
 venue_factor: 0.65
 time_factor: 0.85
 citation_impact: 1.8
@@ -50,6 +50,11 @@ internal_citation_count: 23
 citation_count_scope: "verified DOI or normalized complete titles in vault References; lower bound"
 citation_count_verified: "2026-11-18"
 citation_update_source: "2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traffic_with_Factorized_Decisions"
+citation_status: "published"
+citation_key: "wang2024netmamba"
+publication_checked: "2026-12-28"
+archived_preprint_url: "https://arxiv.org/abs/2405.11449v4"
+paper_id: TP-00086
 ---
 
 # NetMamba: Efficient Network Traffic Classification via Pre-training Unidirectional Mamba
@@ -62,7 +67,7 @@ citation_update_source: "2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traf
 | 中文标题 | NetMamba：通过预训练单向 Mamba 实现高效网络流量分类 |
 | 作者 | Tongze Wang, Xiaohui Xie, Wenduo Wang, Chuyi Wang, Youjian Zhao, Yong Cui |
 | 年份 | 2024 |
-| 会议/期刊 | arXiv |
+| 会议/期刊 | [IEEE ICNP 2024](https://doi.org/10.1109/ICNP61940.2024.10858569)，1–11 页。研读稿为 [arXiv v4](https://arxiv.org/abs/2405.11449v4)。 |
 | 研究方向 | 加密流量分类 / 预训练模型 / 状态空间模型 |
 | 任务类型 | 加密应用分类、攻击流量分类、恶意流量分类 |
 | 方法关键词 | Mamba、State Space Model、MAE 预训练、Stride 表示、线性时间复杂度 |
@@ -615,9 +620,9 @@ Accuracy (AC), Precision (PR), Recall (RC), weighted F1 Score (F1)
 
 ## 14. 跨论文关联
 
-### 14.1 与 NetMamba+ (2026-arXiv) 的关联
+### 14.1 与 NetMamba+ (TON 2026) 的关联
 
-**关系**：NetMamba+ 是同一团队（Tongze Wang, Xiaohui Xie, Yong Cui 等）的后续升级版，源自 ICNP 2024 的 arXiv 扩展版。
+**关系**：NetMamba+ 是同一团队（Tongze Wang, Xiaohui Xie, Yong Cui 等）的后续升级版，由 ICNP 2024 论文扩展而来，发表于 [IEEE TON 2026](https://doi.org/10.1109/ton.2026.3734044)。
 
 | 关联维度 | NetMamba (本文) | NetMamba+ (后续) | 演进关系 |
 |---|---|---|---|
@@ -707,7 +712,7 @@ Accuracy (AC), Precision (PR), Recall (RC), weighted F1 Score (F1)
 | 关联维度 | Sweet Danger 的批判 | 对 NetMamba 的具体影响 |
 |---|---|---|
 | Per-packet split 数据泄漏 | 同一流的数据包同时出现在训练集和测试集，模型可通过 SeqNo/AckNo/TCP timestamp 等隐式流标识符关联标签 | NetMamba 的 8:1:1 划分方式未明确是否为 per-flow split |
-| Unfrozen encoder 问题 | End-to-end fine-tuning "摧毁"了预训练知识，ET-BERT 无预训练仍达 97.1% | NetMamba 的 fine-tuning 也是 unfrozen encoder，预训练的真实贡献存疑 |
+| 初始化的作用 | TLS-120 按包划分且允许微调时，随机初始化与预训练的准确率为 97.1% 与 97.4%。不能外推到按流留出或其他数据集。 | NetMamba 需要自身的匹配消融 |
 | Shortcut learning | 模型可能学习的是数据准备中的虚假关联而非真正的流量模式 | NetMamba 的 stride-based 表示是否引入了新的 shortcut 未被验证 |
 | 准确率暴跌 | 在正确的 per-flow split + frozen encoder 设置下，准确率可从 98% 暴跌至 30-40% | NetMamba 报告的 99%+ 准确率可能同样存在虚高 |
 

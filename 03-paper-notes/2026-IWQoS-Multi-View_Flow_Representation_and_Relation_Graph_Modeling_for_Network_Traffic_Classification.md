@@ -19,6 +19,7 @@ code: "unknown"
 relevance: high
 created: "2026-09-19"
 updated: "2026-09-19"
+paper_id: TP-00186
 ---
 
 # Multi-View Flow Representation and Relation Graph Modeling for Network Traffic Classification
@@ -164,10 +165,10 @@ updated: "2026-09-19"
 
 ### 5.1 与主流方法的本质区别
 
-- **vs 特征工程派（TLSmell、Lokoc、AppScanner [[2018-Trans_IFS-Robust_Smartphone_App_Identification_via_Encrypted_Network_Traffic_Analysis]]、ADABIND、FFP）**：它们用统计/握手特征 + 浅层分类器；本文把三类特征编码进深度多视图表示并加图结构（§II-A）。
-- **vs 包序列派（DF [[2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]]、FS-Net [[2019-INFOCOM-FS-Net__A_Flow_Sequence_Network_For_Encrypted_Traffic_Classification]]、ET-BERT [[2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]]）**：它们逐流建模、忽略流间关联；ET-BERT 还处理全部原始 payload 字节（含密文），计算开销大；本文只对明文协议字段用 BERT，并补上流间图（§II-B）。
+- **vs 特征工程派（TLSmell、Lokoc、AppScanner [[03-paper-notes/2018-Trans_IFS-Robust_Smartphone_App_Identification_via_Encrypted_Network_Traffic_Analysis]]、ADABIND、FFP）**：它们用统计/握手特征 + 浅层分类器；本文把三类特征编码进深度多视图表示并加图结构（§II-A）。
+- **vs 包序列派（DF [[03-paper-notes/2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]]、FS-Net [[03-paper-notes/2019-INFOCOM-FS-Net__A_Flow_Sequence_Network_For_Encrypted_Traffic_Classification]]、ET-BERT [[03-paper-notes/2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]]）**：它们逐流建模、忽略流间关联；ET-BERT 还处理全部原始 payload 字节（含密文），计算开销大；本文只对明文协议字段用 BERT，并补上流间图（§II-B）。
 - **vs 会话图派（FG-Net）**：FG-Net 建并发/顺序边的流关系图但缺 DNS/TLS 元数据与包级序列特征，且用固定时间窗；本文加多视图语义、bulk 压缩与自适应会话窗口（§II-C）。
-- **vs 本文库中的 TraGe [[2025-IWQoS-TraGe_A_Generic_Packet_Representation_for_Traffic_Classification_Based_on_Header-Payload_Differences]]**：同为"多视图/多粒度局部特征"思路，但 TraGe 面向包表示预训练，MV-FlowGraph 面向会话级行为建模与 NIDS 任务（推断：两者定位差异，论文引用 [4] 即为 TraGe）。
+- **vs 本文库中的 TraGe [[03-paper-notes/2025-IWQoS-TraGe_A_Generic_Packet_Representation_for_Traffic_Classification_Based_on_Header-Payload_Differences]]**：同为"多视图/多粒度局部特征"思路，但 TraGe 面向包表示预训练，MV-FlowGraph 面向会话级行为建模与 NIDS 任务（推断：两者定位差异，论文引用 [4] 即为 TraGe）。
 
 ### 5.2 创新点分析
 
@@ -298,7 +299,7 @@ Macro Accuracy / Precision / Recall / F1（Eq. 11–14），宏平均对类别�
 
 ### 7.5 对我的研究有什么启发？
 
-1. 该文是"多视图融合 + 图结构"双管齐下的典型：消融显示两类增益相互独立（包序列 −6.92pp、流关系图 −3.15pp），可与其他多模态工作（如 [[2025-AAAI-Revolutionizing_Encrypted_Traffic_Classification_with_MH-Net__A_Multi-View_Heterogeneous_Graph_Model]]）横向对比；
+1. 该文是"多视图融合 + 图结构"双管齐下的典型：消融显示两类增益相互独立（包序列 −6.92pp、流关系图 −3.15pp），可与其他多模态工作（如 [[03-paper-notes/2025-AAAI-Revolutionizing_Encrypted_Traffic_Classification_with_MH-Net__A_Multi-View_Heterogeneous_Graph_Model]]）横向对比；
 2. "移除文本视图反而提升细粒度 F1"（79.40→91.74）是少见且诚实的负面发现，提示语义特征在细粒度攻击类型区分中可能带来类间混淆——综述中可列为"语义特征的适用边界"证据；
 3. 三层级输出（恶意/家族/类型）+ 分层损失是可复用的 NIDS 任务设计；
 4. 与本文库的 FG-SAT（流图 + 环境漂移）、MH-Net（多粒度异构图）、TraGe（包表示）可组成"图/多视图表征"专题对比；
@@ -327,7 +328,7 @@ Macro Accuracy / Precision / Recall / F1（Eq. 11–14），宏平均对类别�
 ### 9.1 相关概念
 
 - [[encrypted-traffic-analysis]]
-- [[malicious-traffic-detection]]
+- [[04-concepts/malicious-traffic-detection]]
 - [[traffic-representation-learning]]
 
 ### 9.2 相关方法
@@ -338,9 +339,9 @@ Macro Accuracy / Precision / Recall / F1（Eq. 11–14），宏平均对类别�
 
 ### 9.3 相关任务
 
-- [[malicious-traffic-detection]]
+- [[06-tasks/malicious-traffic-detection]]
 - [[encrypted-traffic-detection]]
-- [[traffic-classification]]
+- [[06-tasks/traffic-classification]]
 
 ### 9.4 可更新的综述页面
 

@@ -34,6 +34,7 @@ citation_count_scope: "verified normalized-title matches in parsed References; l
 citation_count_verified: "2026-10-21"
 citation_update_source: "2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traffic_with_Factorized_Decisions"
 weight_venue_basis: "NestTor reference [2]: MADWeb workshop, not NDSS main symposium"
+paper_id: TP-00081
 ---
 
 # Detecting Tor Bridge from Sampled Traffic in Backbone Networks

@@ -4,7 +4,7 @@ title_original: "More Than Meets the Eye: A Semantics-Aware Traffic Augmentation
 title_cn: "超越表象：面向泛化网站指纹的语义感知流量增强框架"
 authors: ["Youquan Xian", "Xueying Zeng", "Lingjia Meng", "Lei Cui", "Runhan Song", "Wei Wang", "Zhengquan Ding", "Peng Liu", "Zhiyu Hao"]
 year: 2026
-venue: "arXiv 2026"
+venue: "arXiv"
 doi: "10.48550/arXiv.2605.11402"
 url: "https://arxiv.org/abs/2605.11402v1"
 pdf: "00-inbox/PDFs/2026-arXiv-More_Than_Meets_the_Eye__A_Semantics-Aware_Traffic_Augmentation_Framework_for_Generalizable_Website_Fingerprinting.pdf"
@@ -18,8 +18,12 @@ dataset: ["Singapore-A", "SouthKorea-A", "France-A", "Singapore-B", "China-C"]
 code: "https://anonymous.4open.science/r/SATA-B6C2/"
 relevance: medium
 created: "2026-06-21"
-updated: "2026-12-08"
+updated: "2026-12-28"
 archived_preprint_url: "https://arxiv.org/abs/2605.11402v1"
+citation_status: "preprint"
+citation_key: "xian2026more"
+publication_checked: "2026-12-28"
+paper_id: TP-00140
 ---
 
 # More Than Meets the Eye: A Semantics-Aware Traffic Augmentation Framework for Generalizable Website Fingerprinting
@@ -150,7 +154,7 @@ GPLS 是帧序列到包长序列的理想化中间表示，假设每帧独立封
 
 | 转换步骤 | 公式 | 说明 |
 |---|---|---|
-| TLS 封装 | f_i' = sgn(f_i) * (|f_i| + Delta_TLS) | 加固定封装开销（TLS 1.3 约 31B） |
+| TLS 封装 | f_i' = sgn(f_i) * (\|f_i\| + Delta_TLS) | 加固定封装开销（TLS 1.3 约 31B） |
 | MSS 分段 | P_i = sgn(f_i) * [tau_MSS, ..., tau_MSS, residual] | 按 MSS 阈值分段 |
 
 **两阶段知识蒸馏**：
@@ -325,7 +329,7 @@ GPLS 是帧序列到包长序列的理想化中间表示，假设每帧独立封
 | 温度参数 T | 论文未明确给出 | KL 散度软化参数 |
 | 权重系数 alpha, beta, gamma | 论文未明确给出 | 学生模型多目标损失权重 |
 
-### 7.4 对 [[website-fingerprinting]] 研究的意义
+### 7.4 对 [[04-concepts/website-fingerprinting]] 研究的意义
 
 **对攻击研究的启示**：
 - **语义增强是泛化的关键**：SATA 证明了从应用层语义入手进行数据增强比单纯在 TCP/IP 栈级别操作更有效，为 WF 泛化研究开辟了新方向
@@ -371,7 +375,7 @@ GPLS 是帧序列到包长序列的理想化中间表示，假设每帧独立封
 
 ### 9.1 相关概念
 
-- [[website-fingerprinting]] - 网站指纹攻击
+- [[04-concepts/website-fingerprinting]] - 网站指纹攻击
 - [[encrypted-traffic-analysis]] - 加密流量分析
 - [[traffic-representation-learning]] - 流量表示学习
 - HTTP/2 Multiplexing - HTTP/2 多路复用

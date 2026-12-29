@@ -19,6 +19,7 @@ code: "unknown"
 relevance: medium
 created: "2026-06-03"
 updated: "2026-06-03"
+paper_id: TP-00053
 ---
 
 ## §0 基础信息
@@ -186,7 +187,7 @@ Step 6: 受害者后续流量被重定向到攻击者指定位置
 
 ## §9 知识链接
 
-- [[malicious-traffic-detection]] - 恶意流量检测技术
+- [[04-concepts/malicious-traffic-detection]] - 恶意流量检测技术
 - network-security - 网络安全基础
 - protocol-analysis - 协议安全分析
 - attack-detection - 攻击检测方法

@@ -31,6 +31,7 @@ code: unknown
 relevance: medium
 created: "2026-06-21"
 updated: "2026-06-21"
+paper_id: TP-00119
 ---
 
 # Website Fingerprinting on Encrypted Proxies: A Flow-Context-Aware Approach and Countermeasures
@@ -371,7 +372,7 @@ $$Score(F) = \sqrt{\#occur(F)} \sum_{l \in F} W2I_{ij}$$
 
 ### 9.1 相关概念
 
-- [[website-fingerprinting]]
+- [[04-concepts/website-fingerprinting]]
 - [[encrypted-traffic-analysis]]
 - training-testing-asymmetry
 - flow-correlation

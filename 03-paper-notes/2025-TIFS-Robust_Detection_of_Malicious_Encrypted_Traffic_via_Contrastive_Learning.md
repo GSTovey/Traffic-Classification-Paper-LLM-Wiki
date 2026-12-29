@@ -19,6 +19,7 @@ code: unknown
 relevance: high
 created: "2026-05-27"
 updated: "2026-05-27"
+paper_id: TP-00036
 ---
 
 # Robust Detection of Malicious Encrypted Traffic via Contrastive Learning
@@ -405,11 +406,11 @@ DFR 是最简单的 baseline，直接将流量转换为灰度图像后用 CNN �
 
 | 数据集 ID | 数据集名称 | 流量类型 | 样本数量 |
 |---|---|---|---|
-| D_1 | CIC-IDS-2017 | Benign (226030), DoS (22919), FTP-Patator (7894), Portscan (15773), SSH-Patator (5861), DDoS-LOIT (12708) |
-| D_2 | CIC-DDoS-2019 | Benign (324214), DDoS-MSSQL (5061), DDoS-NetBIOS (3454), DDoS-UDP (3782), UDPLag (4751), SYN Flood (42847) |
-| D_3 | DoHBrw-2020 | Benign (50485), DNS2Tcp (5249), DNSCat2 (5369), Iodine (11336) |
-| D_4 | USTC-TFC | Benign (11993), Htbot (3052), Neris (2884), Miuref (2429), Virut (3602) |
-| D_5 | CIC-IoV-2024 | Benign (56646), Vul Scan (6341), Os Scan (7312), Publish Flood (3601), Connect Flood (2287) |
+| D_1 | CIC-IDS-2017 | Benign (226030), DoS (22919), FTP-Patator (7894), Portscan (15773), SSH-Patator (5861), DDoS-LOIT (12708) | 各类计数见左栏 |
+| D_2 | CIC-DDoS-2019 | Benign (324214), DDoS-MSSQL (5061), DDoS-NetBIOS (3454), DDoS-UDP (3782), UDPLag (4751), SYN Flood (42847) | 各类计数见左栏 |
+| D_3 | DoHBrw-2020 | Benign (50485), DNS2Tcp (5249), DNSCat2 (5369), Iodine (11336) | 各类计数见左栏 |
+| D_4 | USTC-TFC | Benign (11993), Htbot (3052), Neris (2884), Miuref (2429), Virut (3602) | 各类计数见左栏 |
+| D_5 | CIC-IoV-2024 | Benign (56646), Vul Scan (6341), Os Scan (7312), Publish Flood (3601), Connect Flood (2287) | 各类计数见左栏 |
 
 ### 6.3 Baseline
 

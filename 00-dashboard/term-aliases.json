@@ -1,0 +1,321 @@
+{
+  "research_area": {
+    "traffic-classification": [
+      "流量分类"
+    ],
+    "encrypted-traffic-classification": [
+      "加密流量分类"
+    ],
+    "encrypted-traffic-analysis": [
+      "加密流量分析"
+    ],
+    "traffic-analysis": [
+      "流量分析"
+    ],
+    "website-fingerprinting": [
+      "网站指纹",
+      "网站指纹识别",
+      "WF"
+    ],
+    "website-fingerprinting-defense": [
+      "网站指纹防御",
+      "网站指纹识别防御"
+    ],
+    "multi-tab-website-fingerprinting": [
+      "多标签页网站指纹识别"
+    ],
+    "malicious-traffic-detection": [
+      "恶意流量检测"
+    ],
+    "encrypted-traffic-detection": [
+      "加密流量检测"
+    ],
+    "malware-detection": [
+      "恶意软件检测"
+    ],
+    "anomaly-detection": [
+      "异常检测"
+    ],
+    "tunnel-detection": [
+      "隧道检测"
+    ],
+    "application-identification": [
+      "应用识别",
+      "app identification"
+    ],
+    "application-classification": [
+      "应用分类",
+      "app classification"
+    ],
+    "network-measurement": [
+      "网络测量"
+    ],
+    "app-fingerprinting": [
+      "应用指纹识别"
+    ],
+    "network-security": [
+      "网络安全"
+    ],
+    "network-privacy": [
+      "网络隐私"
+    ],
+    "deep-learning": [
+      "深度学习"
+    ],
+    "covert-communication": [
+      "隐蔽通信"
+    ],
+    "traffic-representation-learning": [
+      "流量表征学习",
+      "流量表示学习"
+    ],
+    "tor-traffic-analysis": [
+      "Tor流量分析",
+      "Tor 流量分析"
+    ],
+    "few-shot-learning": [
+      "少样本学习",
+      "小样本学习"
+    ],
+    "intrusion-detection": [
+      "入侵检测"
+    ],
+    "anonymous-traffic-identification": [
+      "匿名流量识别"
+    ]
+  },
+  "task": {
+    "traffic-classification": [
+      "流量分类"
+    ],
+    "encrypted-traffic-classification": [
+      "加密流量分类"
+    ],
+    "encrypted-traffic-analysis": [
+      "加密流量分析"
+    ],
+    "traffic-analysis": [
+      "流量分析"
+    ],
+    "website-fingerprinting": [
+      "网站指纹",
+      "网站指纹识别",
+      "WF"
+    ],
+    "website-fingerprinting-defense": [
+      "网站指纹防御",
+      "网站指纹识别防御"
+    ],
+    "multi-tab-website-fingerprinting": [
+      "多标签页网站指纹识别"
+    ],
+    "malicious-traffic-detection": [
+      "恶意流量检测"
+    ],
+    "encrypted-traffic-detection": [
+      "加密流量检测"
+    ],
+    "malware-detection": [
+      "恶意软件检测"
+    ],
+    "anomaly-detection": [
+      "异常检测"
+    ],
+    "tunnel-detection": [
+      "隧道检测"
+    ],
+    "application-identification": [
+      "应用识别",
+      "app identification"
+    ],
+    "application-classification": [
+      "应用分类",
+      "app classification"
+    ],
+    "network-measurement": [
+      "网络测量"
+    ],
+    "app-fingerprinting": [
+      "应用指纹识别"
+    ],
+    "network-security": [
+      "网络安全"
+    ],
+    "network-privacy": [
+      "网络隐私"
+    ],
+    "deep-learning": [
+      "深度学习"
+    ],
+    "covert-communication": [
+      "隐蔽通信"
+    ],
+    "traffic-representation-learning": [
+      "流量表征学习",
+      "流量表示学习"
+    ],
+    "tor-traffic-analysis": [
+      "Tor流量分析",
+      "Tor 流量分析"
+    ],
+    "few-shot-learning": [
+      "少样本学习",
+      "小样本学习"
+    ],
+    "intrusion-detection": [
+      "入侵检测"
+    ],
+    "anonymous-traffic-identification": [
+      "匿名流量识别"
+    ]
+  },
+  "method": {
+    "transformer": [
+      "Transformer模型"
+    ],
+    "graph-neural-network": [
+      "GNN",
+      "图神经网络",
+      "graph neural networks"
+    ],
+    "convolutional-network": [
+      "CNN",
+      "卷积神经网络",
+      "convolutional neural network"
+    ],
+    "self-supervised-learning": [
+      "自监督学习"
+    ],
+    "contrastive-learning": [
+      "对比学习"
+    ],
+    "pre-training-finetuning": [
+      "预训练与微调",
+      "预训练+微调",
+      "pretraining fine-tuning"
+    ],
+    "multi-modal-fusion": [
+      "多模态融合",
+      "multimodal fusion"
+    ],
+    "state-space-model": [
+      "状态空间模型",
+      "SSM"
+    ],
+    "deep-learning": [
+      "深度学习"
+    ],
+    "decision-tree": [
+      "决策树"
+    ],
+    "random-forest": [
+      "随机森林",
+      "RF"
+    ],
+    "xgboost": [
+      "XGBoost"
+    ],
+    "data-augmentation": [
+      "数据增强"
+    ],
+    "knowledge-distillation": [
+      "知识蒸馏"
+    ],
+    "pre-training": [
+      "预训练",
+      "pretraining"
+    ],
+    "fine-tuning": [
+      "微调"
+    ],
+    "lstm": [
+      "长短期记忆网络"
+    ],
+    "meta-learning": [
+      "元学习"
+    ],
+    "machine-learning": [
+      "机器学习"
+    ],
+    "reinforcement-learning": [
+      "强化学习"
+    ]
+  },
+  "dataset": {
+    "iscx-vpn": [
+      "ISCXVPN2016",
+      "ISCX-VPN2016",
+      "ISCX-VPN-2016",
+      "ISCXVPN",
+      "ISCX-VPN (2016)"
+    ],
+    "iscx-vpn-app": [
+      "ISCXVPN-App"
+    ],
+    "iscx-vpn-service": [
+      "ISCXVPN-Service"
+    ],
+    "iscx-tor": [
+      "ISCXTor2016",
+      "ISCX-Tor2016",
+      "ISCX-Tor-2016",
+      "ISCXTor"
+    ],
+    "ustc-tfc": [
+      "USTC-TFC2016",
+      "USTC-TFC-2016",
+      "USTC-TFC (2016)"
+    ],
+    "cstnet-tls13": [
+      "CSTNET-TLS1.3",
+      "CSTNET-TLS 1.3",
+      "CSTNET TLS1.3"
+    ],
+    "cic-ids2017": [
+      "CICIDS2017",
+      "CIC-IDS-2017"
+    ],
+    "cse-cic-ids2018": [
+      "CSE-CIC-IDS-2018",
+      "CSE-CICIDS2018"
+    ],
+    "cira-doh": [
+      "CIRA-CIC-DoHBrw-2020",
+      "CIRA-CIC-DoHBrw2020"
+    ],
+    "gtt23": [
+      "GTT23"
+    ],
+    "appsniffer": [
+      "AppSniffer"
+    ],
+    "ce450": [
+      "CE-450×6",
+      "CE-450x6"
+    ],
+    "unsw-nb15": [
+      "UNSWNB15"
+    ],
+    "cipherspectrum": [
+      "CipherSpectrum"
+    ],
+    "cic-iot2023": [
+      "CICIoT2023"
+    ],
+    "cic-iot2022": [
+      "CICIoT2022"
+    ],
+    "mawi": [
+      "MAWI"
+    ],
+    "iot-23": [
+      "IoT23"
+    ],
+    "vnat": [
+      "VNAT"
+    ],
+    "ctu-13": [
+      "CTU13"
+    ]
+  }
+}

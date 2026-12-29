@@ -27,6 +27,7 @@ task: ["隐藏服务去匿名化", "Tor流量指纹攻击"]
 method: ["代理隐藏服务", "突发重塑", "伪标签学习", "半监督学习"]
 created: "2026-06-21"
 updated: "2026-06-21"
+paper_id: TP-00128
 ---
 
 # Proxied Traffic Fingerprinting for Hidden Service De-Anonymization With Burst Reshaping
@@ -377,7 +378,7 @@ Burst reconstruction模拟Tor的TLS/TCP分包过程：将burst总字节数按409
 
 ### 9.1 相关概念
 
-- [[website-fingerprinting]]
+- [[04-concepts/website-fingerprinting]]
 - [[encrypted-traffic-analysis]]
 - [[censorship-circumvention]]
 

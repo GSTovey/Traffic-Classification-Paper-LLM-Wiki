@@ -24,6 +24,7 @@ citation_impact: 1.8
 composite_weight: 1.26
 citation_count_scope: "verified DOI or normalized complete titles in vault References; lower bound"
 citation_count_verified: "2026-11-18"
+paper_id: TP-00055
 ---
 
 ## §0 基础信息
@@ -560,13 +561,13 @@ Step 7: 异常交互检测
 
 ## §9 知识链接
 
-- [[malicious-traffic-detection]] - 恶意流量检测技术
+- [[04-concepts/malicious-traffic-detection]] - 恶意流量检测技术
 - [[encrypted-traffic-analysis]] - 加密流量分析方法
 - [[graph-neural-network]] - 图神经网络方法
 - unsupervised-learning - 无监督学习
 - flow-interaction-analysis - 流交互分析
 - real-time-detection - 实时检测技术
-- [[anomaly-detection]] - 异常检测方法
+- [[04-concepts/anomaly-detection]] - 异常检测方法
 - zero-day-attack - 零日攻击检测
 
 ## §10 证据记录
@@ -710,8 +711,8 @@ Step 7: 异常交互检测
 
 ## 跨论文链接
 
-- **Graph-based方法**：[[2021-TIFS-Accurate_Decentralized_Application_Identification_via_Encrypted_Traffic_Analysis_Using_Graph_Neural_Networks]] - GraphDApp同样使用图结构（TIG）进行流量分析，但采用有监督GNN方法进行DApp指纹识别
-- **加密流量分类**：[[2023-SIGKDD-A_lightweight__efficient_and_explainable__by__design_convolutional_neural_network_for_internet_traffic_classification]] - LEXNet使用CNN进行流量分类，但采用prototype-based方法实现可解释性
-- **隧道流量检测**：[[2024-CCS-Detecting_tunneled_flooding_traffic_via_deep_semantic_analysis_of_packet_length_patterns]] - Exosphere使用包长度模式进行隧道洪泛检测，与HyperVision的流交互图方法形成对比
+- **Graph-based方法**：[[03-paper-notes/2021-TIFS-Accurate_Decentralized_Application_Identification_via_Encrypted_Traffic_Analysis_Using_Graph_Neural_Networks]] - GraphDApp同样使用图结构（TIG）进行流量分析，但采用有监督GNN方法进行DApp指纹识别
+- **加密流量分类**：[[03-paper-notes/2023-SIGKDD-A_lightweight__efficient_and_explainable__by__design_convolutional_neural_network_for_internet_traffic_classification]] - LEXNet使用CNN进行流量分类，但采用prototype-based方法实现可解释性
+- **隧道流量检测**：[[03-paper-notes/2024-CCS-Detecting_tunneled_flooding_traffic_via_deep_semantic_analysis_of_packet_length_patterns]] - Exosphere使用包长度模式进行隧道洪泛检测，与HyperVision的流交互图方法形成对比
 - **Whisper**：[30], [31] - 基于流级特征的无监督检测方法，HyperVision的基线之一
 - **Kitsune**：[56] - 基于包级特征的无监督检测方法，HyperVision的基线之一

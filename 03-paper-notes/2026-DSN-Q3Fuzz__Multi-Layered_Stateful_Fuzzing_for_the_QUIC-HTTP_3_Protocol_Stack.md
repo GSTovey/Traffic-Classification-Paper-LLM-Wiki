@@ -19,6 +19,7 @@ code: "unknown（论文声明 Q3Fuzz 已公开（脚注 1），但解析稿未�
 relevance: low
 created: "2026-09-19"
 updated: "2026-11-20"
+paper_id: TP-00181
 ---
 
 # Q3Fuzz: Multi-Layered Stateful Fuzzing for the QUIC-HTTP/3 Protocol Stack
@@ -99,7 +100,7 @@ Existing work on protocol state machine inference focuses on modeling a single n
 | 假设 | 支撑/反驳 | 关键实验证据 | 位置 |
 |---|---|---|---|
 | 核心假设 | 支撑 | 17 个漏洞（15 零日）跨 7 个实现；分支覆盖最高高出 QUIC-Fuzz 76.1%（24h、10 次重复） | §V-C1、§V-C3 |
-| SM 推断可用性 | 支撑 | 14 个实现的 SM 规模从 Picoquic |S|=7/|T|=17 到 LSQUIC |S|=54/|T|=307 | §V-B4、Table IV |
+| SM 推断可用性 | 支撑 | 14 个实现的 SM 规模从 Picoquic \|S\|=7/\|T\|=17 到 LSQUIC \|S\|=54/\|T\|=307 | §V-B4、Table IV |
 | 双层必要性 | 支撑 | 只面向 QUIC 层的 Q3Fuzz 变体效率下降，除 Picoquic 外仍优于 QUIC-Fuzz（说明 HTTP/3 层建模是覆盖率增益主要来源） | §V-C3 |
 | 发现的实现分歧 | 支撑 | Quic-go 连接建立后可直接发 HEADERS 无需 SETTINGS（不合规范）；Mvfst+Proxygen 则强制 SETTINGS 并多次 SETTINGS 即关闭（符合 RFC 9114 §7.2.4） | §V-B2、§V-B3 |
 
@@ -225,7 +226,7 @@ Q3Fuzz 分三阶段（`§III`, Figure 3）：**Phase 1 预处理**（录制并�
 | 14 个 QUIC-HTTP/3 服务器 | 漏洞数（零日） | 17（15） | — | — | 覆盖 7 个实现；非零日 2 个（Neqo unreachable code、Neqo varint 溢出）（Table V） |
 | Quicly / Kestrel | CVE 编号 | CVE-2025-61684（Quicly 4 个断言崩溃）、CVE-2026-25667（Kestrel 低速率 DoS） | — | — | 共 2 个 CVE 覆盖 5 个漏洞（`§I`, Table V） |
 | 覆盖率（24h，10 次重复） | 平均分支覆盖 | Q3Fuzz | QUIC-Fuzz | 最高 +76.1% | Picoquic 上二者相当（`§V-C3`） |
-| SM 推断规模 | |S| / |T| | Picoquic 7/17 ～ LSQUIC 54/307 | — | — | 14 个实现全部推断成功（Table IV） |
+| SM 推断规模 | \|S\| / \|T\| | Picoquic 7/17 ～ LSQUIC 54/307 | — | — | 14 个实现全部推断成功（Table IV） |
 | 帧覆盖（变异式单独） | 覆盖率上限 | — | — | — | 变异式仅覆盖 <20% QUIC 帧、45% HTTP/3 帧，故需生成式（`§III-C1`） |
 
 ### 6.6 优势最明显的场景

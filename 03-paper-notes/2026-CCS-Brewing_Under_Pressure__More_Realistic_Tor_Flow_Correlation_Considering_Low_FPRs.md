@@ -1,4 +1,5 @@
 ---
+paper_id: TP-00356
 type: paper
 title_original: 'Brewing Under Pressure: More Realistic Tor Flow Correlation Considering Low FPRs'
 title_cn: 低误报条件下更真实的 Tor 双侧流关联评估
@@ -150,11 +151,11 @@ Table 1 和 §6.1 给出来源差异，Fig. 7(a) 报 GTTCorr-All 的候选对工
 
 ## 10. 证据记录
 
-| 作者报告 | 实验条件 | 原文位置 | 候选 ID |
+| 作者报告 | 实验条件 | 原文位置 | 证据 ID |
 | --- | --- | --- | --- |
 | 阈值协议 0.660，MLP 协议 0.880 | GTTCorr-All，标准设置、FPR 10⁻⁵ | PDF 第 9 页，§7.2，Fig. 7(a) | EV-20261207-0709 |
 
-[[09-claims/proposition-index]] 的 `CLM-0709` 待签审。
+[[09-claims/proposition-index]] 的 `CLM-0709` 已于 2026-12-28 按原文条件签审。[[signoff-20261228|核验依据]]。
 
 ## 11. 原始资料链接
 

@@ -27,6 +27,7 @@ citation_impact: 0.8
 composite_weight: 0.68
 citation_count_scope: "verified DOI or normalized complete titles in vault References; lower bound"
 citation_count_verified: "2026-11-18"
+paper_id: TP-00347
 ---
 
 # SEDMS: Space-Efficient Dynamic Metric Selection for Streaming Telemetry in Edge Networks
@@ -154,7 +155,7 @@ N-BaIoT 两个 IoT 设备子集用于按快照聚类，Kitsune 两个子集用�
 - 方法　[[05-methods/streaming-telemetry-sketch]]。
 - 任务　[[06-tasks/network-traffic-measurement]]、[[06-tasks/anomaly-detection]]。
 - 综述　[[survey-malicious-traffic-detection]]。
-- 对比与相邻资料　[[method-comparison-table]]、[[03-paper-notes/2026-COSINT-北邮时金桥]]、[[2025-NDSS-SketchFeature__High-Quality_Per-Flow_Feature_Extractor_Towards_Security-Aware_Data_Plane]]。
+- 对比与相邻资料　[[method-comparison-table]]、[[03-paper-notes/2026-COSINT-北邮时金桥]]、[[03-paper-notes/2025-NDSS-SketchFeature__High-Quality_Per-Flow_Feature_Extractor_Towards_Security-Aware_Data_Plane]]。
 
 ## 10. 证据记录
 

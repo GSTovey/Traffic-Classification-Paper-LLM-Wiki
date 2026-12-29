@@ -19,6 +19,7 @@ code: "unknown"
 relevance: low
 created: "2026-09-19"
 updated: "2026-11-20"
+paper_id: TP-00175
 ---
 
 # Carrera: Enabling High-Performance eBPF-based Sketches in Network Measurement
@@ -292,7 +293,7 @@ Carrera 的核心贡献是“把 eBPF 草图的性能优化从用户责任变成
 
 ### 9.1 相关概念
 
-- [[anomaly-detection]]：Carrera 的 heavy hitter / superspreader / DDoS 检测场景属于异常检测式测量。
+- [[04-concepts/anomaly-detection]]：Carrera 的 heavy hitter / superspreader / DDoS 检测场景属于异常检测式测量。
 - [[encrypted-traffic-analysis]]：仅作为上游测量层关联（弱关联，论文本身不分析加密 payload）。
 
 ### 9.2 相关方法
@@ -302,7 +303,7 @@ Carrera 的核心贡献是“把 eBPF 草图的性能优化从用户责任变成
 
 ### 9.3 相关任务
 
-- [[anomaly-detection]]：与 §9.1 的概念页对应，任务层面同样只能映射到异常检测。
+- [[06-tasks/anomaly-detection]]：与 §9.1 的概念页对应，任务层面同样只能映射到异常检测。
 
 ### 9.4 相关综述
 

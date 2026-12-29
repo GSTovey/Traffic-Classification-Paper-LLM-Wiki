@@ -32,6 +32,7 @@ internal_citation_count: 10
 citation_count_scope: "verified normalized-title matches in parsed References; lower bound"
 citation_count_verified: "2026-10-21"
 citation_update_source: "2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traffic_with_Factorized_Decisions"
+paper_id: TP-00098
 ---
 
 # Detecting Probe-resistant Proxies
@@ -54,7 +55,7 @@ citation_update_source: "2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traf
 | 关键词 | active probing, probe-resistant proxies, censorship circumvention, TCP fingerprinting, obfs4, Shadowsocks, Lampshade, MTProto, OSSH |
 | 数据集 | ISP Tap 数据集 (433k endpoints), ZMap 扫描数据集 (1.5M endpoints) |
 | 代码仓库 | unknown |
-| 研究方向 | [[tunnel-detection]], [[website-fingerprinting]], [[encrypted-traffic-analysis]] |
+| 研究方向 | [[04-concepts/tunnel-detection]], [[04-concepts/website-fingerprinting]], [[encrypted-traffic-analysis]] |
 | Confidence | high |
 | 晋升状态 | 未晋升 |
 
@@ -95,18 +96,18 @@ citation_update_source: "2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traf
 
 ### 3.1 相关概念
 
-- [[tunnel-detection]] — 隧道/代理检测的核心任务域
+- [[04-concepts/tunnel-detection]] — 隧道/代理检测的核心任务域
 - [[encrypted-traffic-analysis]] — 加密流量分析技术背景
-- [[website-fingerprinting]] — 流量指纹识别相关方法论
+- [[04-concepts/website-fingerprinting]] — 流量指纹识别相关方法论
 
 ### 3.2 相关方法
 
-- [[traffic-classification]] — 流量分类的通用框架
-- [[anomaly-detection]] — 基于行为异常的检测思路
+- [[04-concepts/traffic-classification]] — 流量分类的通用框架
+- [[04-concepts/anomaly-detection]] — 基于行为异常的检测思路
 
 ### 3.3 相关任务
 
-- [[tunnel-detection]] — 主要任务：检测加密隧道/代理
+- [[06-tasks/tunnel-detection]] — 主要任务：检测加密隧道/代理
 - [[encrypted-traffic-detection]] — 加密流量检测子任务
 
 ### 3.4 基于哪些已有论文
@@ -196,7 +197,7 @@ citation_update_source: "2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traf
 
 ### 6.3 与我的研究主线的关系
 
-> 本文属于 [[tunnel-detection]] 领域的经典工作，展示了 TCP 行为指纹在代理检测中的威力。与基于流量统计特征的被动检测方法形成互补，为加密隧道检测提供了主动探测视角。
+> 本文属于 [[04-concepts/tunnel-detection]] 领域的经典工作，展示了 TCP 行为指纹在代理检测中的威力。与基于流量统计特征的被动检测方法形成互补，为加密隧道检测提供了主动探测视角。
 
 ---
 
@@ -439,3 +440,28 @@ citation_update_source: "2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traf
 - **创新点**：不仅提出防御建议，还量化评估每种策略的伪装效果
 - **策略**：无限超时 > 立即 FIN > 常见有限超时 > 随机超时
 - **影响**：推动 Psiphon、obfs4、Outline、Lampshade 实际部署修复
+
+## 2026-12-29　动机与叙事复核
+
+原有分析沿用 [[#11. 叙事结构分析|11. 叙事结构分析]]。
+
+### 3.4 问题发现路径（原文复核）
+
+| 阶段 | 内容 | 证据来源 |
+| --- | --- | --- |
+| 现象观察 | 多个不同来源都可能产生相同的无响应现象。 | 原文问题背景，[[00-inbox/PDFs/2020-NDSS-Detecting_Probe-resistant_Proxies.pdf#page=1\|PDF 1]] |
+| 痛点提炼 | 仅凭一种观测给服务归类可能引入选择偏差。 | 分析推断 |
+| 问题转化 | 对照不同样本来源并保留无法归属的记录。 | 据样本讨论，参见第 6 页重构 |
+| 文献定位 | 不能把比例直接解释为真实服务构成。 | 分析推断，范围限本研究 |
+
+### 3.5 科学假设形成（原文复核）
+
+| 假设 | 具体内容 | 推导依据 | 验证方式 |
+| --- | --- | --- | --- |
+| 可检验解释 | 独立真值应能区分行为相同但来源不同的端点。 | 仅凭一种观测给服务归类可能引入选择偏差（分析推断） | 对照不同样本来源并保留无法归属的记录 |
+
+| 假设 | 支撑范围 | 关键证据 | 位置 |
+| --- | --- | --- | --- |
+| 上述解释 | 不能把比例直接解释为真实服务构成。 | 文中超过 42% 的描述对应特定样本集合的行为分布。 | [[00-inbox/PDFs/2020-NDSS-Detecting_Probe-resistant_Proxies.pdf#page=7\|PDF 7]] 样本讨论，参见第 6 页 |
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

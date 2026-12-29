@@ -19,6 +19,7 @@ code: unknown
 relevance: high
 created: "2026-09-19"
 updated: "2026-09-19"
+paper_id: TP-00191
 ---
 
 # TARL: Multi-task adaptive representation learning for secure encrypted traffic analysis
@@ -314,9 +315,9 @@ PCA 保留 $k=30$ 主成分（累计方差 95.3%）；PCA 与互信息排序选�
 
 - [[encrypted-traffic-analysis]]
 - [[traffic-representation-learning]]
-- [[traffic-classification]]
-- [[website-fingerprinting]]（Task3 EWTC 即加密网页指纹，100 类页面）
-- [[malicious-traffic-detection]]（Task4 加密流量入侵检测）
+- [[04-concepts/traffic-classification]]
+- [[04-concepts/website-fingerprinting]]（Task3 EWTC 即加密网页指纹，100 类页面）
+- [[04-concepts/malicious-traffic-detection]]（Task4 加密流量入侵检测）
 
 ### 9.2 相关方法
 
@@ -326,9 +327,9 @@ PCA 保留 $k=30$ 主成分（累计方差 95.3%）；PCA 与互信息排序选�
 
 ### 9.3 相关任务
 
-- [[traffic-classification]]
-- [[website-fingerprinting]]
-- [[malicious-traffic-detection]]
+- [[06-tasks/traffic-classification]]
+- [[06-tasks/website-fingerprinting]]
+- [[06-tasks/malicious-traffic-detection]]
 
 ### 9.4 可更新的综述页面
 

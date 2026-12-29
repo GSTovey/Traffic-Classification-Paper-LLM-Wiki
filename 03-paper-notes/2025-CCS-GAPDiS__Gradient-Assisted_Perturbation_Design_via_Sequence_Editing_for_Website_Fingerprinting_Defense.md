@@ -33,6 +33,7 @@ updated: "2026-11-03"
 deep_analysis_verified: "2026-11-03"
 deep_analysis_sources: ["03-paper-notes/2025-CCS-GAPDiS__Gradient-Assisted_Perturbation_Design_via_Sequence_Editing_for_Website_Fingerprinting_Defense.md", "02-parsed-markdown/2025-CCS-GAPDiS__Gradient-Assisted_Perturbation_Design_via_Sequence_Editing_for_Website_Fingerprinting_Defense.md"]
 evidence_audit: "source-linked; existing numerical claims remain subject to source-location review"
+paper_id: TP-00122
 ---
 
 # GAPDiS: Gradient-Assisted Perturbation Design via Sequence Editing for Website Fingerprinting Defense
@@ -520,7 +521,7 @@ cos(x' - x, x_grad) = (x' - x) · x_grad / (||x' - x||_2 · ||x_grad||_2)
 
 ### 9.1 相关概念
 
-- [[website-fingerprinting]] — 本文主要防御的攻击类型，GAPDiS将WF准确率从98%降至7%
+- [[04-concepts/website-fingerprinting]] — 本文主要防御的攻击类型，GAPDiS将WF准确率从98%降至7%
 - [[website-fingerprinting-defense]] — 本文属于WF防御领域，提出基于梯度辅助的新防御范式
 - [[encrypted-traffic-analysis]] — 本文所处的更广泛研究领域，梯度辅助扰动是对抗DNN流量分析的新方法
 - [[convolutional-network]] — 目标WF模型（DF使用CNN, VarCNN使用ResNet）均基于卷积架构
@@ -532,7 +533,7 @@ cos(x' - x, x_grad) = (x' - x) · x_grad / (||x' - x||_2 · ||x_grad||_2)
 
 ### 9.3 相关任务
 
-- [[website-fingerprinting]] — 主要防御目标，GAPDiS在6个方案中4个将ACC降至8%以下
+- [[06-tasks/website-fingerprinting]] — 主要防御目标，GAPDiS在6个方案中4个将ACC降至8%以下
 - [[website-fingerprinting-defense]] — WF防御任务，GAPDiS较SOTA提升68.1%
 - [[encrypted-traffic-analysis]] — 更广泛的任务类别，梯度辅助思想可推广
 
@@ -542,7 +543,7 @@ cos(x' - x, x_grad) = (x' - x) · x_grad / (||x' - x||_2 · ||x_grad||_2)
 
 ### 9.5 可加入的对比表
 
-- [[website-fingerprinting]] 防御对比表 — 本文GAPDiS vs BLANKET vs Minipatch vs WFGuard vs FRONT
+- [[04-concepts/website-fingerprinting]] 防御对比表 — 本文GAPDiS vs BLANKET vs Minipatch vs WFGuard vs FRONT
 - [[encrypted-traffic-analysis]] 对抗攻击表 — 本文梯度辅助扰动 vs 启发式扰动 vs GAN扰动
 
 ---
@@ -698,5 +699,5 @@ DNN-based WF攻击准确率超98%，严重威胁Tor匿名性。现有防御面�
 - **复核范围**：按 L3 深度分析要求核对方法动机、输入→处理→输出、公式/算法、方法对比、实验设计与指标、局限性、复现条件和迁移价值；详细内容保留在本文 §3–§13。
 - **证据基线**：本文现有分析与 `02-parsed-markdown/2025-CCS-GAPDiS__Gradient-Assisted_Perturbation_Design_via_Sequence_Editing_for_Website_Fingerprinting_Defense.md` 配对使用；未在 MinerU 原文中明确的内容继续标为“论文未明确说明”，不补造代码、数据划分或额外结果。
 - **证据边界**：本次更新只提升分析等级、补充可追溯入口并同步索引；本文已有数字和作者结论仍以 MinerU 原文定位为准，不自动升级为领域共识。
-- **知识层入口**：[[website-fingerprinting]]、[[encrypted-traffic-analysis]]、[[convolutional-network]]、[[survey-website-fingerprinting]]
+- **知识层入口**：[[04-concepts/website-fingerprinting]]、[[encrypted-traffic-analysis]]、[[convolutional-network]]、[[survey-website-fingerprinting]]
 - **状态**：`status: deep-analyzed`，`reading_level: L3`；如需把单条结论写入 Claims 或研究前沿，须另行完成来源定位、条件核验和反证检查。

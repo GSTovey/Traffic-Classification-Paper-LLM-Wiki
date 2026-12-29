@@ -19,6 +19,7 @@ code: "https://github.com/WW-Meng/FMWF"
 relevance: high
 created: "2026-08-17"
 updated: "2026-08-17"
+paper_id: TP-00155
 ---
 
 # Beyond Single Tabs: A Transformative Few-Shot Approach to Multi-Tab Website Fingerprinting Attacks
@@ -337,7 +338,7 @@ FMWF 在所有 n 值下均 >0.9，与基线相比最小提升 12.3%（论文声�
 
 ### 9.1 相关概念
 
-- [[website-fingerprinting]] - 网站指纹攻击
+- [[04-concepts/website-fingerprinting]] - 网站指纹攻击
 - [[few-shot-traffic-learning]] - 少样本流量学习
 - [[anonymous-traffic-identification]] - 匿名流量识别（Tor 场景）
 - [[encrypted-traffic-analysis]] - 加密流量分析
@@ -350,8 +351,8 @@ FMWF 在所有 n 值下均 >0.9，与基线相比最小提升 12.3%（论文声�
 
 ### 9.3 相关任务
 
-- [[website-fingerprinting]] - 网站指纹攻击（多标签页扩展）
-- [[traffic-classification]] - 流量分类
+- [[06-tasks/website-fingerprinting]] - 网站指纹攻击（多标签页扩展）
+- [[06-tasks/traffic-classification]] - 流量分类
 
 ### 9.4 可更新的综述页面
 
@@ -372,16 +373,16 @@ FMWF 在所有 n 值下均 >0.9，与基线相比最小提升 12.3%（论文声�
 |---|---|---|
 | FMWF 是首个少样本多标签页 WF 攻击 | 贡献声明"To the best of our knowledge" | §1 贡献 1 |
 | 100 网站 2-tab 标签集超 4000 个，真实采集不可行 | §3.2 论证 | §3.2 |
-| 100-way 40-shot 2-tab F1 0.904，优于 ARES 0.884 | Table 1 |
-| 100-way 30-shot 5-tab F1 0.912 超过 ARES 0.908 | Table 1 |
-| 未知标签页数（混合 2/3/4/5-tab）下 N=25 时 F1 0.835 | Table 2 |
-| 400-way N=40 时 A@2 0.883、F1 0.887 | Table 3 |
-| Chrome 2-tab 3-shot A@2 0.964；Edge 0.972 | Table 6 |
-| 开放世界 N=1 时 top-2 0.925 vs ARES 0.364；N=10 时 0.960 vs 0.655 | Table 4 |
-| 开放世界最小提升 12.3%（相对 ARES/TMWF/BAPM） | Abstract、§4.3 |
-| 三种时间间隔增强：A@2 +8.4%、F1 +3.9%、提前 30+ epoch | 附录 A.4、Table 7 |
-| 正文 F1 0.744/0.751 与表 1（0.761/0.844）不一致 | 正文 §4.2 vs Table 1 |
-| Tor 5-tab 25-shot top-k 0.910；Edge/Chrome 5-tab 3-shot 0.885 | Abstract |
+| 100-way 40-shot 2-tab F1 0.904，优于 ARES 0.884 | — | Table 1 |
+| 100-way 30-shot 5-tab F1 0.912 超过 ARES 0.908 | — | Table 1 |
+| 未知标签页数（混合 2/3/4/5-tab）下 N=25 时 F1 0.835 | — | Table 2 |
+| 400-way N=40 时 A@2 0.883、F1 0.887 | — | Table 3 |
+| Chrome 2-tab 3-shot A@2 0.964；Edge 0.972 | — | Table 6 |
+| 开放世界 N=1 时 top-2 0.925 vs ARES 0.364；N=10 时 0.960 vs 0.655 | — | Table 4 |
+| 开放世界最小提升 12.3%（相对 ARES/TMWF/BAPM） | — | Abstract、§4.3 |
+| 三种时间间隔增强：A@2 +8.4%、F1 +3.9%、提前 30+ epoch | — | 附录 A.4、Table 7 |
+| 正文 F1 0.744/0.751 与表 1（0.761/0.844）不一致 | — | 正文 §4.2 vs Table 1 |
+| Tor 5-tab 25-shot top-k 0.910；Edge/Chrome 5-tab 3-shot 0.885 | — | Abstract |
 
 ## 11. 原始资料链接
 

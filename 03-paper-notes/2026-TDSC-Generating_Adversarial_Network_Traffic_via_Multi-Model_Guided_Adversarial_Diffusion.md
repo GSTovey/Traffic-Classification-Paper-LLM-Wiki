@@ -1,4 +1,5 @@
 ---
+paper_id: TP-00315
 type: paper
 title_original: "Generating Adversarial Network Traffic via Multi-Model Guided Adversarial Diffusion"
 title_cn: "多模型引导的对抗扩散流量生成研究"

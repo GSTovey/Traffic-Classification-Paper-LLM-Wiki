@@ -19,6 +19,7 @@ code: "unknown"
 relevance: low
 created: "2026-09-19"
 updated: "2026-11-20"
+paper_id: TP-00178
 ---
 
 # Undermining Delay-based QUIC Congestion Control: A Receiver-driven Attack via Crafted Host Delays
@@ -188,7 +189,7 @@ QUDIT 分三步（§III-C，Fig. 2）：
 
 ### 5.3 与 KB 内工作的关系
 
-- 唯一引用到的 KB 论文：`[[2023-NDSS-Detecting_unknown_encrypted_malicious_traffic_in_real_time_via_flow_interaction_graph_analysis]]`（参考文献 [29]，在 §II-C2 作为“可检测恶意发送端”的例子被引用）。
+- 唯一引用到的 KB 论文：`[[03-paper-notes/2023-NDSS-Detecting_unknown_encrypted_malicious_traffic_in_real_time_via_flow_interaction_graph_analysis]]`（参考文献 [29]，在 §II-C2 作为“可检测恶意发送端”的例子被引用）。
 - 与 KB 主线的连接点是**加密传输底座**：QUIC 全连接加密使得基于包内容的检测/分类（ETC、WF）成为唯一可行的分析视角，而本文研究的则是同一加密层之下的传输层控制面攻击——对做 QUIC 流量分析的研究者而言，是“流特征所依赖的传输行为可被恶意端点操纵”的提醒。
 - 对基于时序/时延特征的流量分析（如 RTT/抖动敏感的指纹），本文提示：接收端可主动改变发送端的发送节奏与 RTT 测量，可能影响采样所得特征的稳定性（推断，论文未讨论）。
 

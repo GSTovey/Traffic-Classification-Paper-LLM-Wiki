@@ -18,12 +18,16 @@ dataset: [CIC-IDS-2017, ISCX-VPN-2016, USTC-TFC2016, CSTNET-TLS1.3]
 code: "unknown"
 relevance: high
 created: "2026-09-19"
-updated: "2026-12-08"
+updated: "2026-12-28"
 citation_status: "published"
 citation_key: "chen2026tddm"
 publication_title: "TDDM-Melatt: A Decoupled Memory and Diffusion Framework for Generalizable Encrypted Traffic Classification"
 publication_container: "Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security"
 archived_preprint_url: "https://arxiv.org/abs/2608.30745v1"
+publication_checked: "2026-12-28"
+pages: "4507-4521"
+publication_authors: ["Ze Chen", "Qiming Yu", "Zijia Song", "Guozheng Yang", "Wei Yan"]
+paper_id: TP-00257
 ---
 
 # TDDM-Melatt: A Decoupled Memory and Diffusion Framework for Generalizable Encrypted Traffic Classification
@@ -36,7 +40,7 @@ archived_preprint_url: "https://arxiv.org/abs/2608.30745v1"
 | 中文标题 | TDDM-Melatt:面向可泛化加密流量分类的解耦记忆与扩散框架 |
 | 作者 | Ze Chen, Qiming Yu, Guozheng Yang, Zijia Song, Wei Yan(国防科技大学) |
 | 年份 | 2026 |
-| 会议/期刊 | arXiv 2026(预印本,分配 arxiv_id 2608.30745) |
+| 会议/期刊 | Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security |
 | 研究方向 | encrypted-traffic-analysis / traffic-classification / traffic-representation-learning |
 | 任务类型 | traffic-classification(含恶意流量检测 CIC-IDS-2017) |
 | 方法关键词 | self-supervised-learning, pre-training-finetuning, CG-LSTM、外部记忆库、去噪扩散、类别级数据增强 |
@@ -367,10 +371,10 @@ TDDM-Melatt 由两块组成:**Melatt**(记忆解耦的流量表示模型)与 **T
 ### 9.1 相关概念
 
 - [[encrypted-traffic-analysis]]
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[traffic-representation-learning]]
 - [[traffic-foundation-model]]
-- [[malicious-traffic-detection]]
+- [[04-concepts/malicious-traffic-detection]]
 
 ### 9.2 相关方法
 
@@ -382,8 +386,8 @@ TDDM-Melatt 由两块组成:**Melatt**(记忆解耦的流量表示模型)与 **T
 
 ### 9.3 相关任务
 
-- [[traffic-classification]]
-- [[malicious-traffic-detection]]
+- [[06-tasks/traffic-classification]]
+- [[06-tasks/malicious-traffic-detection]]
 - [[app-fingerprinting]]
 
 ### 9.4 可更新的综述页面
@@ -399,14 +403,14 @@ TDDM-Melatt 由两块组成:**Melatt**(记忆解耦的流量表示模型)与 **T
 
 ### 9.6 相关论文笔记（KB 已有）
 
-- [[2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]]（对比的表示学习基线，TLS-120class F1 0.067 [30]）
-- [[2023-AAAI-Yet_Another_Traffic_Classifier_a_Masked_Autoencoder_Based_Traffic_Transformer_With_Multi-level_Flow_Representation]]（YaTC，对比基线且与 TDDM 结合时退化 [71]）
-- [[2024-ICNP-NetMamba__Efficient_Network_Traffic_Classification_via_Pre-training_Unidirectional_Mamba]]（NetMamba，对比基线与迁移对象 [60]）
-- [[2025-S&P-TrafficFormer_An_Efficient_Pre-trained_Model_for_Traffic_Data]]（对比基线 [75]）
-- [[2025-SIGCOMM-The_Sweet_Danger_of_Sugar_Debunking_Representation_Learning_for_Encrypted_Traffic_Classification]]（"表征学习在正确评估下失效"的批评性工作 [72]）
-- [[2025-S&P-SoK_Decoding_the_Enigma_of_Encrypted_Network_Traffic_Classifiers]]（SII 捷径结论 [64]）
-- [[2025-AAAI-MIETT__Multi-Instance_Encrypted_Traffic_Transformer_for_Encrypted_Traffic_Classification]]（相关工作引用 [8]）
-- [[2025-CCS-Training_with_Only_1.0 ‰_Samples__Malicious_Traffic_Detection_via_Cross-Modality_Feature_Fusion]]（少样本检测相关工作 [17]）
+- [[03-paper-notes/2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]]（对比的表示学习基线，TLS-120class F1 0.067 [30]）
+- [[03-paper-notes/2023-AAAI-Yet_Another_Traffic_Classifier_a_Masked_Autoencoder_Based_Traffic_Transformer_With_Multi-level_Flow_Representation]]（YaTC，对比基线且与 TDDM 结合时退化 [71]）
+- [[03-paper-notes/2024-ICNP-NetMamba__Efficient_Network_Traffic_Classification_via_Pre-training_Unidirectional_Mamba]]（NetMamba，对比基线与迁移对象 [60]）
+- [[03-paper-notes/2025-S&P-TrafficFormer_An_Efficient_Pre-trained_Model_for_Traffic_Data]]（对比基线 [75]）
+- [[03-paper-notes/2025-SIGCOMM-The_Sweet_Danger_of_Sugar_Debunking_Representation_Learning_for_Encrypted_Traffic_Classification]]（"表征学习在正确评估下失效"的批评性工作 [72]）
+- [[03-paper-notes/2025-S&P-SoK_Decoding_the_Enigma_of_Encrypted_Network_Traffic_Classifiers]]（SII 捷径结论 [64]）
+- [[03-paper-notes/2025-AAAI-MIETT__Multi-Instance_Encrypted_Traffic_Transformer_for_Encrypted_Traffic_Classification]]（相关工作引用 [8]）
+- [[03-paper-notes/2025-CCS-Training_with_Only_1.0 ‰_Samples__Malicious_Traffic_Detection_via_Cross-Modality_Feature_Fusion]]（少样本检测相关工作 [17]）
 
 ### 9.7 相关研究前沿
 

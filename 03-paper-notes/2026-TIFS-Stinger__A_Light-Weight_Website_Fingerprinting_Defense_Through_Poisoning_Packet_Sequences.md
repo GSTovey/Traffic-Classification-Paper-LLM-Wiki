@@ -19,6 +19,7 @@ code: "https://github.com/sxy888/Stinger-prototype"
 relevance: high
 created: "2026-09-19"
 updated: "2026-11-20"
+paper_id: TP-00215
 ---
 
 # Stinger: A Light-Weight Website Fingerprinting Defense Through Poisoning Packet Sequences
@@ -365,7 +366,7 @@ Stinger 分两阶段（Fig. 4）：
 
 ### 9.1 相关概念
 
-- [[website-fingerprinting]]
+- [[04-concepts/website-fingerprinting]]
 - [[encrypted-traffic-analysis]]
 
 ### 9.2 相关方法
@@ -374,7 +375,7 @@ Stinger 分两阶段（Fig. 4）：
 
 ### 9.3 相关任务
 
-- [[website-fingerprinting]]
+- [[06-tasks/website-fingerprinting]]
 
 ### 9.4 可更新的综述页面
 
@@ -390,19 +391,19 @@ Stinger 分两阶段（Fig. 4）：
 
 本文引用：
 
-- [[2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]]（DF [4]，代理分类器 + 主要被防御攻击 + 训练 P model 的数据来源）
-- [[2020-USENIX-Zero-delay_Lightweight_Defenses_against_Website_Fingerprinting]]（FRONT [17]，随机伪装对比防御）
-- [[2020-CCS-TrafficSliver__Fighting_Website_Fingerprinting_Attacks_with_Traffic_Splitting]]（TrafficSliver [16]，相关防御）
-- [[2024-TIFS-WFDefProxy__Real_World_Implementation_and_Evaluation_of_Website_Fingerprinting_Defenses]]（WFDefProxy [34]，原型的实现基础）
-- [[2023-USENIX-Subverting_Website_Fingerprinting_Defenses_with_Robust_Traffic_Representation]]（Shen 等 [36]，即 RobustFingerprinting 新型攻击）
-- [[2023-CCS-Realistic_Website_Fingerprinting_by_Augmenting_Network_Traces]]（Bahramali 等 [52]，提升 WF 在未观测网络条件下的表现）
+- [[03-paper-notes/2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]]（DF [4]，代理分类器 + 主要被防御攻击 + 训练 P model 的数据来源）
+- [[03-paper-notes/2020-USENIX-Zero-delay_Lightweight_Defenses_against_Website_Fingerprinting]]（FRONT [17]，随机伪装对比防御）
+- [[03-paper-notes/2020-CCS-TrafficSliver__Fighting_Website_Fingerprinting_Attacks_with_Traffic_Splitting]]（TrafficSliver [16]，相关防御）
+- [[03-paper-notes/2024-TIFS-WFDefProxy__Real_World_Implementation_and_Evaluation_of_Website_Fingerprinting_Defenses]]（WFDefProxy [34]，原型的实现基础）
+- [[03-paper-notes/2023-USENIX-Subverting_Website_Fingerprinting_Defenses_with_Robust_Traffic_Representation]]（Shen 等 [36]，即 RobustFingerprinting 新型攻击）
+- [[03-paper-notes/2023-CCS-Realistic_Website_Fingerprinting_by_Augmenting_Network_Traces]]（Bahramali 等 [52]，提升 WF 在未观测网络条件下的表现）
 
 主题相邻（本文未引用）：
 
-- [[2022-S&P-Surakav__Generating_Realistic_Traces_for_a_Strong_Website_Fingerprinting_Defense]]（同为 WF 防御）
-- [[2026-TIFS-TrapFlow__Controllable_Website_Fingerprinting_Defense_via_Dynamic_Backdoor_Learning]]（后门学习式防御，与本文"主动控制分类器"同思路）
-- [[2025-TIFS-WF-A2D_Enhancing_Privacy_With_Asymmetric_Adversarial_Defense_Against_Website_Fingerprinting]]（对抗式防御）
-- [[2025-WSDM-DTPN__A_Diffusion-based_Traffic_Purification_Network_for_Tor_Website_Fingerprinting]]（净化式防御，可用于横向比较防御范式）
+- [[03-paper-notes/2022-S&P-Surakav__Generating_Realistic_Traces_for_a_Strong_Website_Fingerprinting_Defense]]（同为 WF 防御）
+- [[03-paper-notes/2026-TIFS-TrapFlow__Controllable_Website_Fingerprinting_Defense_via_Dynamic_Backdoor_Learning]]（后门学习式防御，与本文"主动控制分类器"同思路）
+- [[03-paper-notes/2025-TIFS-WF-A2D_Enhancing_Privacy_With_Asymmetric_Adversarial_Defense_Against_Website_Fingerprinting]]（对抗式防御）
+- [[03-paper-notes/2025-WSDM-DTPN__A_Diffusion-based_Traffic_Purification_Network_for_Tor_Website_Fingerprinting]]（净化式防御，可用于横向比较防御范式）
 
 ---
 

@@ -18,12 +18,16 @@ dataset: [USTC-TFC, ISCX-VPN-Service, ISCX-VPN-App]
 code: "https://anonymous.4open.science/r/PERO-D0A7"
 relevance: high
 created: "2026-09-19"
-updated: "2026-12-08"
+updated: "2026-12-28"
 citation_status: "published"
 citation_key: "du2026pero"
 publication_title: "PERO: Efficient Robust Post-Training Foundation Models for Encrypted Traffic Classification"
 publication_container: "Proceedings of the 35th ACM International Conference on Information and Knowledge Management"
 archived_preprint_url: "https://arxiv.org/abs/2608.15504v1"
+publication_checked: "2026-12-28"
+pages: "1083-1094"
+publication_authors: ["Wumei Du", "Jiarong Wen", "Kaiyu Zhang", "Zi Yang", "Yiqin Lv", "Longfei Zhang", "Dong Liang", "Zheng Xie"]
+paper_id: TP-00249
 ---
 
 # PERO: Efficient Robust Post-Training Foundation Models for Encrypted Traffic Classification
@@ -36,7 +40,7 @@ archived_preprint_url: "https://arxiv.org/abs/2608.15504v1"
 | 中文标题 | PERO:面向加密流量分类基础模型的高效鲁棒后训练框架 |
 | 作者 | Wumei Du, Jiarong Wen, Kaiyu Zhang, Zi Yang, Yiqin Lv, Longfei Zhang, Dong Liang, Zheng Xie |
 | 年份 | 2026 |
-| 会议/期刊 | arXiv 2026(预印本,分配 arxiv_id 2608.15504;解析稿未给出投稿会议) |
+| 会议/期刊 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management |
 | 研究方向 | encrypted-traffic-analysis / traffic-foundation-model / traffic-classification |
 | 任务类型 | traffic-classification(加密流量分类,含风险敏感场景的鲁棒后训练) |
 | 方法关键词 | transformer, pre-training-finetuning, CVaR, 鲁棒优化, 轻量代理模型 |
@@ -311,7 +315,7 @@ USTC-TFC:该数据集上各基线的 F1_0.9 与 F1 落差最大(ERM 的 F1 97.04
 ### 9.1 相关概念
 
 - [[encrypted-traffic-analysis]]
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[traffic-foundation-model]]
 - [[traffic-representation-learning]]
 
@@ -323,8 +327,8 @@ USTC-TFC:该数据集上各基线的 F1_0.9 与 F1 落差最大(ERM 的 F1 97.04
 
 ### 9.3 相关任务
 
-- [[traffic-classification]]
-- [[malicious-traffic-detection]]
+- [[06-tasks/traffic-classification]]
+- [[06-tasks/malicious-traffic-detection]]
 
 ### 9.4 可更新的综述页面
 
@@ -338,12 +342,12 @@ USTC-TFC:该数据集上各基线的 F1_0.9 与 F1 落差最大(ERM 的 F1 97.04
 
 ### 9.6 相关论文笔记（KB 已有）
 
-- [[2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]]（PERO 默认的预训练骨干 [30]）
-- [[2023-AAAI-Yet_Another_Traffic_Classifier_a_Masked_Autoencoder_Based_Traffic_Transformer_With_Multi-level_Flow_Representation]]（YaTC；附录 D 换骨干验证通用性）
-- [[2024-ICNP-NetMamba__Efficient_Network_Traffic_Classification_via_Pre-training_Unidirectional_Mamba]]（对比的基础模型）
-- [[2025-S&P-TrafficFormer_An_Efficient_Pre-trained_Model_for_Traffic_Data]]（对比的基础模型）
-- [[2024-arXiv-TrafficGPT__Breaking_the_Token_Barrier_for_Efficient_Long_Traffic_Analysis_and_Generation]]（相关工作引用）
-- [[2025-AAAI-MIETT__Multi-Instance_Encrypted_Traffic_Transformer_for_Encrypted_Traffic_Classification]]（相关工作引用，MIETT）
+- [[03-paper-notes/2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]]（PERO 默认的预训练骨干 [30]）
+- [[03-paper-notes/2023-AAAI-Yet_Another_Traffic_Classifier_a_Masked_Autoencoder_Based_Traffic_Transformer_With_Multi-level_Flow_Representation]]（YaTC；附录 D 换骨干验证通用性）
+- [[03-paper-notes/2024-ICNP-NetMamba__Efficient_Network_Traffic_Classification_via_Pre-training_Unidirectional_Mamba]]（对比的基础模型）
+- [[03-paper-notes/2025-S&P-TrafficFormer_An_Efficient_Pre-trained_Model_for_Traffic_Data]]（对比的基础模型）
+- [[03-paper-notes/2024-arXiv-TrafficGPT__Breaking_the_Token_Barrier_for_Efficient_Long_Traffic_Analysis_and_Generation]]（相关工作引用）
+- [[03-paper-notes/2025-AAAI-MIETT__Multi-Instance_Encrypted_Traffic_Transformer_for_Encrypted_Traffic_Classification]]（相关工作引用，MIETT）
 
 ---
 

@@ -18,12 +18,17 @@ dataset: ["CrossPlatform-Android", "CrossPlatform-iOS", "ISCXVPN2016", "ISCX-Tor
 code: "Traffic-Reasoning-Project"
 relevance: high
 created: "2026-06-21"
-updated: "2026-12-08"
+updated: "2026-12-28"
 citation_status: "published"
 citation_key: "zhang2026multimodal"
 publication_title: "Multimodal Reasoning With LLM for Encrypted Traffic Interpretation: A Benchmark"
 publication_container: "IEEE Transactions on Multimedia"
 archived_preprint_url: "https://arxiv.org/abs/2604.08140v1"
+publication_checked: "2026-12-28"
+volume: "28"
+pages: "14855-14865"
+publication_authors: ["Longgang Zhang", "Chenxu Zhang", "Xiaowei Fu", "Fuxiang Huang", "Lei Zhang"]
+paper_id: TP-00141
 ---
 
 # Multimodal Reasoning with LLM for Encrypted Traffic Interpretation: A Benchmark
@@ -34,9 +39,9 @@ archived_preprint_url: "https://arxiv.org/abs/2604.08140v1"
 |---|---|
 | 原文标题 | Multimodal Reasoning with LLM for Encrypted Traffic Interpretation: A Benchmark |
 | 中文标题 | 基于大语言模型多模态推理的加密流量解读：一个基准数据集 |
-| 作者 | Longgang Zhang, Xiaowei Fu, Fuxiang Huang, Lei Zhang（重庆大学、岭南大学） |
+| 研读稿作者 | Longgang Zhang, Xiaowei Fu, Fuxiang Huang, Lei Zhang（重庆大学、岭南大学） |
 | 年份 | 2026 |
-| 会议/期刊 | arXiv preprint |
+| 会议/期刊 | IEEE Transactions on Multimedia |
 | 研究方向 | 加密流量分析、多模态学习、大语言模型、可解释AI |
 | 任务类型 | 加密流量分类 + 可解释性报告生成 |
 | 方法关键词 | multimodal reasoning, joint optimization, perception-cognition architecture, semantic-priority guided generation, auxiliary classification head, LoRA fine-tuning |
@@ -305,17 +310,22 @@ mmTraffic 在所有数据集上保持稳健、近乎对称的雷达图，推向�
 
 ```
 @article{zhang2026multimodal,
-  title={Multimodal Reasoning with LLM for Encrypted Traffic Interpretation: A Benchmark},
-  author={Zhang, Longgang and Fu, Xiaowei and Huang, Fuxiang and Zhang, Lei},
-  journal={arXiv preprint},
-  year={2026}
+  title = {{Multimodal Reasoning With LLM for Encrypted Traffic Interpretation: A Benchmark}},
+  author = {Longgang Zhang and Chenxu Zhang and Xiaowei Fu and Fuxiang Huang and Lei Zhang},
+  year = {2026},
+  journal = {IEEE Transactions on Multimedia},
+  volume = {28},
+  pages = {14855--14865},
+  publisher = {Institute of Electrical and Electronics Engineers (IEEE)},
+  doi = {10.1109/tmm.2026.3730256},
+  url = {https://doi.org/10.1109/tmm.2026.3730256},
 }
 ```
 
 ## 12. 相关笔记链接
 
 - [[encrypted-traffic-analysis]]
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[traffic-foundation-model]]
 - [[survey-encrypted-traffic-analysis]]
 - [[traffic-representation-learning]]

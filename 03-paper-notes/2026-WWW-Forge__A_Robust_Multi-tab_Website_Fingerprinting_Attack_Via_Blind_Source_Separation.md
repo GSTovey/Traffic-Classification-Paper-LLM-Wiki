@@ -19,6 +19,7 @@ code: "https://github.com/Carm3nc1ta/FORGE"
 relevance: medium
 created: "2026-09-29"
 updated: "2026-11-20"
+paper_id: TP-00281
 ---
 
 # Forge: A Robust Multi-tab Website Fingerprinting Attack Via Blind Source Separation
@@ -105,9 +106,9 @@ Forge 针对三个现实缺口：混合流量导致单站点特征交织；大�
 - 复现需获取 WFLib、作者 GitHub、PyTorch 2.4.1/Python 3.10.5，按附录固定窗口、序列长度、随机种子和噪声操作顺序（loss→jitter→reordering）。
 
 ## 6. 知识链接
-- [[website-fingerprinting]]
+- [[04-concepts/website-fingerprinting]]
 - [[encrypted-traffic-analysis]]
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 
 ## 7. 证据状态
 - 正文证据已核对至 §1–§6、Tables 2–6、Figures 4–10 与附录 B/F。
@@ -241,3 +242,28 @@ Forge 的主要方法论价值是把多标签流量任务拆成“结构恢复�
 4. **鲁棒性口径**：Random/Front/WTF-PAD/RegularTor、0.1%–10% 噪声均为 WFLib 或作者模拟配置；未覆盖所有真实 Tor relay、浏览器版本、拥塞和概念漂移。
 5. **指标口径**：闭世界表格的 F1、开放世界的 MAP@K/AUC、动态的 AUC 和防御的 MAP@K 不能横向当作同一性能指标。
 6. **复现**：需固定 WFLib 版本、PyTorch 2.4.1/Python 3.10.5、窗口 τ、序列长度默认约 8000、随机种子以及 loss→jitter→reordering 噪声顺序；代码仓库与数据许可需分别核对。
+
+## 2026-12-29　动机与叙事复核
+
+原有分析沿用 [[#13. 写作叙事与故事线分析|13. 写作叙事与故事线分析]]。
+
+### 3.4 问题发现路径（原文复核）
+
+| 阶段 | 内容 | 证据来源 |
+| --- | --- | --- |
+| 现象观察 | 多个标签页共用一次访问的轨迹。 | 原文问题背景，[[00-inbox/PDFs/2026-WWW-Forge__A_Robust_Multi-tab_Website_Fingerprinting_Attack_Via_Blind_Source_Separation.pdf#page=1\|PDF 1]] |
+| 痛点提炼 | 闭集标签集合与开放候选排序的目标不同。 | 分析推断 |
+| 问题转化 | 按标签页数和候选集分别比较。 | 据表 2，另见第 7 页表 3重构 |
+| 文献定位 | 两个指标不能直接相减来解释开放条件的影响。 | 分析推断，范围限本研究 |
+
+### 3.5 科学假设形成（原文复核）
+
+| 假设 | 具体内容 | 推导依据 | 验证方式 |
+| --- | --- | --- | --- |
+| 可检验解释 | 只有固定任务和指标才能判断并发增加的影响。 | 闭集标签集合与开放候选排序的目标不同（分析推断） | 按标签页数和候选集分别比较 |
+
+| 假设 | 支撑范围 | 关键证据 | 位置 |
+| --- | --- | --- | --- |
+| 上述解释 | 两个指标不能直接相减来解释开放条件的影响。 | 二标签页闭集 F1 为 0.8124，开放 MAP@5 为 0.8782。 | [[00-inbox/PDFs/2026-WWW-Forge__A_Robust_Multi-tab_Website_Fingerprinting_Attack_Via_Blind_Source_Separation.pdf#page=6\|PDF 6]] 表 2，另见第 7 页表 3 |
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

@@ -19,6 +19,7 @@ code: "unknown"
 relevance: high
 created: "2026-09-19"
 updated: "2026-09-19"
+paper_id: TP-00184
 ---
 
 # Dynamic Malicious Encrypted Traffic Detection via Temporal Knowledge Graph in Cloud-Edge Networks
@@ -166,7 +167,7 @@ updated: "2026-09-19"
 - **vs 在线 TKG 异常检测（如 [12]）**：直接在原始拓扑更新上运作，内存开销大；本文先用 sketch 把流量压成统计特征再建图，避免存储原始流量（§II-A）。
 - **vs 行为图自监督方法（如 [13]）**：缺乏自适应流式提取机制；本文的熵触发重配 sketch 面向实时突发（§II-B）。
 - **vs 无监督流级检测（Kitsune、NF）**：只看孤立流密度/统计，无跨实体关系；本文通过通信图捕捉结构偏差，Table II 上全面领先。
-- 论文引用 ConMD [[2026-TIFS-Contextual_Masking_Distillation_for_Network_Traffic_Anomaly_Detection]]（参考文献 [5]）支持"时空上下文建模是云边加密流量检测的关键能力"这一前提（§I）。
+- 论文引用 ConMD [[03-paper-notes/2026-TIFS-Contextual_Masking_Distillation_for_Network_Traffic_Anomaly_Detection]]（参考文献 [5]）支持"时空上下文建模是云边加密流量检测的关键能力"这一前提（§I）。
 
 ### 5.2 创新点分析
 
@@ -279,7 +280,7 @@ Accuracy、F1、Macro F1、Weighted F1、FPR、FNR、AUC-ROC（§V-A）。由于
 
 ### 7.5 对我的研究有什么启发？
 
-1. "正常性轨迹 + 偏差检测"的自监督框架，是标注稀缺场景下的可行替代路线，可与本文库中 ConMD 的"零正样本"蒸馏范式 [[2026-TIFS-Contextual_Masking_Distillation_for_Network_Traffic_Anomaly_Detection]] 并列为两条自监督异常检测路线；
+1. "正常性轨迹 + 偏差检测"的自监督框架，是标注稀缺场景下的可行替代路线，可与本文库中 ConMD 的"零正样本"蒸馏范式 [[03-paper-notes/2026-TIFS-Contextual_Masking_Distillation_for_Network_Traffic_Anomaly_Detection]] 并列为两条自监督异常检测路线；
 2. 熵触发重配的 sketch 思路提示：**特征提取器本身可以是自适应的**，而不只是模型权重自适应；
 3. 把检测输出直接映射为风险分与隔离动作的闭环设计，值得在写"检测系统落地"章节时参考；
 4. 该文的短板（超参不透明、消融仅图）是自己复现与评测时的反面教材：任何声称"低开销"的工作都应给出定量资源表。
@@ -307,8 +308,8 @@ Accuracy、F1、Macro F1、Weighted F1、FPR、FNR、AUC-ROC（§V-A）。由于
 ### 9.1 相关概念
 
 - [[encrypted-traffic-analysis]]
-- [[malicious-traffic-detection]]
-- [[anomaly-detection]]
+- [[04-concepts/malicious-traffic-detection]]
+- [[04-concepts/anomaly-detection]]
 
 ### 9.2 相关方法
 
@@ -318,9 +319,9 @@ Accuracy、F1、Macro F1、Weighted F1、FPR、FNR、AUC-ROC（§V-A）。由于
 
 ### 9.3 相关任务
 
-- [[malicious-traffic-detection]]
+- [[06-tasks/malicious-traffic-detection]]
 - [[encrypted-traffic-detection]]
-- [[anomaly-detection]]
+- [[06-tasks/anomaly-detection]]
 
 ### 9.4 可更新的综述页面
 

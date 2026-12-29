@@ -42,6 +42,7 @@ internal_citation_count: 28
 citation_count_scope: "verified DOI or normalized complete titles in vault References; lower bound"
 citation_count_verified: "2026-11-18"
 citation_update_source: "2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traffic_with_Factorized_Decisions"
+paper_id: TP-00066
 ---
 
 # TrafficFormer: 高效的流量数据预训练模型
@@ -505,7 +506,7 @@ TrafficFormer 的核心思想是针对流量数据的特殊性（方向、顺序
 - [[traffic-foundation-model]]：流量基础模型的研究方向
 - [[pre-training-finetuning]]：预训练-微调范式
 - [[transformer]]：模型架构
-- [[traffic-classification]]：下游任务
+- [[04-concepts/traffic-classification]]：下游任务
 - [[encrypted-traffic-analysis]]：加密流量分析的背景
 
 ## 10. 证据记录（Evidence）
@@ -630,5 +631,25 @@ TrafficFormer 的核心思想是针对流量数据的特殊性（方向、顺序
 - **复核范围**：按 L3 深度分析要求核对方法动机、输入→处理→输出、公式/算法、方法对比、实验设计与指标、局限性、复现条件和迁移价值；详细内容保留在本文 §3–§13。
 - **证据基线**：本文现有分析与 `02-parsed-markdown/2025-S&P-TrafficFormer_An_Efficient_Pre-trained_Model_for_Traffic_Data.md` 配对使用；未在 MinerU 原文中明确的内容继续标为“论文未明确说明”，不补造代码、数据划分或额外结果。
 - **证据边界**：本次更新只提升分析等级、补充可追溯入口并同步索引；本文已有数字和作者结论仍以 MinerU 原文定位为准，不自动升级为领域共识。
-- **知识层入口**：[[traffic-representation-learning]]、[[traffic-foundation-model]]、[[pre-training-finetuning]]、[[transformer]]、[[traffic-classification]]、[[encrypted-traffic-analysis]]
+- **知识层入口**：[[traffic-representation-learning]]、[[traffic-foundation-model]]、[[pre-training-finetuning]]、[[transformer]]、[[04-concepts/traffic-classification]]、[[encrypted-traffic-analysis]]
 - **状态**：`status: deep-analyzed`，`reading_level: L3`；如需把单条结论写入 Claims 或研究前沿，须另行完成来源定位、条件核验和反证检查。
+
+## 2026-12-28　跨论文机制对读
+
+以下为复核建议，比较范围以链接的原表为准。
+
+- **词表与覆盖**。[[03-paper-notes/2025-ESA-MET-LLM__Enhancing_Large_Language_Models_for_Malicious_Encrypted_Traffic_Detection|MET-LLM]] [[00-inbox/PDFs/2025-ESA-MET-LLM__Enhancing_Large_Language_Models_for_Malicious_Encrypted_Traffic_Detection.pdf#page=11|p. 11]] 与 本篇 [[00-inbox/PDFs/2025-S&P-TrafficFormer_An_Efficient_Pre-trained_Model_for_Traffic_Data.pdf#page=4|p. 4]]。编码方式和有效长度相关。并列固定字节和固定 token 两种预算，检查截断落在哪些字段。 [[token-coverage]]
+
+[[15-features/token-coverage|切词与有效字节覆盖]] · [[09-claims/mechanism-comparisons|机制对读索引]]
+
+## 2026-12-29　动机与叙事复核
+
+原有分析沿用 [[#3.3 问题发现路径|3.3 问题发现路径]] · [[#3.4 科学假设形成|3.4 科学假设形成]] · [[#§13 写作叙事与故事线分析|§13 写作叙事与故事线分析]]。
+
+**原文对照**　[[00-inbox/PDFs/2025-S&P-TrafficFormer_An_Efficient_Pre-trained_Model_for_Traffic_Data.pdf#page=13|PDF 13]] 图 7 及相邻字节示例。原文以 450b、0b12、1206 展示重叠 bigram，对照非重叠形式。
+
+**引用边界**　分别报告固定字节与固定 token 的结果，单个例子只证明构造差异。
+
+
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

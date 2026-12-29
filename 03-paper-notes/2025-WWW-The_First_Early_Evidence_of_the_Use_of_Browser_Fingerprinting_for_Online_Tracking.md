@@ -19,6 +19,7 @@ code: unknown
 relevance: medium
 created: "2026-08-17"
 updated: "2026-08-17"
+paper_id: TP-00158
 ---
 
 # The First Early Evidence of the Use of Browser Fingerprinting for Online Tracking
@@ -249,7 +250,7 @@ FPTrace 测量分四大步（论文 Figure 1）：
 ### 6.5 关键实验结果
 
 | 任务/数据集 | 指标 | 本文方法 | 最优对比方法 | 提升 | 说明 |
-|---|---|---|---|---:|---:|---:|---|
+|---|---|---|---|---|---|
 | 有 Cookie 出价 | Median | Fake FP 0.19 vs True FP 0.25 / 0.23 | — | — | 中位数下降、最大值大幅上升（10.02 vs 5.45/5.52），指纹改变影响出价 |
 | 有 Cookie HTTP | Records | Fake FP 109,802 vs True FP 313,094 / 318,208 | — | — | 记录数减少近 65%；Chains 6,345 vs 36,446/37,929；Syncing 减少约 50%（421 vs 888/895） |
 | 无 Cookie 出价 | Median/Max | Fake FP 0.13/5.92 vs True FP 0.19/5.80（True FP 2 保持 Cookie：0.17/2.13） | — | — | 中位数下降、均值与最大值上升 |
@@ -324,7 +325,7 @@ FPTrace 测量分四大步（论文 Figure 1）：
 
 ### 9.1 相关概念
 
-- [[website-fingerprinting]] —— 注意：本文是**浏览器端指纹**（信号源：浏览器 API 属性 + HTTP 头部；用途：广告跟踪），与本库流量侧信道 WF（信号源：网络流量；用途：站点识别攻击）同属"指纹"主题但信号源、威胁模型完全不同，仅概念相关。
+- [[04-concepts/website-fingerprinting]] —— 注意：本文是**浏览器端指纹**（信号源：浏览器 API 属性 + HTTP 头部；用途：广告跟踪），与本库流量侧信道 WF（信号源：网络流量；用途：站点识别攻击）同属"指纹"主题但信号源、威胁模型完全不同，仅概念相关。
 
 （其余概念页均为网络流量域，与本文无关，不链接。）
 
@@ -334,7 +335,7 @@ FPTrace 测量分四大步（论文 Figure 1）：
 
 ### 9.3 相关任务
 
-- [[website-fingerprinting]] —— 任务层面仅作主题关联：本文任务是"在线跟踪的因果测量"而非流量 WF 分类任务，链接仅用于知识库内横向对照（浏览器端 vs 流量端）。
+- [[06-tasks/website-fingerprinting]] —— 任务层面仅作主题关联：本文任务是"在线跟踪的因果测量"而非流量 WF 分类任务，链接仅用于知识库内横向对照（浏览器端 vs 流量端）。
 
 ### 9.4 可更新的综述页面
 

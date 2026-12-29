@@ -19,6 +19,7 @@ code: "unknown (attack details and pseudocode in paper Appendix F)"
 relevance: medium
 created: "2026-09-29"
 updated: "2026-11-20"
+paper_id: TP-00280
 ---
 
 # Eclipse Attacks on Ethereum’s Peer-to-Peer Network
@@ -220,3 +221,28 @@ Geth 把发现节点分为持久 DB 与重启即清空的 discovery table；后�
 4. **指标边界**：slot availability、outgoing hijack success、incoming occupation success 衡量不同阶段；成功占满连接不自动等于能操纵区块共识或交易结果。
 5. **复现伦理**：只在本地节点、私有网络或获授权测试网执行；不要向官方 crawler 或第三方节点发送投毒/DoS 流量。
 6. **代码证据**：论文含 Appendix F 伪代码但未给公开攻击代码；复现需要自行实现和核对 Geth 版本，记为 unknown code 状态。
+
+## 2026-12-29　动机与叙事复核
+
+原有分析沿用 [[#13. 写作叙事与故事线分析|13. 写作叙事与故事线分析]]。
+
+### 3.4 问题发现路径（原文复核）
+
+| 阶段 | 内容 | 证据来源 |
+| --- | --- | --- |
+| 现象观察 | 不同网络的节点在线状态和可用连接不同。 | 原文问题背景，[[00-inbox/PDFs/2026-WWW-Eclipse_Attacks_on_Ethereum’s_Peer-to-Peer_Network.pdf#page=1\|PDF 1]] |
+| 痛点提炼 | 受控环境下的可行性容易被当作现实发生概率。 | 分析推断 |
+| 问题转化 | 把实验条件和自然网络覆盖分开核查。 | 据表 4 与测试环境说明重构 |
+| 文献定位 | 样本覆盖、实验结果和实际事故概率须分开。 | 分析推断，范围限本研究 |
+
+### 3.5 科学假设形成（原文复核）
+
+| 假设 | 具体内容 | 推导依据 | 验证方式 |
+| --- | --- | --- | --- |
+| 可检验解释 | 若现象依赖受控环境，跨网络结果不能无条件外推。 | 受控环境下的可行性容易被当作现实发生概率（分析推断） | 把实验条件和自然网络覆盖分开核查 |
+
+| 假设 | 支撑范围 | 关键证据 | 位置 |
+| --- | --- | --- | --- |
+| 上述解释 | 样本覆盖、实验结果和实际事故概率须分开。 | 原文将测试网络试验和节点统计分别报告。 | [[00-inbox/PDFs/2026-WWW-Eclipse_Attacks_on_Ethereum’s_Peer-to-Peer_Network.pdf#page=7\|PDF 7]] 表 4 与测试环境说明 |
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

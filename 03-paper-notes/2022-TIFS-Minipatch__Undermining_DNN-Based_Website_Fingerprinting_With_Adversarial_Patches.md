@@ -19,6 +19,7 @@ code: "https://github.com/website-fingerprinting/minipatch"
 relevance: medium
 created: "2026-06-21"
 updated: "2026-06-21"
+paper_id: TP-00105
 ---
 
 # Minipatch: Undermining DNN-Based Website Fingerprinting With Adversarial Patches
@@ -35,8 +36,8 @@ updated: "2026-06-21"
 | 发表时间 | 2022 年 6 月 27 日 |
 | DOI | 10.1109/TIFS.2022.3186743 |
 | 关键词 | Traffic analysis, deep neural networks, adversarial machine learning, adversarial example |
-| 研究方向 | [[website-fingerprinting]] 防御、[[encrypted-traffic-analysis]]、对抗机器学习 |
-| 任务类型 | 利用对抗补丁防御 DNN-based [[website-fingerprinting]] 攻击 |
+| 研究方向 | [[04-concepts/website-fingerprinting]] 防御、[[encrypted-traffic-analysis]]、对抗机器学习 |
+| 任务类型 | 利用对抗补丁防御 DNN-based [[06-tasks/website-fingerprinting]] 攻击 |
 | 方法关键词 | adversarial patches, dual annealing (DA), black-box optimization, adaptive bound tuning |
 | 数据集 | Sirinam (95 sites, 800/100/100 split); Rimmer100/200/500/900; Rimmer+T (concept drift, 3/10/28/42/56 days) |
 | 是否开源 | 是（https://github.com/website-fingerprinting/minipatch） |
@@ -75,7 +76,7 @@ updated: "2026-06-21"
 
 ### 3.1 相关概念
 
-- [[website-fingerprinting]]
+- [[04-concepts/website-fingerprinting]]
 - [[website-fingerprinting-defense]]
 - [[encrypted-traffic-analysis]]
 
@@ -91,7 +92,7 @@ updated: "2026-06-21"
 
 ### 3.4 基于哪些已有论文
 
-- [[2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]] (DF 攻击)
+- [[03-paper-notes/2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]] (DF 攻击)
 - [[survey-website-fingerprinting]] (领域综述)
 
 ### 3.5 与已有 Claims 的关系

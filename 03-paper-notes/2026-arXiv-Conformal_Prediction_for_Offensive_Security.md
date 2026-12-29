@@ -18,12 +18,17 @@ dataset: ["Adult", "DF Tor WF dataset（95 个监控站点 × 1,000 traces；40,
 code: "unknown"
 relevance: medium
 created: "2026-09-19"
-updated: "2026-12-08"
+updated: "2026-12-28"
 citation_status: "published"
 citation_key: "cherubin2026conformal"
 publication_title: "Conformal Prediction for Offensive Security"
 publication_container: "The Importance of Being Learnable"
 archived_preprint_url: "https://arxiv.org/abs/2609.05165v1"
+publication_checked: "2026-12-28"
+volume: "16290"
+pages: "306-324"
+publication_authors: ["Giovanni Cherubin"]
+paper_id: TP-00244
 ---
 
 # Conformal Prediction for Offensive Security
@@ -36,7 +41,7 @@ archived_preprint_url: "https://arxiv.org/abs/2609.05165v1"
 | 中文标题 | 共形预测用于攻击性安全 |
 | 作者 | Giovanni Cherubin（Microsoft, Cambridge, UK） |
 | 年份 | 2026 |
-| 会议/期刊 | arXiv 预印本（arXiv 2026；arXiv ID 2609.05165；正文自称 chapter，含献词） |
+| 会议/期刊 | The Importance of Being Learnable |
 | 研究方向 | 攻击性安全（offensive security）中的 CP 应用；KB 白名单内可对应 **website-fingerprinting**（§4.1 WF 案例研究）。PPML 部分（记录重建、成员推断）不在白名单内 |
 | 任务类型 | 立场/展望型章节：2 个 CP 攻击案例研究（case study）+ 4 个研究方向（research direction） |
 | 方法关键词 | Conformal Prediction（split CP、CQR、prediction set）、nonconformity measure、shadow model、exchangeability martingale；CP 不在方法白名单内，故 `method` 留空 |
@@ -238,7 +243,7 @@ WF 评估可引入 CP 视角：把"预测集大小"当作攻击性能的在线�
 
 ### 9.1 相关概念
 
-- [[website-fingerprinting]]：§4.1 案例研究直接实施 Tor WF 攻击（DF + split CP），并讨论开放世界与概念漂移。
+- [[04-concepts/website-fingerprinting]]：§4.1 案例研究直接实施 Tor WF 攻击（DF + split CP），并讨论开放世界与概念漂移。
 - [[encrypted-traffic-analysis]]：论文 §4 的流量分析攻击针对加密隧道流量（Tor），属该概念范畴。
 
 ### 9.2 相关方法
@@ -247,7 +252,7 @@ WF 评估可引入 CP 视角：把"预测集大小"当作攻击性能的在线�
 
 ### 9.3 相关任务
 
-- [[website-fingerprinting]]：WF 攻击案例研究（任务页同名，按库内惯例写无路径链接）。
+- [[06-tasks/website-fingerprinting]]：WF 攻击案例研究（任务页同名，按库内惯例写无路径链接）。
 
 ### 9.4 可更新的综述页面
 

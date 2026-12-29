@@ -24,6 +24,7 @@ citation_impact: 1.0
 composite_weight: 0.65
 citation_count_scope: "verified DOI or normalized complete titles in vault References; lower bound"
 citation_count_verified: "2026-11-18"
+paper_id: TP-00177
 ---
 
 # Non-uniformity is All You Need: Efficient and Timely Encrypted Traffic Classification With ECHO
@@ -354,8 +355,8 @@ Accuracy（均衡预处理下与 F1 等指标无实质差别）；EC 另报告**
 ### 9.1 相关概念
 
 - [[encrypted-traffic-analysis]]
-- [[traffic-classification]]
-- [[tunnel-detection]]
+- [[04-concepts/traffic-classification]]
+- [[04-concepts/tunnel-detection]]
 
 ### 9.2 相关方法
 
@@ -363,9 +364,9 @@ Accuracy（均衡预处理下与 F1 等指标无实质差别）；EC 另报告**
 
 ### 9.3 相关任务
 
-- [[traffic-classification]]
+- [[06-tasks/traffic-classification]]
 - [[app-fingerprinting]]
-- [[tunnel-detection]]
+- [[06-tasks/tunnel-detection]]
 
 ### 9.4 可更新的综述页面
 
@@ -375,7 +376,7 @@ Accuracy（均衡预处理下与 F1 等指标无实质差别）；EC 另报告**
 
 - [[method-comparison-table]]（建议新增"表示大小 vs 精度/时延"维度：dist(N)+LR、FlowPic、时间序列、统计特征在内存-精度-吞吐三维上的对照）
 
-**相关论文（知识库内）**：[[2019-INFOCOM-FlowPic__Encrypted_Internet_Traffic_Classification_is_as_Easy_as_Image_Recognition]]（as FlowPic 表示）、[[2020-NDSS-Flowprint__Semi-Supervised_Mobile-App_Fingerprinting_on_Encrypted_Network_Traffic]]、[[2019-INFOCOM-FS-Net__A_Flow_Sequence_Network_For_Encrypted_Traffic_Classification]]（作为早分类/时间序列工作的代表被引用）、[[2023-TON-A_Two-Phase_Approach_to_Fast_and_Accurate_Classification_of_Encrypted_Traffic]]（两段式分类、早分类前身）
+**相关论文（知识库内）**：[[03-paper-notes/2019-INFOCOM-FlowPic__Encrypted_Internet_Traffic_Classification_is_as_Easy_as_Image_Recognition]]（as FlowPic 表示）、[[03-paper-notes/2020-NDSS-Flowprint__Semi-Supervised_Mobile-App_Fingerprinting_on_Encrypted_Network_Traffic]]、[[03-paper-notes/2019-INFOCOM-FS-Net__A_Flow_Sequence_Network_For_Encrypted_Traffic_Classification]]（作为早分类/时间序列工作的代表被引用）、[[03-paper-notes/2023-TON-A_Two-Phase_Approach_to_Fast_and_Accurate_Classification_of_Encrypted_Traffic]]（两段式分类、早分类前身）
 
 ---
 

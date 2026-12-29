@@ -19,6 +19,7 @@ code: "unknown"
 relevance: high
 created: "2026-09-19"
 updated: "2026-09-19"
+paper_id: TP-00220
 ---
 
 # BPF-GNN: A Multi-Granularity Feature Extraction Model Using Graph Neural Networks for Encrypted Traffic Classification
@@ -123,7 +124,7 @@ Encrypted traffic classification is crucial for critical network management task
 |---|---|---|---|---|
 | Step 1 预处理 | PCAP | 按五元组切分成双向流 $F$；过滤无载荷流与包数 >10000 的"excessively large flows"；删除五元组做匿名化；每流取前 K 包、每包取 header 前 m 字节/payload 前 n 字节，截断或 0xFF 补齐 | 字节矩阵 $H_i\in\mathbb{R}^{K\times m}$、$P_i\in\mathbb{R}^{K\times n}$ | 统一输入格式并消除标识信息干扰 |
 | Step 2 字节图构造 | 单行字节序列 $r_1$ | 大小 3 的滑动窗口按步长 1 扫过序列，统计字节共现频次；用 $PMI(x;y)=\log\frac{p(x,y)}{p(x)p(y)}$ 判定关联，PMI>0 则建边 | $G_{byte}=\{V_{byte},E_{byte}\}$（节点数 ≤256） | 把字节序列转为非欧图结构 |
-| Step 3 包级表示学习 | $G_{byte}$（header 与 payload 各一份） | 4 层 GraphSAGE：均值聚合邻居 $p^{(l)}=\frac{1}{|\mathcal{N}(v)|}\sum q_u^{(l-1)}$，更新 $q_v^{(l)}=\sigma(W^{(l)}\cdot\mathrm{CONCAT}(q_v^{(l-1)},p^{(l)}))$，激活 PReLU + BN；JKN 拼接前 4 层（防过平滑）；mean pooling 得图级向量 | $g_h$（header）、$g_p$（payload） | 学习包内字节局部关联 |
+| Step 3 包级表示学习 | $G_{byte}$（header 与 payload 各一份） | 4 层 GraphSAGE：均值聚合邻居 $p^{(l)}=\frac{1}{\|\mathcal{N}(v)\|}\sum q_u^{(l-1)}$，更新 $q_v^{(l)}=\sigma(W^{(l)}\cdot\mathrm{CONCAT}(q_v^{(l-1)},p^{(l)}))$，激活 PReLU + BN；JKN 拼接前 4 层（防过平滑）；mean pooling 得图级向量 | $g_h$（header）、$g_p$（payload） | 学习包内字节局部关联 |
 | Step 4 表示融合 | $g_h,g_p$ | GMU：$h_h=\tanh(W_h g_h)$、$h_p=\tanh(W_p g_p)$，门控 $z=\sigma(W_z\cdot\mathrm{CONCAT}(g_h,g_p))$，输出 $h_{final}=z\odot h_h\oplus(1-z)\odot h_p$ | 包级联合表示 $h_{final}$ | 自适应加权 header/payload 贡献 |
 | Step 5 包图构造与流级学习 | $h_{final}$（每流 K 个） | 以 $h_{final}$ 替换 TIG 原有的包长节点特征 [13]；按 Algorithm 1 建边：burst 内相邻包双向连边，相邻 burst 之间首包连首包、尾包连尾包；2 层 GraphSAGE + 前两层拼接 + mean pooling | 流级表示 $g_{flow}$ | 捕获与加密无关的包间交互模式 |
 | Step 6 流级图富化 | 每个 batch 内 BS 条流的 $g_{flow}$ | 欧氏距离 $d(x_i,x_j)=\|x_i-x_j\|_2$ 取每流 Top-k 最近邻建边，构成 $G_{flow}$；2 层 GraphSAGE 聚合 | 富化后的流节点表示 $h_i^{(2)}$ | 引入流间相似性信息 |
@@ -289,7 +290,7 @@ Accuracy = (TP+TN)/(TP+FP+FN+TN)；Precision = TP/(TP+FP)；Recall = TP/(TP+FN)�
 - **层次化建图的论证方式**：论文用"每层各消融一次"证明三层缺一不可，这种"逐层移除 + 逐层归因"的消融设计是层级方法（如多粒度 WF 攻击、层级预训练模型）写作的通用模板。
 - **图构造与表征学习的解耦**：TIG 原本用包长作节点特征，本文只替换节点特征就获得大幅提升（0.9079→0.9803 on ISCX-VPN），提示"换表征比换结构更划算"的实验设计思路。
 - **超参敏感性分析的口径**：K=15/m=50/n=200/k=3 四个参数都用"先升后降"解释（冗余/噪声），可作为"信息量饱和点"论证的范例。
-- **与 KB 的接口**：本文可与 [[2025-TIFS-FG-SAT_Efficient_Flow_Graph_for_Encrypted_Traffic_Classification_Under_Environment_Shifts]]（流图 + 环境漂移）、MH-Net（多视图异构图）、BPF-DAG（字节-包-流融合）构成"图方法在加密流量分类中的建图策略"对比轴。
+- **与 KB 的接口**：本文可与 [[03-paper-notes/2025-TIFS-FG-SAT_Efficient_Flow_Graph_for_Encrypted_Traffic_Classification_Under_Environment_Shifts]]（流图 + 环境漂移）、MH-Net（多视图异构图）、BPF-DAG（字节-包-流融合）构成"图方法在加密流量分类中的建图策略"对比轴。
 - **需要警惕的点**：数据集与评估协议未披露分割方式，引用其 0.98+ 数字时应标注这一不确定性。
 
 ---
@@ -324,7 +325,7 @@ Accuracy = (TP+TN)/(TP+FP+FN+TN)；Precision = TP/(TP+FP)；Recall = TP/(TP+FN)�
 
 ### 9.3 相关任务
 
-- [[traffic-classification]]
+- [[06-tasks/traffic-classification]]
 
 ### 9.4 可更新的综述页面
 
@@ -338,8 +339,8 @@ Accuracy = (TP+TN)/(TP+FP+FN+TN)；Precision = TP/(TP+FP)；Recall = TP/(TP+FN)�
 
 被本文引用的 KB 内论文笔记：
 
-- [[2021-TIFS-Accurate_Decentralized_Application_Identification_via_Encrypted_Traffic_Analysis_Using_Graph_Neural_Networks]]（GraphDApp/TIG，参考文献 [13]，同时作为 baseline 与包级图来源）
-- [[2019-INFOCOM-FS-Net__A_Flow_Sequence_Network_For_Encrypted_Traffic_Classification]]（参考文献 [25]，RNN 类代表作，作为相关工作总结引用）
+- [[03-paper-notes/2021-TIFS-Accurate_Decentralized_Application_Identification_via_Encrypted_Traffic_Analysis_Using_Graph_Neural_Networks]]（GraphDApp/TIG，参考文献 [13]，同时作为 baseline 与包级图来源）
+- [[03-paper-notes/2019-INFOCOM-FS-Net__A_Flow_Sequence_Network_For_Encrypted_Traffic_Classification]]（参考文献 [25]，RNN 类代表作，作为相关工作总结引用）
 
 ---
 

@@ -19,6 +19,7 @@ code: unknown
 relevance: medium
 created: "2026-09-29"
 updated: "2026-11-20"
+paper_id: TP-00274
 ---
 
 # Uncovering robot joint-level controller actions from encrypted network traffic: Empirical attacks and information-theoretic bounds
@@ -29,8 +30,8 @@ updated: "2026-11-20"
 | 原文标题 | Uncovering robot joint-level controller actions from encrypted network traffic: Empirical attacks and information-theoretic bounds |
 | 年份 | 2026 |
 | 会议/期刊 | JCS |
-| PDF | [[2026-JCS-Uncovering_robot_joint-level_controller_actions_from_encrypted_network _traffic__Empirical_attacks_and_information-theoretic_bounds.pdf]] |
-| MinerU Markdown | [[2026-JCS-Uncovering_robot_joint-level_controller_actions_from_encrypted_network _traffic__Empirical_attacks_and_information-theoretic_bounds.md]] |
+| PDF | [[00-inbox/PDFs/2026-JCS-Uncovering_robot_joint-level_controller_actions_from_encrypted_network _traffic__Empirical_attacks_and_information-theoretic_bounds.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2026-JCS-Uncovering_robot_joint-level_controller_actions_from_encrypted_network _traffic__Empirical_attacks_and_information-theoretic_bounds]] |
 | 作者 | Cheng Tang, Diogo Barradas, Urs Hengartner, Yue Hu |
 | DOI | [10.1016/j.cose.2026.105018](https://doi.org/10.1016/j.cose.2026.105018) |
 
@@ -56,7 +57,7 @@ updated: "2026-11-20"
 实验涵盖一个受控机械臂系统及四类动作。经验指标与信息论上界应分开引用。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态

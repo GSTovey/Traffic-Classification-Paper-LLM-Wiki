@@ -34,7 +34,7 @@ AND 来自目标语义，而不是随意增加模型级联。Pure Proxy 与 Dire
 
 | 论文 | 对照 | 结果 | 可支持的结论 |
 |---|---|---|---|
-| [[03-paper-notes/2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traffic_with_Factorized_Decisions|NestTor (TNSM 2026)]]，TNSM 2026 | 同 99 维、RF、总 400 棵树；独立 Gate/Inner 各 200 棵 | 独立合取 94.12%；平面 86.67%；共享多任务 88.11% | 该 ToP 协议下独立条件边界有贡献，§V-E2、Fig. 6 |
+| [[03-paper-notes/2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traffic_with_Factorized_Decisions\|NestTor (TNSM 2026)]]，TNSM 2026 | 同 99 维、RF、总 400 棵树；独立 Gate/Inner 各 200 棵 | 独立合取 94.12%；平面 86.67%；共享多任务 88.11% | 该 ToP 协议下独立条件边界有贡献，§V-E2、Fig. 6 |
 | 同上 | 同表示和 HGB 家族 | 分解 99.45%；Flat HGB 87.64% | 补充同家族结构对照，不冒充等总树数 RF 实验 |
 
 ## 5. 优势、局限与工程问题
@@ -70,8 +70,8 @@ AND 来自目标语义，而不是随意增加模型级联。Pure Proxy 与 Dire
 | 机制 | 关系 | 证据 | 未知点 |
 |---|---|---|---|
 | 阶段行为表示 | 可与条件分解配合 | NestTor §IV、§V | 单向流和 UDP/QUIC 尚未验证 |
-| 跨层 RTT 指纹 | 可作为外层代理证据对照 | [[2025-NDSS-The_Discriminative_Power_of_Cross-layer_RTTs_in_Fingerprinting_Proxy_Traffic]] | 是否能稳定支持内层 Tor 判别未知 |
-| 封装 TLS 指纹 | 可作为外层代理检测对照 | [[2024-USENIX-Fingerprinting_Obfuscated_Proxy_Traffic_with_Encapsulated_TLS_Handshakes]] | 与 ToP 语义分解的关系未知 |
+| 跨层 RTT 指纹 | 可作为外层代理证据对照 | [[03-paper-notes/2025-NDSS-The_Discriminative_Power_of_Cross-layer_RTTs_in_Fingerprinting_Proxy_Traffic]] | 是否能稳定支持内层 Tor 判别未知 |
+| 封装 TLS 指纹 | 可作为外层代理检测对照 | [[03-paper-notes/2024-USENIX-Fingerprinting_Obfuscated_Proxy_Traffic_with_Encapsulated_TLS_Handshakes]] | 与 ToP 语义分解的关系未知 |
 
 ### 7.4 证据状态
 
@@ -86,3 +86,7 @@ AND 来自目标语义，而不是随意增加模型级联。Pure Proxy 与 Dire
 | 论文或报告 | 关联与适用条件 |
 | --- | --- |
 | [[03-paper-notes/2026-TIFS-HAD__Hierarchical_Adversarial_Defense_for_Network_Intrusion_Detection\|HAD]] | 原 IDS 后可接独立分数补判，任务为异常筛查；两特征视角的分区与 NestTor 的复合语义标签分解各有不同前提。 |
+
+## 关联研究问题与对照
+
+[[13-datasets/nesttor-benchmark|NestTor 的确认集、背景与后采集流]] · [[16-research-problems/decision-or-representation|跨域退化能否只靠调整决策规则恢复？]] · [[00-dashboard/research-workbench|研究工作台]]

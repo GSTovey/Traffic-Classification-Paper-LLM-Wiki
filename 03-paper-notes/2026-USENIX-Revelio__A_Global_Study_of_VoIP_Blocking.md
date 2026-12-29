@@ -20,6 +20,7 @@ relevance: medium
 created: "2026-09-19"
 updated: "2026-11-20"
 pages: "3063--3082"
+paper_id: TP-00236
 ---
 
 # Revelio: A Global Study of VoIP Blocking

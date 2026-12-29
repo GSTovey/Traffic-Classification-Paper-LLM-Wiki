@@ -19,6 +19,7 @@ code: "https://github.com/cry4tal1/xeprint"
 relevance: medium
 created: "2026-06-21"
 updated: "2026-10-10"
+paper_id: TP-00123
 ---
 
 # Cross-Environmental Website Fingerprinting
@@ -32,12 +33,12 @@ updated: "2026-10-10"
 | 作者 | Jianfeng Li, Dongliang Wang, Yixuan Liu, Yifei Gao, Xiaorong Zhang, Zheng Lin (西安交通大学); Xiaobo Ma (西安交通大学, 通讯); Xiapu Luo (香港理工大学); Xiaohong Guan (西安交通大学) |
 | 年份 | 2025 |
 | 会议/期刊 | IEEE INFOCOM 2025（CCF-A） |
-| 研究方向 | [[website-fingerprinting]]、[[encrypted-traffic-analysis]]、跨域迁移学习 |
-| 任务类型 | [[website-fingerprinting]]、零样本跨环境识别、少样本环境适应 |
+| 研究方向 | [[04-concepts/website-fingerprinting]]、[[encrypted-traffic-analysis]]、跨域迁移学习 |
+| 任务类型 | [[06-tasks/website-fingerprinting]]、零样本跨环境识别、少样本环境适应 |
 | 方法关键词 | 不变特征生成（bilevel combinatorial optimization）、自适应 Thompson sampling、感知潜力的流量重采样（potential-aware resampling）、双层识别模型、流间数据增强 |
 | 数据集 | CE-450x6（自建，450 网站 x 6 环境，50 样本/网站/环境） |
 | 是否开源 | 是（代码 + 数据） |
-| PDF | [[2025-INFOCOM-Cross-Environmental_Website_Fingerprinting.pdf]] |
+| PDF | [[00-inbox/PDFs/2025-INFOCOM-Cross-Environmental_Website_Fingerprinting.pdf]] |
 | MinerU Markdown | `02-parsed-markdown/2025-INFOCOM-Cross-Environmental_Website_Fingerprinting.md` |
 
 ---
@@ -313,7 +314,7 @@ Macro F1-score（零样本/少样本实验）、Micro F1-score（重采样实验
 ### 7.5 对我的研究有什么启发？
 
 1. **域适应的新视角**：通过特征子集搜索（而非特征空间对齐）实现跨域迁移，这对 [[encrypted-traffic-analysis]] 中的跨网络条件泛化问题有启发
-2. **主动学习与 WF 的结合**：感知潜力的重采样将主动学习思想引入 WF，可用于减少 [[website-fingerprinting]] 的数据采集成本
+2. **主动学习与 WF 的结合**：感知潜力的重采样将主动学习思想引入 WF，可用于减少 [[04-concepts/website-fingerprinting]] 的数据采集成本
 3. **环境漂移量化**：DTW 距离分析框架可复用于量化其他跨域场景的分布差异
 4. **与 [[survey-website-fingerprinting]] 的关联**：本文开辟了"跨环境 WF"这一新方向，应纳入 WF 综述
 
@@ -339,7 +340,7 @@ Macro F1-score（零样本/少样本实验）、Micro F1-score（重采样实验
 
 ### 9.1 相关概念
 
-- [[website-fingerprinting]]
+- [[04-concepts/website-fingerprinting]]
 - [[encrypted-traffic-analysis]]
 - [[traffic-representation-learning]]
 
@@ -349,7 +350,7 @@ Macro F1-score（零样本/少样本实验）、Micro F1-score（重采样实验
 
 ### 9.3 相关任务
 
-- [[website-fingerprinting]] — 跨环境变体
+- [[06-tasks/website-fingerprinting]] — 跨环境变体
 - 零样本/少样本流量分类
 - 跨域流量特征迁移
 
@@ -393,3 +394,43 @@ Macro F1-score（零样本/少样本实验）、Micro F1-score（重采样实验
 - 与深度学习方法（如 DF, CAWF 的 CNN 模型）结合能否进一步提升性能？
 - 在更多环境组合（如不同网络带宽、不同地理位置）下方法的鲁棒性如何？
 - 与 Swallow (CCS 2025) 等同时期工作的技术路线对比如何？
+
+## 2026-12-29　动机与叙事复核
+
+原有分析沿用 [[#3.4 问题发现路径|3.4 问题发现路径]] · [[#3.5 科学假设形成|3.5 科学假设形成]]。
+
+**复核边界**　期刊扩展版的目标未知结果应另引原表。
+
+### 13 写作叙事与故事线分析（原文复核）
+
+#### 13.1 论文主线故事线
+
+浏览器与代理变化会引起环境差异。目标标签可用量也会改变任务。作者的转折在于分开比较跨浏览器、跨代理和少样本适配。以下按论证功能归纳，属于分析推断。
+
+#### 13.2 章节叙事功能
+
+| 章节 | 叙事功能 | 承担的角色 | 关键转折点 |
+| --- | --- | --- | --- |
+| 开篇 | 确定问题范围 | 现象驱动 | 浏览器与代理变化会引起环境差异 |
+| 方法与论证 | 建立判断标准 | 填补型 | 分开比较跨浏览器、跨代理和少样本适配 |
+| 结果与讨论 | 界定可引用范围 | 检查外推 | 期刊扩展版的目标未知结果应另引原表 |
+
+#### 13.3 Gap 展开方式
+
+| 缺口 | 具体内容 | 论证方式 | 位置 |
+| --- | --- | --- | --- |
+| 现象驱动 | 目标标签可用量也会改变任务 | 从问题条件定位比较对象 | [[00-inbox/PDFs/2025-INFOCOM-Cross-Environmental_Website_Fingerprinting.pdf#page=1\|PDF 1]]，分析推断 |
+
+#### 13.4 实验叙事方式
+
+| 实验环节 | 叙事功能 | 与主线的关系 |
+| --- | --- | --- |
+| [[00-inbox/PDFs/2025-INFOCOM-Cross-Environmental_Website_Fingerprinting.pdf#page=7\|PDF 7]] 表 II–IV | 原文观察 | 表 II 和 III 分别考察浏览器与代理，表 IV 另测适配。 |
+
+#### 13.5 写作风格与可迁移写法
+
+| 维度 | 本文做法 | 可迁移的写作模式 |
+| --- | --- | --- |
+| 证据组织 | 表 II–IV | 把环境变化与可用监督分成连续三张表，防止将少样本写成零访问。 |
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

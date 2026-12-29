@@ -19,6 +19,7 @@ code: unknown
 relevance: high
 created: "2026-06-21"
 updated: "2026-06-21"
+paper_id: TP-00110
 ---
 
 # GGFAST: Automating Generation of Flexible Network Traffic Classifiers
@@ -333,7 +334,7 @@ $$\text{score}_c(s) = \log\left(\frac{1 + W_c(s)}{W_c}\right) - \log\left(\frac{
 ### 7.5 对我的研究有什么启发？
 
 1. **长度序列作为通用特征**：即使在加密环境下，报文长度序列仍然是一个强大的信息源，[[encrypted-traffic-analysis]] 中的许多工作可以借鉴 snippet 思路
-2. **自动特征工程的价值**：在 [[traffic-classification]] 任务中，不必依赖深度学习的端到端学习，可解释的自动特征工程可能是一个更好的选择
+2. **自动特征工程的价值**：在 [[04-concepts/traffic-classification]] 任务中，不必依赖深度学习的端到端学习，可解释的自动特征工程可能是一个更好的选择
 3. **加密迁移的确定性方法**：利用密码学的结构性质（加密保留长度）实现零样本迁移，这是一个优雅的思路
 4. **可解释性 vs 精度的权衡**：snippet 方法在精度上与黑箱方法相当，同时提供了完全的可解释性
 
@@ -362,7 +363,7 @@ $$\text{score}_c(s) = \log\left(\frac{1 + W_c(s)}{W_c}\right) - \log\left(\frac{
 ### 9.1 相关概念
 
 - [[encrypted-traffic-analysis]]
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 
 ### 9.2 相关方法
 
@@ -370,7 +371,7 @@ $$\text{score}_c(s) = \log\left(\frac{1 + W_c(s)}{W_c}\right) - \log\left(\frac{
 
 ### 9.3 相关任务
 
-- [[traffic-classification]]
+- [[06-tasks/traffic-classification]]
 
 ### 9.4 可更新的综述页面
 

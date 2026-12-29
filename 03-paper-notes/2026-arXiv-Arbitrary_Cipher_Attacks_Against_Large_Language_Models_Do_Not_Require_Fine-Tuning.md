@@ -4,9 +4,9 @@ title_original: "Arbitrary Cipher Attacks Against Large Language Models Do Not R
 title_cn: "任意置换密码攻击大语言模型无需微调"
 authors: ["Thomas Rivasseau"]
 year: 2026
-venue: "arXiv 2026"
-doi: "unknown"
-url: "https://arxiv.org/abs/2609.09553"
+venue: "arXiv"
+doi: "10.48550/arXiv.2609.09553"
+url: "https://arxiv.org/abs/2609.09553v1"
 pdf: "00-inbox/PDFs/2026-arXiv-Arbitrary_Cipher_Attacks_Against_Large_Language_Models_Do_Not_Require_Fine-Tuning.pdf"
 mineru_md: "02-parsed-markdown/2026-arXiv-Arbitrary_Cipher_Attacks_Against_Large_Language_Models_Do_Not_Require_Fine-Tuning.md"
 status: processed
@@ -18,7 +18,12 @@ dataset: ["作者常识问答构造的受控试验"]
 code: "unknown"
 relevance: low
 created: "2026-09-19"
-updated: "2026-11-20"
+updated: "2026-12-28"
+citation_status: "preprint"
+citation_key: "rivasseau2026arbitrary"
+publication_checked: "2026-12-28"
+archived_preprint_url: "https://arxiv.org/abs/2609.09553v1"
+paper_id: TP-00241
 ---
 
 # Arbitrary Cipher Attacks Against Large Language Models Do Not Require Fine-Tuning

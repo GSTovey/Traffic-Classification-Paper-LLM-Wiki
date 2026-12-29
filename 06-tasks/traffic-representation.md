@@ -4,7 +4,7 @@ name: "Traffic Representation"
 aliases: ["流量表示", "Traffic Encoding", "Traffic Embedding"]
 tags: [traffic-representation, tokenization, pre-training, multi-level, shortcut-learning, data-leakage]
 created: "2026-05-27"
-updated: "2026-09-19"
+updated: "2026-12-28"
 ---
 
 # Traffic Representation（流量表示）
@@ -120,22 +120,22 @@ Traffic Representation（流量表示）是指将原始二进制网络流量数�
 
 ## 6. 代表论文
 
-- ET-BERT：BPE tokenization + BERT 预训练的加密流量表示 — `[[2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]]`
-- YaTC：MFR 矩阵 + 分层注意力的多层级流量表示 — `[[2023-AAAI-Yet_Another_Traffic_Classifier_a_Masked_Autoencoder_Based_Traffic_Transformer_With_Multi-level_Flow_Representation]]`
-- Sweet Danger：揭示流量表示中的 per-packet split 数据泄露和 shortcut learning 问题 — `[[2025-SIGCOMM-The_Sweet_Danger_of_Sugar_Debunking_Representation_Learning_for_Encrypted_Traffic_Classification]]`
-- GraphDApp：TIG 图结构表示，从四个维度保留流量特征 — `[[2021-TIFS-Accurate_Decentralized_Application_Identification_via_Encrypted_Traffic_Analysis_Using_Graph_Neural_Networks]]`
-- MM4flow：多模态表示（payload byte stream + packet length sequence），byte-level 优于 2-gram — `[[2025-CCS-MM4flow__A_Pre-trained_Multi-modal_Model_for_Versatile_Network_Traffic_Analysis]]`
-- Talk Like a Packet：系统分类流量基础模型的输入表示方案 — `[[2026-CommMag-Talk_Like_a_Packet__Rethinking_Network_Traffic_Analysis_with_Transformer_Foundation_Models]]`
-- FlowPic：2D 直方图图像化表示，将流的包大小和到达时间转化为二维图像 — `[[2019-INFOCOM-FlowPic__Encrypted_Internet_Traffic_Classification_is_as_Easy_as_Image_Recognition]]`
-- MIETT：多实例 packet 级表示，Two-Level Attention 分层建模 token/packet 关系 — `[[2025-AAAI-MIETT__Multi-Instance_Encrypted_Traffic_Transformer_for_Encrypted_Traffic_Classification]]`
-- TraGe：Header-Payload 差异化表示，Field-level Masking + Dynamic Masking — `[[2025-IWQoS-TraGe_A_Generic_Packet_Representation_for_Traffic_Classification_Based_on_Header-Payload_Differences]]`
-- ASNet：词义聚合表示，WSA 无参数聚合恢复被 WordPiece 拆分的完整词义 — `[[2025-TIFS-Bottom_Aggregating_Top_Separating_An_Aggregator_and_Separator_Network_for_Encrypted_Traffic_Understanding]]`
-- [[2025-AAAI-Revolutionizing_Encrypted_Traffic_Classification_with_MH-Net__A_Multi-View_Heterogeneous_Graph_Model]]：多视图异构图表征（PMI 图 + 多视图融合 + 对比学习）
-- [[2026-TIFS-LitCVit__A_Lightweight_Self-Supervised_Contrastive_Vision_Transformer_for_Encrypted_Malicious_Traffic_Detection]]：轻量级视觉 Transformer 图像化流量表征
-- [[2026-TMC-FlowXpert__Context-Aware_Flow_Embedding_for_Enhanced_Traffic_Detection_in_IoT_Network]]：上下文感知流嵌入（对比学习增强）
-- [[2026-TIFS-Contextual_Masking_Distillation_for_Network_Traffic_Anomaly_Detection]]：上下文掩码蒸馏的流量上下文表征
-- CascadeNet：把每条 flow 聚合为定长时间序列（建议 ≤200 步）的 "trace 即 flow 集合" 表示 + 三层级联 GAN（CascadeGAN）生成 IP 5 元组/聚合时间序列/记录字段，时间模式保真度提升 41%~76% — `[[2026-NSDI-CascadeNet__Generating_Network_Traffic_with_High-Fidelity_Temporal_Patterns]]`
-- Tracegram：trace 作 bag、flow 作 instance 的多示例学习表示（线性注意力 flow 编码器 + Bi-LSTM/attention 时间感知聚合），在 Orthogonality Criterion 下证明与端到端目标等价，兼得分类与弱监督 key-flow 归因 — `[[2026-USENIX-Tracegram__Framing_Trace-Level_Traffic_Analysis_with_Temporally-Aware_Multiple_Instance_Learning]]`
+- ET-BERT：BPE tokenization + BERT 预训练的加密流量表示 — `[[03-paper-notes/2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]]`
+- YaTC：MFR 矩阵 + 分层注意力的多层级流量表示 — `[[03-paper-notes/2023-AAAI-Yet_Another_Traffic_Classifier_a_Masked_Autoencoder_Based_Traffic_Transformer_With_Multi-level_Flow_Representation]]`
+- Sweet Danger：揭示流量表示中的 per-packet split 数据泄露和 shortcut learning 问题 — `[[03-paper-notes/2025-SIGCOMM-The_Sweet_Danger_of_Sugar_Debunking_Representation_Learning_for_Encrypted_Traffic_Classification]]`
+- GraphDApp：TIG 图结构表示，从四个维度保留流量特征 — `[[03-paper-notes/2021-TIFS-Accurate_Decentralized_Application_Identification_via_Encrypted_Traffic_Analysis_Using_Graph_Neural_Networks]]`
+- MM4flow：多模态表示（payload byte stream + packet length sequence），byte-level 优于 2-gram — `[[03-paper-notes/2025-CCS-MM4flow__A_Pre-trained_Multi-modal_Model_for_Versatile_Network_Traffic_Analysis]]`
+- Talk Like a Packet：系统分类流量基础模型的输入表示方案 — `[[03-paper-notes/2026-CommMag-Talk_Like_a_Packet__Rethinking_Network_Traffic_Analysis_with_Transformer_Foundation_Models]]`
+- FlowPic：2D 直方图图像化表示，将流的包大小和到达时间转化为二维图像 — `[[03-paper-notes/2019-INFOCOM-FlowPic__Encrypted_Internet_Traffic_Classification_is_as_Easy_as_Image_Recognition]]`
+- MIETT：多实例 packet 级表示，Two-Level Attention 分层建模 token/packet 关系 — `[[03-paper-notes/2025-AAAI-MIETT__Multi-Instance_Encrypted_Traffic_Transformer_for_Encrypted_Traffic_Classification]]`
+- TraGe：Header-Payload 差异化表示，Field-level Masking + Dynamic Masking — `[[03-paper-notes/2025-IWQoS-TraGe_A_Generic_Packet_Representation_for_Traffic_Classification_Based_on_Header-Payload_Differences]]`
+- ASNet：词义聚合表示，WSA 无参数聚合恢复被 WordPiece 拆分的完整词义 — `[[03-paper-notes/2025-TIFS-Bottom_Aggregating_Top_Separating_An_Aggregator_and_Separator_Network_for_Encrypted_Traffic_Understanding]]`
+- [[03-paper-notes/2025-AAAI-Revolutionizing_Encrypted_Traffic_Classification_with_MH-Net__A_Multi-View_Heterogeneous_Graph_Model]]：多视图异构图表征（PMI 图 + 多视图融合 + 对比学习）
+- [[03-paper-notes/2026-TIFS-LitCVit__A_Lightweight_Self-Supervised_Contrastive_Vision_Transformer_for_Encrypted_Malicious_Traffic_Detection]]：轻量级视觉 Transformer 图像化流量表征
+- [[03-paper-notes/2026-TMC-FlowXpert__Context-Aware_Flow_Embedding_for_Enhanced_Traffic_Detection_in_IoT_Network]]：上下文感知流嵌入（对比学习增强）
+- [[03-paper-notes/2026-TIFS-Contextual_Masking_Distillation_for_Network_Traffic_Anomaly_Detection]]：上下文掩码蒸馏的流量上下文表征
+- CascadeNet：把每条 flow 聚合为定长时间序列（建议 ≤200 步）的 "trace 即 flow 集合" 表示 + 三层级联 GAN（CascadeGAN）生成 IP 5 元组/聚合时间序列/记录字段，时间模式保真度提升 41%~76% — `[[03-paper-notes/2026-NSDI-CascadeNet__Generating_Network_Traffic_with_High-Fidelity_Temporal_Patterns]]`
+- Tracegram：trace 作 bag、flow 作 instance 的多示例学习表示（线性注意力 flow 编码器 + Bi-LSTM/attention 时间感知聚合），在 Orthogonality Criterion 下证明与端到端目标等价，兼得分类与弱监督 key-flow 归因 — `[[03-paper-notes/2026-USENIX-Tracegram__Framing_Trace-Level_Traffic_Analysis_with_Temporally-Aware_Multiple_Instance_Learning]]`
 
 ## 7. 工程落地问题
 
@@ -168,3 +168,20 @@ Traffic Representation（流量表示）是指将原始二进制网络流量数�
 | --- | --- |
 | [[03-paper-notes/2025-NIPS-Self-Supervised_Learning_of_Graph_Representations_for_Network_Intrusion_Detection\|GraphIDS]] | 在正常流图上联合训练一跳图编码与掩码重构；训练自监督，验证期仍需要标签选阈值。 |
 | [[03-paper-notes/2025-arXiv-Versatile_yet_Efficient_Network_Traffic_Analysis__Offloading_Network_Foundation_Model_to_SmartNIC\|Nepco]] | 前 5 包局部卷积预训练模型部署在 BlueField-3。按新流到达率统计完成流数和平均/P99 分析时延。 |
+
+## 特征创新需要哪些对照
+
+同一份 PCAP 可以产生不同表示。先固定观察截止时刻和输入权限，再判断收益来自更容易学习的关系、额外观测还是额外监督。例如四个等长包的方向分别为 ↑↑↓↓ 与 ↑↓↑↓，长度直方图和双向字节量相同，交互顺序不同。对已经能看到方向序列的模型，显式增加方向切换次数的价值还需单独验证。
+
+| 改动 | 论文依据 | 能检验增量的对照 |
+|---|---|---|
+| 从包长估计应用层单元 | [[03-paper-notes/2026-TDSC-Ultimate_Encrypted_Traffic_Feature_Engineering_HTTPS_Encrypted_Traffic_Classification_Using_Restored_Application_Data_Unit_Length\|ADU 恢复与分类]] §IV-B、V，训练时有获授权的明文对应关系 | 比较 TCP/TLS 长度、估计 ADU 和真实 ADU，分别报恢复误差、分类结果和留存比例 |
+| 从单流转到活动级判断 | [[03-paper-notes/2026-USENIX-Tracegram__Framing_Trace-Level_Traffic_Analysis_with_Temporally-Aware_Multiple_Instance_Learning\|Tracegram]] §3、表 5，活动有标签，流归属可能未知 | 使用相同活动与相同可见流，比较单流汇总、无序聚合和时序聚合，负载权限保持一致 |
+| 改变预处理 | [[03-paper-notes/2026-TDSC-Is_the_Data_Really_Noisy_Rethinking_Traffic_Filtering_for_Encrypted_Traffic_Classification\|TraCare]] §III-C，表 I–II | 交叉比较训练与测试各自过滤或保留，逐类报告被排除的数量及对全体访问的影响 |
+| 改变观测预算 | [[03-paper-notes/2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traffic_with_Factorized_Decisions\|NestTor]] 图 8–9，完整流的离线重分段敏感性 | 建议另测等包数、等时间和等有效字节进度。后者若需两侧对齐，仅作离线诊断 |
+
+2026 年论文的创新构思（本地） · [[08-comparisons/dataset-comparison-table#数据集中的环境混杂与划分泄漏|数据集与环境对照]]
+
+## 关联研究问题与对照
+
+[[16-research-problems/feature-invariance|重组到交互单元能否缓解分段变化？]] · [[14-evaluation-protocols/matched-ablation|消融实验的可归因范围]] · [[00-dashboard/research-workbench|研究工作台]]

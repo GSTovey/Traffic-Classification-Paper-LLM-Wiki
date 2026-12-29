@@ -18,7 +18,15 @@ dataset: ["CAIDA 2018", "CAIDA 2019", "MAWI 2022", "MAWI 2024", "IMC Data Center
 code: unknown
 relevance: medium
 created: "2026-09-19"
-updated: "2026-10-10"
+updated: "2026-12-28"
+citation_status: "published"
+citation_key: "chen2026sketchpipe"
+publication_checked: "2026-12-28"
+publication_title: "SketchPipe: Toward Accurate Sketch-based Network Measurement on Multi-Pipeline Switches with Splitless Sketch Placement"
+publication_container: "23rd USENIX Symposium on Networked Systems Design and Implementation (NSDI 26)"
+pages: "899-914"
+publication_authors: ["Xiang Chen", "Longlong Zhu", "Linying Zheng", "Hongyang Du", "Dong Zhang", "Jianshan Zhang", "Xuan Liu", "Qun Huang", "Dusit Niyato", "Haifeng Zhou", "Chunming Wu", "Hongyan Liu", "Kui Ren"]
+paper_id: TP-00202
 ---
 
 # SketchPipe: Toward Accurate Sketch-based Network Measurement on Multi-Pipeline Switches with Splitless Sketch Placement
@@ -297,8 +305,8 @@ Precision = tp/(tp+fp)、Recall = tp/(tp+fn)、F1 = 2tp/(2tp+fp+fn)；熵估计�
 
 ### 9.1 相关概念
 
-- [[anomaly-detection]]：DDoS 流检测、熵估计等测量任务服务异常检测。
-- [[malicious-traffic-detection]]：DDoS/超点检测是其典型应用之一。
+- [[04-concepts/anomaly-detection]]：DDoS 流检测、熵估计等测量任务服务异常检测。
+- [[04-concepts/malicious-traffic-detection]]：DDoS/超点检测是其典型应用之一。
 
 ### 9.2 相关方法
 
@@ -306,8 +314,8 @@ Precision = tp/(tp+fp)、Recall = tp/(tp+fn)、F1 = 2tp/(2tp+fp+fn)；熵估计�
 
 ### 9.3 相关任务
 
-- [[anomaly-detection]]
-- [[malicious-traffic-detection]]
+- [[06-tasks/anomaly-detection]]
+- [[06-tasks/malicious-traffic-detection]]
 
 ### 9.4 可更新的综述页面
 
@@ -373,3 +381,47 @@ Precision = tp/(tp+fp)、Recall = tp/(tp+fn)、F1 = 2tp/(2tp+fp+fn)；熵估计�
 | 精度、资源、时延和碰撞实验 | raw Markdown §5.2–§5.3，Fig. 5–12，Table 2–7 |
 
 本次只更新本论文笔记的 L3 标记和证据审计，不自动修改 04–09 层共享表。
+
+## 2026-12-28　出版题录
+
+[23rd USENIX Symposium on Networked Systems Design and Implementation (NSDI 26)](https://www.usenix.org/conference/nsdi26/presentation/chen-xiang)，2026, 899–914。完整作者名单见 publication_authors。
+
+## 2026-12-29　动机与叙事复核
+
+原有分析沿用 [[#3.4 问题发现路径|3.4 问题发现路径]] · [[#3.5 科学假设形成|3.5 科学假设形成]]。
+
+**复核边界**　设备容量扩大与布局改进的贡献要分别解释。
+
+### 13 写作叙事与故事线分析（原文复核）
+
+#### 13.1 论文主线故事线
+
+交换机流水线之间可能存在流量失衡。局部计数汇总的误差随流量分配改变。作者的转折在于在约束总资源时改变倾斜度与流水线数量。以下按论证功能归纳，属于分析推断。
+
+#### 13.2 章节叙事功能
+
+| 章节 | 叙事功能 | 承担的角色 | 关键转折点 |
+| --- | --- | --- | --- |
+| 开篇 | 确定问题范围 | 需求驱动 | 交换机流水线之间可能存在流量失衡 |
+| 方法与论证 | 建立判断标准 | 工程型 | 在约束总资源时改变倾斜度与流水线数量 |
+| 结果与讨论 | 界定可引用范围 | 检查外推 | 设备容量扩大与布局改进的贡献要分别解释 |
+
+#### 13.3 Gap 展开方式
+
+| 缺口 | 具体内容 | 论证方式 | 位置 |
+| --- | --- | --- | --- |
+| 需求驱动 | 局部计数汇总的误差随流量分配改变 | 从问题条件定位比较对象 | [[00-inbox/PDFs/2026-NSDI-SketchPipe__Toward_Accurate_Sketch-based_Network_Measurement_on_Multi-Pipeline_Switches_with_Splitless_Sketch_Placement.pdf#page=2\|PDF 2]]，分析推断 |
+
+#### 13.4 实验叙事方式
+
+| 实验环节 | 叙事功能 | 与主线的关系 |
+| --- | --- | --- |
+| [[00-inbox/PDFs/2026-NSDI-SketchPipe__Toward_Accurate_Sketch-based_Network_Measurement_on_Multi-Pipeline_Switches_with_Splitless_Sketch_Placement.pdf#page=11\|PDF 11]] 图 7、9，参见第 12 页图 10–11 | 原文观察 | 图 9 单独改变失衡，图 10–11 分别检查流水线数量与设备资源。 |
+
+#### 13.5 写作风格与可迁移写法
+
+| 维度 | 本文做法 | 可迁移的写作模式 |
+| --- | --- | --- |
+| 证据组织 | 图 7、9，参见第 12 页图 10–11 | 按测量误差、失衡机制、可扩展性排列图组，使工程读者能找到适用范围。 |
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

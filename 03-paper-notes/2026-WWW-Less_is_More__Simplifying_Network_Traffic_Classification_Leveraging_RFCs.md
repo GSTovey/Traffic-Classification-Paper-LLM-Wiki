@@ -3,10 +3,10 @@ type: paper
 title_original: "Less is More: Simplifying Network Traffic Classification Leveraging RFCs"
 title_cn: "少即是多：使用 RFC 简化网络流量分类"
 authors: ["Nimesha Wickramasinghe", "Arash Shaghaghi", "Elena Ferrari", "Sanjay Jha"]
-year: 2026
-venue: WWW
-doi: unknown
-url: unknown
+year: 2025
+venue: "WWW Companion"
+doi: "10.1145/3701716.3715492"
+url: "https://doi.org/10.1145/3701716.3715492"
 pdf: "00-inbox/PDFs/2026-WWW-Less_is_More__Simplifying_Network_Traffic_Classification_Leveraging_RFCs.pdf"
 mineru_md: "02-parsed-markdown/2026-WWW-Less_is_More__Simplifying_Network_Traffic_Classification_Leveraging_RFCs.md"
 status: deep-analyzed
@@ -18,12 +18,21 @@ dataset: ["CSTNET-TLS1.3"]
 code: unknown
 relevance: medium
 created: "2026-09-29"
-updated: "2026-11-20"
+updated: "2026-12-28"
 internal_citation_count: 3
 citation_impact: 1.0
 composite_weight: 0.85
 citation_count_scope: "verified DOI or normalized complete titles in vault References; lower bound"
 citation_count_verified: "2026-11-18"
+citation_status: "published"
+citation_key: "wickramasinghe2026less"
+publication_checked: "2026-12-28"
+archived_preprint_url: "https://arxiv.org/abs/2502.00586v2"
+publication_title: "Less is More: Simplifying Network Traffic Classification Leveraging RFCs"
+publication_container: "Companion Proceedings of the ACM on Web Conference 2025"
+pages: "1398-1401"
+publication_authors: ["Nimesha Wickramasinghe", "Arash Shaghaghi", "Elena Ferrari", "Sanjay Jha"]
+paper_id: TP-00284
 ---
 
 # Less is More: Simplifying Network Traffic Classification Leveraging RFCs
@@ -32,10 +41,10 @@ citation_count_verified: "2026-11-18"
 | 项目 | 内容 |
 |---|---|
 | 原文标题 | Less is More: Simplifying Network Trafic Classification Leveraging RFCs |
-| 年份 | 2026 |
-| 会议/期刊 | WWW |
-| PDF | [[2026-WWW-Less_is_More__Simplifying_Network_Traffic_Classification_Leveraging_RFCs.pdf]] |
-| MinerU Markdown | [[2026-WWW-Less_is_More__Simplifying_Network_Traffic_Classification_Leveraging_RFCs.md]] |
+| 年份 | 2025 |
+| 会议/期刊 | Companion Proceedings of the ACM on Web Conference 2025 |
+| PDF | [[00-inbox/PDFs/2026-WWW-Less_is_More__Simplifying_Network_Traffic_Classification_Leveraging_RFCs.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2026-WWW-Less_is_More__Simplifying_Network_Traffic_Classification_Leveraging_RFCs]] |
 
 ## 1. 一句话总结
 > 基于 MinerU 提取结果的待深读论文记录；具体贡献需结合全文核验。
@@ -58,7 +67,7 @@ citation_count_verified: "2026-11-18"
 - 先核验数据来源、代码状态、划分和指标，再决定复现等级。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态
@@ -178,3 +187,62 @@ LiM 比 ET-BERT 高 0.374 accuracy/F1，但比 YaTC 低约 0.021 accuracy/F1；�
 ## 元数据勘误说明
 
 - 历史自动入库块中的 “Trafic” 是 OCR 拼写错误；论文标题使用 “Traffic”。该论文为 WWW 2025 Short Paper Track，作为补充证据保留，不计入 CCF A full-paper 覆盖统计。
+
+## 2026-12-28　出版题录
+
+[Companion Proceedings of the ACM on Web Conference 2025](https://doi.org/10.1145/3701716.3715492)，2025, 1398–1401。本地为 arXiv:2502.00586v2。正式版收录于 WWW 2025 Companion，正文分析仍按本地稿定位。
+
+## 2026-12-29　动机与叙事复核
+
+### 3.4 问题发现路径（原文复核）
+
+| 阶段 | 内容 | 证据来源 |
+| --- | --- | --- |
+| 现象观察 | 协议知识有助于减少输入维度。 | 原文问题背景，[[00-inbox/PDFs/2026-WWW-Less_is_More__Simplifying_Network_Traffic_Classification_Leveraging_RFCs.pdf#page=1\|PDF 1]] |
+| 痛点提炼 | 提取成本和分类器成本可能同时变化。 | 分析推断 |
+| 问题转化 | 对照 RFC 表示配简单分类器的精度与扩展性。 | 据表 1–2重构 |
+| 文献定位 | 不能把表 2 的扩展性优势写成表 1 的精度第一。 | 分析推断，范围限本研究 |
+
+### 3.5 科学假设形成（原文复核）
+
+| 假设 | 具体内容 | 推导依据 | 验证方式 |
+| --- | --- | --- | --- |
+| 可检验解释 | 轻量方案可以有竞争力，但未必取得最高 F1。 | 提取成本和分类器成本可能同时变化（分析推断） | 对照 RFC 表示配简单分类器的精度与扩展性 |
+
+| 假设 | 支撑范围 | 关键证据 | 位置 |
+| --- | --- | --- | --- |
+| 上述解释 | 不能把表 2 的扩展性优势写成表 1 的精度第一。 | 表 1 中 LiM、YaTC 和 ET-BERT 的 F1 为 0.942、0.963 和 0.569。 | [[00-inbox/PDFs/2026-WWW-Less_is_More__Simplifying_Network_Traffic_Classification_Leveraging_RFCs.pdf#page=5\|PDF 5]] 表 1–2 |
+
+### 13 写作叙事与故事线分析（原文复核）
+
+#### 13.1 论文主线故事线
+
+协议知识有助于减少输入维度。提取成本和分类器成本可能同时变化。作者的转折在于对照 RFC 表示配简单分类器的精度与扩展性。以下按论证功能归纳，属于分析推断。
+
+#### 13.2 章节叙事功能
+
+| 章节 | 叙事功能 | 承担的角色 | 关键转折点 |
+| --- | --- | --- | --- |
+| 开篇 | 确定问题范围 | 技术驱动 | 协议知识有助于减少输入维度 |
+| 方法与论证 | 建立判断标准 | 填补型 | 对照 RFC 表示配简单分类器的精度与扩展性 |
+| 结果与讨论 | 界定可引用范围 | 检查外推 | 不能把表 2 的扩展性优势写成表 1 的精度第一 |
+
+#### 13.3 Gap 展开方式
+
+| 缺口 | 具体内容 | 论证方式 | 位置 |
+| --- | --- | --- | --- |
+| 技术驱动 | 提取成本和分类器成本可能同时变化 | 从问题条件定位比较对象 | [[00-inbox/PDFs/2026-WWW-Less_is_More__Simplifying_Network_Traffic_Classification_Leveraging_RFCs.pdf#page=1\|PDF 1]]，分析推断 |
+
+#### 13.4 实验叙事方式
+
+| 实验环节 | 叙事功能 | 与主线的关系 |
+| --- | --- | --- |
+| [[00-inbox/PDFs/2026-WWW-Less_is_More__Simplifying_Network_Traffic_Classification_Leveraging_RFCs.pdf#page=5\|PDF 5]] 表 1–2 | 原文观察 | 表 1 中 LiM、YaTC 和 ET-BERT 的 F1 为 0.942、0.963 和 0.569。 |
+
+#### 13.5 写作风格与可迁移写法
+
+| 维度 | 本文做法 | 可迁移的写作模式 |
+| --- | --- | --- |
+| 证据组织 | 表 1–2 | 并列给出强基线和资源口径，使简化方案的贡献不依赖最高分。 |
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

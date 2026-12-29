@@ -19,6 +19,7 @@ code: unknown
 relevance: high
 created: "2026-09-19"
 updated: "2026-11-20"
+paper_id: TP-00211
 ---
 
 # Data-Efficient Cross-Domain Few-Shot Website Fingerprinting With Unsupervised Domain Adaptation
@@ -329,7 +330,7 @@ DF [6]、TF [11]、WFBDC [14]、NetCLR [15]、DCWF [23]，全部按原作者最�
 
 ### 7.4 能否迁移到其他任务？
 
-- **"求特征空间交集"的 UDA 范式可迁移**：冻结源分类器 + 聚类伪标签 + 权重衰减，是"没有目标域标注、又不想引入额外辅助数据"时的通用配方，可直接搬到跨域恶意流量检测、跨环境应用识别。与 [[2025-CCS-Swallow__A_Transfer-Robust_Website_Fingerprinting_Attack_via_Consistent_Feature_Learning]]（时间间隔对齐）和 [[2025-TDSC-Few-Shot_Website_Fingerprinting_With_Distribution_Calibration]]（两阶段分布校准）属同一问题族，可做"对齐方式"的横向对比。
+- **"求特征空间交集"的 UDA 范式可迁移**：冻结源分类器 + 聚类伪标签 + 权重衰减，是"没有目标域标注、又不想引入额外辅助数据"时的通用配方，可直接搬到跨域恶意流量检测、跨环境应用识别。与 [[03-paper-notes/2025-CCS-Swallow__A_Transfer-Robust_Website_Fingerprinting_Attack_via_Consistent_Feature_Learning]]（时间间隔对齐）和 [[03-paper-notes/2025-TDSC-Few-Shot_Website_Fingerprinting_With_Distribution_Calibration]]（两阶段分布校准）属同一问题族，可做"对齐方式"的横向对比。
 - **softmatch 加权机制可迁移**：截断高斯 + EMA 的伪标签加权是半监督/UDA 的通用组件，凡是用到聚类伪标签的流水线都能挂上去（如自监督预训练 + 伪标签微调的流量分类）。
 - **"辅助数据量 + 预训练时长"作为一等指标的口径可迁移**：WF 攻击论文普遍只报精度，本文把部署成本量化，这个评测口径值得在综述里推广。
 - **不可直接迁移**：DFnet+GAP 的具体结构绑定 WF 的定长方向序列输入；威胁模型（地区化监控需求）绑定 Tor。
@@ -364,7 +365,7 @@ DF [6]、TF [11]、WFBDC [14]、NetCLR [15]、DCWF [23]，全部按原作者最�
 
 ### 9.1 相关概念
 
-- [[website-fingerprinting]]
+- [[04-concepts/website-fingerprinting]]
 - [[few-shot-traffic-learning]]
 - [[encrypted-traffic-analysis]]
 - [[traffic-representation-learning]]
@@ -377,7 +378,7 @@ DF [6]、TF [11]、WFBDC [14]、NetCLR [15]、DCWF [23]，全部按原作者最�
 
 ### 9.3 相关任务
 
-- [[website-fingerprinting]]
+- [[06-tasks/website-fingerprinting]]
 - [[app-fingerprinting]]
 
 ### 9.4 可更新的综述页面
@@ -395,21 +396,21 @@ DF [6]、TF [11]、WFBDC [14]、NetCLR [15]、DCWF [23]，全部按原作者最�
 
 本文引用（按解析稿参考文献编号）：
 
-- [[2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]]（DF [6]，基线 + 特征提取器骨架）
-- [[2025-TDSC-Few-Shot_Website_Fingerprinting_With_Distribution_Calibration]]（DCWF [23]，跨域基线）
-- [[2023-CCS-Realistic_Website_Fingerprinting_by_Augmenting_Network_Traces]]（NetCLR [15]，当前 SOTA 基线）
-- [[2023-USENIX-Subverting_Website_Fingerprinting_Defenses_with_Robust_Traffic_Representation]]（Shen 等 RF 攻击 [8]）
-- [[2024-TIFS-Multi-Level_Resource-Coherented_Graph_Learning_for_Website_Fingerprinting_Attacks]]（[20]，WF 攻击相关）
-- [[2020-USENIX-Zero-delay_Lightweight_Defenses_against_Website_Fingerprinting]]（FRONT [27]，防御评测对象）
-- [[2020-CCS-TrafficSliver__Fighting_Website_Fingerprinting_Attacks_with_Traffic_Splitting]]（TrafficSliver [28]，防御评测对象）
-- [[2022-S&P-Surakav__Generating_Realistic_Traces_for_a_Strong_Website_Fingerprinting_Defense]]（[29]，防御相关）
-- [[2023-S&P-Robust_Multi-tab_Website_Fingerprinting_Attacks_in_the_Wild]]（多标签页 WF [40]，未来工作方向）
-- [[2023-CCS-Transformer-based_Model_for_Multi-tab_Website_Fingerprinting_Attack]]（多标签页 WF [41]，未来工作方向：多标签页需大量训练数据）
+- [[03-paper-notes/2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]]（DF [6]，基线 + 特征提取器骨架）
+- [[03-paper-notes/2025-TDSC-Few-Shot_Website_Fingerprinting_With_Distribution_Calibration]]（DCWF [23]，跨域基线）
+- [[03-paper-notes/2023-CCS-Realistic_Website_Fingerprinting_by_Augmenting_Network_Traces]]（NetCLR [15]，当前 SOTA 基线）
+- [[03-paper-notes/2023-USENIX-Subverting_Website_Fingerprinting_Defenses_with_Robust_Traffic_Representation]]（Shen 等 RF 攻击 [8]）
+- [[03-paper-notes/2024-TIFS-Multi-Level_Resource-Coherented_Graph_Learning_for_Website_Fingerprinting_Attacks]]（[20]，WF 攻击相关）
+- [[03-paper-notes/2020-USENIX-Zero-delay_Lightweight_Defenses_against_Website_Fingerprinting]]（FRONT [27]，防御评测对象）
+- [[03-paper-notes/2020-CCS-TrafficSliver__Fighting_Website_Fingerprinting_Attacks_with_Traffic_Splitting]]（TrafficSliver [28]，防御评测对象）
+- [[03-paper-notes/2022-S&P-Surakav__Generating_Realistic_Traces_for_a_Strong_Website_Fingerprinting_Defense]]（[29]，防御相关）
+- [[03-paper-notes/2023-S&P-Robust_Multi-tab_Website_Fingerprinting_Attacks_in_the_Wild]]（多标签页 WF [40]，未来工作方向）
+- [[03-paper-notes/2023-CCS-Transformer-based_Model_for_Multi-tab_Website_Fingerprinting_Attack]]（多标签页 WF [41]，未来工作方向：多标签页需大量训练数据）
 
 主题相邻（本文未引用）：
 
-- [[2025-TIFS-WF-TFC_An_Open-World_Few-Shot_Anonymous_Website_Fingerprinting_via_Time-Frequency_Consistency]]（同为少样本 WF，走时频一致性路线）
-- [[2025-CCS-Swallow__A_Transfer-Robust_Website_Fingerprinting_Attack_via_Consistent_Feature_Learning]]（同为数据受限跨域 WF）
+- [[03-paper-notes/2025-TIFS-WF-TFC_An_Open-World_Few-Shot_Anonymous_Website_Fingerprinting_via_Time-Frequency_Consistency]]（同为少样本 WF，走时频一致性路线）
+- [[03-paper-notes/2025-CCS-Swallow__A_Transfer-Robust_Website_Fingerprinting_Attack_via_Consistent_Feature_Learning]]（同为数据受限跨域 WF）
 
 ---
 

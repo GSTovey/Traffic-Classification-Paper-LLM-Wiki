@@ -2,6 +2,8 @@
 
 [中文说明](./README.zh-CN.md)
 
+This public snapshot keeps existing file paths for stable links. Use the publication metadata for citation years. Full source validation and index regeneration require the local archive.
+
 An Obsidian-based knowledge base for systematic literature review in **network traffic classification**, **encrypted traffic analysis**, and **traffic foundation models**. Contains 369 structured paper notes from top-tier venues (CCS, S&P, USENIX, NDSS, SIGCOMM, INFOCOM, AAAI, NeurIPS, TIFS, TSC, WWW, KDD, etc.), with bibliographic years from 2008 to 2027.
 
 ---
@@ -10,8 +12,10 @@ An Obsidian-based knowledge base for systematic literature review in **network t
 
 - **369 structured paper notes** with bilingual (Chinese/English) frontmatter, methodology analysis, and evidence tracking
 - **156 deep-analyzed papers** (L3/L4 level) with formula derivations, ablation studies, and cross-paper connections
-- **45 knowledge pages**: 14 concepts, 10 methods, 9 tasks, 5 surveys, 5 comparison tables, 2 active evidence indexes
-- **7 active research fronts** tracking convergent/divergent research questions with evidence chains and Auto Research guidance
+- **45 core pages in layers 04–09**: 14 concepts, 10 methods, 9 tasks, 5 surveys, 5 comparison tables, 2 active evidence indexes
+- **13 research fronts** with signed snapshots. Five show conditional support and eight have insufficient evidence
+- [Research workbench](00-dashboard/research-workbench.md) with 10 dataset profiles, 8 evaluation protocols, 9 feature studies and 6 research questions
+- [Evidence review](09-claims/evidence-review-20261228.md) covering 35 signed records. [CLM-0801 supersedes CLM-0003](09-claims/signoff-20261228.md). [52 notes reviewed](00-dashboard/deep-semantic-review.md).
 - **Cross-paper innovation workflow** linking evidence, assumptions, gaps, counterevidence, testable hypotheses, and research prioritization
 - **Evidence review** records sources, study conditions, author-reported results, and signed cross-paper relations
 - **105 public method or data artifacts**
@@ -41,7 +45,11 @@ Traffic_Papers/
 │   ├── notes/              # Individual paper notes
 │   ├── my-research-thread.md  # Research trajectory
 │   └── my-paper-registry.md   # Personal paper registry
-├── 12-research-fronts/     # Research front tracking (7 fronts + index + template) ★
+├── 12-research-fronts/     # Research front tracking (13 fronts + index + template) ★
+├── 13-datasets/
+├── 14-evaluation-protocols/
+├── 15-features/
+├── 16-research-problems/
 ├── 00-dashboard/           # Reading queue, research map, open questions
 ├── bibliography.json       # Structured citation metadata (370 records)
 ├── bibliography.bib        # LaTeX-ready BibTeX file (ready to copy)
@@ -63,7 +71,7 @@ Traffic_Papers/
 
 | Paper | Venue | Topic |
 |-------|-------|-------|
-| [FlowETC](03-paper-notes/2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffic_Classification.md) | TON 2026 | Flow behavior and open-world rejection |
+| [FlowETC](03-paper-notes/2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffic_Classification.md) | TON 2027 | Flow behavior and open-world rejection |
 | [AURORA-ETC](03-paper-notes/2026-TDSC-AURORA-ETC__Lifelong_Encrypted_Traffic_Classification_Through_Self-Supervised_Pretraining_and_AutoML-Guided_Adaptation.md) | TDSC 2026 | Longitudinal adaptation under encrypted-traffic drift |
 | [RT-MD](03-paper-notes/2026-CCS-RT-MD__Host-Centric_Real-Time_Detection_of_Multi-Domain_DNS_Data_Exfiltration.md) | CCS 2026 | Host-level DNS data exfiltration detection |
 | [X-EPRINT](03-paper-notes/2026-TON-Learning_Invariant_Website_Fingerprints_Across_Heterogeneous_Encrypted_Proxy_Environments.md) | TON 2026 | Domain shifts across encrypted proxies |

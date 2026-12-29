@@ -30,6 +30,7 @@ internal_citation_count: 13
 citation_count_scope: "verified normalized-title matches in parsed References; lower bound"
 citation_count_verified: "2026-10-21"
 citation_update_source: "2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traffic_with_Factorized_Decisions"
+paper_id: TP-00022
 ---
 
 # Fingerprinting Obfuscated Proxy Traffic with Encapsulated TLS Handshakes
@@ -195,7 +196,7 @@ Assuming the role of a censor, we build a detection framework and deploy it with
 | 1. 数据采集 | 在 Merit ISP 骨干路由器镜像流量 | 50 Gbps 入出口流量，1/8 采样率，按 4-tuple 采样（基于 IP 对） |
 | 2. 流过滤 | 过滤 TCP 流，要求观察到 SYN 和 SYN-ACK | 确保对称路由且能看到连接起始；丢弃包数 < W_o 的短流 |
 | 3. TLS 分类 | 使用协议解析器区分 TLS 1.2/1.3 和 non-TLS | 基于 ServerHello 中的 Supported Version 扩展区分版本；过滤空 SNI 和无 Application Data 的流 |
-| 4. 特征提取 - 3-gram | 将包大小离散化为 |L|=4 组，生成 3-gram 序列 | 映射规则：L1:1-160, L2:161-600, L3:601-1210, L4:1211+；保留方向符号 |
+| 4. 特征提取 - 3-gram | 将包大小离散化为 \|L\|=4 组，生成 3-gram 序列 | 映射规则：L1:1-160, L2:161-600, L3:601-1210, L4:1211+；保留方向符号 |
 | 5. 特征提取 - burst | 将同方向、间隔 < 3*RTT 的连续包聚合为 burst | RTT 估计：SYN 到首个 client ACK 的时间；burst 序列对包级变化更鲁棒 |
 | 6. 覆盖层移除 | 对 TLS 流，移除覆盖层 TLS 握手包再提取特征 | 只关注封装在 payload 内部的 TLS 握手；这是区分 TLS-over-TLS 和普通 TLS 的关键步骤 |
 | 7. 分类 | Chi-squared test + Mahalanobis distance 联合判定 | 两个测试同时满足才判定为 TLS（保守策略减少误报） |
@@ -582,7 +583,7 @@ $$Dis = \sqrt{(s[i:i+W_b] - \vec{M})^T C^{-1} (s[i:i+W_b] - \vec{M})}$$
 |---|---|
 | 观测窗口 W_o | 25 个 TCP 数据包 |
 | 3-gram 特征数 f | 100 |
-| 包大小分组数 |L| | 4 |
+| 包大小分组数 \|L\| | 4 |
 | 大小映射 M | L1:1-160, L2:161-600, L3:601-1210, L4:1211+ |
 | Chi-squared 阈值 delta | 可调，范围 [0.1, 1.0] |
 | Mahalanobis 阈值 gamma | 可调，范围 [1, 5] |
@@ -591,8 +592,8 @@ $$Dis = \sqrt{(s[i:i+W_b] - \vec{M})^T C^{-1} (s[i:i+W_b] - \vec{M})}$$
 | Burst 聚合条件 | 同方向 + IAT < 3*RTT |
 | 采样率 | 1/8（按 IP 对） |
 | 离群值移除 | 训练后移除距离异常大的样本，重新训练 |
-| XTLS-vision 适配 | |L|=1（仅方向），训练集应用 padding 后重新计算均值和协方差 |
-| obfs4 适配 | |L|=1（仅方向），训练集应用 padding 后重新计算均值和协方差 |
+| XTLS-vision 适配 | \|L\|=1（仅方向），训练集应用 padding 后重新计算均值和协方差 |
+| obfs4 适配 | \|L\|=1（仅方向），训练集应用 padding 后重新计算均值和协方差 |
 
 ### 7.4 Padding 和 Multiplexing 的固有限制分析
 
@@ -727,7 +728,7 @@ $$Dis = \sqrt{(s[i:i+W_b] - \vec{M})^T C^{-1} (s[i:i+W_b] - \vec{M})}$$
 | E8 | 方法假设 | padding 只能增大 burst，multiplexing 只能增加 round trip——结构性限制而非实现问题 | Section 8, Figure 8 |
 | E9 | 实验设计 | TLS 1.2 仍占互联网流量约 38%，1.3 约 62%；审查者应优先聚焦 TLS 1.2 | Section 7.4 |
 | E10 | 实验结果 | 7100 个被标记端点中，流媒体/游戏/CDN 服务占多数，不太可能是代理（但无法完全排除） | Section 7.3, Figure 10 |
-| E11 | 参数设定 | 观测窗口 W_o=25，3-gram 特征数 f=100，大小分组 |L|=4，burst 窗口 TLS 1.2: 5, TLS 1.3: 3 | Section 6.4 |
+| E11 | 参数设定 | 观测窗口 W_o=25，3-gram 特征数 f=100，大小分组 \|L\|=4，burst 窗口 TLS 1.2: 5, TLS 1.3: 3 | Section 6.4 |
 | E12 | 威胁模型 | 审查者被动检测，不能注入/修改/丢弃包，不能主动探测；对误报高度敏感 | Section 3 |
 | E13 | 实验结果 | vmess padding (0-63B) 仅轻微影响检测：vmess-ws-tls 无 padding 85.91%，有 padding 68.78% | Table 3 |
 | E14 | 实验结果 | vmess (concurrency=8) TPR 16.75%，vmess-ws-tls (concurrency=8) TPR 12.53%——MUX 是最有效对策 | Table 3 |

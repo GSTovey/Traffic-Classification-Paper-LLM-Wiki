@@ -37,6 +37,7 @@ internal_citation_count: 44
 citation_count_scope: "verified DOI or normalized complete titles in vault References; lower bound"
 citation_count_verified: "2026-11-18"
 citation_update_source: "2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traffic_with_Factorized_Decisions"
+paper_id: TP-00015
 ---
 
 # 0. 元信息
@@ -540,19 +541,19 @@ Sweet Danger (SIGCOMM 2025) 对 YaTC 的具体批评：
 - ET-BERT 是 YaTC 的直接前身和主要 baseline
 - YaTC 从 NLP 范式转向 CV 范式，是对 ET-BERT 的范式性超越
 - 两者都面临 Sweet Danger 揭示的数据泄漏和评估方法问题
-- 详见：[[2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]]
+- 详见：[[03-paper-notes/2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]]
 
 ### 与 Sweet Danger 的关联
 - Sweet Danger 系统性地批评了 YaTC 的评估方法
 - YaTC 的 frozen encoder 在 TLS-120 上 F1 仅 9.6%，说明预训练表征质量低
 - 但 Sweet Danger 也承认 YaTC 的 MFR 设计是创新性的
-- 详见：[[2025-SIGCOMM-The_Sweet_Danger_of_Sugar_Debunking_Representation_Learning_for_Encrypted_Traffic_Classification]]
+- 详见：[[03-paper-notes/2025-SIGCOMM-The_Sweet_Danger_of_Sugar_Debunking_Representation_Learning_for_Encrypted_Traffic_Classification]]
 
 ### 与 MM4flow 的关联
 - MM4flow 是 YaTC 的后续改进，引入了多模态建模
 - MM4flow 指出 YaTC 仅使用 byte stream 模态，在加密隧道任务上可能失效
 - MM4flow 的 packet length 模态是 YaTC 所缺失的
-- 详见：[[2025-CCS-MM4flow__A_Pre-trained_Multi-modal_Model_for_Versatile_Network_Traffic_Analysis]]
+- 详见：[[03-paper-notes/2025-CCS-MM4flow__A_Pre-trained_Multi-modal_Model_for_Versatile_Network_Traffic_Analysis]]
 
 ## 7.5 对研究者的实践启示
 
@@ -679,13 +680,13 @@ YaTC 在所有数据集上大幅领先，尤其在 ISCXTor2016 上将 F1 从 80%
 
 ## 10.2 流量分类预训练论文
 
-- **ET-BERT**: Lin et al., "ET-BERT: A Contextualized Datagram Representation with Pre-training Transformers for Encrypted Traffic Classification" (WWW 2022)——YaTC 的直接前身，NLP 范式（MLM）的代表，[[2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]]
+- **ET-BERT**: Lin et al., "ET-BERT: A Contextualized Datagram Representation with Pre-training Transformers for Encrypted Traffic Classification" (WWW 2022)——YaTC 的直接前身，NLP 范式（MLM）的代表，[[03-paper-notes/2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]]
 - **PERT**: He et al., "PERT: Payload Encoding Representation from Transformer for Encrypted Traffic Classification" (ITU 2020)——首个将预训练模型迁移到流量分类的工作，缺乏流量特定设计
 
 ## 10.3 后续改进与批判论文
 
-- **MM4flow**: Yang et al., "MM4flow: A Pre-trained Multi-modal Model for Versatile Network Traffic Analysis" (CCS 2025)——YaTC 的后续改进，引入 packet length 模态和 77.6 TB 预训练数据，指出 YaTC 仅使用 byte stream 模态在加密隧道任务上失效，[[2025-CCS-MM4flow__A_Pre-trained_Multi-modal_Model_for_Versatile_Network_Traffic_Analysis]]
-- **Sweet Danger**: Zhao et al., "The Sweet Danger of Sugar: Debunking Representation Learning for Encrypted Traffic Classification" (SIGCOMM 2025)——系统性批评 YaTC 的评估方法，证明 per-packet split 导致数据泄漏，frozen encoder 下 YaTC 在 TLS-120 上 F1 仅 9.6%，[[2025-SIGCOMM-The_Sweet_Danger_of_Sugar_Debunking_Representation_Learning_for_Encrypted_Traffic_Classification]]
+- **MM4flow**: Yang et al., "MM4flow: A Pre-trained Multi-modal Model for Versatile Network Traffic Analysis" (CCS 2025)——YaTC 的后续改进，引入 packet length 模态和 77.6 TB 预训练数据，指出 YaTC 仅使用 byte stream 模态在加密隧道任务上失效，[[03-paper-notes/2025-CCS-MM4flow__A_Pre-trained_Multi-modal_Model_for_Versatile_Network_Traffic_Analysis]]
+- **Sweet Danger**: Zhao et al., "The Sweet Danger of Sugar: Debunking Representation Learning for Encrypted Traffic Classification" (SIGCOMM 2025)——系统性批评 YaTC 的评估方法，证明 per-packet split 导致数据泄漏，frozen encoder 下 YaTC 在 TLS-120 上 F1 仅 9.6%，[[03-paper-notes/2025-SIGCOMM-The_Sweet_Danger_of_Sugar_Debunking_Representation_Learning_for_Encrypted_Traffic_Classification]]
 - **NetMamba**: Wang et al. (ICNP 2024)——使用 Mamba 架构替代 Transformer，在 Sweet Danger 评估下表现最差（TLS-120 F1 仅 4.5%）
 - **TrafficFormer**: Zhou et al. (IEEE S&P 2025)——引入细粒度多分类预训练任务，在 Sweet Danger 评估下是已有模型中相对最好的（TLS-120 F1 24.0%）
 

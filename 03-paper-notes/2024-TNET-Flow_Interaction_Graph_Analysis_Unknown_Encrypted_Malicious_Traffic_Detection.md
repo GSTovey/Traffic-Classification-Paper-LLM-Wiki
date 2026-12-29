@@ -37,6 +37,7 @@ code: ""
 relevance: high
 created: "2026-06-03"
 updated: "2026-06-03"
+paper_id: TP-00062
 ---
 
 # HyperVision: 基于流交互图分析的未知加密恶意流量检测
@@ -261,11 +262,11 @@ HyperVision 的核心思想是将流交互模式表示为图，利用无监督�
 
 ## 9. 知识链接（Knowledge Links）
 
-- [[malicious-traffic-detection]]：本文的核心任务
+- [[04-concepts/malicious-traffic-detection]]：本文的核心任务
 - [[graph-neural-network]]：图学习方法的基础
-- [[anomaly-detection]]：无监督异常检测的范式
+- [[04-concepts/anomaly-detection]]：无监督异常检测的范式
 - [[encrypted-traffic-analysis]]：加密流量分析的背景
-- [[tunnel-detection]]：隧道检测的相关任务
+- [[06-tasks/tunnel-detection]]：隧道检测的相关任务
 
 ## 10. 证据记录（Evidence）
 

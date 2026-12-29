@@ -18,7 +18,14 @@ dataset: ["CW100", "HomeMole", "ISCX"]
 code: unknown
 relevance: high
 created: "2026-08-17"
-updated: "2026-08-17"
+updated: "2026-12-28"
+citation_status: "published"
+citation_key: "xie2026defending"
+publication_checked: "2026-12-28"
+publication_title: "Defending against Traffic Analysis Attacks with Flexible In-Network Obfuscation"
+publication_container: "23rd USENIX Symposium on Networked Systems Design and Implementation (NSDI 26)"
+pages: "2043-2063"
+paper_id: TP-00170
 ---
 
 # Defending against Traffic Analysis Attacks with Flexible In-Network Obfuscation
@@ -40,7 +47,7 @@ updated: "2026-08-17"
 | PDF | 00-inbox/Aug_inbox/2026-USENIX-Defending_against_Traffic_Analysis_Attacks_with_Flexible_In-Network_Obfuscation.pdf |
 | MinerU Markdown | 02-parsed-markdown/2026-USENIX-Defending_against_Traffic_Analysis_Attacks_with_Flexible_In-Network_Obfuscation.md |
 
-> 注：文件名前缀为 2026-USENIX，但论文正文（第 13 行）明确说明本文收录于"第 23 届 USENIX 网络系统设计与实现研讨会（NSDI）"论文集，会议网址亦为 nsdi26，故 venue 记录为 NSDI 2026。
+> 注：原文件名前缀为 2026-USENIX，但论文正文（第 13 行）明确说明本文收录于"第 23 届 USENIX 网络系统设计与实现研讨会（NSDI）"论文集，会议网址亦为 nsdi26，故 venue 记录为 NSDI 2026。
 
 ---
 
@@ -301,9 +308,9 @@ unknown。论文正文与参考文献中未发现作者提供的代码/原型链
 ### 9.1 相关概念
 
 - [[encrypted-traffic-analysis]] - 加密流量分析（本文防御的对象）
-- [[traffic-classification]] - 流量分类（攻击端任务）
+- [[04-concepts/traffic-classification]] - 流量分类（攻击端任务）
 - [[anonymous-traffic-identification]] - 匿名流量识别
-- [[tunnel-detection]] - 隧道/代理流量（本文威胁模型中的加密隧道）
+- [[04-concepts/tunnel-detection]] - 隧道/代理流量（本文威胁模型中的加密隧道）
 
 ### 9.2 相关方法
 
@@ -311,8 +318,8 @@ unknown。论文正文与参考文献中未发现作者提供的代码/原型链
 
 ### 9.3 相关任务
 
-- [[website-fingerprinting]] - 网站指纹（攻击与防御场景之一）
-- [[traffic-classification]] - 应用分类场景
+- [[06-tasks/website-fingerprinting]] - 网站指纹（攻击与防御场景之一）
+- [[06-tasks/traffic-classification]] - 应用分类场景
 - [[traffic-representation]] - 包序列/方向/时序表示
 
 ### 9.4 可更新的综述页面
@@ -402,3 +409,7 @@ unknown。论文正文与参考文献中未发现作者提供的代码/原型链
 | 实验组织逻辑 | 仿真对比 → 真实部署 → 微基准；每步都回到三需求 | 实验结论始终挂回开头的需求框架，而非孤立罗列 |
 | 局限性讨论方式 | Discussion 专节主动列出失败场景（禁代理区、复杂特征、吞吐瓶颈） | 主动披露失败场景并以"所有方案同样失效"软化打击面 |
 | 最值得借鉴的一句话/一段结构 | "To the best of our knowledge, this is the first P4-based obfuscator that successfully runs on different targets..." | 用"首次+跨目标"格式锚定贡献独特性 |
+
+## 2026-12-28　出版题录
+
+[23rd USENIX Symposium on Networked Systems Design and Implementation (NSDI 26)](https://www.usenix.org/conference/nsdi26/presentation/xie-guorui)，2026, 2043–2063。

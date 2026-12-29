@@ -19,6 +19,7 @@ code: unknown
 relevance: medium
 created: "2026-09-29"
 updated: "2026-11-20"
+paper_id: TP-00286
 ---
 
 # Robust LLM-Based Website Fingerprinting under Dynamic Real-World Conditions
@@ -29,8 +30,8 @@ updated: "2026-11-20"
 | 原文标题 | Robust LLM-Based Website Fingerprinting under Dynamic Real-World Conditions |
 | 年份 | 2026 |
 | 会议/期刊 | WWW |
-| PDF | [[2026-WWW-Robust_LLM-Based_Website_Fingerprinting_under_Dynamic_Real-World_Conditions.pdf]] |
-| MinerU Markdown | [[2026-WWW-Robust_LLM-Based_Website_Fingerprinting_under_Dynamic_Real-World_Conditions.md]] |
+| PDF | [[00-inbox/PDFs/2026-WWW-Robust_LLM-Based_Website_Fingerprinting_under_Dynamic_Real-World_Conditions.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2026-WWW-Robust_LLM-Based_Website_Fingerprinting_under_Dynamic_Real-World_Conditions]] |
 | 作者 | Xiyuan Zhao, Xinhao Deng, Tianyu Cui, Yixiang Zhang, Ke Xu, Qi Li |
 | DOI | [10.1145/3774904.3792288](https://doi.org/10.1145/3774904.3792288) |
 
@@ -56,7 +57,7 @@ Website Fingerprinting (WF) attacks aim to infer the websites vis ited by Tor us
 实验真实轨迹来自出口侧。双标签页是合成，入口与防御环境需要直接测量。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态
@@ -185,3 +186,58 @@ dataset: []
 - 当前分析等级：L2→深度补充；所有未被正文片段直接支持的判断均保留为待核验。
 
 ```
+
+## 2026-12-29　动机与叙事复核
+
+### 3.4 问题发现路径（原文复核）
+
+| 阶段 | 内容 | 证据来源 |
+| --- | --- | --- |
+| 现象观察 | 自然访问组成和采集期同时变化。 | 原文问题背景，[[00-inbox/PDFs/2026-WWW-Robust_LLM-Based_Website_Fingerprinting_under_Dynamic_Real-World_Conditions.pdf#page=1\|PDF 1]] |
+| 痛点提炼 | 表征与额外无标签语料可能共同提高表现。 | 分析推断 |
+| 问题转化 | 将预训练访问范围与下游更新范围分开。 | 据表 3，另见第 7 页表 2重构 |
+| 文献定位 | 两者不能相减，目标域无标签访问也不能写成完全未见目标。 | 分析推断，范围限本研究 |
+
+### 3.5 科学假设形成（原文复核）
+
+| 假设 | 具体内容 | 推导依据 | 验证方式 |
+| --- | --- | --- | --- |
+| 可检验解释 | 若增量来自表示，统一语料访问后模块效果应保留。 | 表征与额外无标签语料可能共同提高表现（分析推断） | 将预训练访问范围与下游更新范围分开 |
+
+| 假设 | 支撑范围 | 关键证据 | 位置 |
+| --- | --- | --- | --- |
+| 上述解释 | 两者不能相减，目标域无标签访问也不能写成完全未见目标。 | 表 3 使用 Accuracy@3 做消融，表 2 使用开放世界 r-precision。 | [[00-inbox/PDFs/2026-WWW-Robust_LLM-Based_Website_Fingerprinting_under_Dynamic_Real-World_Conditions.pdf#page=8\|PDF 8]] 表 3，另见第 7 页表 2 |
+
+### 13 写作叙事与故事线分析（原文复核）
+
+#### 13.1 论文主线故事线
+
+自然访问组成和采集期同时变化。表征与额外无标签语料可能共同提高表现。作者的转折在于将预训练访问范围与下游更新范围分开。以下按论证功能归纳，属于分析推断。
+
+#### 13.2 章节叙事功能
+
+| 章节 | 叙事功能 | 承担的角色 | 关键转折点 |
+| --- | --- | --- | --- |
+| 开篇 | 确定问题范围 | 现象驱动 | 自然访问组成和采集期同时变化 |
+| 方法与论证 | 建立判断标准 | 填补型 | 将预训练访问范围与下游更新范围分开 |
+| 结果与讨论 | 界定可引用范围 | 检查外推 | 两者不能相减，目标域无标签访问也不能写成完全未见目标 |
+
+#### 13.3 Gap 展开方式
+
+| 缺口 | 具体内容 | 论证方式 | 位置 |
+| --- | --- | --- | --- |
+| 现象驱动 | 表征与额外无标签语料可能共同提高表现 | 从问题条件定位比较对象 | [[00-inbox/PDFs/2026-WWW-Robust_LLM-Based_Website_Fingerprinting_under_Dynamic_Real-World_Conditions.pdf#page=1\|PDF 1]]，分析推断 |
+
+#### 13.4 实验叙事方式
+
+| 实验环节 | 叙事功能 | 与主线的关系 |
+| --- | --- | --- |
+| [[00-inbox/PDFs/2026-WWW-Robust_LLM-Based_Website_Fingerprinting_under_Dynamic_Real-World_Conditions.pdf#page=8\|PDF 8]] 表 3，另见第 7 页表 2 | 原文观察 | 表 3 使用 Accuracy@3 做消融，表 2 使用开放世界 r-precision。 |
+
+#### 13.5 写作风格与可迁移写法
+
+| 维度 | 本文做法 | 可迁移的写作模式 |
+| --- | --- | --- |
+| 证据组织 | 表 3，另见第 7 页表 2 | 以分布分析引出表示，再分开报告指定基率下的风险和模型内消融。 |
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

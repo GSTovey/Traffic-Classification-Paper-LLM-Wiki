@@ -36,6 +36,7 @@ citation_impact: 1.2
 composite_weight: 0.78
 citation_count_scope: "verified DOI or normalized complete titles in vault References; lower bound"
 citation_count_verified: "2026-11-18"
+paper_id: TP-00092
 ---
 
 # Bottom Aggregating, Top Separating: An Aggregator and Separator Network for Encrypted Traffic Understanding
@@ -379,11 +380,11 @@ macro F1, micro F1
 
 ### 9.6 论文交叉引用
 
-- [[2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]] — ET-BERT，本文主要 baseline，需大规模预训练
-- [[2023-AAAI-Yet_Another_Traffic_Classifier_a_Masked_Autoencoder_Based_Traffic_Transformer_With_Multi-level_Flow_Representation]] — YaTC，本文另一主要 baseline，需 MAE 预训练
-- [[2026-KDD-Building_Transparency_in_Deep_Learning-Powered_Network_Traffic_Classification__A_Traffic-Explainer_Framework]] — Traffic-Explainer，同为 Transformer-based 流量分类的可解释性研究
-- [[2025-TIFS-FG-SAT_Efficient_Flow_Graph_for_Encrypted_Traffic_Classification_Under_Environment_Shifts]] — FG-SAT，同为轻量级流量分类方法
-- [[2026-TIFS-MT-DEGCL_Multi-Task_Encrypted_Traffic_Classification_With_Dual_Embedding_and_Graph_Contrastive_Learning]] — MT-DEGCL，同为加密流量分类方法
+- [[03-paper-notes/2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]] — ET-BERT，本文主要 baseline，需大规模预训练
+- [[03-paper-notes/2023-AAAI-Yet_Another_Traffic_Classifier_a_Masked_Autoencoder_Based_Traffic_Transformer_With_Multi-level_Flow_Representation]] — YaTC，本文另一主要 baseline，需 MAE 预训练
+- [[03-paper-notes/2026-KDD-Building_Transparency_in_Deep_Learning-Powered_Network_Traffic_Classification__A_Traffic-Explainer_Framework]] — Traffic-Explainer，同为 Transformer-based 流量分类的可解释性研究
+- [[03-paper-notes/2025-TIFS-FG-SAT_Efficient_Flow_Graph_for_Encrypted_Traffic_Classification_Under_Environment_Shifts]] — FG-SAT，同为轻量级流量分类方法
+- [[03-paper-notes/2026-TIFS-MT-DEGCL_Multi-Task_Encrypted_Traffic_Classification_With_Dual_Embedding_and_Graph_Contrastive_Learning]] — MT-DEGCL，同为加密流量分类方法
 
 ---
 

@@ -27,6 +27,7 @@ internal_citation_count: 12
 citation_count_scope: "verified DOI or normalized complete titles in vault References; lower bound"
 citation_count_verified: "2026-11-18"
 citation_update_source: "2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traffic_with_Factorized_Decisions"
+paper_id: TP-00034
 ---
 
 # The Sweet Danger of Sugar: Debunking Representation Learning for Encrypted Traffic Classification
@@ -85,7 +86,7 @@ Recently we have witnessed the explosion of proposals that, inspired by Language
 | 现有方法/做法 | 痛点 | 严重程度 |
 |---|---|---|
 | ET-BERT, YaTC, NetMamba, TrafficFormer, netFound 等的 per-packet split | 同一流的数据包同时出现在训练集和测试集，导致严重的数据泄漏；模型可通过 implicit flow ID（SeqNo, AckNo, TCP timestamp，共同构成约 64-bit 的隐式流标识符）将测试包关联到训练集中的类标签 | 致命——可导致 80% 的性能虚假提升 |
-| 所有已有模型的 unfrozen encoder 训练 | end-to-end fine-tuning "摧毁"了预训练知识，模型实际上是重新训练而非利用预训练表征；ET-BERT 无预训练（随机初始化）仍达 97.1%，证明预训练几乎无贡献 | 致命——预训练表征质量极低 |
+| 未冻结编码器 | TLS-120 按包划分且允许微调时，随机初始化与预训练的准确率为 97.1% 与 97.4%。不能外推到按流留出或其他数据集。 | 须在独立划分下复验 |
 | 对加密 payload 做 MAE 预训练 | 加密后 payload 字节之间不存在语义关联，在加密 payload 上做 masked autoencoder 预训练没有意义；这与 NLP/CV 中 MAE 成功的前提（词/像素间存在强相关性）根本不同 | 根本性——理论基础不成立 |
 | 数据集复用（上游预训练 = 下游任务数据） | 违背 ML 最佳实践，导致预训练阶段的过拟合和数据泄漏；ET-BERT 使用 ISCX-VPN 和 CSTNET-TLS1.3 同时用于上下游任务，YaTC 和 NetMamba 甚至使用完全相同的数据集 | 严重——破坏评估有效性 |
 | 缺乏 frozen encoder 评估 | 无法验证预训练表征是否真正有意义；frozen encoder 下 71% 的点没有同类邻居（5-NN purity 分析） | 严重——掩盖表征质量问题 |
@@ -120,13 +121,13 @@ Recently we have witnessed the explosion of proposals that, inspired by Language
 **实验 1：Frozen vs Unfrozen Encoder**
 - 目的：检验预训练表征是否真正有意义
 - 设计：在同一 per-flow split 下，分别测试 frozen 和 unfrozen encoder
-- 发现：frozen encoder 下 ET-BERT 在 TLS-120 上 Macro F1 仅 6.7%（vs 原文报告的 96.8%），说明预训练表征几乎无信息量
+- 发现：TLS-120 单包分类按包与按流划分时，ET-BERT 冻结的 macro-F1 为 10.2% 与 6.7%，未冻结为 96.8% 与 21.5%。 [[09-claims/evidence-review-20261228#四格复核|核对表 4–6]]
 - 核心论点：如果预训练真的学到了有意义的表征，frozen encoder 应该也能工作
 
 **实验 2：Per-flow vs Per-packet Split**
 - 目的：检验 per-packet split 是否引入数据泄漏
 - 设计：在同一 unfrozen encoder 下，分别使用 per-flow split 和 per-packet split
-- 发现：per-packet split 下 ET-BERT 在 TLS-120 上 F1 为 96.8%，per-flow split 下暴跌至 21.5%——性能下降约 75%
+- 未冻结时两种划分的差距为 75.3 个百分点，冻结时为 3.5 个百分点。
 - 核心论点：per-packet split 使同一流的包同时出现在训练集和测试集，模型利用 implicit flow ID 作为 shortcut
 
 **实验 3：逐步移除 Implicit Flow ID（消融实验）**
@@ -136,13 +137,13 @@ Recently we have witnessed the explosion of proposals that, inspired by Language
   - 原始设置：97.4% accuracy
   - 移除 SeqNo/AckNo/Timestamp（仅测试集）：19.5%（暴跌 80%！）
   - 移除 SeqNo/AckNo/Timestamp（训练+测试集）：52.2%
-  - 无预训练（随机初始化）：97.1%（与有预训练几乎相同！）
+  - TLS-120 按包划分且允许微调时，随机初始化与预训练的准确率为 97.1% 与 97.4%。不能外推到按流留出或其他数据集。
 - 核心论点：模型主要依赖 SeqNo/AckNo/Timestamp 这些 implicit flow ID 进行分类，而非真正理解流量语义
 
 **实验 4：预训练有效性验证**
 - 目的：检验预训练是否对下游任务有贡献
 - 设计：将 ET-BERT 权重随机初始化，然后 fine-tuning
-- 发现：随机初始化的 ET-BERT 在 TLS-120 上达到 97.1%（vs 预训练版本的 97.4%），差异仅 0.3%
+- 表 6 另报两项 macro-F1 为 96.4% 与 96.8%。
 - 核心论点：ET-BERT 的预训练几乎无贡献，fine-tuning 阶段重新学习了所有知识
 
 **实验 5：5-NN Purity 嵌入质量分析**
@@ -245,7 +246,7 @@ $$\boldsymbol{r}_i = \frac{\sum_{j=1}^{L} \boldsymbol{e}_{i,j}}{L}$$
 
 **ET-BERT (Lin et al., WWW 2022)**
 - 原始声称：在 CSTNET-TLS1.3 上 Macro F1 达 97.4%，声称 "pre-training allows the model to extract patterns from the encrypted payloads"
-- 被揭穿的事实：在正确的 per-flow split + frozen encoder 设置下，TLS-120 Macro F1 仅 6.7%（下降 93%！）。随机初始化（无预训练）仍达 97.1%，证明预训练几乎无贡献
+- TLS-120 单包分类按包与按流划分时，ET-BERT 冻结的 macro-F1 为 10.2% 与 6.7%，未冻结为 96.8% 与 21.5%。 表 6 的初始化实验另列。
 - 与本知识库中 ET-BERT 笔记的关联：ET-BERT 笔记中记录的 "ISCX-VPN-Service F1 达 98.9%" 等结果，均基于 per-packet split + unfrozen encoder 的错误设置
 - 额外问题：ET-BERT 使用 ISCX-VPN 和 CSTNET-TLS1.3 同时用于上下游任务，存在数据集复用；移除所有 <80B 的包改变了任务定义
 
@@ -410,19 +411,19 @@ $$\boldsymbol{r}_i = \frac{\sum_{j=1}^{L} \boldsymbol{e}_{i,j}}{L}$$
 
 ### 6.6 最令人惊讶的实验发现
 
-1. **预训练几乎无贡献**：ET-BERT 随机初始化（无预训练）后 fine-tuning 仍达 97.1%（vs 预训练版本 97.4%），差异仅 0.3%。这意味着 ET-BERT 的整个预训练阶段（Masked Burst Modelling + Same-origin Burst Prediction）对下游任务几乎没有帮助
+1. **初始化对照的边界**。TLS-120 按包划分且允许微调时，随机初始化与预训练的准确率为 97.1% 与 97.4%。不能外推到按流留出或其他数据集。
 
 2. **Implicit flow ID 是主要 shortcut**：移除 SeqNo/AckNo/Timestamp 后，ET-BERT 在 TLS-120 上的准确率从 97.4% 暴跌至 19.5%（下降 80%）。这说明模型主要依赖这些隐式流标识符进行分类，而非理解流量语义
 
 3. **Pcap-Encoder 是唯一鲁棒的模型**：从 per-packet 切换到 per-flow split 时，Pcap-Encoder 仅下降约 10%（88.6% → 77.3%），而其他模型下降 35%-70%。这证明 Pcap-Encoder 确实学到了有意义的表征，而非依赖 shortcut
 
-4. **浅层模型全面碾压表征学习**：在正确的 per-flow split + frozen encoder 设置下，LightGBM（82.4%）在 TLS-120 上超过 Pcap-Encoder（63.7%）近 19 个百分点，超过 ET-BERT（6.7%）约 76 个百分点
+4. TLS-120 按流划分并保留 IP，LightGBM 与冻结 Pcap-Encoder 的 macro-F1 分别为 82.4% 与 63.7%，差 18.7 个百分点。
 
 5. **5-NN Purity 揭示嵌入空间质量**：frozen encoder 下 71% 的 ET-BERT 嵌入点没有同类邻居，unfrozen 后 97% 的点 5 个邻居全同类。这种极端对比说明原始表征完全没有语义结构
 
 6. **计算效率的巨大差距**：netFound 推理时间是 RF 的 2048 倍，Pcap-Encoder 是 16 倍。即使 Pcap-Encoder 有最好的表征质量，其复杂度也引发了实际应用的可行性问题
 
-7. **ET-BERT 在 TLS-120 上声称的 97.5% Macro F1 差距**：本文在正确设置下仅得 6.7%（frozen）/ 21.5%（unfrozen），差距高达 90+ 个百分点。原因包括：(i) 平衡策略差异（本文用欠采样 stress few-shot）；(ii) 可能存在未移除的 TLS Client Hello 包含明文 SNI
+7. 跨论文差异同时涉及样本平衡、输入和训练方案，单一因素的影响应从本论文内的对照读取。
 
 ### 6.7 模型效率分析（Figure 6）
 
@@ -508,7 +509,7 @@ $$\boldsymbol{r}_i = \frac{\sum_{j=1}^{L} \boldsymbol{e}_{i,j}}{L}$$
 
 6. **"Too good to be true" 原则**：正如 Willinger et al. (2025) 所述，当 ML for networking 的结果看起来好得不真实时，它通常就是不真实的。研究者应保持批判性思维，而非盲目追求高准确率
 
-7. **与 ET-BERT 笔记的交叉验证**：本知识库中 ET-BERT 笔记记录的 "ISCX-VPN-Service F1 达 98.9%" 等结果，均基于 per-packet split + unfrozen encoder 的错误设置。在正确的 per-flow split + frozen encoder 设置下，ET-BERT 在 TLS-120 上的 Macro F1 仅 6.7%——差距高达 92 个百分点。这提醒我们在阅读任何声称高准确率的论文时，都应仔细检查其评估设置
+7. **与 ET-BERT 的交叉验证**。原论文的 ISCX-VPN-App 消融与本文 TLS-120 任务不同，不能相减估计划分效应。
 
 ### 7.7 对未来流量分类研究的方向性启示
 
@@ -586,10 +587,10 @@ $$\boldsymbol{r}_i = \frac{\sum_{j=1}^{L} \boldsymbol{e}_{i,j}}{L}$$
 
 | 编号 | 类型 | 证据内容 | 页码/位置 |
 |---|---|---|---|
-| E1 | 实验结果 | Per-flow split + frozen encoder 下，ET-BERT 在 TLS-120 上 Macro F1 仅 6.7%（vs 原文报告的 96.8%，差距 92 个百分点） | Table 3 |
+| E1 | 实验结果 | TLS-120 单包分类按包与按流划分时，ET-BERT 冻结的 macro-F1 为 10.2% 与 6.7%，未冻结为 96.8% 与 21.5%。 | Tables 4–5 |
 | E2 | 实验结果 | Per-packet split + unfrozen encoder 下所有模型达到 86-98% 准确率，但这是错误的评估设置 | Table 5 |
 | E3 | 消融实验 | ET-BERT 在 TLS-120 上：移除 SeqNo/AckNo/Timestamp 后准确率从 97.4% 暴跌至 19.5%（下降 80%） | Table 6 |
-| E4 | 消融实验 | ET-BERT 无预训练（随机初始化）仍达 97.1%（vs 预训练版本 97.4%），差异仅 0.3%，证明预训练几乎无贡献 | Table 6 |
+| E4 | 消融实验 | TLS-120 按包划分且允许微调时，随机初始化与预训练的准确率为 97.1% 与 97.4%。不能外推到按流留出或其他数据集。 | Table 6 |
 | E5 | 5-NN 分析 | Frozen encoder 下 71% 的点没有同类邻居；unfrozen 后 97% 的点 5 个邻居全同类 | Figure 4 |
 | E6 | 实验结果 | Pcap-Encoder 在 per-flow split frozen 下 TLS-120 F1 为 63.7%，远优于其他模型（最高 TrafficFormer 24.0%） | Table 3 |
 | E7 | 实验结果 | 浅层模型（LightGBM）在 TLS-120 上 F1 为 82.4%，超过 Pcap-Encoder 的 63.7%（差距 18.7 个百分点） | Table 8 |
@@ -603,7 +604,7 @@ $$\boldsymbol{r}_i = \frac{\sum_{j=1}^{L} \boldsymbol{e}_{i,j}}{L}$$
 | E15 | 实验结果 | 浅层模型移除 IP 地址后，TLS-120 F1 从 78.0% 降至 39.4%（RF），但仍然超过 Pcap-Encoder（63.7% vs 39.4% 时浅层仍有优势） | Table 8 |
 | E16 | 特征重要性 | Random Forest 在 TLS-120 per-packet split 下：有 IP 时最重要特征是 SRC IP3（0.135）；移除 IP 后变为 SeqNo/AckNo 等 implicit flow ID | Figure 5 |
 | E17 | 实验结果 | Flow-level 分类中，netFound 在 TLS-120 unfrozen 下 F1 达 89.7%，是所有模型中最高的——但其 frozen 下仅 22.9%，说明依赖 fine-tuning 而非预训练表征 | Table 9 |
-| E18 | 实验结果 | ET-BERT 声称的 TLS-120 Macro F1 97.5% 与本文正确设置下的 6.7% 差距巨大，原因包括：(i) 平衡策略差异；(ii) 可能存在未移除的 TLS Client Hello 包含明文 SNI | Section 6.2 |
+| E18 | 讨论 | 原论文与复核的采样和预处理可能不同，跨文差值未隔离单因素。 | §6.2 |
 
 ## 11. 原始资料链接
 
@@ -623,3 +624,14 @@ $$\boldsymbol{r}_i = \frac{\sum_{j=1}^{L} \boldsymbol{e}_{i,j}}{L}$$
 5. **跨域泛化**：在源网络上预训练的模型能否有效迁移到目标网络？不同网络环境的流量分布差异对表征质量的影响如何？
 6. **对抗性场景**：如果攻击者知道模型使用协议头特征，能否通过协议头伪造来逃避分类？
 7. **与其他领域的类比**：shortcut learning 问题在 NLP 和 CV 中是如何被解决的？这些解决方案能否迁移到流量分类领域？
+
+## 2026-12-28　跨论文机制对读
+
+以下为复核建议，比较范围以链接的原表为准。
+
+- **划分与初始化**。本篇 [[00-inbox/PDFs/2025-SIGCOMM-The_Sweet_Danger_of_Sugar_Debunking_Representation_Learning_for_Encrypted_Traffic_Classification.pdf#page=10|p. 10]] 与 [[03-paper-notes/2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification|ET-BERT]] [[00-inbox/PDFs/2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification.pdf#page=7|p. 7]]。ISCX-VPN-App 的预训练消融和 TLS-120 的字段干预改变了不同因素。禁止跨表相减，复核先固定训练状态。 [[split-independence]]
+- **浅层与包头监督**。本篇 [[00-inbox/PDFs/2025-SIGCOMM-The_Sweet_Danger_of_Sugar_Debunking_Representation_Learning_for_Encrypted_Traffic_Classification.pdf#page=11|p. 11]] 与 [[03-paper-notes/2026-INFOCOM-HF-Transformer__A_Non-Pretrained_Encrypted_Network_Traffic_Classification_Model_Based_on_Packet_Header_Fields|HF-Transformer]] [[00-inbox/PDFs/2026-INFOCOM-HF-Transformer__A_Non-Pretrained_Encrypted_Network_Traffic_Classification_Model_Based_on_Packet_Header_Fields.pdf#page=8|p. 8]]。分类器和输入两项一起改变。先复刻同一标签映射、IP 处理和字节预算，再换编码器。 [[field-visibility]]
+- **冻结特征的增量**。本篇 [[00-inbox/PDFs/2025-SIGCOMM-The_Sweet_Danger_of_Sugar_Debunking_Representation_Learning_for_Encrypted_Traffic_Classification.pdf#page=9|p. 9]] 与 [[03-paper-notes/2026-arXiv-Where_Do_Flow_Semantics_Reside__A_Protocol-Native_Tabular_Pretraining_Paradigm_for_Encrypted_Traffic_Classification|FlowSem-MAE]] [[00-inbox/PDFs/2026-arXiv-Where_Do_Flow_Semantics_Reside__A_Protocol-Native_Tabular_Pretraining_Paradigm_for_Encrypted_Traffic_Classification.pdf#page=6|p. 6]]。都报告 TLS-120 冻结读出，但 ET-BERT 的参考值不同。先回核输入字段和划分，再在同一训练集重算差值。 [[cstnet-tls13]]
+- **同源泄漏**。[[03-paper-notes/2026-IMC-Replicability__Challenging_the_Myth_of_Randomness_Patterns_in_Encrypted_Traffic|IMC 复核]] [[00-inbox/PDFs/2026-IMC-Replicability__Challenging_the_Myth_of_Randomness_Patterns_in_Encrypted_Traffic.pdf#page=9|p. 9]] 与 本篇 [[00-inbox/PDFs/2025-SIGCOMM-The_Sweet_Danger_of_Sugar_Debunking_Representation_Learning_for_Encrypted_Traffic_Classification.pdf#page=10|p. 10]]。会话分组与包级划分都涉及父样本，但任务不同。按会话隔离后仍须检查长度与身份信息。 [[split-independence]]
+
+[[13-datasets/iscx-vpn|ISCX-VPN 2016 的服务、应用和隧道标签]] · [[13-datasets/ustc-tfc|USTC-TFC 2016 的协议组成]] · [[13-datasets/cstnet-tls13|CSTNET-TLS 1.3 与 TLS-120]] · [[14-evaluation-protocols/split-independence|划分单位、预测单位与样本独立性]] · [[15-features/field-visibility|协议字段与身份线索]] · [[16-research-problems/environment-crossing|隐藏地址后，包长分类是否仍依赖平台？]] · [[09-claims/mechanism-comparisons|机制对读索引]]

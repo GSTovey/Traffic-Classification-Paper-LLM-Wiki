@@ -8,8 +8,8 @@ authors:
   - Jianfeng Li
 year: 2024
 venue: arXiv
-doi: unknown
-url: https://arxiv.org/abs/2403.05822
+doi: "10.48550/arXiv.2403.05822"
+url: "https://arxiv.org/abs/2403.05822v2"
 pdf: "00-inbox/PDFs/2024-arXiv-TrafficGPT__Breaking_the_Token_Barrier_for_Efficient_Long_Traffic_Analysis_and_Generation.pdf"
 mineru_md: "02-parsed-markdown/2024-arXiv-TrafficGPT__Breaking_the_Token_Barrier_for_Efficient_Long_Traffic_Analysis_and_Generation.md"
 status: processed
@@ -38,12 +38,17 @@ dataset:
 code: unknown
 relevance: high
 created: 2026-06-09
-updated: 2026-06-10
+updated: "2026-12-28"
 internal_citation_count: 6
 citation_impact: 1.2
 composite_weight: 0.663
 citation_count_scope: "verified DOI or normalized complete titles in vault References; lower bound"
 citation_count_verified: "2026-11-18"
+citation_status: "preprint"
+citation_key: "qu2024trafficgpt"
+publication_checked: "2026-12-28"
+archived_preprint_url: "https://arxiv.org/abs/2403.05822v2"
+paper_id: TP-00087
 ---
 
 # TrafficGPT: Breaking the Token Barrier for Efficient Long Traffic Analysis and Generation
@@ -737,3 +742,15 @@ TrafficGPT 是首个同时支持流量分类和生成的预训练模型，且将
 | 方法论证逻辑 | 线性注意力 + 可逆 token 双管齐下 | 多技术创新组合 |
 | 实验组织逻辑 | 分类 + 生成双任务评估 + 机制对比 | 多维度验证 |
 | 局限性讨论方式 | 坦诚 TLS 生成质量不足 | 实事求是 |
+
+## 2026-12-29　动机与叙事复核
+
+原有分析沿用 [[#3.4 问题发现路径|3.4 问题发现路径]] · [[#3.5 科学假设形成|3.5 科学假设形成]] · [[#14. 写作叙事与故事线分析|14. 写作叙事与故事线分析]]。
+
+**原文对照**　[[00-inbox/PDFs/2024-arXiv-TrafficGPT__Breaking_the_Token_Barrier_for_Efficient_Long_Traffic_Analysis_and_Generation.pdf#page=5|PDF 5]] 模型输入配置，另见第 1 页。原文报告容量上限 12,032 tokens，分类与生成分别评价。
+
+**引用边界**　固定输入预算后再换编码器，不能把容量上限当作有效流长度。
+
+
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

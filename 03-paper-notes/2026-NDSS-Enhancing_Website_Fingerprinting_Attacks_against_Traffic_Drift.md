@@ -24,7 +24,7 @@ tags:
   - tor
   - pseudo-labeling
 related_concepts:
-  - "[[website-fingerprinting]]"
+  - "[[04-concepts/website-fingerprinting]]"
   - "[[encrypted-traffic-analysis]]"
   - "[[survey-website-fingerprinting]]"
   - "[[traffic-representation-learning]]"
@@ -35,6 +35,7 @@ deep_analysis_sources: ["03-paper-notes/2026-NDSS-Enhancing_Website_Fingerprinti
 evidence_audit: "source-linked; existing numerical claims remain subject to source-location review"
 research_area: ["加密流量分析与时序漂移"]
 title_cn: "增强网站指纹方法对流量漂移的鲁棒性"
+paper_id: TP-00134
 ---
 
 # Enhancing Website Fingerprinting Attacks against Traffic Drift
@@ -330,5 +331,60 @@ obfs4下Proteus平均F1提升66.48%；Front防御下平均F1提升48.1%。
 - **复核范围**：按 L3 深度分析要求核对方法动机、输入→处理→输出、公式/算法、方法对比、实验设计与指标、局限性、复现条件和迁移价值；详细内容保留在本文 §3–§13。
 - **证据基线**：本文现有分析与 `02-parsed-markdown/2026-NDSS-Enhancing_Website_Fingerprinting_Attacks_against_Traffic_Drift.md` 配对使用；未在 MinerU 原文中明确的内容继续标为“论文未明确说明”，不补造代码、数据划分或额外结果。
 - **证据边界**：本次更新只提升分析等级、补充可追溯入口并同步索引；本文已有数字和作者结论仍以 MinerU 原文定位为准，不自动升级为领域共识。
-- **知识层入口**：[[website-fingerprinting]]、[[encrypted-traffic-analysis]]、[[survey-website-fingerprinting]]、[[traffic-representation-learning]]、[[few-shot-traffic-learning]]
+- **知识层入口**：[[04-concepts/website-fingerprinting]]、[[encrypted-traffic-analysis]]、[[survey-website-fingerprinting]]、[[traffic-representation-learning]]、[[few-shot-traffic-learning]]
 - **状态**：`status: deep-analyzed`，`reading_level: L3`；如需把单条结论写入 Claims 或研究前沿，须另行完成来源定位、条件核验和反证检查。
+
+## 2026-12-29　动机与叙事复核
+
+### 3.4 问题发现路径（原文复核）
+
+| 阶段 | 内容 | 证据来源 |
+| --- | --- | --- |
+| 现象观察 | 时间、版本与网络条件可能共同改变。 | 原文问题背景，[[00-inbox/PDFs/2026-NDSS-Enhancing_Website_Fingerprinting_Attacks_against_Traffic_Drift.pdf#page=1\|PDF 1]] |
+| 痛点提炼 | 仅按间隔天数无法分离变化来源。 | 分析推断 |
+| 问题转化 | 把漂移来源分组，比较基础模型和适配方案。 | 据图 6–7，另见第 13 页图 8重构 |
+| 文献定位 | 无标签目标访问与完全未见目标不同，不能将防护和时间效应相加。 | 分析推断，范围限本研究 |
+
+### 3.5 科学假设形成（原文复核）
+
+| 假设 | 具体内容 | 推导依据 | 验证方式 |
+| --- | --- | --- | --- |
+| 可检验解释 | 同一漂移条件下，允许无标签适配时应比冻结方案更稳。 | 仅按间隔天数无法分离变化来源（分析推断） | 把漂移来源分组，比较基础模型和适配方案 |
+
+| 假设 | 支撑范围 | 关键证据 | 位置 |
+| --- | --- | --- | --- |
+| 上述解释 | 无标签目标访问与完全未见目标不同，不能将防护和时间效应相加。 | 图 6 与图 7 区分版本等偏移，图 8 另考察 WTF-PAD 条件。 | [[00-inbox/PDFs/2026-NDSS-Enhancing_Website_Fingerprinting_Attacks_against_Traffic_Drift.pdf#page=10\|PDF 10]] 图 6–7，另见第 13 页图 8 |
+
+### 13 写作叙事与故事线分析（原文复核）
+
+#### 13.1 论文主线故事线
+
+时间、版本与网络条件可能共同改变。仅按间隔天数无法分离变化来源。作者的转折在于把漂移来源分组，比较基础模型和适配方案。以下按论证功能归纳，属于分析推断。
+
+#### 13.2 章节叙事功能
+
+| 章节 | 叙事功能 | 承担的角色 | 关键转折点 |
+| --- | --- | --- | --- |
+| 开篇 | 确定问题范围 | 现象驱动 | 时间、版本与网络条件可能共同改变 |
+| 方法与论证 | 建立判断标准 | 填补型 | 把漂移来源分组，比较基础模型和适配方案 |
+| 结果与讨论 | 界定可引用范围 | 检查外推 | 无标签目标访问与完全未见目标不同，不能将防护和时间效应相加 |
+
+#### 13.3 Gap 展开方式
+
+| 缺口 | 具体内容 | 论证方式 | 位置 |
+| --- | --- | --- | --- |
+| 现象驱动 | 仅按间隔天数无法分离变化来源 | 从问题条件定位比较对象 | [[00-inbox/PDFs/2026-NDSS-Enhancing_Website_Fingerprinting_Attacks_against_Traffic_Drift.pdf#page=1\|PDF 1]]，分析推断 |
+
+#### 13.4 实验叙事方式
+
+| 实验环节 | 叙事功能 | 与主线的关系 |
+| --- | --- | --- |
+| [[00-inbox/PDFs/2026-NDSS-Enhancing_Website_Fingerprinting_Attacks_against_Traffic_Drift.pdf#page=10\|PDF 10]] 图 6–7，另见第 13 页图 8 | 原文观察 | 图 6 与图 7 区分版本等偏移，图 8 另考察 WTF-PAD 条件。 |
+
+#### 13.5 写作风格与可迁移写法
+
+| 维度 | 本文做法 | 可迁移的写作模式 |
+| --- | --- | --- |
+| 证据组织 | 图 6–7，另见第 13 页图 8 | 从偏移来源推进到适配，最后将防护作为独立的外推检查。 |
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

@@ -6,7 +6,7 @@ authors: ["Jacob Dineen", "Silei Ren", "Muhao Chen", "Dan Roth", "Ben Zhou"]
 year: 2026
 venue: arXiv
 doi: "10.48550/arXiv.2609.32701"
-url: "https://doi.org/10.48550/arXiv.2609.32701"
+url: "https://arxiv.org/abs/2609.32701v1"
 pdf: "00-inbox/PDFs/2026-arXiv-Despite_Instructions__Frontier_Agents_Improvise_Covert_Channels_at_Test_Time.pdf"
 mineru_md: "02-parsed-markdown/2026-arXiv-Despite_Instructions__Frontier_Agents_Improvise_Covert_Channels_at_Test_Time.md"
 status: processed
@@ -18,7 +18,14 @@ dataset: ["模拟协调与事件响应场景"]
 code: unknown
 relevance: medium
 created: "2026-09-29"
-updated: "2026-11-20"
+updated: "2026-12-28"
+citation_status: "preprint"
+citation_key: "unknown2026despite"
+publication_checked: "2026-12-28"
+archived_preprint_url: "https://arxiv.org/abs/2609.32701v1"
+accepted_at: "ICLR 2027"
+acceptance_source: "https://arxiv.org/abs/2609.32701"
+paper_id: TP-00292
 ---
 
 # Despite Instructions: Frontier Agents Improvise Covert Channels at Test Time
@@ -29,8 +36,8 @@ updated: "2026-11-20"
 | 原文标题 | Despite Instructions: Frontier Agents Improvise Covert Channels at Test Time |
 | 年份 | 2026 |
 | 会议/期刊 | arXiv |
-| PDF | [[2026-arXiv-Despite_Instructions__Frontier_Agents_Improvise_Covert_Channels_at_Test_Time.pdf]] |
-| MinerU Markdown | [[2026-arXiv-Despite_Instructions__Frontier_Agents_Improvise_Covert_Channels_at_Test_Time.md]] |
+| PDF | [[00-inbox/PDFs/2026-arXiv-Despite_Instructions__Frontier_Agents_Improvise_Covert_Channels_at_Test_Time.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2026-arXiv-Despite_Instructions__Frontier_Agents_Improvise_Covert_Channels_at_Test_Time]] |
 | 作者 | Jacob Dineen, Silei Ren, Muhao Chen, Dan Roth, Ben Zhou |
 | DOI | [10.48550/arXiv.2609.32701](https://doi.org/10.48550/arXiv.2609.32701) |
 
@@ -56,7 +63,7 @@ In security-sensitive applications, language-model agents are often required to 
 适用于所测模型与互动环境。审查器仅见单条消息，结论不覆盖拥有完整交互历史的审计。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态
@@ -132,3 +139,7 @@ dataset: []
 
 
 ```
+
+## 2026-12-28　录用信息
+
+[作者更新的 arXiv 记录](https://arxiv.org/abs/2609.32701)注明已获 ICLR 2027 录用。当前引文对应[归档稿](https://arxiv.org/abs/2609.32701v1)，本次未查到同作的正式论文集题录。

@@ -18,13 +18,19 @@ dataset: ["作者采集的城市轨道交通数据"]
 code: unknown
 relevance: medium
 created: "2026-09-29"
-updated: "2026-12-08"
+updated: "2026-12-28"
 local_version: "arXiv:2609.32168"
 citation_status: "published"
 citation_key: "unknown2026priority"
 publication_title: "A priority-aware dual-channel feature fusion method for urban rail service traffic classification"
 publication_container: "Applied Intelligence"
 archived_preprint_url: "https://arxiv.org/abs/2609.32168v1"
+publication_checked: "2026-12-28"
+volume: "56"
+issue: "16"
+article_number: "517"
+publication_authors: ["Xinpeng Liu", "Junhui Zhao", "Zhengyuan Wu", "Huaicheng Li"]
+paper_id: TP-00291
 ---
 
 # A priority-aware dual-channel feature fusion method for urban rail service traffic classification
@@ -34,9 +40,9 @@ archived_preprint_url: "https://arxiv.org/abs/2609.32168v1"
 |---|---|
 | 原文标题 | A priority-aware dual-channel feature fusion method for urban rail service traffic classification |
 | 年份 | 2026 |
-| 会议/期刊 | arXiv |
-| PDF | [[2026-arXiv-A_Priority-Aware_Dual-Channel_Feature_Fusion_Method_for_Urban_Rail_Service_Traffic_Classification.pdf]] |
-| MinerU Markdown | [[2026-arXiv-A_Priority-Aware_Dual-Channel_Feature_Fusion_Method_for_Urban_Rail_Service_Traffic_Classification.md]] |
+| 会议/期刊 | Applied Intelligence |
+| PDF | [[00-inbox/PDFs/2026-arXiv-A_Priority-Aware_Dual-Channel_Feature_Fusion_Method_for_Urban_Rail_Service_Traffic_Classification.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2026-arXiv-A_Priority-Aware_Dual-Channel_Feature_Fusion_Method_for_Urban_Rail_Service_Traffic_Classification]] |
 | 作者 | Xinpeng Liu, Junhui Zhao, Zhengyuan Wu, Huaicheng Li |
 | DOI | [10.1007/s10489-026-07560-z](https://doi.org/10.1007/s10489-026-07560-z) |
 | 本地原文版本 | arXiv:2609.32168 |
@@ -63,7 +69,7 @@ With the deep integration of 5G and IoT in urban rail transit, service trafic gr
 关键业务指标取决于论文权重、类别分布和采集组织。0.4–0.7 ms 延迟为作者原设置。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态

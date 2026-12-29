@@ -19,6 +19,7 @@ code: unknown
 relevance: high
 created: "2026-05-27"
 updated: "2026-11-20"
+paper_id: TP-00042
 ---
 
 # A prototypical alignment approach to unknown traffic classification using BERT

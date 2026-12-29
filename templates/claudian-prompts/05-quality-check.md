@@ -58,3 +58,7 @@ python3 scripts/research_capability_audit.py audit --all-fronts --write
 问题分为阻断性错误、重要质量问题和非阻断性建议。脚本只生成审计报告和审核队列，不自动修改论文笔记、Claims、Research-front、方法页或个人研究页。
 
 发布前运行 `validate --all-fronts`。结构通过后，由人工核实原文是否支持命题、可比性与独立性，再由维护者签审。
+
+## 8. 全库复查
+
+先只读执行 scripts/knowledge_index.py 与 scripts/research_capability_audit.py validate --all-fronts --strict。审查实验引用时对照 [[evidence-review-20261228]] 和 [[experiment-register]]，特别核对暂停项、表头、条件及同源反例。异常需定位到现行、历史或候选区，禁止自动签审。

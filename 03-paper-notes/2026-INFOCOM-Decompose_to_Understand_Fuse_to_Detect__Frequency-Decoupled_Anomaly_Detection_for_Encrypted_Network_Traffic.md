@@ -19,6 +19,7 @@ dataset: ["CIC-IoT2023", "DoHBrw2020", "ISCX-Tor2016"]
 code: "https://github.com/ikun0124/FreeUp"
 created: "2026-08-17"
 updated: "2026-08-17"
+paper_id: TP-00161
 ---
 
 # Decompose to Understand, Fuse to Detect: Frequency-Decoupled Anomaly Detection for Encrypted Network Traffic
@@ -334,8 +335,8 @@ AUROC (AUC)、Accuracy (ACC)、F1-Score (F1)（遵循 [11][14] 的惯例）。
 ### 9.1 相关概念
 
 - [[encrypted-traffic-analysis]]
-- [[anomaly-detection]]
-- [[malicious-traffic-detection]]
+- [[04-concepts/anomaly-detection]]
+- [[04-concepts/malicious-traffic-detection]]
 
 ### 9.2 相关方法
 
@@ -344,9 +345,9 @@ AUROC (AUC)、Accuracy (ACC)、F1-Score (F1)（遵循 [11][14] 的惯例）。
 
 ### 9.3 相关任务
 
-- [[anomaly-detection]]
+- [[06-tasks/anomaly-detection]]
 - [[encrypted-traffic-detection]]
-- [[malicious-traffic-detection]]
+- [[06-tasks/malicious-traffic-detection]]
 
 ### 9.4 可更新的综述页面
 

@@ -19,6 +19,7 @@ code: unknown
 relevance: medium
 created: "2026-09-29"
 updated: "2026-11-20"
+paper_id: TP-00273
 ---
 
 # PacketPatch: Practical generation and deployment of adversarial packets for byte-feature-based encrypted traffic classification
@@ -29,8 +30,8 @@ updated: "2026-11-20"
 | 原文标题 | PacketPatch: Practical generation and deployment of adversarial packets for byte-feature-based encrypted traffic classification |
 | 年份 | 2026 |
 | 会议/期刊 | JCS |
-| PDF | [[2026-JCS-PacketPatch__Practical_generation_and_deployment_of_adversarial_packets_for_byte-feature-based_encrypted_traffic_classification.pdf]] |
-| MinerU Markdown | [[2026-JCS-PacketPatch__Practical_generation_and_deployment_of_adversarial_packets_for_byte-feature-based_encrypted_traffic_classification.md]] |
+| PDF | [[00-inbox/PDFs/2026-JCS-PacketPatch__Practical_generation_and_deployment_of_adversarial_packets_for_byte-feature-based_encrypted_traffic_classification.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2026-JCS-PacketPatch__Practical_generation_and_deployment_of_adversarial_packets_for_byte-feature-based_encrypted_traffic_classification]] |
 | 作者 | Yuwei Xu, Yuanyuan Xu, Yunpeng Bai, Jiahui Chen, Kehui Song, Jie Cao, Qiao Xiang, Guang Cheng |
 | DOI | [10.1016/j.cose.2026.104987](https://doi.org/10.1016/j.cose.2026.104987) |
 
@@ -56,7 +57,7 @@ updated: "2026-11-20"
 可迁移性取决于接入假设、协议可用性与测试模型。复用时按正文报告的代价、成功率和兼容性分别核对。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态

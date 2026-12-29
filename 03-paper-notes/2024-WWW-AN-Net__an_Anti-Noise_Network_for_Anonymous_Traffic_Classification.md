@@ -27,6 +27,7 @@ internal_citation_count: 6
 citation_count_scope: "verified normalized-title matches in parsed References; lower bound"
 citation_count_verified: "2026-10-21"
 citation_update_source: "2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traffic_with_Factorized_Decisions"
+paper_id: TP-00023
 ---
 
 # AN-Net: an Anti-Noise Network for Anonymous Traffic Classification
@@ -587,7 +588,7 @@ AN-Net 的噪声鲁棒性设计与 MOTA 论文中通过噪声注入增强模型�
 
 | 编号 | 类型 | 证据内容 | 页码/位置 |
 |---|---|---|---|
-| E17 | 理论证明 | 高温自注意力使无关流权重 w_k' ≤ w_k（通过分解 S=||S||·Ŝ 并分析温度效应证明） | Appendix A, Eq.14-18 |
+| E17 | 理论证明 | 高温自注意力使无关流权重 w_k' ≤ w_k（通过分解 S=\|\|S\|\|·Ŝ 并分析温度效应证明） | Appendix A, Eq.14-18 |
 | E18 | 理论证明 | 当模型从某模态获得足够信息时（q_k→1），梯度 ∂L/∂z_i → 0，导致模型忽略从含噪声模态学习（Eq.24-27） | Appendix B |
 | E19 | 对比实验 | RE 融合使 Packet Size 模态（50% 噪声）准确率达 67.79%，而 Add 融合仅 35.11%，Concatenation 仅 21.48% | Table 6 |
 | E20 | 注意力可视化 | HT-SelfAttention 对无关流短期特征赋予极小权重（0.00 或 0.05），对目标流特征赋予较大权重（0.10-0.28），形成块状对角结构 | Figure 7 |

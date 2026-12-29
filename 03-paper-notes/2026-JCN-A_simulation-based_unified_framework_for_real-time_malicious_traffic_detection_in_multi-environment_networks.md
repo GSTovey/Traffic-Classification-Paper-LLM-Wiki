@@ -19,6 +19,7 @@ dataset: ["M-En (IoT23 + CICDDoS2019 融合)", "realistic M-En dataset"]
 code: "开源（GitHub: https://github.com/furqanrustam/M-En-PLS-and-RNN-LSTM-Ubuntu-Simulation，URL 在原文中字符缺失，为推断值）"
 created: "2026-08-17"
 updated: "2026-08-17"
+paper_id: TP-00162
 ---
 
 # A simulation-based unified framework for real-time malicious traffic detection in multi-environment networks
@@ -223,7 +224,7 @@ Accuracy、Precision、Recall、F1（宏平均）、AUC（ROC）、10-fold 均�
 ### 6.5 关键实验结果
 
 | 任务/数据集 | 指标 | 本文方法 | 最优对比方法 | 提升 | 说明 |
-|---|---|---|---|---:|---:|---:|---|
+|---|---|---|---|---|---|
 | 离线（PLS，无 TL） | ACC | LGBM 0.978 | KNN 0.977 | +0.001 | GNB 仅 0.762（Benign recall 0.34） |
 | 离线（CCA，无 TL） | ACC | LGBM 0.977 | RF 0.969 | +0.008 | GNB 0.729 |
 | 离线（PLS+TL） | ACC | LGBM 0.979 | LR 0.978 / GNB 0.978 | +0.001 | LGBM 错误预测仅 429/20000，FNR 0.086%、FPR 6.8% |

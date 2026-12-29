@@ -19,6 +19,7 @@ dataset: ["closed-world multi-tab (230K+, Alexa Top 100)", "open-world multi-tab
 code: unknown
 created: "2026-06-21"
 updated: "2026-06-21"
+paper_id: TP-00138
 ---
 
 # Toward Robust Multi-Tab Website Fingerprinting
@@ -34,8 +35,8 @@ updated: "2026-06-21"
 | 会议/期刊           | IEEE/ACM Transactions on Networking (TON) 2026                                                                                                                      |
 | DOI             | 10.1109/TON.2026.3666721                                                                                                                                            |
 | 前序会议版           | IEEE S&P 2023 [DOI: 10.1109/SP46215.2023.10179464]                                                                                                                  |
-| 研究方向            | [[website-fingerprinting]]、[[encrypted-traffic-analysis]]、多标签页攻击                                                                                                    |
-| 任务类型            | [[website-fingerprinting]]、多标签分类、开放世界识别、防御对抗                                                                                                                        |
+| 研究方向            | [[04-concepts/website-fingerprinting]]、[[encrypted-traffic-analysis]]、多标签页攻击                                                                                                    |
+| 任务类型            | [[06-tasks/website-fingerprinting]]、多标签分类、开放世界识别、防御对抗                                                                                                                        |
 | 方法关键词           | ARES 框架、Trans-WF 模型、多级流量聚合（packet-level + burst-level）、CNN 局部模式提取、多头 Top-m 自注意力机制、One-vs-All 多标签分类、Droppath 正则化                                                     |
 | 数据集             | 闭世界多标签页（230K+ 实例，Alexa Top 100）、开放世界多标签页（250K+）、四种防御数据集（Random / WTF-PAD / Front / RegulaTor，各 50K+）、动态设置（100K+）、不同重叠率（30K+）                                        |
 | 是否开源            | 否（论文提及 1500+ 行 PyTorch 代码但未公开链接）                                                                                                                                    |
@@ -198,7 +199,7 @@ $$
 |---|---|---|---|
 | 多标签页建模为多标签分类 | One-vs-All 框架，每网站独立预测存在概率 | 高 | 是（任何多实例识别任务） |
 | Trans-WF 模型 | CNN 局部模式 + 多头 Top-m 注意力 | 高 | 部分（Top-m 注意力通用） |
-| 多级流量聚合 | packet-level + burst-level 分段统计特征 | 中 | 是（[[traffic-classification]] 特征工程） |
+| 多级流量聚合 | packet-level + burst-level 分段统计特征 | 中 | 是（[[04-concepts/traffic-classification]] 特征工程） |
 | 参数共享 + 多头结构 | 单骨干 + N 线性头替代 N 独立分类器 | 中 | 是（大规模分类任务） |
 
 ### 5.3 适用场景
@@ -349,7 +350,7 @@ WTF-PAD 下平均 P@2 提升 112.74%，MAP@2 提升 89.73%。
 **高度可迁移的概念**：
 - **One-vs-All 多标签分类框架**：可迁移到任何需要识别多个同时存在目标的加密流量分析任务（如多应用识别）
 - **Top-m 注意力机制**：通用的噪声过滤注意力，可迁移到任何 Transformer 架构中对抗噪声输入
-- **多级流量聚合特征**：packet-level + burst-level 的分段统计特征可用于 [[traffic-classification]] 任务
+- **多级流量聚合特征**：packet-level + burst-level 的分段统计特征可用于 [[06-tasks/traffic-classification]] 任务
 
 **需注意**：
 - Trans-WF 的具体架构（CNN 块数、注意力头数等）需要针对新任务调优
@@ -359,7 +360,7 @@ WTF-PAD 下平均 P@2 提升 112.74%，MAP@2 提升 89.73%。
 
 1. **多标签页问题建模**：将多标签页 WF 转化为多标签分类的思路可推广到其他"多实例混合"场景（如多应用同时运行的流量分类）
 2. **Top-m 注意力**：噪声过滤的注意力机制对 [[encrypted-traffic-analysis]] 中的鲁棒性问题有通用价值
-3. **局部模式提取**：CNN 平移不变性在混淆流量中提取局部模式的思路，与 [[traffic-classification]] 中的分段特征工程方法论相通
+3. **局部模式提取**：CNN 平移不变性在混淆流量中提取局部模式的思路，与 [[04-concepts/traffic-classification]] 中的分段特征工程方法论相通
 4. **与 [[survey-website-fingerprinting]] 的关联**：ARES 是多标签页 WF 方向的重要进展，期刊版相比会议版 [1] 增加了参数共享、延迟分析、增量扩展等评估
 
 ---
@@ -383,9 +384,9 @@ WTF-PAD 下平均 P@2 提升 112.74%，MAP@2 提升 89.73%。
 
 ### 9.1 相关概念
 
-- [[website-fingerprinting]]
+- [[04-concepts/website-fingerprinting]]
 - [[encrypted-traffic-analysis]]
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 
 ### 9.2 相关方法
 
@@ -393,7 +394,7 @@ WTF-PAD 下平均 P@2 提升 112.74%，MAP@2 提升 89.73%。
 
 ### 9.3 相关任务
 
-- [[website-fingerprinting]] — 多标签页变体
+- [[06-tasks/website-fingerprinting]] — 多标签页变体
 - 多标签分类
 - 鲁棒性攻击与防御对抗
 

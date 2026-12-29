@@ -30,6 +30,7 @@ citation_impact: 1.2
 composite_weight: 0.546
 citation_count_scope: "verified DOI or normalized complete titles in vault References; lower bound"
 citation_count_verified: "2026-11-18"
+paper_id: TP-00112
 ---
 
 # A Two-Phase Approach to Fast and Accurate Classification of Encrypted Traffic
@@ -354,7 +355,7 @@ TaTic包含两个模块：训练模块和分类模块。训练模块构建easy f
 ### 9.1 相关概念
 
 - [[encrypted-traffic-analysis]]
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 
 ### 9.2 相关方法
 
@@ -363,7 +364,7 @@ TaTic包含两个模块：训练模块和分类模块。训练模块构建easy f
 ### 9.3 相关任务
 
 - [[encrypted-traffic-analysis]]
-- [[traffic-classification]]
+- [[06-tasks/traffic-classification]]
 
 ### 9.4 可更新的综述页面
 

@@ -2,10 +2,14 @@
 type: dashboard
 purpose: project-quick-reference
 created: "2026-05-27"
-updated: "2026-12-07"
+updated: "2026-12-28"
 ---
 
 # Traffic_Papers 项目全景速览
+
+[[signoff-20261228|2026-12-28 最终签审]] · [[deep-semantic-review|2026-12-29 深读笔记复核]]。旧数量与待审记录按当时版本保留。
+
+[[00-dashboard/research-workbench|研究工作台]] · [[09-claims/evidence-review-20261228|命题复核与停用项]] · [[00-dashboard/iteration-20261228|全库迭代验收]]
 
 > **用途**：任何智能体（Claude / Claudian / 其他 LLM）在首次接触本知识库时，阅读本文档即可在 2 分钟内完成上下文对齐。避免重复探索、遗漏关键信息。
 
@@ -54,7 +58,8 @@ Traffic_Papers 是一个基于 Obsidian 的**网络流量安全研究论文知�
 | `08-comparisons/` | 对比表（含开源注册表） | 5 个 | 横向比较、代码追踪 |
 | `09-claims/` | 命题与跨论文关系 | 2 个现行入口，另有历史档案、迁移清单和审核稿 | 追溯依据与适用条件 |
 | `10-outputs/` | 草稿、报告、复现笔记、关键图 | 7 个子目录 | 写作产出 |
-| `00-dashboard/` | 导航、队列、地图、日志 | 8 个文件 | 项目状态总览 |
+| `00-dashboard/` | 导航、队列、地图、日志 | 见首页 | 项目状态总览 |
+| 12–16 | 前沿、数据集、协议、特征与问题 | 13 + 10 + 8 + 9 + 6 | [[research-workbench\|从问题进入]] |
 
 ---
 
@@ -62,12 +67,12 @@ Traffic_Papers 是一个基于 Obsidian 的**网络流量安全研究论文知�
 
 | 方向 | 相关页面 | 核心论文数 |
 |------|----------|-----------|
-| 加密流量分析与分类 | [[encrypted-traffic-analysis]], [[traffic-classification]] | 15+ |
+| 加密流量分析与分类 | [[encrypted-traffic-analysis]], [[04-concepts/traffic-classification]] | 15+ |
 | 流量表征学习与基础模型 | [[traffic-representation-learning]], [[traffic-foundation-model]] | 10+ |
-| 网站指纹（攻防） | [[website-fingerprinting]] | 8+ |
-| 恶意/异常流量检测 | [[malicious-traffic-detection]], [[anomaly-detection]] | 8+ |
+| 网站指纹（攻防） | [[04-concepts/website-fingerprinting]] | 8+ |
+| 恶意/异常流量检测 | [[04-concepts/malicious-traffic-detection]], [[04-concepts/anomaly-detection]] | 8+ |
 | 少样本/开放集学习 | [[few-shot-traffic-learning]] | 5+ |
-| 隧道检测与匿名通信 | [[tunnel-detection]] | 5+ |
+| 隧道检测与匿名通信 | [[04-concepts/tunnel-detection]] | 5+ |
 | 应用指纹识别 | [[app-fingerprinting]] | 3+ |
 
 ---

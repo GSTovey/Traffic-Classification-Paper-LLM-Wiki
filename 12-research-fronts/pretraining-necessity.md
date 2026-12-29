@@ -148,11 +148,19 @@ related_methods:
 | 2025 | [[03-paper-notes/2025-arXiv-Versatile_yet_Efficient_Network_Traffic_Analysis__Offloading_Network_Foundation_Model_to_SmartNIC\|Nepco]] | 相邻机制 | 隔离预训练来源及时间；资源约束为同类模型的附加测试条件 | §V-A–C 表 II、IV | EV-20261118-NEPCO-COST · pending_review |
 <!-- evidence-governance:archive:end -->
 
-## 2026-12-07　待审核证据
+## 2026-12-07　入库证据（12 月 28 日已核验）
 
 AURORA-ETC 报告共享表示下的适配比较，6Falcon 比较固定数据来源下的标签效率。独立数据上的初始化收益仍需同骨干和预算反事实。
 
 | 论文 | 证据与适用范围 | 状态 |
 | --- | --- | --- |
-| [[03-paper-notes/2026-TDSC-AURORA-ETC__Lifelong_Encrypted_Traffic_Classification_Through_Self-Supervised_Pretraining_and_AutoML-Guided_Adaptation\|AURORA-ETC]] | `EV-20261207-0702` · 在 AURORA-ETC Table III 的共享表征纵向对照中，ISCX-VPN 和 ISCX-Tor 于 W24 的 macro-F1 分别为 93.8% 和 89.5%。 | pending_review |
-| [[03-paper-notes/2026-TIFS-IPv6_Address_Correlation_Attacks_on_Encrypted_Traffic_via_Self-Supervised_Contrastive_Learning\|6Falcon]] | `EV-20261207-0714` · 6Falcon 在 D1 取 100 个标注 IPv6 地址适配、D5 测试时报告地址对 Recall 0.9134、F1 0.9201，真值依赖既有可标注子集。 | pending_review |
+| [[03-paper-notes/2026-TDSC-AURORA-ETC__Lifelong_Encrypted_Traffic_Classification_Through_Self-Supervised_Pretraining_and_AutoML-Guided_Adaptation\|AURORA-ETC]] | `EV-20261207-0702` · 在 AURORA-ETC Table III 的共享表征纵向对照中，ISCX-VPN 和 ISCX-Tor 于 W24 的 macro-F1 分别为 93.8% 和 89.5%。 | verified |
+| [[03-paper-notes/2026-TIFS-IPv6_Address_Correlation_Attacks_on_Encrypted_Traffic_via_Self-Supervised_Contrastive_Learning\|6Falcon]] | `EV-20261207-0714` · 6Falcon 在 D1 取 100 个标注 IPv6 地址适配、D5 测试时报告地址对 Recall 0.9134、F1 0.9201，真值依赖既有可标注子集。 | verified |
+
+## 关联研究问题与对照
+
+[[14-evaluation-protocols/matched-ablation|消融实验的可归因范围]] · [[14-evaluation-protocols/target-access|跨域时允许使用哪些信息]] · [[00-dashboard/research-workbench|研究工作台]]
+
+## 2026-12-28　签审后的对照
+
+CLM-0801 和 CLM-0806 分开训练状态和字段扰动。 [[experiment-register|原文与条件]]

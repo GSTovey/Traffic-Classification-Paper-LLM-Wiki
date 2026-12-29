@@ -1,4 +1,5 @@
 ---
+paper_id: TP-00368
 type: paper
 title_original: 'FlowETC: Behavioral Modeling and Adaptive Decision for Encrypted Traffic Classification'
 title_cn: FlowETC：面向加密流量分类的行为建模与自适应决策
@@ -9,7 +10,7 @@ authors:
 - Dongfang Hu
 - Jian Li
 - Kaiping Xue
-year: 2026
+year: 2027
 venue: TON
 doi: 10.1109/ton.2026.3757888
 url: https://doi.org/10.1109/ton.2026.3757888
@@ -32,6 +33,13 @@ source_access: open-pdf
 extraction_scope: full
 created: '2026-12-07'
 updated: '2026-12-08'
+citation_status: "published"
+publication_checked: "2026-12-28"
+publication_title: "FlowETC: Behavioral Modeling and Adaptive Decision for Encrypted Traffic Classification"
+publication_container: "IEEE Transactions on Networking"
+volume: "35"
+pages: "25-42"
+citation_key: "huang2026flowetc"
 ---
 
 # FlowETC: Behavioral Modeling and Adaptive Decision for Encrypted Traffic Classification
@@ -156,12 +164,12 @@ Table VII 的完整、去 PSD、去 FR 是特征消融。§V-C Fig. 6 另调测�
 
 ## 10. 证据记录
 
-| 作者报告 | 实验条件 | 原文位置 | 候选 ID |
+| 作者报告 | 实验条件 | 原文位置 | 证据 ID |
 | --- | --- | --- | --- |
 | 0.9242 | Appsniffer，Table V | PDF 第 12 页，§V-D，Table V | EV-20261207-0701 |
 | 完整 0.9242 | 同任务特征消融 | PDF 第 15 页，Table VII | EV-20261207-0701 |
 
-[[09-claims/proposition-index]] 的 `CLM-0701` 待签审。
+[[09-claims/proposition-index]] 的 `CLM-0701` 已于 2026-12-28 按原文条件签审。[[signoff-20261228|核验依据]]。
 
 ## 11. 原始资料链接
 

@@ -1,4 +1,5 @@
 ---
+paper_id: TP-00369
 type: paper
 title_original: Learning Invariant Website Fingerprints Across Heterogeneous Encrypted Proxy Environments
 title_cn: 学习异构加密代理环境之间的不变网站指纹
@@ -155,11 +156,11 @@ CAWF 面向加密代理的流上下文，ERF、BRF 是文内按输入组合的�
 
 ## 10. 证据记录
 
-| 作者报告 | 实验条件 | 原文位置 | 候选 ID |
+| 作者报告 | 实验条件 | 原文位置 | 证据 ID |
 | --- | --- | --- | --- |
 | 0.783 | 目标未知、按环境留一 | PDF 第 13 页，§V-D，Table VI | EV-20261207-0705 |
 
-[[09-claims/proposition-index]] 的 `CLM-0705` 待签审。
+[[09-claims/proposition-index]] 的 `CLM-0705` 已于 2026-12-28 按原文条件签审。[[signoff-20261228|核验依据]]。
 
 ## 11. 原始资料链接
 

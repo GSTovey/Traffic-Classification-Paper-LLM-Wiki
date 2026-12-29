@@ -19,6 +19,7 @@ code: unknown
 relevance: medium
 created: "2026-09-29"
 updated: "2026-11-20"
+paper_id: TP-00285
 ---
 
 # RoFiRe: Robust Website Fingerprinting on Real-World Tor Traffic via Improved Augmentation and Normalization
@@ -29,8 +30,8 @@ updated: "2026-11-20"
 | 原文标题 | RoFiRe: Robust Website Fingerprinting on Real-World Tor Traffic via Improved Augmentation and Normalization |
 | 年份 | 2026 |
 | 会议/期刊 | WWW |
-| PDF | [[2026-WWW-RoFiRe__Robust_Website_Fingerprinting_on_Real-World_Tor_Traffic_via_Improved_Augmentation_and_Normalization.pdf]] |
-| MinerU Markdown | [[2026-WWW-RoFiRe__Robust_Website_Fingerprinting_on_Real-World_Tor_Traffic_via_Improved_Augmentation_and_Normalization.md]] |
+| PDF | [[00-inbox/PDFs/2026-WWW-RoFiRe__Robust_Website_Fingerprinting_on_Real-World_Tor_Traffic_via_Improved_Augmentation_and_Normalization.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2026-WWW-RoFiRe__Robust_Website_Fingerprinting_on_Real-World_Tor_Traffic_via_Improved_Augmentation_and_Normalization]] |
 | 作者 | Haeseung Jeon, Sujin Kim, Nate Mathews, Hosung Kang, Se Eun Oh |
 | DOI | [10.1145/3774904.3792592](https://doi.org/10.1145/3774904.3792592) |
 
@@ -56,7 +57,7 @@ updated: "2026-11-20"
 GTT23 来自出口侧。实际入口可见性和另一份真实采集语料的表现须单独检验。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态
@@ -179,3 +180,58 @@ dataset: []
 - 当前分析等级：L2→深度补充；所有未被正文片段直接支持的判断均保留为待核验。
 
 ```
+
+## 2026-12-29　动机与叙事复核
+
+### 3.4 问题发现路径（原文复核）
+
+| 阶段 | 内容 | 证据来源 |
+| --- | --- | --- |
+| 现象观察 | 真实访问和自动访问的类内离散程度不同。 | 原文问题背景，[[00-inbox/PDFs/2026-WWW-RoFiRe__Robust_Website_Fingerprinting_on_Real-World_Tor_Traffic_via_Improved_Augmentation_and_Normalization.pdf#page=1\|PDF 1]] |
+| 痛点提炼 | 增强也会增加训练实例数量。 | 分析推断 |
+| 问题转化 | 分开考察窗口变换与归一化。 | 据表 2–4，参见第 4 页重构 |
+| 文献定位 | 分布图不能代替独立测试，须分开查看时间划分与样本量。 | 分析推断，范围限本研究 |
+
+### 3.5 科学假设形成（原文复核）
+
+| 假设 | 具体内容 | 推导依据 | 验证方式 |
+| --- | --- | --- | --- |
+| 可检验解释 | 若改善来自长度稳健性，等样本预算下应仍有收益。 | 增强也会增加训练实例数量（分析推断） | 分开考察窗口变换与归一化 |
+
+| 假设 | 支撑范围 | 关键证据 | 位置 |
+| --- | --- | --- | --- |
+| 上述解释 | 分布图不能代替独立测试，须分开查看时间划分与样本量。 | 第 4 页使用类内外离散指标，第 7 页报告不同设置的任务表现。 | [[00-inbox/PDFs/2026-WWW-RoFiRe__Robust_Website_Fingerprinting_on_Real-World_Tor_Traffic_via_Improved_Augmentation_and_Normalization.pdf#page=7\|PDF 7]] 表 2–4，参见第 4 页 |
+
+### 13 写作叙事与故事线分析（原文复核）
+
+#### 13.1 论文主线故事线
+
+真实访问和自动访问的类内离散程度不同。增强也会增加训练实例数量。作者的转折在于分开考察窗口变换与归一化。以下按论证功能归纳，属于分析推断。
+
+#### 13.2 章节叙事功能
+
+| 章节 | 叙事功能 | 承担的角色 | 关键转折点 |
+| --- | --- | --- | --- |
+| 开篇 | 确定问题范围 | 现象驱动 | 真实访问和自动访问的类内离散程度不同 |
+| 方法与论证 | 建立判断标准 | 填补型 | 分开考察窗口变换与归一化 |
+| 结果与讨论 | 界定可引用范围 | 检查外推 | 分布图不能代替独立测试，须分开查看时间划分与样本量 |
+
+#### 13.3 Gap 展开方式
+
+| 缺口 | 具体内容 | 论证方式 | 位置 |
+| --- | --- | --- | --- |
+| 现象驱动 | 增强也会增加训练实例数量 | 从问题条件定位比较对象 | [[00-inbox/PDFs/2026-WWW-RoFiRe__Robust_Website_Fingerprinting_on_Real-World_Tor_Traffic_via_Improved_Augmentation_and_Normalization.pdf#page=1\|PDF 1]]，分析推断 |
+
+#### 13.4 实验叙事方式
+
+| 实验环节 | 叙事功能 | 与主线的关系 |
+| --- | --- | --- |
+| [[00-inbox/PDFs/2026-WWW-RoFiRe__Robust_Website_Fingerprinting_on_Real-World_Tor_Traffic_via_Improved_Augmentation_and_Normalization.pdf#page=7\|PDF 7]] 表 2–4，参见第 4 页 | 原文观察 | 第 4 页使用类内外离散指标，第 7 页报告不同设置的任务表现。 |
+
+#### 13.5 写作风格与可迁移写法
+
+| 维度 | 本文做法 | 可迁移的写作模式 |
+| --- | --- | --- |
+| 证据组织 | 表 2–4，参见第 4 页 | 先说明真实分布为何困难，再把每项变换与相应消融配对。 |
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

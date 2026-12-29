@@ -19,6 +19,7 @@ code: "https://github.com/SpliDT-Decision-Trees/SpliDT-Artifact-NSDI26"
 relevance: high
 created: "2026-09-29"
 updated: "2026-10-10"
+paper_id: TP-00351
 ---
 
 # THE ADVANCED COMPUTING SYSTEMS ASSOCIATION
@@ -29,8 +30,8 @@ updated: "2026-10-10"
 | 原文标题 | THE ADVANCED COMPUTING SYSTEMS ASSOCIATION |
 | 年份 | 2026 |
 | 会议/期刊 | NSDI |
-| PDF | [[2026-NSDI-SPLIDT__Partitioned_Decision_Trees_for_Scalable_Stateful_Inference_at_Line_Rate.pdf]] |
-| MinerU Markdown | [[2026-NSDI-SPLIDT__Partitioned_Decision_Trees_for_Scalable_Stateful_Inference_at_Line_Rate.md]] |
+| PDF | [[00-inbox/PDFs/2026-NSDI-SPLIDT__Partitioned_Decision_Trees_for_Scalable_Stateful_Inference_at_Line_Rate.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2026-NSDI-SPLIDT__Partitioned_Decision_Trees_for_Scalable_Stateful_Inference_at_Line_Rate]] |
 
 ## 1. 一句话总结
 > 基于 MinerU 提取结果的待深读论文记录；具体贡献需结合全文核验。
@@ -53,7 +54,7 @@ Machine learning (ML) is increasingly being deployed in programmable data planes
 - 先核验数据来源、代码状态、划分和指标，再决定复现等级。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态
@@ -119,8 +120,8 @@ SPLIDT以分区决策树将有状态特征推理映射到可编程交换机，�
 
 评估在七个真实网络安全/流量数据集 D1–D7 上进行：CIC-IoMT2024、CIC-IoT2023-a、ISCX-VPN2016、CampusTraffic、CIC-IDS2017、CIC-IDS2018、UNSW-NB15；基线为 Leo 和 NetBeacon。测试床是两台 64 核服务器、Wedge 100-32X Tofino1（6.4 Mbit TCAM/12 stages），MoonGen 生成流量；另用 Webserver/Hadoop 两种数据中心负载测回流。
 
-| 结果 | 证据 |
-|---|---|
+| 指标或场景 | 结果 | 证据 |
+|---|---|---|
 | 端到端 Pareto | 七个数据集均形成比 Leo/NetBeacon 更高的 F1–流数前沿 | §5.2, Fig. 6, Table 3 |
 | 特征扩展 | 在 128-bit 寄存器预算中最多支持 30 个不同 32-bit 特征 | §5.2, Fig. 12 |
 | 反馈与时延 | recirculation 保持在 100 Gbps resubmission buffer 内；TTD 与两基线相当，D3 F1 比 NetBeacon/Leo 高 9%/16% | §5.2–5.3, Fig. 8/11 |
@@ -139,3 +140,58 @@ SPLIDT 假设可信数据中心：交换机安全、包头不被对手伪造、�
 
 - 本笔记前部的自动入库、摘要级或待核验段落是入库时的历史快照，按规范保留以避免删除原始记录。
 - 本次新增的深度分析段落、证据记录和局限说明优先；历史段落中的“待深读/待核验”状态不代表当前分析尚未完成。
+
+## 2026-12-29　动机与叙事复核
+
+### 3.4 问题发现路径（原文复核）
+
+| 阶段 | 内容 | 证据来源 |
+| --- | --- | --- |
+| 现象观察 | 交换机推理既要保存活跃流状态，又要支持足够的特征。 | 原文问题背景，[[00-inbox/PDFs/2026-NSDI-SPLIDT__Partitioned_Decision_Trees_for_Scalable_Stateful_Inference_at_Line_Rate.pdf#page=2\|PDF 2]] |
+| 痛点提炼 | 单独提高准确率可能压缩并发容量。 | 分析推断 |
+| 问题转化 | 按相同流容量比较 F1 前沿。 | 据图 6、表 3 与第 13 页图 12重构 |
+| 文献定位 | 前沿优势不代表每种工作负载或每个单点都更好。 | 分析推断，范围限本研究 |
+
+### 3.5 科学假设形成（原文复核）
+
+| 假设 | 具体内容 | 推导依据 | 验证方式 |
+| --- | --- | --- | --- |
+| 可检验解释 | 给定寄存器与表项预算后，分区决策应改善精度和容量的可达组合。 | 单独提高准确率可能压缩并发容量（分析推断） | 按相同流容量比较 F1 前沿 |
+
+| 假设 | 支撑范围 | 关键证据 | 位置 |
+| --- | --- | --- | --- |
+| 上述解释 | 前沿优势不代表每种工作负载或每个单点都更好。 | 图 6 以可容纳流数为横轴，表 3 列设备预算，图 12 改变寄存器规模。 | [[00-inbox/PDFs/2026-NSDI-SPLIDT__Partitioned_Decision_Trees_for_Scalable_Stateful_Inference_at_Line_Rate.pdf#page=10\|PDF 10]] 图 6、表 3 与第 13 页图 12 |
+
+### 13 写作叙事与故事线分析（原文复核）
+
+#### 13.1 论文主线故事线
+
+交换机推理既要保存活跃流状态，又要支持足够的特征。单独提高准确率可能压缩并发容量。作者的转折在于按相同流容量比较 F1 前沿。以下按论证功能归纳，属于分析推断。
+
+#### 13.2 章节叙事功能
+
+| 章节 | 叙事功能 | 承担的角色 | 关键转折点 |
+| --- | --- | --- | --- |
+| 开篇 | 确定问题范围 | 需求驱动 | 交换机推理既要保存活跃流状态，又要支持足够的特征 |
+| 方法与论证 | 建立判断标准 | 工程型 | 按相同流容量比较 F1 前沿 |
+| 结果与讨论 | 界定可引用范围 | 检查外推 | 前沿优势不代表每种工作负载或每个单点都更好 |
+
+#### 13.3 Gap 展开方式
+
+| 缺口 | 具体内容 | 论证方式 | 位置 |
+| --- | --- | --- | --- |
+| 需求驱动 | 单独提高准确率可能压缩并发容量 | 从问题条件定位比较对象 | [[00-inbox/PDFs/2026-NSDI-SPLIDT__Partitioned_Decision_Trees_for_Scalable_Stateful_Inference_at_Line_Rate.pdf#page=2\|PDF 2]]，分析推断 |
+
+#### 13.4 实验叙事方式
+
+| 实验环节 | 叙事功能 | 与主线的关系 |
+| --- | --- | --- |
+| [[00-inbox/PDFs/2026-NSDI-SPLIDT__Partitioned_Decision_Trees_for_Scalable_Stateful_Inference_at_Line_Rate.pdf#page=10\|PDF 10]] 图 6、表 3 与第 13 页图 12 | 原文观察 | 图 6 以可容纳流数为横轴，表 3 列设备预算，图 12 改变寄存器规模。 |
+
+#### 13.5 写作风格与可迁移写法
+
+| 维度 | 本文做法 | 可迁移的写作模式 |
+| --- | --- | --- |
+| 证据组织 | 图 6、表 3 与第 13 页图 12 | 原 §8.6 的部署叙事以资源约束为前提，避免把不同容量上的最高分并列。 |
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

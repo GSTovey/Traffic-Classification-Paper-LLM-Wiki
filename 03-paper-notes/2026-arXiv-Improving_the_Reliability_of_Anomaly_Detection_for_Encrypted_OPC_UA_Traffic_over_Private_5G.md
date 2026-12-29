@@ -6,7 +6,7 @@ authors: ["Song Son Ha", "Florian Foerster", "Henry Beuster", "Tim Kittel", "Dom
 year: 2026
 venue: arXiv
 doi: "10.48550/arXiv.2609.29745"
-url: "https://arxiv.org/abs/2609.29745"
+url: "https://arxiv.org/abs/2609.29745v1"
 pdf: "00-inbox/PDFs/2026-arXiv-Improving_the_Reliability_of_Anomaly_Detection_for_Encrypted_OPC_UA_Traffic_over_Private_5G.pdf"
 mineru_md: "02-parsed-markdown/2026-arXiv-Improving_the_Reliability_of_Anomaly_Detection_for_Encrypted_OPC_UA_Traffic_over_Private_5G.md"
 status: processed
@@ -18,7 +18,14 @@ dataset: ["作者工业私有 5G 试验床"]
 code: unknown
 relevance: medium
 created: "2026-09-29"
-updated: "2026-11-20"
+updated: "2026-12-28"
+citation_status: "preprint"
+citation_key: "unknown2026improving"
+publication_checked: "2026-12-28"
+archived_preprint_url: "https://arxiv.org/abs/2609.29745v1"
+accepted_at: "IEEE CPSCom 2026"
+acceptance_source: "https://arxiv.org/abs/2609.29745"
+paper_id: TP-00295
 ---
 
 # Improving the Reliability of Anomaly Detection for Encrypted OPC UA Traffic over Private 5G
@@ -29,8 +36,8 @@ updated: "2026-11-20"
 | 原文标题 | Improving the Reliability of Anomaly Detection for Encrypted OPC UA Traffic over Private 5G |
 | 年份 | 2026 |
 | 会议/期刊 | arXiv |
-| PDF | [[2026-arXiv-Improving_the_Reliability_of_Anomaly_Detection_for_Encrypted_OPC_UA_Traffic_over_Private_5G.pdf]] |
-| MinerU Markdown | [[2026-arXiv-Improving_the_Reliability_of_Anomaly_Detection_for_Encrypted_OPC_UA_Traffic_over_Private_5G.md]] |
+| PDF | [[00-inbox/PDFs/2026-arXiv-Improving_the_Reliability_of_Anomaly_Detection_for_Encrypted_OPC_UA_Traffic_over_Private_5G.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2026-arXiv-Improving_the_Reliability_of_Anomaly_Detection_for_Encrypted_OPC_UA_Traffic_over_Private_5G]] |
 | 作者 | Song Son Ha, Florian Foerster, Henry Beuster, Tim Kittel, Dominik Merli, Gerd Scholl |
 | DOI | [10.48550/arXiv.2609.29745](https://doi.org/10.48550/arXiv.2609.29745) |
 
@@ -56,7 +63,7 @@ Open Platform Communications Unified Architecture (OPC UA) is increasingly deplo
 一套试验床、四类连接变化及四类攻击。验证集的召回限制在测试集上需要重新检查。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态
@@ -127,3 +134,7 @@ Keywords: OPC UA, Encrypted Traffic Analysis, Anomaly Detection, Private 5G, Con
 
 
 ```
+
+## 2026-12-28　录用信息
+
+[作者更新的 arXiv 记录](https://arxiv.org/abs/2609.29745)注明已获 IEEE CPSCom 2026 录用。当前引文对应[归档稿](https://arxiv.org/abs/2609.29745v1)，本次未查到同作的正式论文集题录。

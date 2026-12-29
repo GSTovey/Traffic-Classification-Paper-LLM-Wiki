@@ -19,6 +19,7 @@ code: "https://github.com/tls-attacker/TLS-Attacker"
 relevance: low
 created: "2026-09-19"
 updated: "2026-10-10"
+paper_id: TP-00227
 ---
 
 ## 0. 论文基础信息
@@ -296,3 +297,20 @@ QUIC-Attacker 把 TLS-Attacker 的"可编程畸形注入"范式搬到 QUIC 帧�
 3. **漏洞级别**：握手或帧处理偏差不自动等于远程可利用；作者对 XQUIC 做了浏览器/HTTP/3 PoC，对多数 DoS 做了崩溃观察与人工复核。
 4. **复现依赖**：需要 QUIC-Docker-Library、TLS-Attacker/QUIC-Attacker artifact、固定版本容器、RFC 9000 约束判定和完整密码状态；不同版本结果不可直接替换。
 5. **披露状态**：XQUIC、Neqo 已修复其安全漏洞；quicly/Kwik 修复 P2 偏差；LSQUIC 截至投稿未给出 S 类缓解；这反映投稿时点，不代表当前版本状态。
+
+## 2026-12-29　动机与叙事复核
+
+原有分析沿用 [[#3.5 科学假设形成|3.5 科学假设形成]] · [[#13. 写作叙事与故事线分析|13. 写作叙事与故事线分析]]。
+
+**复核边界**　观测差异本身不足以证明实现存在缺陷。
+
+### 3.4 问题发现路径（原文复核）
+
+| 阶段 | 内容 | 证据来源 |
+| --- | --- | --- |
+| 现象观察 | 局部格式合规与跨消息行为一致是不同要求。 | 原文问题背景，[[00-inbox/PDFs/2026-USENIX-Breaking_the_Boundaries__Analyzing_QUIC_Frame-Packet_Interactions_With_QUIC-Attacker.pdf#page=2\|PDF 2]] |
+| 痛点提炼 | 差异可能来自规范允许的实现选择。 | 分析推断 |
+| 问题转化 | 分别记录规范要求、测试覆盖和观测结果。 | 据表 3 与相邻测试说明重构 |
+| 文献定位 | 观测差异本身不足以证明实现存在缺陷。 | 分析推断，范围限本研究 |
+
+[[00-inbox/PDFs/2026-USENIX-Breaking_the_Boundaries__Analyzing_QUIC_Frame-Packet_Interactions_With_QUIC-Attacker.pdf#page=11|PDF 11]] 表 3 与相邻测试说明 · [[00-dashboard/deep-semantic-review|本轮语义复核索引]]

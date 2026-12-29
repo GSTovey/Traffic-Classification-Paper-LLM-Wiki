@@ -139,3 +139,11 @@ related_methods:
 ## 2026-12-08　融合相关候选证据
 
 [[03-paper-notes/2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffic_Classification|FlowETC]] Table VII 提供同源派生视图的增量证据。去 PSD 或 FR 的 F1 分别为 0.9150、0.9196，完整值为 0.9242（`EV-20261207-0701`，`pending_review`）。结合 MM4flow 的单视图对照，可以提出同一字段和同一训练预算下的融合顺序比较。现有 CLM-0403 对跨环境的早晚融合排序仍为证据不足。细化候选见 [[09-claims/contradictions#2026-12-08　跨论文融合复核|七组跨论文融合关系]]。
+
+## 关联研究问题与对照
+
+[[14-evaluation-protocols/matched-ablation|消融实验的可归因范围]] · [[16-research-problems/feature-invariance|重组到交互单元能否缓解分段变化？]] · [[00-dashboard/research-workbench|研究工作台]]
+
+## 2026-12-28　签审后的对照
+
+CLM-0802 的全称结论已排除。按 CLM-0401 区分两个任务的单视图方向，不能归因于融合时机。 [[experiment-register|原文与条件]]

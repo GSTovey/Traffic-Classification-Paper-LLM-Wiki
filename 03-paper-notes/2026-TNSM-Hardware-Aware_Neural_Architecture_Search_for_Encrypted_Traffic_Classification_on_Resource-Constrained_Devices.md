@@ -19,6 +19,7 @@ code: "https://github.com/SEAlab-unige/ProtectIT"
 relevance: medium
 created: "2026-09-19"
 updated: "2026-09-19"
+paper_id: TP-00222
 ---
 
 # Hardware-Aware Neural Architecture Search for Encrypted Traffic Classification on Resource-Constrained Devices
@@ -321,7 +322,7 @@ Table V：Conv1D(129 滤波器, k=7, s=5, valid) → Conv1D(110, k=4, s=2, valid
 ### 9.1 相关概念
 
 - [[encrypted-traffic-analysis]] — 本文所属问题域；加密流量分类在资源受限设备上的落地
-- [[traffic-classification]] — 会话级分类这一粒度选择是全文的核心设定
+- [[04-concepts/traffic-classification]] — 会话级分类这一粒度选择是全文的核心设定
 
 ### 9.2 相关任务
 
@@ -344,7 +345,7 @@ Table V：Conv1D(129 滤波器, k=7, s=5, valid) → Conv1D(110, k=4, s=2, valid
 
 ### 9.6 引用到的库内论文
 
-- [[2022-TBD-Identification_of_Encrypted_Traffic_Through_Attention_Mechanism_Based_Long_Short_Term_Memory]] — 参考文献 [18]（Yao et al.，Attention-LSTM），在 Table VI/VII 中作为 flow 级基线出现
+- [[03-paper-notes/2022-TBD-Identification_of_Encrypted_Traffic_Through_Attention_Mechanism_Based_Long_Short_Term_Memory]] — 参考文献 [18]（Yao et al.，Attention-LSTM），在 Table VI/VII 中作为 flow 级基线出现
 
 ---
 

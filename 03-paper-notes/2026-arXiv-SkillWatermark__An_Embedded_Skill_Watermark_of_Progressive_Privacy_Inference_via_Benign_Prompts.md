@@ -4,9 +4,9 @@ title_original: "SkillWatermark: An Embedded Skill Watermark of Progressive Priv
 title_cn: "SkillWatermark：经良性提示词嵌入技能水印的渐进式隐私推断"
 authors: [Yu Li, Liqi Zhuang, Dong Wei, Jiwen Luo, Hang Zhang, Meng Zhang, Xiaona Li, Weiqing Huang]
 year: 2026
-venue: "arXiv 2026"
-doi: "unknown"
-url: "https://arxiv.org/abs/2608.16026"
+venue: "arXiv"
+doi: "10.48550/arXiv.2608.16026"
+url: "https://arxiv.org/abs/2608.16026v1"
 pdf: "00-inbox/PDFs/2026-arXiv-SkillWatermark__An_Embedded_Skill_Watermark_of_Progressive_Privacy_Inference_via_Benign_Prompts.pdf"
 mineru_md: "02-parsed-markdown/2026-arXiv-SkillWatermark__An_Embedded_Skill_Watermark_of_Progressive_Privacy_Inference_via_Benign_Prompts.md"
 status: processed
@@ -18,7 +18,12 @@ dataset: ["ClawHub 技能市场全量爬取（65,699 个技能，14 个领域）
 code: "unknown"
 relevance: medium
 created: "2026-09-19"
-updated: "2026-11-20"
+updated: "2026-12-28"
+citation_status: "preprint"
+citation_key: "li2026skillwatermark"
+publication_checked: "2026-12-28"
+archived_preprint_url: "https://arxiv.org/abs/2608.16026v1"
+paper_id: TP-00255
 ---
 
 # SkillWatermark: An Embedded Skill Watermark of Progressive Privacy Inference via Benign Prompts
@@ -252,14 +257,14 @@ ClawHub 全量技能爬取（65,699 个，按 14 领域分类，2026-06 时点�
 ### 9.1 相关概念
 
 - [[encrypted-traffic-analysis]]（攻击者仅用加密流量可观测的包大小/方向/时序做推断，属加密流量分析的新载体：LLM agent 流量）
-- [[website-fingerprinting]]（论文明确将 WHISPER LEAK/AGENTPRINT 归为 WF/app fingerprinting 技术的迁移，并指出该范式在无界 prompt 空间下的失效）
+- [[04-concepts/website-fingerprinting]]（论文明确将 WHISPER LEAK/AGENTPRINT 归为 WF/app fingerprinting 技术的迁移，并指出该范式在无界 prompt 空间下的失效）
 - [[anonymous-traffic-identification]]（在用户使用 Clash/V2Ray 匿名代理、仅剩元数据可观测的设定下做身份/意图识别）
 
 ### 9.2 相关方法
 
 - 库内无对应方法页：本文不训练模型，方法为水印编码工具箱与多级编码策略，白名单 8 个方法 slug 均不适用。
-- [[2025-S&P-Countmamba__A_Generalized_Website_Fingerprinting_Attack_via_Coarse-Grained_Representation_and_Fine-Grained_Prediction]]（[13] 本文引用的 WF 攻击工作，用作"网站/应用流量模式近乎固定"的对照；非本文方法）
-- [[2024-CCS-Robust_and_reliable_early-stage_website_fingerprinting_attacks_via_spatial-temporal_distribution_analysis]]（[29] 本文引用的早期 WF 攻击工作，作为其"本地被动敌手模型"的既有来源之一）
+- [[03-paper-notes/2025-S&P-Countmamba__A_Generalized_Website_Fingerprinting_Attack_via_Coarse-Grained_Representation_and_Fine-Grained_Prediction]]（[13] 本文引用的 WF 攻击工作，用作"网站/应用流量模式近乎固定"的对照；非本文方法）
+- [[03-paper-notes/2024-CCS-Robust_and_reliable_early-stage_website_fingerprinting_attacks_via_spatial-temporal_distribution_analysis]]（[29] 本文引用的早期 WF 攻击工作，作为其"本地被动敌手模型"的既有来源之一）
 
 ### 9.3 相关任务
 

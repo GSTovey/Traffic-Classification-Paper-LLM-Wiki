@@ -19,6 +19,7 @@ code: unknown
 relevance: high
 created: "2026-09-19"
 updated: "2026-09-19"
+paper_id: TP-00212
 ---
 
 # Graph-Based Contrastive Learning and Clustering for Open-World Encrypted Traffic Classification
@@ -374,7 +375,7 @@ GCLC 分训练期与执行期两个阶段（Fig. 2）。训练期：原始 pcap 
 ### 9.1 相关概念
 
 - [[encrypted-traffic-analysis]]
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[traffic-representation-learning]]
 
 ### 9.2 相关方法
@@ -384,9 +385,9 @@ GCLC 分训练期与执行期两个阶段（Fig. 2）。训练期：原始 pcap 
 
 ### 9.3 相关任务
 
-- [[traffic-classification]]
+- [[06-tasks/traffic-classification]]
 - [[app-fingerprinting]]
-- [[malicious-traffic-detection]]（USTC-TFC 含 10 个恶意家族的识别）
+- [[06-tasks/malicious-traffic-detection]]（USTC-TFC 含 10 个恶意家族的识别）
 
 ### 9.4 可更新的综述页面
 
@@ -401,16 +402,16 @@ GCLC 分训练期与执行期两个阶段（Fig. 2）。训练期：原始 pcap 
 
 本文引用：
 
-- [[2023-AAAI-Yet_Another_Traffic_Classifier_a_Masked_Autoencoder_Based_Traffic_Transformer_With_Multi-level_Flow_Representation]]（YaTC，闭世界基线）
-- [[2019-INFOCOM-FS-Net__A_Flow_Sequence_Network_For_Encrypted_Traffic_Classification]]（FS-Net，序列基线）
-- [[2021-TIFS-Accurate_Decentralized_Application_Identification_via_Encrypted_Traffic_Analysis_Using_Graph_Neural_Networks]]（GraphDApp，TIG 思路来源）
-- [[2020-NDSS-Flowprint__Semi-Supervised_Mobile-App_Fingerprinting_on_Encrypted_Network_Traffic]]（FlowPrint，开放世界基线）
+- [[03-paper-notes/2023-AAAI-Yet_Another_Traffic_Classifier_a_Masked_Autoencoder_Based_Traffic_Transformer_With_Multi-level_Flow_Representation]]（YaTC，闭世界基线）
+- [[03-paper-notes/2019-INFOCOM-FS-Net__A_Flow_Sequence_Network_For_Encrypted_Traffic_Classification]]（FS-Net，序列基线）
+- [[03-paper-notes/2021-TIFS-Accurate_Decentralized_Application_Identification_via_Encrypted_Traffic_Analysis_Using_Graph_Neural_Networks]]（GraphDApp，TIG 思路来源）
+- [[03-paper-notes/2020-NDSS-Flowprint__Semi-Supervised_Mobile-App_Fingerprinting_on_Encrypted_Network_Traffic]]（FlowPrint，开放世界基线）
 
 主题相邻（本文未引用）：
 
-- [[2018-Trans_IFS-Robust_Smartphone_App_Identification_via_Encrypted_Network_Traffic_Analysis]]（AppScanner 的 TIFS 2018 版本；本文引用的是其 EuroSP 2016 版）
-- [[2025-TIFS-FG-SAT_Efficient_Flow_Graph_for_Encrypted_Traffic_Classification_Under_Environment_Shifts]]（同为流图 + 环境漂移方向，本文未引）
-- [[2026-TIFS-MT-DEGCL_Multi-Task_Encrypted_Traffic_Classification_With_Dual_Embedding_and_Graph_Contrastive_Learning]]（图对比学习同赛道，本文未引）
+- [[03-paper-notes/2018-Trans_IFS-Robust_Smartphone_App_Identification_via_Encrypted_Network_Traffic_Analysis]]（AppScanner 的 TIFS 2018 版本；本文引用的是其 EuroSP 2016 版）
+- [[03-paper-notes/2025-TIFS-FG-SAT_Efficient_Flow_Graph_for_Encrypted_Traffic_Classification_Under_Environment_Shifts]]（同为流图 + 环境漂移方向，本文未引）
+- [[03-paper-notes/2026-TIFS-MT-DEGCL_Multi-Task_Encrypted_Traffic_Classification_With_Dual_Embedding_and_Graph_Contrastive_Learning]]（图对比学习同赛道，本文未引）
 
 ---
 

@@ -27,9 +27,9 @@ updated: "2026-12-07"
 | NetMamba | 2024 | 加密流量分类 | 首次型 + 填补型 | 问题开头 | 线性复杂度 SSM（Mamba）替代 Transformer 实现高效流量分类，stride 序列保留完整字节信息 | 7 |
 | NetMamba+ | 2026 | 加密流量分类 | 填补型 + 统一型 | 问题开头 | Mamba + Flash Attention 双骨干 + 多模态表征 + 长尾感知微调，三重创新统一解决效率、表征和分布挑战 | 8 |
 | TrafficMoE | 2026 | 加密流量分类 | 颠覆型 + 填补型 | 问题开头 | DFA（Disentangle-Filter-Aggregate）范式打破静态同质流水线，用稀疏 MoE 解耦 header/payload 异质建模 | 7 |
-| STAR | 2025 | 网站指纹（零样本） | 首次型 + 跨域迁移型 | 矛盾开头 | HTTPS/ECH 加密隐私仍可被语义泄漏攻破——将 WF 重构为零样本跨模态检索问题，无需目标网站流量 | 7 |
+| STAR | 2026 | 网站指纹（零样本） | 首次型 + 跨域迁移型 | 矛盾开头 | HTTPS/ECH 加密隐私仍可被语义泄漏攻破——将 WF 重构为零样本跨模态检索问题，无需目标网站流量 | 7 |
 | BiasSeeker (Bias in the Shadows) | 2026 | 加密流量分类（鲁棒性） | 颠覆型 + 评估驱动型 | 定义开头 | 预训练模型依赖 shortcut 特征泛化失败——首个模型无关、数据驱动的半自动 shortcut 检测框架 | 6 |
-| [[03-paper-notes/2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traffic_with_Factorized_Decisions|NestTor (TNSM 2026)]] | 2026 | ToP 检测 | 语义分解 + 证据递进 + 条件边界 | 代理改变可见路径和可观察行为 | 先定义两个条件，再验证可见信号、检测、结构贡献与分布迁移 | 7（另含附录 A–E） |
+| [[03-paper-notes/2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traffic_with_Factorized_Decisions\|NestTor (TNSM 2026)]] | 2026 | ToP 检测 | 语义分解 + 证据递进 + 条件边界 | 代理改变可见路径和可观察行为 | 先定义两个条件，再验证可见信号、检测、结构贡献与分布迁移 | 7（另含附录 A–E） |
 
 > **叙事模式**：颠覆型 / 填补型 / 统一型 / 工程型 / 首次型
 >
@@ -139,7 +139,7 @@ updated: "2026-12-07"
 | 统一框架叙事 | 将多个任务统一到一个框架中，强调通用性 | TrafficGPT (arXiv 2024)：分类+生成统一到 GPT 框架 |
 | 范式颠覆叙事 | 批判现有范式并提出全新框架 | TrafficMoE (arXiv 2026)：DFA 范式打破"one-size-fits-all"静态流水线 |
 | 零样本跨域迁移叙事 | 将传统问题重构为新范式，消除对标注数据的依赖 | STAR (INFOCOM 2026)：WF 重构为零样本跨模态检索，无需目标网站流量 |
-| 数据驱动诊断叙事 | 从评估视角揭示系统性问题，提供工具化解决方案 | BiasSeeker (arXiv 2026)：模型无关的 shortcut 检测框架，19 数据集全面诊断 |
+| 数据驱动诊断叙事 | 从评估视角揭示系统性问题，提供工具化解决方案 | BiasSeeker (IWQoS 2026)：模型无关的 shortcut 检测框架，19 数据集全面诊断 |
 
 ---
 
@@ -240,3 +240,66 @@ updated: "2026-12-07"
 | [[03-paper-notes/2026-TIFS-OceanWhisper__A_Covert_Communication_Scheme_for_Time-Varying_Underwater_Acoustic_Channels\|OceanWhisper]] | 文章先把阵列与海况失配落到估计模型，继而围绕接收端和监听端的不同目标分别设计指标。端到端结果和模块消融可独立解释。 |
 | [[03-paper-notes/2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffic_Classification\|FlowETC]] | 文章先用开放环境的静态门限问题界定应用需求，再把行为建模与决策分章。评估从完整方法成绩转向决策代价、特征消融与锚点部署，以同一项误差取舍贯穿不同实验。 |
 | [[03-paper-notes/2026-TON-Learning_Invariant_Website_Fingerprints_Across_Heterogeneous_Encrypted_Proxy_Environments\|X-EPRINT]] | 用同站点跨环境变化引出目标信息可用性，方法和实验沿两条路径同步展开。少量目标样本、目标环境识别和源环境多样性各有独立实验。 |
+
+## 关联研究问题与对照
+
+[[16-research-problems/feature-invariance|重组到交互单元能否缓解分段变化？]] · [[16-research-problems/stopping-cost|提前判断能否在同一误报预算下节约实际等待？]] · [[00-dashboard/research-workbench|研究工作台]]
+
+## 2026-12-29　叙事对读
+
+[[deep-semantic-review|逐篇复核]]。以下为对论证功能的分析推断，链接保留旧笔记的实际章节位置。
+
+| 论文 | 论证类型 | 论证位置 | 可迁移写法 |
+| --- | --- | --- | --- |
+| [[03-paper-notes/2024-S&P-Real-Time_Website_Fingerprinting_Defense_via_Traffic_Cluster_Anonymization#§13 写作叙事与故事线分析\|Palette]] | 工程型 | 表 3 | 将准确率和两类代价放在同一行，读者可以直接复核所选折中。 |
+| [[03-paper-notes/2025-CCS-Swallow__A_Transfer-Robust_Website_Fingerprinting_Attack_via_Consistent_Feature_Learning#13 写作叙事与故事线分析（原文复核）\|Swallow]] | 填补型 | 表 8–9，另见第 14 页表 3 | 先给迁移曲线，再用距离与模块消融分别检验解释和性能。 |
+| [[03-paper-notes/2025-CCS-Training_with_Only_1.0 ‰_Samples__Malicious_Traffic_Detection_via_Cross-Modality_Feature_Fusion#13 写作叙事与故事线分析（原文复核）\|tFusion]] | 工程型 | 表 3，对照第 8 页 §5.2 与第 12 页表 4 | 把公开集比例实验和现场标注成本分节，遇到单位冲突直接给出两处页码。 |
+| [[03-paper-notes/2025-NIPS-Gated_Attention_for_Larg#13 写作叙事与故事线分析（原文复核）\|Gated Attention]] | 填补型 | 表 1，参见第 3、8 页 | 先列结构变体，再用内部统计解释差异，迁移到流量模型时另设等参对照。 |
+| [[03-paper-notes/2025-S&P-SoK_Decoding_the_Enigma_of_Encrypted_Network_Traffic_Classifiers#13 写作叙事与故事线分析（原文复核）\|SoK Enigma]] | 颠覆型 | §5.3.8，另见第 8–9 页图 2 | 把数据构成核验放在特征消融之前，先界定模型能看到什么。 |
+| [[03-paper-notes/2025-S&P-TrafficFormer_An_Efficient_Pre-trained_Model_for_Traffic_Data#§13 写作叙事与故事线分析\|TrafficFormer]] | 填补型 | 图 7 及相邻字节示例 | 解释编码前先展示同一输入的两种切分。 |
+| [[03-paper-notes/2025-USENIX-CertTA__Certified_Robustness_Made_Practical_for_Learning-Based_Traffic_Analysis#§13 写作叙事与故事线分析\|CertTA]] | 统一型 | 图 6，参见第 11 页图 7 | 把保证条件写入图注，显式区别经验准确率。 |
+| [[03-paper-notes/2024-arXiv-TrafficGPT__Breaking_the_Token_Barrier_for_Efficient_Long_Traffic_Analysis_and_Generation#14. 写作叙事与故事线分析\|TrafficGPT]] | 统一型 | 模型输入配置，另见第 1 页 | 沿用原 §14 的双任务叙事，将容量参数与下游效果分开写。 |
+| [[03-paper-notes/2020-CCS-TrafficSliver__Fighting_Website_Fingerprinting_Attacks_with_Traffic_Splitting#13. 叙事分析\|TrafficSliver]] | 填补型 | 表 3–4 | 用同一识别器的同一列对齐两组观测。 |
+| [[03-paper-notes/2020-NDSS-Detecting_Probe-resistant_Proxies#11. 叙事结构分析\|代理测量中的无响应]] | 填补型 | 样本讨论，参见第 6 页 | 原 §11 已分析论证，引用比例时将抽样来源写在数字之前。 |
+| [[03-paper-notes/2020-USENIX-Zero-delay_Lightweight_Defenses_against_Website_Fingerprinting#13 写作叙事与故事线分析（原文复核）\|FRONT 与 GLUE]] | 工程型 | 表 4，另见第 7 页表 3 | 先建立代价表再呈现识别效果，避免读者把两个零成本概念混为一谈。 |
+| [[03-paper-notes/2021-USENIX-LZR__Identifying_Unexpected_Internet_Services#13 写作叙事与故事线分析（原文复核）\|LZR]] | 颠覆型 | 图 1 及相邻正文，另见第 2 页 | 在连续两项百分比之前分别写清条件与分母，再讨论可能解释。 |
+| [[03-paper-notes/2023-CCS-Realistic_Website_Fingerprinting_by_Augmenting_Network_Traces#13 写作叙事与故事线分析（原文复核）\|NetCLR]] | 填补型 | 跨网络条件比较，参见第 10 页 | 从同站不同条件的现象转到有方向的迁移表，明确标签预算。 |
+| [[03-paper-notes/2023-S&P-SoK__A_Critical_Evaluation_of_Efficient_Website_Fingerprinting_Defenses#13 写作叙事与故事线分析（原文复核）\|网站指纹防御 SoK]] | 统一型 | 表 III–IV | 先报告外部任务表现，再把残余信息与代价拆成相邻两表。 |
+| [[03-paper-notes/2024-USENIX-Stop__Don't_Click_Here_Anymore__Boosting_Website_Fingerprinting_By_Considering_Sets_of_Subpages#13 写作叙事与故事线分析（原文复核）\|子页面集合与站点标签]] | 填补型 | 训练页面数与样本袋数量 | 先解释单页泛化落差，再将集合大小与训练规模分别列在坐标轴。 |
+| [[03-paper-notes/2025-INFOCOM-Cross-Environmental_Website_Fingerprinting#13 写作叙事与故事线分析（原文复核）\|X-EPRINT 会议版]] | 填补型 | 表 II–IV | 把环境变化与可用监督分成连续三张表，防止将少样本写成零访问。 |
+| [[03-paper-notes/2025-USENIX-Censorship_Evasion_with_Unidentified_Protocol_Generation#13 写作叙事与故事线分析（原文复核）\|UPGen]] | 填补型 | 误报率讨论与第 12 页表 7 | 写作中把观察者假设、误伤分母和性能测量分别落在不同论证环节。 |
+| [[03-paper-notes/2026-NDSS-CELLSHIFT__RTT-Aware_Trace_Transduction_for_Real-World_Website_Fingerprinting#13 写作叙事与故事线分析（原文复核）\|CellShift]] | 填补型 | 表 I–II | 从同源配对到距离检查再到独立任务指标，每一步明确限定能回答的问题。 |
+| [[03-paper-notes/2026-NDSS-Enhancing_Website_Fingerprinting_Attacks_against_Traffic_Drift#13 写作叙事与故事线分析（原文复核）\|Proteus]] | 填补型 | 图 6–7，另见第 13 页图 8 | 从偏移来源推进到适配，最后将防护作为独立的外推检查。 |
+| [[03-paper-notes/2026-NDSS-Lightening_the_Load__A_Cluster-Based_Framework_or_A_Lower-Overhead__Provable_Website_Fingerprinting_Defense#13 写作叙事与故事线分析（原文复核）\|聚类防护的准确率上界]] | 统一型 | 表 V 和图 6 | 先写保证适用条件，再给实测差距和随配置变化的曲线。 |
+| [[03-paper-notes/2026-NSDI-SketchPipe__Toward_Accurate_Sketch-based_Network_Measurement_on_Multi-Pipeline_Switches_with_Splitless_Sketch_Placement#13 写作叙事与故事线分析（原文复核）\|SketchPipe]] | 工程型 | 图 7、9，参见第 12 页图 10–11 | 按测量误差、失衡机制、可扩展性排列图组，使工程读者能找到适用范围。 |
+| [[03-paper-notes/2026-USENIX-Breaking_the_Boundaries__Analyzing_QUIC_Frame-Packet_Interactions_With_QUIC-Attacker#13. 写作叙事与故事线分析\|QUIC 实现一致性评价]] | 填补型 | 表 3 与相邻测试说明 | 把测试对象与裁定标准分栏，避免用结果数量代替依据。 |
+| [[03-paper-notes/2026-USENIX-Crypto_Wars_in_Secure_Messaging__Covert_Channels_in_Signal_Despite_Leaked_Keys#13. 写作叙事与故事线分析\|安全消息应用的成本]] | 工程型 | 表 3 | 为平台和计时范围分别留出表头。 |
+| [[03-paper-notes/2026-USENIX-From_Symmetry_toward_Weak_Asymmetry__Secure_Steganography_under_the_Receiver's_Partial_Channel_Knowledge#13. 写作叙事与故事线分析\|部分信道知识的研究边界]] | 填补型 | 表 1 与第 15 页表 2 | 引用结论时一并写明作者限定的可见信息。 |
+| [[03-paper-notes/2026-USENIX-Hop__A_Modern_Transport_and_Remote_Access_Protocol#13. 写作叙事与故事线分析\|Hop]] | 工程型 | 图 6–7，另见第 14 页图 8 | 将用户等待和稳态性能各配一幅图。 |
+| [[03-paper-notes/2026-arXiv-AVP-Inspect__Coordinated_Cyber-Physical_Testing_for_Privacy_Analysis_of_COTS_Apple_Vision_Pro_Applications#13 写作叙事与故事线分析（原文复核）\|AVP-Inspect]] | 工程型 | 应用覆盖讨论与第 18 页表 3 | 先解释设备限制，再用行为覆盖校验测量能力，最后限定隐私判断的分母。 |
+| [[03-paper-notes/2025-WWW-AdvTG__An_Adversarial_Traffic_Generation_Framework_to_Deceive_DL-Based_Malicious_Traffic_Detection_Models#13 写作叙事与故事线分析（原文复核）\|AdvTG]] | 填补型 | 表 2 与第 8 页表 4 | 先给原始数据基准，再改变评估范围，把扩展集明确定位为外推检查。 |
+| [[03-paper-notes/2025-WWW-Do_Not_Trust_What_They_Tell__Exposing_Malicious_Accomplices_in_Tor_via_Anomalous_Circuit_Detection#13 写作叙事与故事线分析（原文复核）\|Tor 电路异常测量]] | 填补型 | 图 6 和表 2 | 先给背景构成，再讨论个案和归因限制，避免把个案比例外推到全网。 |
+| [[03-paper-notes/2025-WWW-Facing_Anomalies_Head-On__Network_Traffic_Anomaly_Detection_via_Uncertainty_Inspired_Inter-Sample_Differences#13 写作叙事与故事线分析（原文复核）\|UnDiff]] | 填补型 | 跨域 AUC、ACC 和 F1 对照 | 先提出不确定性解释，再用双向结果和分开列出的排序、工作点指标检验。 |
+| [[03-paper-notes/2025-WWW-Helios__Learning_and_Adaptation_of_Matching_Rules_for_Continual_In_Network_Malicious_Traffic_Detection#13 写作叙事与故事线分析（原文复核）\|Helios]] | 工程型 | 图 3–4 | 先把模型输出转成规则数量与更新时间，再把两者带回硬件条件。 |
+| [[03-paper-notes/2025-WWW-ODNS_Clustering__Unveiling_Client-Side_Dependency_in_Open_DNS_Infrastructure#13 写作叙事与故事线分析（原文复核）\|ODNS Clustering]] | 填补型 | 图 3、5，另见第 3 页图 2 | 用依赖关系示意图界定统计单位，再解释规模分布。 |
+| [[03-paper-notes/2026-NSDI-FENIX__Enabling_In-Network_DNN_Inference_with_FPGA-Enhanced_Programmable_Switches#13 写作叙事与故事线分析（原文复核）\|FENIX]] | 工程型 | 表 2 | 原 §8.6 的叙事可用两类结果支撑，分类表回答精度，硬件表回答资源边界。 |
+| [[03-paper-notes/2026-WWW-Cardinality_is_Not_Enough__Super_Host_Detection_via_Segmented_Cardinality_Estimation#13 写作叙事与故事线分析（原文复核）\|分段基数估计]] | 填补型 | 超级传播者比较 | 原 §8.8 从统计定义进入内存约束，在相同预算下分别报告估计和判定。 |
+| [[03-paper-notes/2026-WWW-Eclipse_Attacks_on_Ethereum’s_Peer-to-Peer_Network#13. 写作叙事与故事线分析\|以太坊 P2P 可用性]] | 填补型 | 表 4 与测试环境说明 | 实验条件写入结果句，保留环境限制。 |
+| [[03-paper-notes/2026-WWW-Forge__A_Robust_Multi-tab_Website_Fingerprinting_Attack_Via_Blind_Source_Separation#13. 写作叙事与故事线分析\|Forge]] | 填补型 | 表 2，另见第 7 页表 3 | 同一标签页数下仍要明确评价单位。 |
+| [[03-paper-notes/2026-WWW-HiFi-WF__Toward_Realistic_Website_Fingerprinting_with_Multi-tab_and_Subpage_Recognition#13. 写作叙事与故事线分析\|HiFi-WF]] | 填补型 | 表 2 | 用分组表头固定并发度，避免跨行混比。 |
+| [[03-paper-notes/2026-WWW-JitterSketch__Finding_Jittery_Flows_in_Network_Streams#13 写作叙事与故事线分析（原文复核）\|JitterSketch]] | 工程型 | 流内抖动结果，定义见第 2 页 | 先定义流内事件，再展示有限状态如何影响可见性，最后用内存和处理量限定结果。 |
+| [[03-paper-notes/2026-WWW-Less_is_More__Simplifying_Network_Traffic_Classification_Leveraging_RFCs#13 写作叙事与故事线分析（原文复核）\|LiM]] | 填补型 | 表 1–2 | 并列给出强基线和资源口径，使简化方案的贡献不依赖最高分。 |
+| [[03-paper-notes/2026-WWW-RoFiRe__Robust_Website_Fingerprinting_on_Real-World_Tor_Traffic_via_Improved_Augmentation_and_Normalization#13 写作叙事与故事线分析（原文复核）\|RoFiRe]] | 填补型 | 表 2–4，参见第 4 页 | 先说明真实分布为何困难，再把每项变换与相应消融配对。 |
+| [[03-paper-notes/2026-WWW-Robust_LLM-Based_Website_Fingerprinting_under_Dynamic_Real-World_Conditions#13 写作叙事与故事线分析（原文复核）\|TraVerse]] | 填补型 | 表 3，另见第 7 页表 2 | 以分布分析引出表示，再分开报告指定基率下的风险和模型内消融。 |
+| [[03-paper-notes/2026-WWW-SemFuzz__A_Semantics-Aware_Fuzzing_Framework_for_Network_Protocol_Implementations#13 写作叙事与故事线分析（原文复核）\|SemFuzz]] | 填补型 | 表 1–2，另见第 7 页汇总 | 把规范质量和应用结果分表，保留归因条件。 |
+| [[03-paper-notes/2026-WWW-Tracking_the_Stray_Sheep__Understanding_DNS_Response_Manipulation_in_the_Wild#13 写作叙事与故事线分析（原文复核）\|DNS 响应测量]] | 填补型 | 图 3–4，附录第 11 页表 3 | 依次列分布、判据和验证材料，给不能裁定的样本保留位置。 |
+| [[03-paper-notes/2026-WWW-Unveiling_the_Underground_Phishing_Ecosystem__A_12-Year_Longitudinal_Study_of_Deep_and_Dark_Web_Forums#13. 写作叙事与故事线分析\|地下论坛纵向测量]] | 填补型 | 文本分类核验与第 5 页统计 | 先报告文本任务质量，再解释生态统计。 |
+| [[03-paper-notes/2026-WWW-Zero-Shot_Forecasting_of_Network_Dynamics_through_Weight_Flow_Matching#13 写作叙事与故事线分析（原文复核）\|权重流匹配]] | 填补型 | CFM 与 DDPM 对照 | 先解释为何生成专家权重，再用固定步数与域外列分别检验效率和迁移。 |
+| [[03-paper-notes/2026-NSDI-HybridMesh__A_Hardware-software_Hybrid_Approach_for_Accelerating_Service_Mesh_Ingress#13 写作叙事与故事线分析（原文复核）\|HybridMesh]] | 工程型 | 图 2，另见第 2 页 | 原 §8.6 可从瓶颈证据进入设计，再验证功能覆盖与资源成本。 |
+| [[03-paper-notes/2026-NSDI-Iceberg__Automated_Verification_of_DNS_Authoritative_Engines_via_Just-in-Time_Summarization#13 写作叙事与故事线分析（原文复核）\|Iceberg]] | 工程型 | 表 5，参见第 11 页表 4 | 从适用范围转向验证开销，把人工投入放在工具结果旁边。 |
+| [[03-paper-notes/2026-NSDI-OpenOptics__Enabling_Open_Research_and_Implementation_of_Optical_Data_Center_Networks#13 写作叙事与故事线分析（原文复核）\|OpenOptics]] | 工程型 | 图 9–10 | 原 §3.2–3.3 已有问题与假设。叙事由平台可控性转向跨层观测，分别解释吞吐和完成时间。 |
+| [[03-paper-notes/2026-NSDI-SPLIDT__Partitioned_Decision_Trees_for_Scalable_Stateful_Inference_at_Line_Rate#13 写作叙事与故事线分析（原文复核）\|SPLIDT]] | 工程型 | 图 6、表 3 与第 13 页图 12 | 原 §8.6 的部署叙事以资源约束为前提，避免把不同容量上的最高分并列。 |
+| [[03-paper-notes/2026-NSDI-Supercharging_Packet-level_Network_Simulation_of_Large_Model_Training_via_Memoization_and_Fast-Forwarding#13 写作叙事与故事线分析（原文复核）\|Wormhole]] | 工程型 | 图 8–9，参见第 5 页图 2 和第 13 页图 12 | 原 §3.2–3.3 已给问题和假设。叙事以速度和精度的双重限制开篇，按总体、模块、条件展开。 |
+| [[03-paper-notes/2026-USENIX-DNS_Cache_Poisoning_Like_it’s_2006#13 写作叙事与故事线分析（原文复核）\|DNS 缓存风险评估]] | 填补型 | 图 3 | 原 §8.3 的证据链应将实验条件和现实暴露范围分开陈述。 |
+| [[03-paper-notes/2026-USENIX-DaLens__Charting_DNS_Self-Amplification_Threats_at_Large#13. 写作叙事与故事线分析\|DaLens]] | 填补型 | 图 6–7，参见第 14 页图 15 | 统一计数单位后再给出分组结果。 |
+| [[03-paper-notes/2026-USENIX-Generating_Precise_Format_Specification_for_Network_Protocols_Through_Adversarial_LLM_Interactions#13 写作叙事与故事线分析（原文复核）\|SPAR]] | 工程型 | 表 2，第 12 页表 3–5 | 原 §8.5 从参考规格比较进入模块消融，最后报告耗时和成本。 |

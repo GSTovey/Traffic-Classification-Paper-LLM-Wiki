@@ -19,6 +19,7 @@ code: "yes (paper states open source; exact repository URL not listed in parsed 
 relevance: medium
 created: "2026-09-29"
 updated: "2026-11-20"
+paper_id: TP-00350
 ---
 
 # OpenOptics: Enabling Open Research and Implementation of Optical Data Center Networks
@@ -29,8 +30,8 @@ updated: "2026-11-20"
 | 原文标题 | THE ADVANCED COMPUTING SYSTEMS ASSOCIATION |
 | 年份 | 2026 |
 | 会议/期刊 | NSDI |
-| PDF | [[2026-NSDI-OpenOptics__Enabling_Open_Research_and_Implementation_of_Optical_Data_Center_Networks.pdf]] |
-| MinerU Markdown | [[2026-NSDI-OpenOptics__Enabling_Open_Research_and_Implementation_of_Optical_Data_Center_Networks.md]] |
+| PDF | [[00-inbox/PDFs/2026-NSDI-OpenOptics__Enabling_Open_Research_and_Implementation_of_Optical_Data_Center_Networks.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2026-NSDI-OpenOptics__Enabling_Open_Research_and_Implementation_of_Optical_Data_Center_Networks]] |
 
 ## 1. 一句话总结
 > 基于 MinerU 提取结果的待深读论文记录；具体贡献需结合全文核验。
@@ -53,7 +54,7 @@ Optical data center networks (DCNs) are emerging as a promising design for cloud
 - 先核验数据来源、代码状态、划分和指标，再决定复现等级。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态
@@ -229,3 +230,43 @@ Testbed 包含 Polatis Series 6000 MEMS OCS、4 台 EdgeCore DCS810 Intel Tofino
 ## 元数据勘误说明
 
 - 前部自动入库块中的机构/来源标题是 OCR 或自动模板残留；以 frontmatter、ACM 论文首页和本次深度分析中的 NSDI 2026 标题与证据为准。
+
+## 2026-12-29　动机与叙事复核
+
+原有分析沿用 [[#3.2 问题发现路径|3.2 问题发现路径]] · [[#3.3 核心假设及验证状态|3.3 核心假设及验证状态]]。
+
+**复核边界**　不同硬件设置的差异不能完全归给调度算法。
+
+### 13 写作叙事与故事线分析（原文复核）
+
+#### 13.1 论文主线故事线
+
+光交换时序影响传输层与应用性能。仅靠单一仿真参数难以说明真实工作负载的影响。作者的转折在于用可复核的硬件条件对照测量与调度行为。以下按论证功能归纳，属于分析推断。
+
+#### 13.2 章节叙事功能
+
+| 章节 | 叙事功能 | 承担的角色 | 关键转折点 |
+| --- | --- | --- | --- |
+| 开篇 | 确定问题范围 | 需求驱动 | 光交换时序影响传输层与应用性能 |
+| 方法与论证 | 建立判断标准 | 工程型 | 用可复核的硬件条件对照测量与调度行为 |
+| 结果与讨论 | 界定可引用范围 | 检查外推 | 不同硬件设置的差异不能完全归给调度算法 |
+
+#### 13.3 Gap 展开方式
+
+| 缺口 | 具体内容 | 论证方式 | 位置 |
+| --- | --- | --- | --- |
+| 需求驱动 | 仅靠单一仿真参数难以说明真实工作负载的影响 | 从问题条件定位比较对象 | [[00-inbox/PDFs/2026-NSDI-OpenOptics__Enabling_Open_Research_and_Implementation_of_Optical_Data_Center_Networks.pdf#page=2\|PDF 2]]，分析推断 |
+
+#### 13.4 实验叙事方式
+
+| 实验环节 | 叙事功能 | 与主线的关系 |
+| --- | --- | --- |
+| [[00-inbox/PDFs/2026-NSDI-OpenOptics__Enabling_Open_Research_and_Implementation_of_Optical_Data_Center_Networks.pdf#page=12\|PDF 12]] 图 9–10 | 原文观察 | 图 9 报告 TCP 表现，图 10 比较不同光交换条件下的短流完成时间。 |
+
+#### 13.5 写作风格与可迁移写法
+
+| 维度 | 本文做法 | 可迁移的写作模式 |
+| --- | --- | --- |
+| 证据组织 | 图 9–10 | 原 §3.2–3.3 已有问题与假设。叙事由平台可控性转向跨层观测，分别解释吞吐和完成时间。 |
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

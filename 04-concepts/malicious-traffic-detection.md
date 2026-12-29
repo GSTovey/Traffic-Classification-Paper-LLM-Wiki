@@ -79,7 +79,7 @@ updated: "2026-12-07"
 | 论文 | 年份 | 核心贡献 | 局限 |
 |---|---:|---|---|
 | Whisper - Realtime Robust Malicious Traffic Detection via Frequency Domain Analysis | 2021 | 首个基于频域分析的实时鲁棒检测系统，DFT 提取频域特征 + K-Means 聚类，AUC 0.891~0.999，吞吐量 13.22 Gbps，逃逸攻击下维持约 90% 准确率 | 聚类算法表达能力有限，仅使用三个每包特征，需要约 17 个物理核心 |
-| tFusion - Training with Only 1.0 ‰ Samples via Cross-Modality Feature Fusion | 2025 | 将流量视为多模态数据（packet/flow/host），crossmodal attention 融合 + topology-driven contrastive learning 预训练，仅需千分之一标注样本即达 99.82% 准确率，超越 14 种方法 12.76%+ | 预训练依赖外部无标注数据（MAWI 骨干网），仅验证已知逃逸攻击 |
+| tFusion - Training with Only 1.0 ‰ Samples via Cross-Modality Feature Fusion | 2025 | 将流量视为多模态数据（packet/flow/host），crossmodal attention 融合 + topology-driven contrastive learning 预训练，机构实验标注约 1‰，作者对 25 种人工构造攻击报告 99.82% 准确率 | 预训练依赖外部无标注数据（MAWI 骨干网），仅验证已知逃逸攻击 |
 | SmartDetector - Robust Detection of Malicious Encrypted Traffic via Contrastive Learning | 2025 | 提出 Semantic Attribute Matrix (SAM) 流量表示 + 对比学习框架，Few-shot 检测（每类仅 1 个样本），evasion attack 下 F1 > 93%，比 SOTA 提升 19.84% | 预训练时间较长（1338 秒），嵌入字典需近 400 万条背景流量，SAM 对 Transformer 不友好 |
 | MET-LLM - Enhancing Large Language Models for Malicious Encrypted Traffic Detection | 2025 | 首次将 LLM（Deepseek-7B）应用于恶意加密流量检测，领域专用 BPE tokenization + DATA 参数高效适配（0.0009% 参数），四个数据集 F1 均 > 0.96，100 样本 + 20 秒快速适应 | 计算资源需求高（14GB GPU），吞吐量约 2,500 flows/s，高速链路线速检测可能不足 |
 | IDRF - Malicious QUIC C2 Traffic Detection based on Random Forest in Programmable Data Plane | 2025 | 在 P4 可编程交换机上部署 Random Forest + INT 遥测特征，微秒级推理延迟（~0.5 us），服务器端准确率 99.83% | 交换机端准确率降至 82.1%，仅用 Merlin C2 合成数据，强依赖 INT 基础设施 |
@@ -106,7 +106,7 @@ updated: "2026-12-07"
 | MIRAGE-DoH (TNSM 2026) | 2026 | 用认知元代理 + 拓扑记忆 + 可变形密码 + 因果反事实 + 谱博弈五模块搭出自适应 DoH 防御框架，摘要声称平均检测准确率 97.8%、FPR 0.41%、推理 62 µs、密码形态切换 3.7 ms | 数据与实验不可复现（无数据集细节、划分协议、重复实验与方差）；摘要数值与正文表格互相矛盾；Tables II–VIII 的验证命令来自文中未定义且未公开的命令行工具；无与真实 DoH 检测工作的定量对比；「统一认知安全定理」无证明 |
 | Tracegram (USENIX Security 2026) | 2026 | 把一条 trace 视为 MIL 中的 bag、每条 flow 视为 instance，用线性注意力 flow 编码器 + Bi-LSTM/attention 时间感知聚合做 trace 级分类；在 Orthogonality Criterion 下证明两阶段分解与最优端到端目标等价，IDI/ISD F1 达 1.000、UAV 0.9751，推理时延与峰值显存仅为 ET-BERT 的 1/4.17 与 19.6%，并借注意力权重给出弱监督的 key-flow 归因 | 正文与 Table 2 冲突（KWS 上宣称仍显著优于 Hybrid Attention，但表中 Hybrid Attention F1 0.9773 高于 Tracegram 0.9539）；硬件描述前后不一致；UAV 上手工特征 K-Means+RF 与深度基线相当；归因是相关性而非因果 |
 | SoK: Where Do Flow Labels Come From? (arXiv 2026) | 2026 | 把「标签证据从哪来」做成可审计的十字段记录，审计 14 个公开加密流量基准，揭示粗粒度继承与过严过滤两种标签侧策略的相反失效；给出无需训练即可计算的平衡准确率上界（继承式 ≤0.7589、对齐式 ≥0.8956）与边界占比诊断——表示阶梯下降中地址/端口与 payload 等身份承载信道贡献 91.92 pp（97.5%），时序/头部精化仅 2.40 pp | 过滤侧结论来自单一自建语料（单浏览器、单观测点、固定站点清单），作者自陈为「确立机制而非普适常数」；上界依赖可重建主键且不是性能预测器；Table 14 判决受行集不匹配限制，作者定位为「诊断工具而非指控」 |
-| TDDM-Melatt (arXiv 2026) | 2026 | 用外部记忆库 + 竞争门控 LSTM 在匿名化特征上做无捷径预训练，再用类别级扩散模型补长尾；TLS-120class F1 0.681、延迟 <12 ms，且 TDDM 是唯一在 TLS-120class 与 VPN-6class 上取得统计显著增益的生成方法（相对无增强 +9.98%/+5.56%），而 GAN/WGAN-GP/ACGAN/SMOTE/ADASYN 等下游无增益甚至退化 | 增强增益高度任务相关（VPN-16class 与 USTC-20class 上无增益甚至轻微退化）；与其他骨干结合可能显著退化（NetMamba −3.46%、YaTC −7.29%）；记忆模块带来 50%–110% 额外开销且逐类训练扩散模型成本线性增长；单类可靠生成需 ≥150 样本 |
+| TDDM-Melatt (CCS 2026) | 2026 | 用外部记忆库 + 竞争门控 LSTM 在匿名化特征上做无捷径预训练，再用类别级扩散模型补长尾；TLS-120class F1 0.681、延迟 <12 ms，且 TDDM 是唯一在 TLS-120class 与 VPN-6class 上取得统计显著增益的生成方法（相对无增强 +9.98%/+5.56%），而 GAN/WGAN-GP/ACGAN/SMOTE/ADASYN 等下游无增益甚至退化 | 增强增益高度任务相关（VPN-16class 与 USTC-20class 上无增益甚至轻微退化）；与其他骨干结合可能显著退化（NetMamba −3.46%、YaTC −7.29%）；记忆模块带来 50%–110% 额外开销且逐类训练扩散模型成本线性增长；单类可靠生成需 ≥150 样本 |
 
 ## 7. 当前共识
 
@@ -164,17 +164,17 @@ updated: "2026-12-07"
 - 持续学习（continual learning）在恶意流量检测中的应用：如何在适应新威胁的同时避免灾难性遗忘？
 - 模型的可解释性在安全运维中的实际价值：决策树和指纹方法的可解释性优势是否能转化为更好的运维效率？
 
-- [[2026-JCN-SaGNN__Encrypted_traffic_classification_with_semantic-aware_heterogeneous_graph_neural_network]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-JCN-SaGNN__Encrypted_traffic_classification_with_semantic-aware_heterogeneous_graph_neural_network]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-JCS-PacketPatch__Practical_generation_and_deployment_of_adversarial_packets_for_byte-feature-based_encrypted_traffic_classification]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-JCS-PacketPatch__Practical_generation_and_deployment_of_adversarial_packets_for_byte-feature-based_encrypted_traffic_classification]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-NSDI-FENIX__Enabling_In-Network_DNN_Inference_with_FPGA-Enhanced_Programmable_Switches]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-NSDI-FENIX__Enabling_In-Network_DNN_Inference_with_FPGA-Enhanced_Programmable_Switches]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-NSDI-SPLIDT__Partitioned_Decision_Trees_for_Scalable_Stateful_Inference_at_Line_Rate]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-NSDI-SPLIDT__Partitioned_Decision_Trees_for_Scalable_Stateful_Inference_at_Line_Rate]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-TNSM-Robust_and_Invisible_Flow_Watermarking_With_Invertible_Neural_Network_for_Traffic_Tracking]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-TNSM-Robust_and_Invisible_Flow_Watermarking_With_Invertible_Neural_Network_for_Traffic_Tracking]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-TNSM-TunnelEye_An_Explainable_Framework_for_Real-Time_Detection_of_Malicious_DoH_Traffic_in_High-Speed_Backbone_Networks]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-TNSM-TunnelEye_An_Explainable_Framework_for_Real-Time_Detection_of_Malicious_DoH_Traffic_in_High-Speed_Backbone_Networks]]（2026 批量深度分析；证据需正文复核）
 
 
 新增论文联动（2026-09-29）：AdvTG 与 PacketPatch 将攻击面推进到 payload/字节级对抗生成；Helios 面向交换机内持续增量检测；TunnelEye 面向高速 DoH 隧道解释性检测。
@@ -185,11 +185,11 @@ updated: "2026-12-07"
 
 | 年份 | 论文 | venue | 笔记 | 关联说明 |
 |---:|---|---|---|---|
-| 2026 | A Unified Oversampling-Based Imbalance Processing Framework for Network Traffic Anomaly Detection | TDSC | [[2026-TDSC-A_Unified_Oversampling-Based_Imbalance_Processing_Framework_for_Network_Traffic_Anomaly_Detection]] | DOI: 10.1109/TDSC.2026.3732576；摘要/正文候选证据待审核 |
-| 2026 | Behavioral Evidence-Based Hierarchical Decision Refinement for Encrypted Malicious Traffic Classification in Decentralized Data Circulation | TDSC | [[2026-TDSC-Behavioral_Evidence-Based_Hierarchical_Decision_Refinement_for_Encrypted_Malicious_Traffic_Classification_in_Decentralized_Data_Circulation]] | DOI: 10.1109/TDSC.2026.3731286；摘要/正文候选证据待审核 |
-| 2026 | Generating Adversarial Network Traffic via Multi-Model Guided Adversarial Diffusion | TDSC | [[2026-TDSC-Generating_Adversarial_Network_Traffic_via_Multi-Model_Guided_Adversarial_Diffusion]] | DOI: 10.1109/TDSC.2026.3740103；摘要/正文候选证据待审核 |
-| 2026 | RearView: Secure Two-Stage Malicious Traffic Identification with Dynamic Relationship Awareness | TDSC | [[2026-TDSC-RearView__Secure_Two-Stage_Malicious_Traffic_Identification_with_Dynamic_Relationship_Awareness]] | DOI: 10.1109/TDSC.2026.3720570；摘要/正文候选证据待审核 |
-| 2026 | Making the Best of Both Worlds: Universal Perturbations for Live Black-Box Evasion Against NIDS in Encrypted Traffic | TON | [[2026-TON-Making_the_Best_of_Both_Worlds__Universal_Perturbations_for_Live_Black-Box_Evasion_Against_NIDS_in_Encrypted_Traffic]] | DOI: 10.1109/TON.2026.3710207；摘要/正文候选证据待审核 |
+| 2026 | A Unified Oversampling-Based Imbalance Processing Framework for Network Traffic Anomaly Detection | TDSC | [[03-paper-notes/2026-TDSC-A_Unified_Oversampling-Based_Imbalance_Processing_Framework_for_Network_Traffic_Anomaly_Detection]] | DOI: 10.1109/TDSC.2026.3732576；摘要/正文候选证据待审核 |
+| 2026 | Behavioral Evidence-Based Hierarchical Decision Refinement for Encrypted Malicious Traffic Classification in Decentralized Data Circulation | TDSC | [[03-paper-notes/2026-TDSC-Behavioral_Evidence-Based_Hierarchical_Decision_Refinement_for_Encrypted_Malicious_Traffic_Classification_in_Decentralized_Data_Circulation]] | DOI: 10.1109/TDSC.2026.3731286；摘要/正文候选证据待审核 |
+| 2026 | Generating Adversarial Network Traffic via Multi-Model Guided Adversarial Diffusion | TDSC | [[03-paper-notes/2026-TDSC-Generating_Adversarial_Network_Traffic_via_Multi-Model_Guided_Adversarial_Diffusion]] | DOI: 10.1109/TDSC.2026.3740103；摘要/正文候选证据待审核 |
+| 2026 | RearView: Secure Two-Stage Malicious Traffic Identification with Dynamic Relationship Awareness | TDSC | [[03-paper-notes/2026-TDSC-RearView__Secure_Two-Stage_Malicious_Traffic_Identification_with_Dynamic_Relationship_Awareness]] | DOI: 10.1109/TDSC.2026.3720570；摘要/正文候选证据待审核 |
+| 2026 | Making the Best of Both Worlds: Universal Perturbations for Live Black-Box Evasion Against NIDS in Encrypted Traffic | TON | [[03-paper-notes/2026-TON-Making_the_Best_of_Both_Worlds__Universal_Perturbations_for_Live_Black-Box_Evasion_Against_NIDS_in_Encrypted_Traffic]] | DOI: 10.1109/TON.2026.3710207；摘要/正文候选证据待审核 |
 
 
 ## 2026-11-18　新论文证据
@@ -208,5 +208,9 @@ updated: "2026-12-07"
 
 ## 2026-12-07　新入库论文
 
-- [[03-paper-notes/2026-CCS-Frequency-Domain_Mixing_Data_Augmentation_for_Malicious_Traffic_Detection|Frequency-Domain Mixing]]（CCS 2026）。在频域混合论文 D2 的 LSTM 试验中，相较 NoAug，增强提高 F1（0.3865 至 0.9182）并提高实测 FPR（0.0006 至 0.0045）。 PDF 第 10 页，§5.2，Table 2。候选 `EV-20261207-0703`。
-- [[03-paper-notes/2026-CCS-RT-MD__Host-Centric_Real-Time_Detection_of_Multi-Domain_DNS_Data_Exfiltration|RT-MD]]（CCS 2026）。RT-MD 在 GraphTunnel 混合背景、目标 FPR 0.001 的校准条件下，Table 2 报告主机级 TPR 0.9474 与实测 FPR 0.0007。 PDF 第 10 页，§5.3，Table 2。候选 `EV-20261207-0704`。
+- [[03-paper-notes/2026-CCS-Frequency-Domain_Mixing_Data_Augmentation_for_Malicious_Traffic_Detection|Frequency-Domain Mixing]]（CCS 2026）。在频域混合论文 D2 的 LSTM 试验中，相较 NoAug，增强提高 F1（0.3865 至 0.9182）并提高实测 FPR（0.0006 至 0.0045）。 PDF 第 10 页，§5.2，Table 2。已核验 `EV-20261207-0703`。
+- [[03-paper-notes/2026-CCS-RT-MD__Host-Centric_Real-Time_Detection_of_Multi-Domain_DNS_Data_Exfiltration|RT-MD]]（CCS 2026）。RT-MD 在 GraphTunnel 混合背景、目标 FPR 0.001 的校准条件下，Table 2 报告主机级 TPR 0.9474 与实测 FPR 0.0007。 PDF 第 10 页，§5.3，Table 2。已核验 `EV-20261207-0704`。
+
+## 关联研究问题与对照
+
+[[13-datasets/cse-cic-ids2018|CSE-CIC-IDS2018 与 NetFlow 派生版]] · [[13-datasets/ustc-tfc|USTC-TFC 2016 的协议组成]] · [[13-datasets/cira-doh|CIRA-CIC-DoHBrw-2020 的采集平台]] · [[00-dashboard/research-workbench|研究工作台]]

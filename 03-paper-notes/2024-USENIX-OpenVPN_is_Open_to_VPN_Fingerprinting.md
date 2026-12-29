@@ -39,7 +39,14 @@ dataset:
 code: unknown
 relevance: high
 created: 2026-06-09
-updated: 2026-06-09
+updated: "2026-12-28"
+citation_status: "published"
+citation_key: "xue2022openvpn"
+publication_checked: "2026-12-28"
+publication_title: "OpenVPN is Open to VPN Fingerprinting"
+publication_container: "31st USENIX Security Symposium (USENIX Security 22)"
+pages: "483-500"
+paper_id: TP-00085
 ---
 
 # OpenVPN is Open to VPN Fingerprinting
@@ -417,3 +424,6 @@ OpenVPN 的协议特征（opcode 序列、ACK 模式、服务器响应行为）�
 | 方法论证逻辑 | 受 GFW 启发设计 -> 逐步优化参数 | 借鉴真实系统架构设计攻击 |
 | 实验组织逻辑 | 控制实验 -> 全流量评估 -> 手动验证 | 层层递进的可信度验证 |
 | 局限性讨论方式 | 区分短期缓解和长期防御 | 实用主义的攻防讨论 |
+## 2026-12-28　出版题录
+
+[31st USENIX Security Symposium (USENIX Security 22)](https://www.usenix.org/conference/usenixsecurity22/presentation/xue-diwen)，2022, 483–500。

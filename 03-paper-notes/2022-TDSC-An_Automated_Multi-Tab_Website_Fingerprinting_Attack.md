@@ -19,6 +19,7 @@ code: "unknown"
 relevance: medium
 created: "2026-06-21"
 updated: "2026-06-21"
+paper_id: TP-00104
 ---
 
 # An Automated Multi-Tab Website Fingerprinting Attack
@@ -347,13 +348,13 @@ $$F(x) = \frac{1}{n} \sum_{i=1}^{n} f_i(x)$$
 
 ### §9.1 相关概念
 
-- [[website-fingerprinting]] -- 网站指纹识别技术
+- [[04-concepts/website-fingerprinting]] -- 网站指纹识别技术
 - [[encrypted-traffic-analysis]] -- 加密流量分析
 
 ### §9.2 相关方法
 
 - [[survey-website-fingerprinting]] -- 网站指纹综述
-- [[traffic-classification]] -- 流量分类通用方法
+- [[04-concepts/traffic-classification]] -- 流量分类通用方法
 
 ### §9.3 相关任务
 
@@ -366,9 +367,9 @@ $$F(x) = \frac{1}{n} \sum_{i=1}^{n} f_i(x)$$
 
 ### §9.5 跨论文关联
 
-- [[2023-S&P-Robust_Multi-tab_Website_Fingerprinting_Attacks_in_the_Wild]] -- 同组作者的后续工作，ARES将多标签WF建模为多标签分类问题，使用Transformer替代手工特征
-- [[2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]] -- DF是本文的重要Baseline，深度学习方法在混合流量下同样失效
-- [[2024-INFOCOM-Causality_Correlation_and_Context_Learning_Aided_Robust_Lightweight_Multi-Tab_Website_Fingerprinting_Over_Encrypted_Tunnel]] -- 后续多标签WF工作
+- [[03-paper-notes/2023-S&P-Robust_Multi-tab_Website_Fingerprinting_Attacks_in_the_Wild]] -- 同组作者的后续工作，ARES将多标签WF建模为多标签分类问题，使用Transformer替代手工特征
+- [[03-paper-notes/2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]] -- DF是本文的重要Baseline，深度学习方法在混合流量下同样失效
+- [[03-paper-notes/2024-INFOCOM-Causality_Correlation_and_Context_Learning_Aided_Robust_Lightweight_Multi-Tab_Website_Fingerprinting_Over_Encrypted_Tunnel]] -- 后续多标签WF工作
 - [[2020-CCS-TrafficSliver-Fighting_Website_Fingerprinting_Attacks_with_Traffic_Splitting]] -- 流量分割防御方法
 
 ## §10 证据记录

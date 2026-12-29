@@ -4,7 +4,7 @@ title_original: "SoK: Where Do Flow Labels Come From? Auditing Label Provenance 
 title_cn: "SoK:流标签从哪里来?加密流量基准测试的标签溯源审计"
 authors: [Sizhe Huang, Shujie Yang]
 year: 2026
-venue: "arXiv 2026"
+venue: "arXiv"
 doi: "10.48550/arXiv.2609.02140"
 url: "https://arxiv.org/abs/2609.02140v1"
 pdf: "00-inbox/PDFs/2026-arXiv-SoK__Where_Do_Flow_Labels_Come_From__Auditing_Label_Provenance_in_Encrypted_Traffic_Benchmarks.pdf"
@@ -18,8 +18,12 @@ dataset: [ISCXVPN2016, ISCXTor2016, USTC-TFC2016, MIRAGE-2019, CIC-Darknet2020, 
 code: "https://anonymous.4open.science/r/traffic_dataset_audit_script-440B/"
 relevance: high
 created: "2026-09-19"
-updated: "2026-12-08"
+updated: "2026-12-28"
 archived_preprint_url: "https://arxiv.org/abs/2609.02140v1"
+citation_status: "preprint"
+citation_key: "huang2026sok"
+publication_checked: "2026-12-28"
+paper_id: TP-00256
 ---
 
 # SoK: Where Do Flow Labels Come From? Auditing Label Provenance in Encrypted Traffic Benchmarks
@@ -346,10 +350,10 @@ archived_preprint_url: "https://arxiv.org/abs/2609.02140v1"
 ### 9.1 相关概念
 
 - [[encrypted-traffic-analysis]]
-- [[traffic-classification]]
-- [[website-fingerprinting]]
+- [[04-concepts/traffic-classification]]
+- [[04-concepts/website-fingerprinting]]
 - [[traffic-representation-learning]]
-- [[malicious-traffic-detection]]
+- [[04-concepts/malicious-traffic-detection]]
 - [[traffic-foundation-model]]
 
 ### 9.2 相关方法
@@ -359,11 +363,11 @@ archived_preprint_url: "https://arxiv.org/abs/2609.02140v1"
 
 ### 9.3 相关任务
 
-- [[traffic-classification]]
-- [[website-fingerprinting]]
-- [[malicious-traffic-detection]]
+- [[06-tasks/traffic-classification]]
+- [[06-tasks/website-fingerprinting]]
+- [[06-tasks/malicious-traffic-detection]]
 - [[app-fingerprinting]]
-- [[tunnel-detection]]
+- [[06-tasks/tunnel-detection]]
 
 ### 9.4 可更新的综述页面
 
@@ -378,15 +382,15 @@ archived_preprint_url: "https://arxiv.org/abs/2609.02140v1"
 
 ### 9.6 相关论文笔记（KB 已有）
 
-- [[2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]]（被审计的评估对象之一，Table 14 诊断 [27]）
-- [[2025-S&P-TrafficFormer_An_Efficient_Pre-trained_Model_for_Traffic_Data]]（被审计/对照的表征模型 [55]）
-- [[2024-ICNP-NetMamba__Efficient_Network_Traffic_Classification_via_Pre-training_Unidirectional_Mamba]]（被引用的表征模型 [44]）
-- [[2025-CCS-MM4flow__A_Pre-trained_Multi-modal_Model_for_Versatile_Network_Traffic_Analysis]]（被引用的多模态预训练工作 [49]）
-- [[2025-SIGCOMM-The_Sweet_Danger_of_Sugar_Debunking_Representation_Learning_for_Encrypted_Traffic_Classification]]（Table 14 中"不确定"的对照评估 [53]）
-- [[2025-S&P-SoK_Decoding_the_Enigma_of_Encrypted_Network_Traffic_Classifiers]]（同属系统化审计，SII 捷径结论的来源 [46]）
-- [[2024-WWW-AN-Net__an_Anti-Noise_Network_for_Anonymous_Traffic_Classification]]（匿名流量分类的抗噪工作 [8]）
-- [[2024-NDSS-Low-quality_training_data_only__A_robust_framework_for_detecting_encrypted_malicious_network_traffic]]（标签质量/噪声标签方向 [37]）
-- [[2025-CCS-Training_Robust_Classifiers_for_Classifying_Encrypted_Traffic_under_Dynamic_Network_Conditions]]（动态网络条件下的鲁棒分类 [38]）
+- [[03-paper-notes/2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]]（被审计的评估对象之一，Table 14 诊断 [27]）
+- [[03-paper-notes/2025-S&P-TrafficFormer_An_Efficient_Pre-trained_Model_for_Traffic_Data]]（被审计/对照的表征模型 [55]）
+- [[03-paper-notes/2024-ICNP-NetMamba__Efficient_Network_Traffic_Classification_via_Pre-training_Unidirectional_Mamba]]（被引用的表征模型 [44]）
+- [[03-paper-notes/2025-CCS-MM4flow__A_Pre-trained_Multi-modal_Model_for_Versatile_Network_Traffic_Analysis]]（被引用的多模态预训练工作 [49]）
+- [[03-paper-notes/2025-SIGCOMM-The_Sweet_Danger_of_Sugar_Debunking_Representation_Learning_for_Encrypted_Traffic_Classification]]（Table 14 中"不确定"的对照评估 [53]）
+- [[03-paper-notes/2025-S&P-SoK_Decoding_the_Enigma_of_Encrypted_Network_Traffic_Classifiers]]（同属系统化审计，SII 捷径结论的来源 [46]）
+- [[03-paper-notes/2024-WWW-AN-Net__an_Anti-Noise_Network_for_Anonymous_Traffic_Classification]]（匿名流量分类的抗噪工作 [8]）
+- [[03-paper-notes/2024-NDSS-Low-quality_training_data_only__A_robust_framework_for_detecting_encrypted_malicious_network_traffic]]（标签质量/噪声标签方向 [37]）
+- [[03-paper-notes/2025-CCS-Training_Robust_Classifiers_for_Classifying_Encrypted_Traffic_under_Dynamic_Network_Conditions]]（动态网络条件下的鲁棒分类 [38]）
 
 ---
 

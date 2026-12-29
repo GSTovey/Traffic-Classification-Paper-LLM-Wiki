@@ -19,6 +19,7 @@ code: unknown
 relevance: high
 created: "2026-09-19"
 updated: "2026-09-19"
+paper_id: TP-00209
 ---
 
 # BPF-DAG: Byte-Packet-Flow Features Fusion via Dynamic Attributed Graph for Reliable Encrypted Traffic Classification
@@ -363,7 +364,7 @@ Table IV：Transformer 编码器层数 n_e=4；多头数 n_h=5；DiESAGE 层数 
 ### 9.1 相关概念
 
 - [[encrypted-traffic-analysis]]
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[traffic-representation-learning]]
 
 ### 9.2 相关方法
@@ -374,7 +375,7 @@ Table IV：Transformer 编码器层数 n_e=4；多头数 n_h=5；DiESAGE 层数 
 
 ### 9.3 相关任务
 
-- [[traffic-classification]]
+- [[06-tasks/traffic-classification]]
 - [[app-fingerprinting]]
 
 ### 9.4 可更新的综述页面
@@ -390,15 +391,15 @@ Table IV：Transformer 编码器层数 n_e=4；多头数 n_h=5；DiESAGE 层数 
 
 ### 9.6 相关论文笔记（KB 已有）
 
-- [[2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]]（核心对比对象：预训练字节级路线的代表）
-- [[2023-AAAI-Yet_Another_Traffic_Classifier_a_Masked_Autoencoder_Based_Traffic_Transformer_With_Multi-level_Flow_Representation]]（YaTC，六个数据集上的最强基线）
-- [[2019-INFOCOM-FS-Net__A_Flow_Sequence_Network_For_Encrypted_Traffic_Classification]]（序列建模对照，被引用于 DL 方法综述）
-- [[2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]]（DF，被引为时序深度模型代表）
-- [[2020-NDSS-Flowprint__Semi-Supervised_Mobile-App_Fingerprinting_on_Encrypted_Network_Traffic]]（FlowPrint，应用识别任务引用）
-- [[2018-CS-An_Efficient_Feature_Generation_Approach_Based_on_Deep_Learning_and_Feature_Selection_Techniques_for_Traffic_Classification]]（EFOA，被引为特征优化/ML 代表）
-- [[2024-TIFS-MPAF_Encrypted_Traffic_Classification_With_Multi-Phase_Attribute_Fingerprint]]（MPAF，GNN 相关的被引工作）
-- [[2023-TON-A_Novel_Multimodal_Deep_Learning_Framework_for_Encrypted_Traffic_Classification]]（PEAN，多模态预训练融合的被引工作）
-- [[2025-S&P-TrafficFormer_An_Efficient_Pre-trained_Model_for_Traffic_Data]]（TrafficFormer，预训练流量模型被引）
+- [[03-paper-notes/2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]]（核心对比对象：预训练字节级路线的代表）
+- [[03-paper-notes/2023-AAAI-Yet_Another_Traffic_Classifier_a_Masked_Autoencoder_Based_Traffic_Transformer_With_Multi-level_Flow_Representation]]（YaTC，六个数据集上的最强基线）
+- [[03-paper-notes/2019-INFOCOM-FS-Net__A_Flow_Sequence_Network_For_Encrypted_Traffic_Classification]]（序列建模对照，被引用于 DL 方法综述）
+- [[03-paper-notes/2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]]（DF，被引为时序深度模型代表）
+- [[03-paper-notes/2020-NDSS-Flowprint__Semi-Supervised_Mobile-App_Fingerprinting_on_Encrypted_Network_Traffic]]（FlowPrint，应用识别任务引用）
+- [[03-paper-notes/2018-CS-An_Efficient_Feature_Generation_Approach_Based_on_Deep_Learning_and_Feature_Selection_Techniques_for_Traffic_Classification]]（EFOA，被引为特征优化/ML 代表）
+- [[03-paper-notes/2024-TIFS-MPAF_Encrypted_Traffic_Classification_With_Multi-Phase_Attribute_Fingerprint]]（MPAF，GNN 相关的被引工作）
+- [[03-paper-notes/2023-TON-A_Novel_Multimodal_Deep_Learning_Framework_for_Encrypted_Traffic_Classification]]（PEAN，多模态预训练融合的被引工作）
+- [[03-paper-notes/2025-S&P-TrafficFormer_An_Efficient_Pre-trained_Model_for_Traffic_Data]]（TrafficFormer，预训练流量模型被引）
 
 ---
 
@@ -410,7 +411,7 @@ Table IV：Transformer 编码器层数 n_e=4；多头数 n_h=5；DiESAGE 层数 
 | 流=句子、包=词 | "the relationship between a flow and its packets is analogous to that of a sentence and its words" | §IV-C1 |
 | 只用包头、丢弃密文 payload | "Only the header bytes are used, while the encrypted payload bytes are discarded" | §IV-B1 |
 | 流被建模为有向边 | 四元组 (src IP, src port) → (dst IP, dst port) | §IV-B2 |
-| DiESAGE 聚合出边而非邻点 | AGG 作用于 {e_uv | v∈N(u), uv∈E} | §IV-C2、式 11 |
+| DiESAGE 聚合出边而非邻点 | AGG 作用于 {e_uv \| v∈N(u), uv∈E} | §IV-C2、式 11 |
 | 边属性每 epoch 动态刷新 | Alg. 2 第 3–4 行；"edge attributes are dynamically updated" | §IV-D2 |
 | Memory Bank 解耦 batch 与边数 | "MB decouples the mini-batch size from the total number of edges" | §IV-D2 |
 | Transformer 学习率更小的原因 | "to improve the consistency of stored representations in the MB" | §IV-D2 |
@@ -495,3 +496,12 @@ Table IV：Transformer 编码器层数 n_e=4；多头数 n_h=5；DiESAGE 层数 
 | 实验组织逻辑 | 主结果 → 可视化 → 消融 → 少样本 → 复杂度 → 敏感性，层层加码 | 每节一个问题、末尾两节回答"贵不贵/好不好调" |
 | 局限性讨论方式 | 无独立 limitations 章节，仅在结论一句"未来扩展到无监督 IDS" | 反例警示：缺少 self-critique 会被审稿人追问（本文多处口径矛盾也因缺乏自查暴露） |
 | 最值得借鉴的一句话/一段结构 | "Focusing on only one or two levels of traffic granularity is unreliable and insufficient"（Abstract）——一句把"多粒度融合"的必要性钉死 | "只做 X 或只做 Y 是不充分的"句式，为多源融合工作立论 |
+
+## 2026-12-28　跨论文机制对读
+
+以下为复核建议，比较范围以链接的原表为准。
+
+- **图表征**。[[03-paper-notes/2025-NIPS-Self-Supervised_Learning_of_Graph_Representations_for_Network_Intrusion_Detection|GraphIDS]] [[00-inbox/PDFs/2025-NIPS-Self-Supervised_Learning_of_Graph_Representations_for_Network_Intrusion_Detection.pdf#page=9|p. 9]] 与 本篇 [[00-inbox/PDFs/2026-TIFS-BPF-DAG__Byte-Packet-Flow_Features_Fusion_via_Dynamic_Attributed_Graph_for_Reliable_Encrypted_Traffic_Classification.pdf#page=11|p. 11]]。版本差异涉及流汇聚和字段。模型内去边消融只解释固定输入版本的贡献。 [[graph-structure]]
+- **融合增益**。[[03-paper-notes/2025-CCS-MM4flow__A_Pre-trained_Multi-modal_Model_for_Versatile_Network_Traffic_Analysis|MM4flow]] [[00-inbox/PDFs/2025-CCS-MM4flow__A_Pre-trained_Multi-modal_Model_for_Versatile_Network_Traffic_Analysis.pdf#page=12|p. 12]] 与 本篇 [[00-inbox/PDFs/2026-TIFS-BPF-DAG__Byte-Packet-Flow_Features_Fusion_via_Dynamic_Attributed_Graph_for_Reliable_Encrypted_Traffic_Classification.pdf#page=11|p. 11]]。先核最强单视图，再看拼接和平均基线。两文所用任务、F1 和 accuracy 不直接横排。 [[matched-ablation]]
+
+[[14-evaluation-protocols/matched-ablation|消融实验的可归因范围]] · [[15-features/graph-structure|图结构、邻居与跨集合信息]] · [[09-claims/mechanism-comparisons|机制对读索引]]

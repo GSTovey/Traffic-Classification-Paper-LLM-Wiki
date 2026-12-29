@@ -19,6 +19,7 @@ code: "https://github.com/Elaine-codebase/SegSketch-Repository; artifact https:/
 relevance: high
 created: "2026-09-29"
 updated: "2026-10-10"
+paper_id: TP-00279
 ---
 
 # Cardinality is Not Enough: Super Host Detection via Segmented Cardinality Estimation
@@ -29,8 +30,8 @@ updated: "2026-10-10"
 | 原文标题 | Cardinality is Not Enough: Super Host Detection via Segmented Cardinality Estimation |
 | 年份 | 2026 |
 | 会议/期刊 | WWW |
-| PDF | [[2026-WWW-Cardinality_is_Not_Enough__Super_Host_Detection_via_Segmented_Cardinality_Estimation.pdf]] |
-| MinerU Markdown | [[2026-WWW-Cardinality_is_Not_Enough__Super_Host_Detection_via_Segmented_Cardinality_Estimation.md]] |
+| PDF | [[00-inbox/PDFs/2026-WWW-Cardinality_is_Not_Enough__Super_Host_Detection_via_Segmented_Cardinality_Estimation.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2026-WWW-Cardinality_is_Not_Enough__Super_Host_Detection_via_Segmented_Cardinality_Estimation]] |
 
 ## 1. 一句话总结
 > 基于 MinerU 提取结果的待深读论文记录；具体贡献需结合全文核验。
@@ -53,7 +54,7 @@ A<sub>ccura</sub>t<sub>e</sub>l<sub>y</sub> d<sub>e</sub>t<sub>ec</sub>ti<sub>ng
 - 先核验数据来源、代码状态、划分和指标，再决定复现等级。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态
@@ -164,3 +165,58 @@ A<sub>ccura</sub>t<sub>e</sub>l<sub>y</sub> d<sub>e</sub>t<sub>ec</sub>ti<sub>ng
 
 - 本笔记前部的自动入库、摘要级或待核验段落是入库时的历史快照，按规范保留以避免删除原始记录。
 - 本次新增的深度分析段落、证据记录和局限说明优先；历史段落中的“待深读/待核验”状态不代表当前分析尚未完成。
+
+## 2026-12-29　动机与叙事复核
+
+### 3.4 问题发现路径（原文复核）
+
+| 阶段 | 内容 | 证据来源 |
+| --- | --- | --- |
+| 现象观察 | 接触对端数量相同的主机可覆盖不同子网。 | 原文问题背景，[[00-inbox/PDFs/2026-WWW-Cardinality_is_Not_Enough__Super_Host_Detection_via_Segmented_Cardinality_Estimation.pdf#page=1\|PDF 1]] |
+| 痛点提炼 | 简单基数遗漏了地址空间分布。 | 分析推断 |
+| 问题转化 | 按分段覆盖重新刻画传播范围。 | 据超级传播者比较重构 |
+| 文献定位 | 阈值改变会重新定义正例，不能用估计误差代替检测质量。 | 分析推断，范围限本研究 |
+
+### 3.5 科学假设形成（原文复核）
+
+| 假设 | 具体内容 | 推导依据 | 验证方式 |
+| --- | --- | --- | --- |
+| 可检验解释 | 固定对端数量后，分段统计应能区分覆盖分布。 | 简单基数遗漏了地址空间分布（分析推断） | 按分段覆盖重新刻画传播范围 |
+
+| 假设 | 支撑范围 | 关键证据 | 位置 |
+| --- | --- | --- | --- |
+| 上述解释 | 阈值改变会重新定义正例，不能用估计误差代替检测质量。 | 第 6 页给出固定内存设置下的 F1 和估计误差对比。 | [[00-inbox/PDFs/2026-WWW-Cardinality_is_Not_Enough__Super_Host_Detection_via_Segmented_Cardinality_Estimation.pdf#page=6\|PDF 6]] 超级传播者比较 |
+
+### 13 写作叙事与故事线分析（原文复核）
+
+#### 13.1 论文主线故事线
+
+接触对端数量相同的主机可覆盖不同子网。简单基数遗漏了地址空间分布。作者的转折在于按分段覆盖重新刻画传播范围。以下按论证功能归纳，属于分析推断。
+
+#### 13.2 章节叙事功能
+
+| 章节 | 叙事功能 | 承担的角色 | 关键转折点 |
+| --- | --- | --- | --- |
+| 开篇 | 确定问题范围 | 现象驱动 | 接触对端数量相同的主机可覆盖不同子网 |
+| 方法与论证 | 建立判断标准 | 填补型 | 按分段覆盖重新刻画传播范围 |
+| 结果与讨论 | 界定可引用范围 | 检查外推 | 阈值改变会重新定义正例，不能用估计误差代替检测质量 |
+
+#### 13.3 Gap 展开方式
+
+| 缺口 | 具体内容 | 论证方式 | 位置 |
+| --- | --- | --- | --- |
+| 现象驱动 | 简单基数遗漏了地址空间分布 | 从问题条件定位比较对象 | [[00-inbox/PDFs/2026-WWW-Cardinality_is_Not_Enough__Super_Host_Detection_via_Segmented_Cardinality_Estimation.pdf#page=1\|PDF 1]]，分析推断 |
+
+#### 13.4 实验叙事方式
+
+| 实验环节 | 叙事功能 | 与主线的关系 |
+| --- | --- | --- |
+| [[00-inbox/PDFs/2026-WWW-Cardinality_is_Not_Enough__Super_Host_Detection_via_Segmented_Cardinality_Estimation.pdf#page=6\|PDF 6]] 超级传播者比较 | 原文观察 | 第 6 页给出固定内存设置下的 F1 和估计误差对比。 |
+
+#### 13.5 写作风格与可迁移写法
+
+| 维度 | 本文做法 | 可迁移的写作模式 |
+| --- | --- | --- |
+| 证据组织 | 超级传播者比较 | 原 §8.8 从统计定义进入内存约束，在相同预算下分别报告估计和判定。 |
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

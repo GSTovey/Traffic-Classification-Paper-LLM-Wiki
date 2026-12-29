@@ -3,10 +3,10 @@ type: paper
 title_original: "DAIR-FedMoE: Hierarchical MoE for Federated Encrypted Traffic Classification under Compound Drift"
 title_cn: "DAIR-FedMoE：面向复合漂移下联邦加密流量分类的层次化混合专家框架"
 authors: ["Shamaila Fardous", "Kashif Sharif", "Fan Li", "Ali Asghar Manjotho", "Liehuang Zhu"]
-year: 2025
+year: 2026
 venue: "TDSC"
-doi: "unknown"
-url: "unknown"
+doi: "10.1109/tdsc.2026.3676447"
+url: "https://doi.org/10.1109/tdsc.2026.3676447"
 pdf: "00-inbox/PDFs/2025-TDSC-DAIR-FedMoE__Hierarchical_MoE_for_Federated_Encrypted_Traffic_Classification_under_Compound_Drift.pdf"
 mineru_md: "02-parsed-markdown/2025-TDSC-DAIR-FedMoE__Hierarchical_MoE_for_Federated_Encrypted_Traffic_Classification_under_Compound_Drift.md"
 status: processed
@@ -18,7 +18,16 @@ dataset: ["ISCX-VPN", "ISCX-Tor", "VNAT", "USTC-TFC2016"]
 code: "https://github.com/dairfedmoe/DairFM"
 relevance: high
 created: "2026-06-03"
-updated: "2026-06-03"
+updated: "2026-12-28"
+citation_status: "published"
+citation_key: "fardous2025dair"
+publication_checked: "2026-12-28"
+publication_title: "DAIR-FedMoE: Hierarchical MoE for Federated Encrypted Traffic Classification Under Compound Drift"
+publication_container: "IEEE Transactions on Dependable and Secure Computing"
+volume: "23"
+issue: "4"
+pages: "7709-7726"
+paper_id: TP-00067
 ---
 
 ## §0 基础信息
@@ -28,7 +37,7 @@ updated: "2026-06-03"
 | 论文标题 | DAIR-FedMoE: Hierarchical MoE for Federated Encrypted Traffic Classification under Compound Drift |
 | 作者 | Shamaila Fardous, Kashif Sharif, Fan Li, Ali Asghar Manjotho, Liehuang Zhu |
 | 机构 | Beijing Institute of Technology; Mehran University |
-| 年份/期刊 | 2025 / IEEE TDSC |
+| 年份/期刊 | 2026 / IEEE TDSC |
 | 代码 | https://github.com/dairfedmoe/DairFM |
 
 ## §1 一句话总结
@@ -110,7 +119,7 @@ updated: "2026-06-03"
 ## §9 知识链接
 
 - [[encrypted-traffic-analysis]] — 加密流量分析
-- [[traffic-classification]] — 流量分类
+- [[04-concepts/traffic-classification]] — 流量分类
 - [[transformer]] — GShard Transformer骨干网络
 - [[few-shot-traffic-learning]] — 联邦学习下少量标注数据的利用
 
@@ -133,3 +142,7 @@ updated: "2026-06-03"
 - 在异步联邦设置下（非所有客户端同时参与），漂移检测和专家管理如何调整？
 - DP噪声对漂移检测精度的具体影响程度如何？
 - 能否将HMoE扩展到处理客户端间的对抗性攻击（而非仅分布偏移）？
+
+## 2026-12-28　出版题录
+
+[IEEE Transactions on Dependable and Secure Computing](https://doi.org/10.1109/tdsc.2026.3676447)，2026, 23(4), 7709–7726。本地接收稿页眉写有 2025 年，首页 DOI 对应 2026 年第 23 卷第 4 期。

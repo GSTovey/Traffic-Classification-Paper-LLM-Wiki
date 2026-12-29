@@ -18,10 +18,17 @@ dataset: ["作者采集的 Tor、非 Tor 和五种混淆传输"]
 code: unknown
 relevance: medium
 created: "2026-09-29"
-updated: "2026-11-20"
+updated: "2026-12-28"
 volume: "172"
 pages: "105167"
 preprint_doi: "10.2139/ssrn.6709728"
+citation_status: "published"
+citation_key: "unknown2026gan"
+publication_checked: "2026-12-28"
+publication_title: "GAN-based Tor obfuscated traffic identification on imbalanced datasets"
+publication_container: "Computers & Security"
+article_number: "105167"
+paper_id: TP-00272
 ---
 
 # GAN-based Tor obfuscated traffic identification on imbalanced datasets
@@ -32,8 +39,8 @@ preprint_doi: "10.2139/ssrn.6709728"
 | 原文标题 | GAN-based Tor obfuscated traffic identification on imbalanced datasets |
 | 年份 | 2027 |
 | 会议/期刊 | Computers & Security |
-| PDF | [[2026-JCS-GAN-based_Tor_obfuscated_traffic_identification_on_imbalanced_datasets.pdf]] |
-| MinerU Markdown | [[2026-JCS-GAN-based_Tor_obfuscated_traffic_identification_on_imbalanced_datasets.md]] |
+| PDF | [[00-inbox/PDFs/2026-JCS-GAN-based_Tor_obfuscated_traffic_identification_on_imbalanced_datasets.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2026-JCS-GAN-based_Tor_obfuscated_traffic_identification_on_imbalanced_datasets]] |
 | 作者 | Tianbo Lu, Pengfei Zhao, Yingjie Cai, Subatjan Abdulla, Hanrui Chen |
 | DOI | [10.1016/j.cose.2026.105167](https://doi.org/10.1016/j.cose.2026.105167) |
 | 预印本标识 | 10.2139/ssrn.6709728 |
@@ -60,7 +67,7 @@ ing relevant features. The framework was evaluated on five datasets across five 
 结论依赖采集、类比和混淆传输范围。另有 SSRN 预印本与正式卷期，引用时按所用版本定位。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态
@@ -134,3 +141,7 @@ dataset: []
 - 当前分析等级：L2→深度补充；所有未被正文片段直接支持的判断均保留为待核验。
 
 ```
+
+## 2026-12-28　出版题录
+
+[Computers & Security](https://www.sciencedirect.com/science/article/pii/S0167404826003433)，2027, 172, 105167。

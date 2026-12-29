@@ -130,6 +130,20 @@ def audit(root: Path, pilot_path: Path, *, all_fronts: bool = False) -> dict[str
         fronts = inspect_fronts(root, claims, issues)
         mapped = check_migration(root, records, claims, issues)
         checked_paths = sorted(set(checked_paths + fronts + [str(CLAIMS), str(MIGRATION)]))
+    coverage = {}
+    if all_fronts:
+        from vault_audit import audit_vault, check_links as check_vault_links
+        from subprocess import CalledProcessError
+        try:
+            drift, meta, n_sources = audit_vault(root, records)
+            if drift:
+                add_issue(issues, "important", "00-dashboard", f"{len(drift)} 个索引或论文 ID 待同步，运行 knowledge_index.py --write")
+            scanned = check_vault_links(root, meta)
+            coverage = dict(papers=len(meta), scanned=scanned, sources=n_sources,
+                            deep=sum(d["level"] in ("L3", "L4") for d in meta.values()),
+                            cross=sum(bool(d["cites_notes"]) for d in meta.values()))
+        except (ValueError, KeyError, TypeError, IndexError, OSError, CalledProcessError) as exc:
+            add_issue(issues, "blocking", "全库校验", str(exc))
     record_claims = {r.get("claim_id") for r in records}
     for claim_id in pilot.get("claim_ids", []):
         if claim_id not in record_claims:
@@ -154,6 +168,7 @@ def audit(root: Path, pilot_path: Path, *, all_fronts: bool = False) -> dict[str
         "advisory": sum(i["severity"] == "advisory" for i in issues),
     }
     return {
+        "coverage": coverage,
         "generated_on": str(date.today()),
         "pilot_id": pilot.get("pilot_id", "unknown"),
         "question": pilot.get("question", ""),
@@ -174,7 +189,7 @@ def markdown_report(result: dict[str, Any]) -> str:
         "",
         "## 审计范围",
         "",
-        f"论文笔记 {counts.get('pilot_notes', 0)} 篇，研究前沿 {counts.get('fronts', 0)} 个，方法页 {counts.get('methods', 0)} 个，证据 {counts.get('ledger_records', 0)} 条。",
+        f"试点详检论文笔记 {counts.get('pilot_notes', 0)} 篇，研究前沿 {counts.get('fronts', 0)} 个，方法页 {counts.get('methods', 0)} 个，证据 {counts.get('ledger_records', 0)} 条。",
         f"v2 证据 {counts.get('v2_records', 0)} 条，其中待处理 {counts.get('pending_records', 0)} 条。"
         f"旧账本映射 {counts.get('legacy_mapped', 0)} 条，命题草案 {counts.get('draft_claims', 0)} 条，"
         f"已签审命题 {counts.get('signed_claims', 0)} 条。",
@@ -190,6 +205,15 @@ def markdown_report(result: dict[str, Any]) -> str:
         "| 严重程度 | 位置 | 问题 |",
         "|---|---|---|",
     ]
+    if result.get("coverage"):
+        v = result["coverage"]
+        lines[8:8] = [
+            f"全库检查 {v['papers']} 篇注册论文，其中 {v['deep']} 篇 L3/L4、{v['cross']} 篇有其他论文的显式出链。扫描 {v['scanned']} 个现行页面的链接目标，核对 {v['sources']} 份 v2 来源的 SHA-256。",
+            "全库检查覆盖注册、阅读队列、原文路径、实体索引、来源摘要和关键表格回归。试点另查章节。冻结历史、私人材料、日志和旧质量报告不作现行链接检查。",
+            "详见 [[research-workbench|研究工作台]] 和 [[reading-priorities|补读清单]]。", ""]
+    for record in result["records"]:
+        if record.get("citation_hold"):
+            lines[2:2] = [f"> **暂停引用** {record['claim_id']} / {record['record_id']}。{record['citation_hold']}", ""]
     if result["issues"]:
         lines.extend(f"| {i['severity']} | `{i['location']}` | {i['message']} |" for i in result["issues"])
     else:
@@ -219,9 +243,15 @@ def queue_report(result: dict[str, Any]) -> str:
             priority = "P0" if issue["severity"] == "blocking" else "P1" if issue["severity"] == "important" else "P2"
             lines.append(f"| {priority} | `{issue['location']}` | {issue['message']} |")
     else:
-        lines.append("| — | — | 当前没有待处理事项 |")
+        lines.append("| — | 全库结构 | 未发现结构错误。证据复核与签审另列。 |")
+    for r in result["records"]:
+        if r.get("citation_hold"):
+            lines.append(f"| 已处置 | {r['claim_id']} | **旧值暂停引用**。{r['citation_hold']} [[evidence-review-20261228#四格复核]] |")
+    lines += ["", "[[experiment-register|按证据查看条件与反例]] · [[reading-priorities|补读清单]] · [[12-research-fronts/index|研究前沿签审]]"]
     candidates = [r for r in result["records"] if r.get("schema_version") == 2
                   and r["status"] in {"auto_extracted", "pending_review", "contested"}]
+    if not candidates:
+        lines += ["", "当前没有待核 v2 记录。[[signoff-20261228|最近一次签审]] · [[deep-semantic-review|章节复核]]"]
     if candidates:
         lines += ["", "## v2 候选证据", "", "| 证据 | 命题 | 初判方向 | 状态 |", "| --- | --- | --- | --- |"]
         for record in candidates:

@@ -19,6 +19,7 @@ code: "https://github.com/utformer/UTFormer"
 relevance: high
 created: "2026-09-19"
 updated: "2026-09-19"
+paper_id: TP-00217
 ---
 
 # UTFormer: An Ultra-Lightweight Transformer for Traffic Classification
@@ -325,7 +326,7 @@ MTC-CNN [33]、DeepFP [36]、MTT [25]、ET-Bert [19]、TrafficFormer [17]、Pcap
 
 ### 9.1 相关概念
 
-- [[traffic-classification]]：论文主任务，覆盖加密流量分类、应用级分类、恶意软件流量分类三类。
+- [[04-concepts/traffic-classification]]：论文主任务，覆盖加密流量分类、应用级分类、恶意软件流量分类三类。
 - [[traffic-representation-learning]]：动态 payload 蒸馏是对"流量表征应包含哪些字节"的一种显式回答。
 - [[encrypted-traffic-analysis]]：ISCX-VPN、Cross-platform 均为加密流量场景。
 
@@ -337,9 +338,9 @@ MTC-CNN [33]、DeepFP [36]、MTT [25]、ET-Bert [19]、TrafficFormer [17]、Pcap
 
 ### 9.3 相关任务
 
-- [[traffic-classification]]：主任务。
+- [[06-tasks/traffic-classification]]：主任务。
 - [[encrypted-traffic-detection]]：加密流量（ISCX-VPN、USTC-TFC）上的分类。
-- [[malicious-traffic-detection]]：USTC-TFC (malware) 子任务。
+- [[06-tasks/malicious-traffic-detection]]：USTC-TFC (malware) 子任务。
 
 ### 9.4 可更新的综述页面
 
@@ -354,14 +355,14 @@ MTC-CNN [33]、DeepFP [36]、MTT [25]、ET-Bert [19]、TrafficFormer [17]、Pcap
 
 ### 9.6 引用的已有论文笔记
 
-- [[2025-S&P-TrafficFormer_An_Efficient_Pre-trained_Model_for_Traffic_Data]]：核心对比基线（参考文献 [17]）。
-- [[2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]]：核心对比基线（参考文献 [19]）。
-- [[2026-arXiv-NetMamba+__A_Framework_of_Pre-trained_Models_for_Efficient_and_Accurate_Network_Traffic_Classification]]：轻量对照基线（参考文献 [38]）。
-- [[2024-ICNP-NetMamba__Efficient_Network_Traffic_Classification_via_Pre-training_Unidirectional_Mamba]]：参考文献 [46]（NetMamba 原始工作）。
-- [[2020-NDSS-Flowprint__Semi-Supervised_Mobile-App_Fingerprinting_on_Encrypted_Network_Traffic]]：Cross-platform-android/iOS 数据集的来源（参考文献 [35]）。
-- [[2023-AAAI-Yet_Another_Traffic_Classifier_a_Masked_Autoencoder_Based_Traffic_Transformer_With_Multi-level_Flow_Representation]]：参考文献 [45]（YaTC）。
-- [[2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]]：参考文献 [36]（DeepFP）。
-- [[2025-SIGCOMM-The_Sweet_Danger_of_Sugar_Debunking_Representation_Learning_for_Encrypted_Traffic_Classification]]：解析稿中被标为 [37]（与 PcapEncoder 引用编号冲突，见 §0 的 MinerU 提示）。
+- [[03-paper-notes/2025-S&P-TrafficFormer_An_Efficient_Pre-trained_Model_for_Traffic_Data]]：核心对比基线（参考文献 [17]）。
+- [[03-paper-notes/2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]]：核心对比基线（参考文献 [19]）。
+- [[03-paper-notes/2026-arXiv-NetMamba+__A_Framework_of_Pre-trained_Models_for_Efficient_and_Accurate_Network_Traffic_Classification]]：轻量对照基线（参考文献 [38]）。
+- [[03-paper-notes/2024-ICNP-NetMamba__Efficient_Network_Traffic_Classification_via_Pre-training_Unidirectional_Mamba]]：参考文献 [46]（NetMamba 原始工作）。
+- [[03-paper-notes/2020-NDSS-Flowprint__Semi-Supervised_Mobile-App_Fingerprinting_on_Encrypted_Network_Traffic]]：Cross-platform-android/iOS 数据集的来源（参考文献 [35]）。
+- [[03-paper-notes/2023-AAAI-Yet_Another_Traffic_Classifier_a_Masked_Autoencoder_Based_Traffic_Transformer_With_Multi-level_Flow_Representation]]：参考文献 [45]（YaTC）。
+- [[03-paper-notes/2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]]：参考文献 [36]（DeepFP）。
+- [[03-paper-notes/2025-SIGCOMM-The_Sweet_Danger_of_Sugar_Debunking_Representation_Learning_for_Encrypted_Traffic_Classification]]：解析稿中被标为 [37]（与 PcapEncoder 引用编号冲突，见 §0 的 MinerU 提示）。
 
 ---
 

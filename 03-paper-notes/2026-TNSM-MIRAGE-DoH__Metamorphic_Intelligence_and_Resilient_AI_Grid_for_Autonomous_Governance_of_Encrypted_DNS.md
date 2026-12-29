@@ -19,6 +19,7 @@ code: "unknown"
 relevance: low
 created: "2026-09-19"
 updated: "2026-11-20"
+paper_id: TP-00224
 ---
 
 # MIRAGE-DoH: Metamorphic Intelligence and Resilient AI Grid for Autonomous Governance of Encrypted DNS
@@ -293,7 +294,7 @@ Existing DNS over HTTPS defenses have demonstrated limited resilience against po
 
 - **反面教材价值**：本文是"架构叙事极大、实验证据极小"的典型；其摘要与正文自相矛盾的方式（同一指标四处不同）提示在读/引论文时需做**跨表数值一致性核对**。
 - **自适应防御的模块化叙述模板**：五模块（认知/记忆/密码/因果/谱）分层 + 每层一段目标（O1–O5）+ 每层一个公式的写法可作为"系统论文"结构参考（但需真实实验支撑）。
-- **与 KB 的接口**：DoH 恶意流量检测与 [[2025-AIA-Enhancing DNS-over-HTTPS_Traffic_Classification_in_Heterogeneous_Networks_Through_Latent_Space_Analysis_with_a_Tabular-Variational_Autoencoder_and_Self-Attention_Classifier_Model]]（DoH 流量分类）及 2026-JCN-AdaDoHTool（DoH 隧道工具识别，本批次入库）同属加密 DNS 安全轴，可对照其"是否披露数据集细节与评估协议"。
+- **与 KB 的接口**：DoH 恶意流量检测与 [[03-paper-notes/2025-AIA-Enhancing DNS-over-HTTPS_Traffic_Classification_in_Heterogeneous_Networks_Through_Latent_Space_Analysis_with_a_Tabular-Variational_Autoencoder_and_Self-Attention_Classifier_Model]]（DoH 流量分类）及 2026-JCN-AdaDoHTool（DoH 隧道工具识别，本批次入库）同属加密 DNS 安全轴，可对照其"是否披露数据集细节与评估协议"。
 - **需要警惕**：本笔记中的任何数字都不可作为事实引用。
 
 ---
@@ -319,9 +320,9 @@ Existing DNS over HTTPS defenses have demonstrated limited resilience against po
 
 ### 9.1 相关概念
 
-- [[malicious-traffic-detection]]（DoH 恶意流量/洪水/隧道/拟态检测）
+- [[04-concepts/malicious-traffic-detection]]（DoH 恶意流量/洪水/隧道/拟态检测）
 - [[encrypted-traffic-analysis]]（不解密的元数据层面分析）
-- [[tunnel-detection]]（多阶段 DNS 隧道 dnscat2 场景）
+- [[04-concepts/tunnel-detection]]（多阶段 DNS 隧道 dnscat2 场景）
 
 ### 9.2 相关方法
 
@@ -329,8 +330,8 @@ Existing DNS over HTTPS defenses have demonstrated limited resilience against po
 
 ### 9.3 相关任务
 
-- [[malicious-traffic-detection]]
-- [[tunnel-detection]]
+- [[06-tasks/malicious-traffic-detection]]
+- [[06-tasks/tunnel-detection]]
 
 ### 9.4 可更新的综述页面
 
@@ -344,7 +345,7 @@ Existing DNS over HTTPS defenses have demonstrated limited resilience against po
 
 主题相近的现有论文笔记（**未被本文引用**，仅作知识库内横向关联）：
 
-- [[2025-AIA-Enhancing DNS-over-HTTPS_Traffic_Classification_in_Heterogeneous_Networks_Through_Latent_Space_Analysis_with_a_Tabular-Variational_Autoencoder_and_Self-Attention_Classifier_Model]]（同为 DoH 流量分类/检测方向；本文未引用该文）
+- [[03-paper-notes/2025-AIA-Enhancing DNS-over-HTTPS_Traffic_Classification_in_Heterogeneous_Networks_Through_Latent_Space_Analysis_with_a_Tabular-Variational_Autoencoder_and_Self-Attention_Classifier_Model]]（同为 DoH 流量分类/检测方向；本文未引用该文）
 
 ---
 

@@ -19,6 +19,7 @@ code: unknown
 relevance: high
 created: "2026-09-19"
 updated: "2026-11-20"
+paper_id: TP-00172
 ---
 
 # Pathfinder: Exploring Path Diversity for Assessing Internet Censorship Inconsistency
@@ -304,10 +305,10 @@ VP 级审查率（% Censored）、VP 级不一致率（% Incons.）、域级审�
 
 ### 9.2 相关方法
 
-- [[2020-CCS-Censored_Planet__An_Internet-wide__Longitudinal_Censorship_Observatory]]（[48] 本文引用的全球审查观测平台，作为对照的既有测量体系）
-- [[2024-NDSS-On_Precisely_Detecting_Censorship_Circumvention_in_Real-World_Networks]]（同主题 A 表笔记；未被本文引用，为延伸阅读）
-- [[2025-USENIX-Censorship_Evasion_with_Unidentified_Protocol_Generation]]（同主题 A 表笔记；未被本文引用，为延伸阅读）
-- [[2026-NDSS-Huma__Censorship_Circumvention_via_Web_Protocol_Tunneling_with_Deferred_Traffic_Replacement]]（同主题 A 表笔记；未被本文引用，为延伸阅读）
+- [[03-paper-notes/2020-CCS-Censored_Planet__An_Internet-wide__Longitudinal_Censorship_Observatory]]（[48] 本文引用的全球审查观测平台，作为对照的既有测量体系）
+- [[03-paper-notes/2024-NDSS-On_Precisely_Detecting_Censorship_Circumvention_in_Real-World_Networks]]（同主题 A 表笔记；未被本文引用，为延伸阅读）
+- [[03-paper-notes/2025-USENIX-Censorship_Evasion_with_Unidentified_Protocol_Generation]]（同主题 A 表笔记；未被本文引用，为延伸阅读）
+- [[03-paper-notes/2026-NDSS-Huma__Censorship_Circumvention_via_Web_Protocol_Tunneling_with_Deferred_Traffic_Replacement]]（同主题 A 表笔记；未被本文引用，为延伸阅读）
 
 ### 9.3 相关任务
 

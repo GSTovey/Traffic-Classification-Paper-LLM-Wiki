@@ -19,6 +19,7 @@ code: "https://github.com/Lin-Dada/PEAN"
 relevance: medium
 created: "2026-06-21"
 updated: "2026-06-21"
+paper_id: TP-00111
 ---
 
 # A Novel Multimodal Deep Learning Framework for Encrypted Traffic Classification
@@ -404,7 +405,7 @@ $$\text{loss}_{\text{Total}} = \text{loss}_1 + \text{loss}_2 + \text{loss}_3$$
 ### 9.1 相关概念
 
 - [[encrypted-traffic-analysis]]
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[traffic-representation-learning]]
 - [[multi-modal-fusion]]
 - Multi-head Self-Attention Mechanism

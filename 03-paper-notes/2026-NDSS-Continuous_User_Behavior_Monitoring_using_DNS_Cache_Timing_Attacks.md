@@ -19,6 +19,7 @@ code: "unknown"
 relevance: low
 created: "2026-09-19"
 updated: "2026-10-10"
+paper_id: TP-00195
 ---
 
 # Continuous User Behavior Monitoring using DNS Cache Timing Attacks
@@ -294,7 +295,7 @@ DMT 循环 = **驱逐 → 测量 → 判决**:攻击者周期性用驱逐原语�
 
 ### 9.1 相关概念
 
-- [[website-fingerprinting]]:论文把 WF 作为对照系(§I、§II-B 大量比较),同时**明确声明 DMT 本身不属于 fingerprinting**(不依赖内容/网站特征),故此处仅为"相关工作概念",聚合时不应把本文计入 WF 攻击统计。
+- [[04-concepts/website-fingerprinting]]:论文把 WF 作为对照系(§I、§II-B 大量比较),同时**明确声明 DMT 本身不属于 fingerprinting**(不依赖内容/网站特征),故此处仅为"相关工作概念",聚合时不应把本文计入 WF 攻击统计。
 
 ### 9.2 相关方法
 
@@ -314,10 +315,10 @@ DMT 循环 = **驱逐 → 测量 → 判决**:攻击者周期性用驱逐原语�
 
 ### 9.6 相关论文笔记(KB 已有)
 
-- [[2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]](参考文献 [91],作为 WF 攻击代表作被引)
-- [[2023-CCS-Realistic_Website_Fingerprinting_by_Augmenting_Network_Traces]](参考文献 [9],Bahramali et al.)
-- [[2023-S&P-Robust_Multi-tab_Website_Fingerprinting_Attacks_in_the_Wild]](参考文献 [22],Deng et al.)
-- [[2023-CCS-Transformer-based_Model_for_Multi-tab_Website_Fingerprinting_Attack]](参考文献 [44],Jin et al.)
+- [[03-paper-notes/2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]](参考文献 [91],作为 WF 攻击代表作被引)
+- [[03-paper-notes/2023-CCS-Realistic_Website_Fingerprinting_by_Augmenting_Network_Traces]](参考文献 [9],Bahramali et al.)
+- [[03-paper-notes/2023-S&P-Robust_Multi-tab_Website_Fingerprinting_Attacks_in_the_Wild]](参考文献 [22],Deng et al.)
+- [[03-paper-notes/2023-CCS-Transformer-based_Model_for_Multi-tab_Website_Fingerprinting_Attack]](参考文献 [44],Jin et al.)
 
 ---
 

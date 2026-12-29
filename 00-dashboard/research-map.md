@@ -1,5 +1,9 @@
 # Research Map
 
+[[signoff-20261228|2026-12-28 最终签审]] · [[deep-semantic-review|2026-12-29 深读笔记复核]]。旧数量与待审记录按当时版本保留。
+
+[[00-dashboard/research-workbench|研究工作台]] · [[09-claims/evidence-review-20261228|命题复核与停用项]] · [[00-dashboard/iteration-20261228|全库迭代验收]]
+
 本页面用于维护个人研究方向地图，所有链接指向知识库中实际存在的页面。
 
 ---
@@ -20,11 +24,11 @@
 
 ### 2.1 流量检测与分类
 
-- [[traffic-classification]] — 流量分类任务定义与方法演进
+- [[06-tasks/traffic-classification]] — 流量分类任务定义与方法演进
 - [[encrypted-traffic-analysis]] — 加密流量分析核心问题
-- [[malicious-traffic-detection]] — 恶意流量检测
-- [[anomaly-detection]] — 异常检测
-- [[tunnel-detection]] — 隧道检测
+- [[06-tasks/malicious-traffic-detection]] — 恶意流量检测
+- [[06-tasks/anomaly-detection]] — 异常检测
+- [[06-tasks/tunnel-detection]] — 隧道检测
 - [[06-tasks/website-fingerprinting]] — 网站指纹识别
 - [[website-fingerprinting-defense]] — 防御机制与可比评估
 - [[network-telemetry]] — 流式遥测与部署开销
@@ -69,7 +73,7 @@
 
 ## 4. 研究前沿追踪
 
-- [[12-research-fronts/index|七条前沿及签审状态]] — 跟踪各专题的当前快照
+- [[12-research-fronts/index|13 条前沿及签审状态]] — 跟踪各专题的当前快照
 - [[front-review-2026-11-18|本轮审核稿]] — 按前沿核对结果、反证和待验证条件
 
 <details>

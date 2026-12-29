@@ -6,7 +6,7 @@ authors: ["Jieming Gu", "Yue Zhong", "Xiangzhan Yu"]
 year: 2026
 venue: "Journal of King Saud University - Computer and Information Sciences (JKSU)"
 doi: "10.1007/s44443-026-00470-7"
-url: unknown
+url: "https://doi.org/10.1007/s44443-026-00470-7"
 pdf: "00-inbox/PDFs/2026-JKSU-Bridging_packet_and_session__Cross-level_dual-attention_networks_for_encrypted_traffic_classification.pdf"
 mineru_md: "02-parsed-markdown/2026-JKSU-Bridging_packet_and_session__Cross-level_dual-attention_networks_for_encrypted_traffic_classification.md"
 status: processed
@@ -18,7 +18,16 @@ dataset: ["LFETT2021", "ISCX-VPN"]
 code: unknown
 relevance: high
 created: "2026-05-27"
-updated: "2026-06-03"
+updated: "2026-12-28"
+citation_status: "published"
+citation_key: "gu2026bridging"
+publication_checked: "2026-12-28"
+publication_title: "Bridging Packet and Session: Cross-Level Dual-Attention Networks for Encrypted Traffic Classification"
+publication_container: "Journal of King Saud University Computer and Information Sciences"
+volume: "38"
+issue: "3"
+article_number: "79"
+paper_id: TP-00045
 ---
 
 # Bridging Packet and Session: Cross-Level Dual-Attention Networks for Encrypted Traffic Classification

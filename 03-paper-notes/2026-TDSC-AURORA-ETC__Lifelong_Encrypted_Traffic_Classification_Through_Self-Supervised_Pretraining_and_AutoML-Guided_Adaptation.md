@@ -1,4 +1,5 @@
 ---
+paper_id: TP-00365
 type: paper
 title_original: 'AURORA-ETC: Lifelong Encrypted Traffic Classification Through Self-Supervised Pretraining and AutoML-Guided Adaptation'
 title_cn: AURORA-ETC：基于自监督预训练和 AutoML 导向适配的终身加密流量分类
@@ -159,12 +160,12 @@ updated: '2026-12-08'
 
 ## 10. 证据记录
 
-| 作者报告 | 实验条件 | 原文位置 | 候选 ID |
+| 作者报告 | 实验条件 | 原文位置 | 证据 ID |
 | --- | --- | --- | --- |
 | W1 96.4%，W24 93.8%，AUROC 0.85 | ISCX-VPN 纵向评估 | PDF 第 13 页，§VI-A，Table III | EV-20261207-0702 |
 | W1 91.7%，W24 89.5%，AUROC 0.81 | ISCX-Tor 纵向评估 | PDF 第 13 页，§VI-A，Table III | EV-20261207-0702 |
 
-[[09-claims/proposition-index]] 的 `CLM-0702` 待签审。
+[[09-claims/proposition-index]] 的 `CLM-0702` 已于 2026-12-28 按原文条件签审。[[signoff-20261228|核验依据]]。
 
 ## 11. 原始资料链接
 

@@ -19,6 +19,7 @@ code: "https://doi.org/10.5281/zenodo.20425141"
 relevance: medium
 created: "2026-09-19"
 updated: "2026-10-10"
+paper_id: TP-00228
 ---
 
 ## 0. 论文基础信息
@@ -293,3 +294,20 @@ updated: "2026-10-10"
 3. **工程证据**：官方客户端和 libSignal 的实验只说明测量设备/版本上的功能与开销；144 GB 查表、远程查表服务和固定回执策略会引入部署依赖。
 4. **检测边界**：论文没有对大样本统计检测器、流量侧分类器或真实监管部署做评估；“转录不可区分”不能替代对时序、元数据和实现泄漏的实测。
 5. **可复现材料**：Zenodo 10.5281/zenodo.20425141 与 Signal/libSignal 版本、Table 3 硬件、查表参数和构造 bit-rate 必须一起记录；论文 artifact 是复现实验用代码，不应当表述为面向终端用户的 drop-in covert messenger。
+
+## 2026-12-29　动机与叙事复核
+
+原有分析沿用 [[#3.5 科学假设形成|3.5 科学假设形成]] · [[#13. 写作叙事与故事线分析|13. 写作叙事与故事线分析]]。
+
+**复核边界**　端到端等待和局部执行时间须分列。
+
+### 3.4 问题发现路径（原文复核）
+
+| 阶段 | 内容 | 证据来源 |
+| --- | --- | --- |
+| 现象观察 | 真机和模拟器有不同的时间开销。 | 原文问题背景，[[00-inbox/PDFs/2026-USENIX-Crypto_Wars_in_Secure_Messaging__Covert_Channels_in_Signal_Despite_Leaked_Keys.pdf#page=2\|PDF 2]] |
+| 痛点提炼 | 单个汇总值掩盖执行环境。 | 分析推断 |
+| 问题转化 | 按平台分开阅读时延。 | 据表 3重构 |
+| 文献定位 | 端到端等待和局部执行时间须分列。 | 分析推断，范围限本研究 |
+
+[[00-inbox/PDFs/2026-USENIX-Crypto_Wars_in_Secure_Messaging__Covert_Channels_in_Signal_Despite_Leaked_Keys.pdf#page=15|PDF 15]] 表 3 · [[00-dashboard/deep-semantic-review|本轮语义复核索引]]

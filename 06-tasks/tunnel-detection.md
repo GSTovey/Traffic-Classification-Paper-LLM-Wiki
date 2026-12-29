@@ -90,22 +90,22 @@ Encrypted Tunnel Detection（加密隧道检测）是指识别网络流量中使
 
 ## 6. 代表论文
 
-- Dusi：基于统计指纹的 SSH 隧道检测，> 98% 合法流量识别率 — `[[2008-ICC-Detection_of_Encrypted_Tunnels_Across_Network_Boundaries]]`
-- MTBD：三维异构特征 + 投票机制的 HTTPS 隧道检测，P/R/F1 99% — `[[2022-HPCC-MTBD_HTTPS_Tunnel_Detection_Based_on_Multi-dimension_Traffic_Behaviors_Decision]]`
-- Hartl：LSTM + beam search 的加密隧道流量分离，98% 准确率 — `[[2022-ICMLA-Separating_Flows_in_Encrypted_Tunnel_Traffic]]`
-- MM4flow：多模态预训练基础模型在加密隧道任务上的强大泛化能力 — `[[2025-CCS-MM4flow__A_Pre-trained_Multi-modal_Model_for_Versatile_Network_Traffic_Analysis]]`
-- OpenVPN Fingerprinting：Opcode + ACK 双指纹 + 主动探测的两阶段 VPN 检测框架，ISP 规模下 85%+ 识别率，误报率 < 0.0039%，可应对 XOR 混淆和大多数隧道混淆 — `[[2024-USENIX-OpenVPN_is_Open_to_VPN_Fingerprinting]]`
-- [[2025-JCN-Enhanced_detection_of_obfuscated_HTTPS_tunnel_traffic_using_heterogeneous_information_network]]：异构信息网络（HIN + 元路径 + HAN）建模增强混淆 HTTPS 隧道检测
-- [[2026-NDSS-Beyond_RTT__An_Adversarially_Robust_Two-Tiered_Approach_for_Residential_Proxy_Detection]]：对抗鲁棒的两层住宅代理检测，突破 RTT 特征局限
-- [[2025-TDSC-QuicCourier__Leveraging_the_Dynamics_of_QUIC-_Based_Website_Browsing_Behaviors_Through_Proxy_for_Covert_Communication]]：利用 QUIC 浏览行为动力学构建隐蔽信道，规避流量分类检测
-- ECHO：TPE 贝叶斯优化非均匀包大小 binning + 置信度门限级联早分类，加密流量分类时延降低最高 90%、精度不降反升，面向 Gb/s 级部署约束 — `[[2025-ICNP-Non-uniformity_is_All_You_Need__Efficient_and_Timely_Encrypted_Traffic_Classification_With_ECHO]]`
-- AdaDoHTool：TLS 应用数据记录长度序列 → Word2Vec 词向量 → TextCNN + KNN-aware loss 预训练，再用特征-标签记忆库在线更新 + KNN 投票做测试时自适应，未知 resolver 上 0% 标注平均 0.7125、10% 标注平均 0.8463 — `[[2026-JCN-AdaDoHTool_A_test-time_adaptive_framework_for_identifying_DoH_tunneling_tools_with_unknown_resolvers]]`
-- STUN 隐蔽信道：把以太网帧封装进 RFC 5389 规定必须静默忽略的 STUN comprehension-optional 属性（轮询解决服务器不能主动发包），构造可绕过 Snort 3/Suricata/FortiGate/Palo Alto 的全双工 L2 隧道；用属性值 Shannon 熵（4.5 bits）实现零误报 100% 检出 — `[[2026-JCS-STUN_comprehension-optional_attributes_as_a_covert_channel__Design_implementation_and_detection]]`
-- MVPNalyzer：三阶段（采集/处理/分析）移动 VPN 冷启动审计框架，无人工交互审计 281 个 Google Play 应用（22 亿+ 安装），揭示明文流量、DNS/用户流量泄漏、弱混淆、追踪器与 OpenVPN 配置不安全五类问题 — `[[2026-NDSS-MVPNalyzer__An_Investigative_Framework_for_Auditing_the_Security_&_Privacy_of_Mobile_VPNs]]`
-- Iris：把多任务流量分析编译化（Rust subscription 定义数据类型/过滤器/回调，编译器融合去重为单条 match-action 流水线），12 核并发跑数百订阅达 100 Gbps 零丢包，OpenVPN 指纹等用例仅需约 194 行 — `[[2026-NSDI-Iris__Expressive_Traffic_Analysis_for_the_Modern_Internet]]`
-- DQSA：任务门控注意力路由 + 码本软量化注意力 + 单调多速度位置编码的多任务加密流量分类，ISCX VPN-NonVPN 三任务 92.85% 准确率，含 Encapsulation 任务且注意力图自带可解释性 — `[[2026-TIFS-DQSA_Dynamic_Quantized_Self-Attention_for_Multi-Task_Encrypted_Network_Traffic_Classification]]`
-- MIRAGE-DoH：CMA + TMN + MCS + CCE + SGI 五模块可变形 DoH 检测与自适应防御框架，摘要声称 97.8% 平均检测准确率、0.41% FPR、62 µs 推理，但正文与各实验表数值互相矛盾、实验验证不可复现（工具链为自造命令，无法核对） — `[[2026-TNSM-MIRAGE-DoH__Metamorphic_Intelligence_and_Resilient_AI_Grid_for_Autonomous_Governance_of_Encrypted_DNS]]`
-- SoK（标签溯源）：审计 14 个公开加密流量基准的标签证据来源（十字段记录），揭示粗粒度继承与过严过滤两种标签侧策略的相反失效；继承式基准准确率上界仅 ≤0.7589 — `[[2026-arXiv-SoK__Where_Do_Flow_Labels_Come_From__Auditing_Label_Provenance_in_Encrypted_Traffic_Benchmarks]]`
+- Dusi：基于统计指纹的 SSH 隧道检测，> 98% 合法流量识别率 — `[[03-paper-notes/2008-ICC-Detection_of_Encrypted_Tunnels_Across_Network_Boundaries]]`
+- MTBD：三维异构特征 + 投票机制的 HTTPS 隧道检测，P/R/F1 99% — `[[03-paper-notes/2022-HPCC-MTBD_HTTPS_Tunnel_Detection_Based_on_Multi-dimension_Traffic_Behaviors_Decision]]`
+- Hartl：LSTM + beam search 的加密隧道流量分离，98% 准确率 — `[[03-paper-notes/2022-ICMLA-Separating_Flows_in_Encrypted_Tunnel_Traffic]]`
+- MM4flow：多模态预训练基础模型在加密隧道任务上的强大泛化能力 — `[[03-paper-notes/2025-CCS-MM4flow__A_Pre-trained_Multi-modal_Model_for_Versatile_Network_Traffic_Analysis]]`
+- OpenVPN Fingerprinting：Opcode + ACK 双指纹 + 主动探测的两阶段 VPN 检测框架，ISP 规模下 85%+ 识别率，误报率 < 0.0039%，可应对 XOR 混淆和大多数隧道混淆 — `[[03-paper-notes/2024-USENIX-OpenVPN_is_Open_to_VPN_Fingerprinting]]`
+- [[03-paper-notes/2025-JCN-Enhanced_detection_of_obfuscated_HTTPS_tunnel_traffic_using_heterogeneous_information_network]]：异构信息网络（HIN + 元路径 + HAN）建模增强混淆 HTTPS 隧道检测
+- [[03-paper-notes/2026-NDSS-Beyond_RTT__An_Adversarially_Robust_Two-Tiered_Approach_for_Residential_Proxy_Detection]]：对抗鲁棒的两层住宅代理检测，突破 RTT 特征局限
+- [[03-paper-notes/2025-TDSC-QuicCourier__Leveraging_the_Dynamics_of_QUIC-_Based_Website_Browsing_Behaviors_Through_Proxy_for_Covert_Communication]]：利用 QUIC 浏览行为动力学构建隐蔽信道，规避流量分类检测
+- ECHO：TPE 贝叶斯优化非均匀包大小 binning + 置信度门限级联早分类，加密流量分类时延降低最高 90%、精度不降反升，面向 Gb/s 级部署约束 — `[[03-paper-notes/2025-ICNP-Non-uniformity_is_All_You_Need__Efficient_and_Timely_Encrypted_Traffic_Classification_With_ECHO]]`
+- AdaDoHTool：TLS 应用数据记录长度序列 → Word2Vec 词向量 → TextCNN + KNN-aware loss 预训练，再用特征-标签记忆库在线更新 + KNN 投票做测试时自适应，未知 resolver 上 0% 标注平均 0.7125、10% 标注平均 0.8463 — `[[03-paper-notes/2026-JCN-AdaDoHTool_A_test-time_adaptive_framework_for_identifying_DoH_tunneling_tools_with_unknown_resolvers]]`
+- STUN 隐蔽信道：把以太网帧封装进 RFC 5389 规定必须静默忽略的 STUN comprehension-optional 属性（轮询解决服务器不能主动发包），构造可绕过 Snort 3/Suricata/FortiGate/Palo Alto 的全双工 L2 隧道；用属性值 Shannon 熵（4.5 bits）实现零误报 100% 检出 — `[[03-paper-notes/2026-JCS-STUN_comprehension-optional_attributes_as_a_covert_channel__Design_implementation_and_detection]]`
+- MVPNalyzer：三阶段（采集/处理/分析）移动 VPN 冷启动审计框架，无人工交互审计 281 个 Google Play 应用（22 亿+ 安装），揭示明文流量、DNS/用户流量泄漏、弱混淆、追踪器与 OpenVPN 配置不安全五类问题 — `[[03-paper-notes/2026-NDSS-MVPNalyzer__An_Investigative_Framework_for_Auditing_the_Security_&_Privacy_of_Mobile_VPNs]]`
+- Iris：把多任务流量分析编译化（Rust subscription 定义数据类型/过滤器/回调，编译器融合去重为单条 match-action 流水线），12 核并发跑数百订阅达 100 Gbps 零丢包，OpenVPN 指纹等用例仅需约 194 行 — `[[03-paper-notes/2026-NSDI-Iris__Expressive_Traffic_Analysis_for_the_Modern_Internet]]`
+- DQSA：任务门控注意力路由 + 码本软量化注意力 + 单调多速度位置编码的多任务加密流量分类，ISCX VPN-NonVPN 三任务 92.85% 准确率，含 Encapsulation 任务且注意力图自带可解释性 — `[[03-paper-notes/2026-TIFS-DQSA_Dynamic_Quantized_Self-Attention_for_Multi-Task_Encrypted_Network_Traffic_Classification]]`
+- MIRAGE-DoH：CMA + TMN + MCS + CCE + SGI 五模块可变形 DoH 检测与自适应防御框架，摘要声称 97.8% 平均检测准确率、0.41% FPR、62 µs 推理，但正文与各实验表数值互相矛盾、实验验证不可复现（工具链为自造命令，无法核对） — `[[03-paper-notes/2026-TNSM-MIRAGE-DoH__Metamorphic_Intelligence_and_Resilient_AI_Grid_for_Autonomous_Governance_of_Encrypted_DNS]]`
+- SoK（标签溯源）：审计 14 个公开加密流量基准的标签证据来源（十字段记录），揭示粗粒度继承与过严过滤两种标签侧策略的相反失效；继承式基准准确率上界仅 ≤0.7589 — `[[03-paper-notes/2026-arXiv-SoK__Where_Do_Flow_Labels_Come_From__Auditing_Label_Provenance_in_Encrypted_Traffic_Benchmarks]]`
 
 ## 7. 工程落地问题
 
@@ -143,7 +143,7 @@ Encrypted Tunnel Detection（加密隧道检测）是指识别网络流量中使
 | 数据与划分 | 349,891 流，四代理；域名/capture 双重隔离；确认 2,300 流 |
 | 结果 | 确认 macro-F1 99.45%，later 88.50%；固定 AND 的异质背景 FPR 3.14% |
 | 工程条件 | 完整流离线流程 16.0 流/秒；512B 重分段退化到 71.45%；不是首包早检 |
-| 证据 | [[03-paper-notes/2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traffic_with_Factorized_Decisions|NestTor (TNSM 2026)]]，§III–VI、Table III/V/VI、Fig. 8 |
+| 证据 | [[03-paper-notes/2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traffic_with_Factorized_Decisions\|NestTor (TNSM 2026)]]，§III–VI、Table III/V/VI、Fig. 8 |
 
 ## 2026-10-26 新入库批次（待审核证据）
 
@@ -151,12 +151,12 @@ Encrypted Tunnel Detection（加密隧道检测）是指识别网络流量中使
 
 | 年份 | 论文 | venue | 笔记 | 关联说明 |
 |---:|---|---|---|---|
-| 2026 | Tap Dance on Android External Storage: Covert Channels Built on File Operations | INFOCOM | [[2026-INFOCOM-Tap_Dance_on_Android_External_Storage__Covert_Channels_Built_on_File_Operations]] | DOI: 10.1109/INFOCOM59046.2026.11571343；摘要/正文候选证据待审核 |
-| 2026 | QuicReflo: Exploiting Multi-Flow Redundancy for Restoration-Free Covert Communication Over QUIC | TDSC | [[2026-TDSC-QuicReflo__Exploiting_Multi-Flow_Redundancy_for_Restoration-Free_Covert_Communication_Over_QUIC]] | DOI: 10.1109/TDSC.2026.3721648；摘要/正文候选证据待审核 |
-| 2026 | TridentDNS: Detecting Diverse DNS Tunnels Via Multidimensional Features | TDSC | [[2026-TDSC-TridentDNS__Detecting_Diverse_DNS_Tunnels_Via_Multidimensional_Features]] | DOI: 10.1109/TDSC.2026.3741607；摘要/正文候选证据待审核 |
-| 2026 | Feign East, Strike West! Constructing Covert Channel on TLS 1.3 | TIFS | [[2026-TIFS-Feign_East_Strike_West_Constructing_Covert_Channel_on_TLS_1.3]] | DOI: 10.1109/TIFS.2026.3725552；摘要/正文候选证据待审核 |
-| 2026 | InvisiTunnel: Causality-Preserving Covert Communication over DoH through Request Substitution | TIFS | [[2026-TIFS-InvisiTunnel__Causality-Preserving_Covert_Communication_over_DoH_through_Request_Substitution]] | DOI: 10.1109/TIFS.2026.3744608；摘要/正文候选证据待审核 |
-| 2026 | Stego-Vector Driven Simultaneous Covert Channels in Streaming Applications | TIFS | [[2026-TIFS-Stego-Vector_Driven_Simultaneous_Covert_Channels_in_Streaming_Applications]] | DOI: 10.1109/TIFS.2026.3705932；摘要/正文候选证据待审核 |
+| 2026 | Tap Dance on Android External Storage: Covert Channels Built on File Operations | INFOCOM | [[03-paper-notes/2026-INFOCOM-Tap_Dance_on_Android_External_Storage__Covert_Channels_Built_on_File_Operations]] | DOI: 10.1109/INFOCOM59046.2026.11571343；摘要/正文候选证据待审核 |
+| 2026 | QuicReflo: Exploiting Multi-Flow Redundancy for Restoration-Free Covert Communication Over QUIC | TDSC | [[03-paper-notes/2026-TDSC-QuicReflo__Exploiting_Multi-Flow_Redundancy_for_Restoration-Free_Covert_Communication_Over_QUIC]] | DOI: 10.1109/TDSC.2026.3721648；摘要/正文候选证据待审核 |
+| 2026 | TridentDNS: Detecting Diverse DNS Tunnels Via Multidimensional Features | TDSC | [[03-paper-notes/2026-TDSC-TridentDNS__Detecting_Diverse_DNS_Tunnels_Via_Multidimensional_Features]] | DOI: 10.1109/TDSC.2026.3741607；摘要/正文候选证据待审核 |
+| 2026 | Feign East, Strike West! Constructing Covert Channel on TLS 1.3 | TIFS | [[03-paper-notes/2026-TIFS-Feign_East_Strike_West_Constructing_Covert_Channel_on_TLS_1.3]] | DOI: 10.1109/TIFS.2026.3725552；摘要/正文候选证据待审核 |
+| 2026 | InvisiTunnel: Causality-Preserving Covert Communication over DoH through Request Substitution | TIFS | [[03-paper-notes/2026-TIFS-InvisiTunnel__Causality-Preserving_Covert_Communication_over_DoH_through_Request_Substitution]] | DOI: 10.1109/TIFS.2026.3744608；摘要/正文候选证据待审核 |
+| 2026 | Stego-Vector Driven Simultaneous Covert Channels in Streaming Applications | TIFS | [[03-paper-notes/2026-TIFS-Stego-Vector_Driven_Simultaneous_Covert_Channels_in_Streaming_Applications]] | DOI: 10.1109/TIFS.2026.3705932；摘要/正文候选证据待审核 |
 
 ## 2026-11-17　2026-COSINT-北邮时金桥 学术报告线索
 
@@ -169,5 +169,9 @@ DHOR 的邻域拒判可以作为负类尾部的诊断。单流混淆类的低基
 
 ## 2026-12-07　新入库论文
 
-- [[03-paper-notes/2026-CCS-PhantomChannel__A_Parasitic_Covert_Channel_via_a_Parsing-Boundary_Blind_Spot_in_BLE_Link-Layer_Traffic|PhantomChannel]]（CCS 2026）。PhantomChannel 的观测差异在事先控制底层发射的受控试验中得到评估，Table 2 按实现和模式分别覆盖五个 BLE 对端。 PDF 第 9 页，§6.1–6.2，Tables 1–2。候选 `EV-20261207-0711`。
-- [[03-paper-notes/2026-CCS-RT-MD__Host-Centric_Real-Time_Detection_of_Multi-Domain_DNS_Data_Exfiltration|RT-MD]]（CCS 2026）。RT-MD 在 GraphTunnel 混合背景、目标 FPR 0.001 的校准条件下，Table 2 报告主机级 TPR 0.9474 与实测 FPR 0.0007。 PDF 第 10 页，§5.3，Table 2。候选 `EV-20261207-0704`。
+- [[03-paper-notes/2026-CCS-PhantomChannel__A_Parasitic_Covert_Channel_via_a_Parsing-Boundary_Blind_Spot_in_BLE_Link-Layer_Traffic|PhantomChannel]]（CCS 2026）。PhantomChannel 的观测差异在事先控制底层发射的受控试验中得到评估，表 1 比较发射端实现，表 2 覆盖五个 BLE 对端。 PDF 第 9 页，§6.1–6.2，Tables 1–2。已核验 `EV-20261207-0711`。
+- [[03-paper-notes/2026-CCS-RT-MD__Host-Centric_Real-Time_Detection_of_Multi-Domain_DNS_Data_Exfiltration|RT-MD]]（CCS 2026）。RT-MD 在 GraphTunnel 混合背景、目标 FPR 0.001 的校准条件下，Table 2 报告主机级 TPR 0.9474 与实测 FPR 0.0007。 PDF 第 10 页，§5.3，Table 2。已核验 `EV-20261207-0704`。
+
+## 关联研究问题与对照
+
+[[15-features/timing-rtt|到达间隔与跨层 RTT]] · [[13-datasets/cira-doh|CIRA-CIC-DoHBrw-2020 的采集平台]] · [[00-dashboard/research-workbench|研究工作台]]

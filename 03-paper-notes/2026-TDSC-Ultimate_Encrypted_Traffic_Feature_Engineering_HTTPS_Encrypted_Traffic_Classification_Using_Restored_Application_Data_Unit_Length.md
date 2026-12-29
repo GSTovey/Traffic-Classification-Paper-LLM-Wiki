@@ -19,6 +19,7 @@ code: unknown
 relevance: medium
 created: "2026-09-29"
 updated: "2026-11-20"
+paper_id: TP-00276
 ---
 
 # Ultimate Encrypted Traffic Feature Engineering: HTTPS Encrypted Traffic Classification Using Restored Application Data Unit Length
@@ -29,8 +30,8 @@ updated: "2026-11-20"
 | 原文标题 | Ultimate Encrypted Traffic Feature Engineering: HTTPS Encrypted Traffic Classification Using Restored Application Data Unit Length |
 | 年份 | 2026 |
 | 会议/期刊 | TDSC |
-| PDF | [[2026-TDSC-Ultimate_Encrypted_Traffic_Feature_Engineering_HTTPS_Encrypted_Traffic_Classification_Using_Restored_Application_Data_Unit_Length.pdf]] |
-| MinerU Markdown | [[2026-TDSC-Ultimate_Encrypted_Traffic_Feature_Engineering_HTTPS_Encrypted_Traffic_Classification_Using_Restored_Application_Data_Unit_Length.md]] |
+| PDF | [[00-inbox/PDFs/2026-TDSC-Ultimate_Encrypted_Traffic_Feature_Engineering_HTTPS_Encrypted_Traffic_Classification_Using_Restored_Application_Data_Unit_Length.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2026-TDSC-Ultimate_Encrypted_Traffic_Feature_Engineering_HTTPS_Encrypted_Traffic_Classification_Using_Restored_Application_Data_Unit_Length]] |
 | 作者 | Zihan Chen, Guang Cheng, Dandan Niu, Yuyu Zhao, Yuyang Zhou, Shanqing Jiang |
 | DOI | [10.1109/tdsc.2025.3615592](https://doi.org/10.1109/tdsc.2025.3615592) |
 
@@ -56,7 +57,7 @@ updated: "2026-11-20"
 复原值是模型估计。作者验证范围是其 CERNET 场景及所测 HTTP/TLS 配置。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态
@@ -127,3 +128,11 @@ dataset: []
 
 
 ```
+
+## 2026-12-28　跨论文机制对读
+
+以下为复核建议，比较范围以链接的原表为准。
+
+- **观测单元**。本篇 [[00-inbox/PDFs/2026-TDSC-Ultimate_Encrypted_Traffic_Feature_Engineering_HTTPS_Encrypted_Traffic_Classification_Using_Restored_Application_Data_Unit_Length.pdf#page=8|p. 8]] 与 [[03-paper-notes/2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traffic_with_Factorized_Decisions|NestTor]] [[00-inbox/PDFs/2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traffic_with_Factorized_Decisions.pdf#page=15|p. 15]]。从记录恢复应用单元需要额外监督。与原始长度表示比较时同时控制等待和失败样本。 [[burst-adu]]
+
+[[15-features/burst-adu|Burst、交互结构与应用数据单元]] · [[16-research-problems/feature-invariance|重组到交互单元能否缓解分段变化？]] · [[09-claims/mechanism-comparisons|机制对读索引]]

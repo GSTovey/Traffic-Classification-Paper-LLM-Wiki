@@ -19,6 +19,7 @@ code: unknown
 relevance: medium
 created: "2026-08-17"
 updated: "2026-08-17"
+paper_id: TP-00169
 ---
 
 # FlowXpert: Context-Aware Flow Embedding for Enhanced Traffic Detection in IoT Network
@@ -125,7 +126,7 @@ FlowXpert 由三大组件构成（Fig. 2）：(1) **FlowVision 特征提取**（
 | Step 2 流块统计 | 包字段信息 | 以五元组为键查找/创建流节点；按流超时、FIN 数、RST 包判定流结束 | 流级统计特征（9 项） | 保留必要流特征 |
 | Step 3 IP 块统计 | 包字段信息 | 以源 IP 定位/创建 IP 节点；在可自定义时间窗内以 label-agnostic 方式聚合上下文（窗外交弃，避免标签泄漏） | 上下文特征（4 项） | 跨流语义建模 |
 | Step 4 特征输出 | 流节点 + IP 节点聚合信息 | 流结束（超时/FIN/RST）时输出 13 维特征向量 | X | 模型输入 |
-| Step 5 嵌入训练 | X（~2% 下采样） | DBSCAN 伪标签 → 对比损失训练 Embedding（|X|→128→16，BatchNorm+LeakyReLU），冻结参数 | X_E | 捕获细粒度语义 |
+| Step 5 嵌入训练 | X（~2% 下采样） | DBSCAN 伪标签 → 对比损失训练 Embedding（\|X\|→128→16，BatchNorm+LeakyReLU），冻结参数 | X_E | 捕获细粒度语义 |
 | Step 6 分类训练 | X 与 X_E | 残差结构拼接 → Encoder（→512→256→128）→ Classifier（128→2），交叉熵损失 | 检测结果 | 完成检测任务 |
 
 ### 4.3 模型结构或系统模块
@@ -339,8 +340,8 @@ unknown。论文全文（摘要、正文、脚注）均未提供代码或数据�
 | 超参数/细节 | 值 |
 |---|---|
 | 特征维度 | 13（9 流级 + 4 上下文） |
-| 嵌入层结构 | |X|→128→16（BatchNorm + LeakyReLU） |
-| Encoder 结构 | |X|+16→512→256→128（LeakyReLU） |
+| 嵌入层结构 | \|X\|→128→16（BatchNorm + LeakyReLU） |
+| Encoder 结构 | \|X\|+16→512→256→128（LeakyReLU） |
 | Classifier | 128→2 |
 | 对比损失边界 | 同类 ≤ m，异类 ≥ 2m（论文取 ε=m） |
 | 嵌入训练数据比例 | 全量约 2%（下采样） |
@@ -352,7 +353,7 @@ unknown。论文全文（摘要、正文、脚注）均未提供代码或数据�
 ### 7.4 能否迁移到其他任务？
 
 - 直接迁移：IoT/企业网络的实时入侵检测、加密流量检测（仅需头部统计信息）。
-- 特征方案迁移：FlowVision 的"上下文特征替代稀疏特征"思路可用于任何基于流特征的分类/回归任务（如 [[traffic-classification]]、[[app-fingerprinting]] 类任务的特征工程）。
+- 特征方案迁移：FlowVision 的"上下文特征替代稀疏特征"思路可用于任何基于流特征的分类/回归任务（如 [[06-tasks/traffic-classification]]、[[app-fingerprinting]] 类任务的特征工程）。
 - 嵌入方法迁移：DBSCAN 伪标签 + margin 对比损失可迁移到少标签/半监督场景，与 [[few-shot-traffic-learning]]、[[self-supervised-learning]] 思路互补。
 
 ### 7.5 对我的研究有什么启发？
@@ -384,10 +385,10 @@ unknown。论文全文（摘要、正文、脚注）均未提供代码或数据�
 
 ### 9.1 相关概念
 
-- [[traffic-classification]]
-- [[malicious-traffic-detection]]
+- [[04-concepts/traffic-classification]]
+- [[04-concepts/malicious-traffic-detection]]
 - [[encrypted-traffic-analysis]]
-- [[anomaly-detection]]
+- [[04-concepts/anomaly-detection]]
 - [[traffic-representation-learning]]
 
 ### 9.2 相关方法
@@ -398,10 +399,10 @@ unknown。论文全文（摘要、正文、脚注）均未提供代码或数据�
 
 ### 9.3 相关任务
 
-- [[traffic-classification]]
-- [[malicious-traffic-detection]]
+- [[06-tasks/traffic-classification]]
+- [[06-tasks/malicious-traffic-detection]]
 - [[encrypted-traffic-detection]]
-- [[anomaly-detection]]
+- [[06-tasks/anomaly-detection]]
 
 ### 9.4 可更新的综述页面
 

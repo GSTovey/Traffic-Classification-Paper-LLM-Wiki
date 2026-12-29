@@ -24,6 +24,7 @@ citation_impact: 1.0
 composite_weight: 1.0
 citation_count_scope: "verified DOI or normalized complete titles in vault References; lower bound"
 citation_count_verified: "2026-11-18"
+paper_id: TP-00275
 ---
 
 # THE ADVANCED COMPUTING SYSTEMS ASSOCIATION
@@ -34,8 +35,8 @@ citation_count_verified: "2026-11-18"
 | 原文标题 | THE ADVANCED COMPUTING SYSTEMS ASSOCIATION |
 | 年份 | 2026 |
 | 会议/期刊 | NSDI |
-| PDF | [[2026-NSDI-FENIX__Enabling_In-Network_DNN_Inference_with_FPGA-Enhanced_Programmable_Switches.pdf]] |
-| MinerU Markdown | [[2026-NSDI-FENIX__Enabling_In-Network_DNN_Inference_with_FPGA-Enhanced_Programmable_Switches.md]] |
+| PDF | [[00-inbox/PDFs/2026-NSDI-FENIX__Enabling_In-Network_DNN_Inference_with_FPGA-Enhanced_Programmable_Switches.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2026-NSDI-FENIX__Enabling_In-Network_DNN_Inference_with_FPGA-Enhanced_Programmable_Switches]] |
 
 ## 1. 一句话总结
 > 基于 MinerU 提取结果的待深读论文记录；具体贡献需结合全文核验。
@@ -58,7 +59,7 @@ Machine learning (ML) is increasingly used in network data planes for advanced t
 - 先核验数据来源、代码状态、划分和指标，再决定复现等级。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态
@@ -124,8 +125,8 @@ FENIX 处理的是网络内机器学习的三重约束：交换机 ASIC 能线�
 
 数据集为 ISCXVPN2016（29,295 训练流/7,328 测试流，7 类）和 USTC-TFC（101,789/25,455 流，12 类）。指标以 FlowLens 的 flow-level macro-F1 和其余方案的 packet-level macro-F1 为主，并报告 Precision/Recall、硬件资源、吞吐可扩展性和推理时延。
 
-| 结果 | 证据 |
-|---|---|
+| 指标或场景 | 结果 | 证据 |
+|---|---|---|
 | 加密流量 flow-level macro-F1 | FENIX F-CNN 0.890，F-RNN 0.912；FlowLens 0.870 | §7.2, Table 2 |
 | USTC-TFC 恶意流量 packet-level macro-F1 | FENIX P-CNN 0.907、P-RNN 0.901；NetBeacon 0.670、Leo 0.741、BoS 0.814、N3IC 0.858 | §7.2, Table 2 |
 | ASIC 资源 | SRAM 12.9%、TCAM 4.4%、Bus 3.5%、9 stages | §7.3, Table 3 |
@@ -145,3 +146,58 @@ FPGA 模型层参数和特征维度在综合时固定，更新 DNN 通常需要�
 
 - 本笔记前部的自动入库、摘要级或待核验段落是入库时的历史快照，按规范保留以避免删除原始记录。
 - 本次新增的深度分析段落、证据记录和局限说明优先；历史段落中的“待深读/待核验”状态不代表当前分析尚未完成。
+
+## 2026-12-29　动机与叙事复核
+
+### 3.4 问题发现路径（原文复核）
+
+| 阶段 | 内容 | 证据来源 |
+| --- | --- | --- |
+| 现象观察 | 数据面可用字段与加速器模型容量受不同约束。 | 原文问题背景，[[00-inbox/PDFs/2026-NSDI-FENIX__Enabling_In-Network_DNN_Inference_with_FPGA-Enhanced_Programmable_Switches.pdf#page=2\|PDF 2]] |
+| 痛点提炼 | 包级和流级判断需要不同等待时间。 | 分析推断 |
+| 问题转化 | 将输入粒度和模型选择分别列为条件。 | 据表 2重构 |
+| 文献定位 | 模型差值不能归因于硬件加速本身。 | 分析推断，范围限本研究 |
+
+### 3.5 科学假设形成（原文复核）
+
+| 假设 | 具体内容 | 推导依据 | 验证方式 |
+| --- | --- | --- | --- |
+| 可检验解释 | 同一流级输入下，分类器选择仍会改变分数。 | 包级和流级判断需要不同等待时间（分析推断） | 将输入粒度和模型选择分别列为条件 |
+
+| 假设 | 支撑范围 | 关键证据 | 位置 |
+| --- | --- | --- | --- |
+| 上述解释 | 模型差值不能归因于硬件加速本身。 | ISCXVPN2016 的流级 F-CNN、F-RNN 和 FlowLens 的 macro-F1 分别为 0.890、0.912 和 0.870。 | [[00-inbox/PDFs/2026-NSDI-FENIX__Enabling_In-Network_DNN_Inference_with_FPGA-Enhanced_Programmable_Switches.pdf#page=11\|PDF 11]] 表 2 |
+
+### 13 写作叙事与故事线分析（原文复核）
+
+#### 13.1 论文主线故事线
+
+数据面可用字段与加速器模型容量受不同约束。包级和流级判断需要不同等待时间。作者的转折在于将输入粒度和模型选择分别列为条件。以下按论证功能归纳，属于分析推断。
+
+#### 13.2 章节叙事功能
+
+| 章节 | 叙事功能 | 承担的角色 | 关键转折点 |
+| --- | --- | --- | --- |
+| 开篇 | 确定问题范围 | 需求驱动 | 数据面可用字段与加速器模型容量受不同约束 |
+| 方法与论证 | 建立判断标准 | 工程型 | 将输入粒度和模型选择分别列为条件 |
+| 结果与讨论 | 界定可引用范围 | 检查外推 | 模型差值不能归因于硬件加速本身 |
+
+#### 13.3 Gap 展开方式
+
+| 缺口 | 具体内容 | 论证方式 | 位置 |
+| --- | --- | --- | --- |
+| 需求驱动 | 包级和流级判断需要不同等待时间 | 从问题条件定位比较对象 | [[00-inbox/PDFs/2026-NSDI-FENIX__Enabling_In-Network_DNN_Inference_with_FPGA-Enhanced_Programmable_Switches.pdf#page=2\|PDF 2]]，分析推断 |
+
+#### 13.4 实验叙事方式
+
+| 实验环节 | 叙事功能 | 与主线的关系 |
+| --- | --- | --- |
+| [[00-inbox/PDFs/2026-NSDI-FENIX__Enabling_In-Network_DNN_Inference_with_FPGA-Enhanced_Programmable_Switches.pdf#page=11\|PDF 11]] 表 2 | 原文观察 | ISCXVPN2016 的流级 F-CNN、F-RNN 和 FlowLens 的 macro-F1 分别为 0.890、0.912 和 0.870。 |
+
+#### 13.5 写作风格与可迁移写法
+
+| 维度 | 本文做法 | 可迁移的写作模式 |
+| --- | --- | --- |
+| 证据组织 | 表 2 | 原 §8.6 的叙事可用两类结果支撑，分类表回答精度，硬件表回答资源边界。 |
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

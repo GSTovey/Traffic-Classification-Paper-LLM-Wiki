@@ -22,6 +22,7 @@ updated: "2026-11-20"
 deep_analysis_verified: "2026-11-03"
 deep_analysis_sources: ["03-paper-notes/2026-USENIX-Motion_in_the_Clear__Reconstructing_VR_User_Behavior_from_Network_Traffic.md", "02-parsed-markdown/2026-USENIX-Motion_in_the_Clear__Reconstructing_VR_User_Behavior_from_Network_Traffic.md"]
 evidence_audit: "source-linked; existing numerical claims remain subject to source-location review"
+paper_id: TP-00232
 ---
 
 # Motion in the Clear: Reconstructing VR User Behavior from Network Traffic
@@ -339,7 +340,7 @@ PACMO（Packet-to-Motion，§5）分三阶段：
 
 ### 9.3 相关任务
 
-- [[traffic-classification]] — 下游用户识别/输入推断在形式上属流量级分类，但 VR/XR 行为推断暂无专属任务页（映射关系详见 ingest 备注）
+- [[06-tasks/traffic-classification]] — 下游用户识别/输入推断在形式上属流量级分类，但 VR/XR 行为推断暂无专属任务页（映射关系详见 ingest 备注）
 
 ### 9.4 可更新的综述页面
 
@@ -359,7 +360,7 @@ PACMO（Packet-to-Motion，§5）分三阶段：
 | 高频小包流可作为"候选运动通道"的行为指标 | 高频（>30 pkt/s）流全部为 UDP 且包较小；控制类流 <20 pkt/s | §3.1, Fig.2 |
 | 运动字段位于固定偏移且随单轴扰动而变 | 单轴注入实验：不同轴的活跃字节集合互不重叠 | §3.2, Fig.3 |
 | 解码字段（float32 LE）忠实跟随注入正弦 | 解码时间序列与注入波形相位/周期一致 | §3.2, Fig.4 |
-| 重建对缩放/量化鲁棒（用频域余弦相似度） | 式 (3)：|F{x}|·|F{y}| / (‖F{x}‖‖F{y}‖) | §5.1.4 |
+| 重建对缩放/量化鲁棒（用频域余弦相似度） | 式 (3)：\|F{x}\|·\|F{y}\| / (‖F{x}‖‖F{y}‖) | §5.1.4 |
 | 自然运动下重建保真度良好 | 5 应用 DDTW 多数通道 0.139–0.318（离群：Hyper Dash 左手 q_y 0.625） | §6.2.2, Table 2 |
 | 生态宽度上位置通道稳定可重建、旋转通道受注入伪迹影响 | Fig.6：位置通道 DDTW 一致低，旋转通道偏高 | §6.2.1 |
 | 重建运动支撑跨会话识别（持久生物特征） | Beat Saber 重放：PACMO 91.4–96.2% vs Full Packet ~16% | §6.3.1, Table 3 |
@@ -445,5 +446,5 @@ VR 的沉浸体验依赖高频运动遥测，而"低延迟"这一性能诉求把
 - **复核范围**：按 L3 深度分析要求核对方法动机、输入→处理→输出、公式/算法、方法对比、实验设计与指标、局限性、复现条件和迁移价值；详细内容保留在本文 §3–§13。
 - **证据基线**：本文现有分析与 `02-parsed-markdown/2026-USENIX-Motion_in_the_Clear__Reconstructing_VR_User_Behavior_from_Network_Traffic.md` 配对使用；未在 MinerU 原文中明确的内容继续标为“论文未明确说明”，不补造代码、数据划分或额外结果。
 - **证据边界**：本次更新只提升分析等级、补充可追溯入口并同步索引；本文已有数字和作者结论仍以 MinerU 原文定位为准，不自动升级为领域共识。
-- **知识层入口**：[[anonymous-traffic-identification]]、[[encrypted-traffic-analysis]]、[[traffic-classification]]、[[open-source-registry]]
+- **知识层入口**：[[anonymous-traffic-identification]]、[[encrypted-traffic-analysis]]、[[04-concepts/traffic-classification]]、[[open-source-registry]]
 - **状态**：`status: deep-analyzed`，`reading_level: L3`；如需把单条结论写入 Claims 或研究前沿，须另行完成来源定位、条件核验和反证检查。

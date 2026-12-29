@@ -19,6 +19,7 @@ code: unknown
 relevance: medium
 created: "2026-09-29"
 updated: "2026-11-20"
+paper_id: TP-00262
 ---
 
 # AdvTG: An Adversarial Traffic Generation Framework to Deceive DL-Based Malicious Traffic Detection Models
@@ -29,8 +30,8 @@ updated: "2026-11-20"
 | 原文标题 | AdvTG: An Adversarial Traffic Generation Framework to Deceive DL-Based Malicious Traffic Detection Models |
 | 年份 | 2025 |
 | 会议/期刊 | WWW |
-| PDF | [[2025-WWW-AdvTG__An_Adversarial_Traffic_Generation_Framework_to_Deceive_DL-Based_Malicious_Traffic_Detection_Models.pdf]] |
-| MinerU Markdown | [[2025-WWW-AdvTG__An_Adversarial_Traffic_Generation_Framework_to_Deceive_DL-Based_Malicious_Traffic_Detection_Models.md]] |
+| PDF | [[00-inbox/PDFs/2025-WWW-AdvTG__An_Adversarial_Traffic_Generation_Framework_to_Deceive_DL-Based_Malicious_Traffic_Detection_Models.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2025-WWW-AdvTG__An_Adversarial_Traffic_Generation_Framework_to_Deceive_DL-Based_Malicious_Traffic_Detection_Models]] |
 | 作者 | Peishuai Sun, Xiaochun Yun, Shuhao Li, Tao Yin, Chengxiang Si, Jiang Xie |
 | DOI | [10.1145/3696410.3714876](https://doi.org/10.1145/3696410.3714876) |
 
@@ -56,7 +57,7 @@ Deep learning-based (DL-based) malicious trafic detection models are efective bu
 明文 HTTP 与指定检测器是适用条件。合规检查不等同于端到端业务成功，实际加密环境需要另评。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态
@@ -269,3 +270,58 @@ dataset: []
 
 
 ```
+
+## 2026-12-29　动机与叙事复核
+
+### 3.4 问题发现路径（原文复核）
+
+| 阶段 | 内容 | 证据来源 |
+| --- | --- | --- |
+| 现象观察 | 原始分类与受控扰动后的鲁棒性使用不同样本。 | 原文问题背景，[[00-inbox/PDFs/2025-WWW-AdvTG__An_Adversarial_Traffic_Generation_Framework_to_Deceive_DL-Based_Malicious_Traffic_Detection_Models.pdf#page=1\|PDF 1]] |
+| 痛点提炼 | 单看原始 F1 会漏掉受扰子集的错误。 | 分析推断 |
+| 问题转化 | 区分基础集和扩展集上的模型稳定性。 | 据表 2 与第 8 页表 4重构 |
+| 文献定位 | 核查筛选前后分母，不能把不同设置的最优单格拼成统一评价。 | 分析推断，范围限本研究 |
+
+### 3.5 科学假设形成（原文复核）
+
+| 假设 | 具体内容 | 推导依据 | 验证方式 |
+| --- | --- | --- | --- |
+| 可检验解释 | 若差异可推广，在共同有效样本上仍应保留方向。 | 单看原始 F1 会漏掉受扰子集的错误（分析推断） | 区分基础集和扩展集上的模型稳定性 |
+
+| 假设 | 支撑范围 | 关键证据 | 位置 |
+| --- | --- | --- | --- |
+| 上述解释 | 核查筛选前后分母，不能把不同设置的最优单格拼成统一评价。 | 表 2 报基础集，表 4 另报扩展集。 | [[00-inbox/PDFs/2025-WWW-AdvTG__An_Adversarial_Traffic_Generation_Framework_to_Deceive_DL-Based_Malicious_Traffic_Detection_Models.pdf#page=7\|PDF 7]] 表 2 与第 8 页表 4 |
+
+### 13 写作叙事与故事线分析（原文复核）
+
+#### 13.1 论文主线故事线
+
+原始分类与受控扰动后的鲁棒性使用不同样本。单看原始 F1 会漏掉受扰子集的错误。作者的转折在于区分基础集和扩展集上的模型稳定性。以下按论证功能归纳，属于分析推断。
+
+#### 13.2 章节叙事功能
+
+| 章节 | 叙事功能 | 承担的角色 | 关键转折点 |
+| --- | --- | --- | --- |
+| 开篇 | 确定问题范围 | 评估驱动 | 原始分类与受控扰动后的鲁棒性使用不同样本 |
+| 方法与论证 | 建立判断标准 | 填补型 | 区分基础集和扩展集上的模型稳定性 |
+| 结果与讨论 | 界定可引用范围 | 检查外推 | 核查筛选前后分母，不能把不同设置的最优单格拼成统一评价 |
+
+#### 13.3 Gap 展开方式
+
+| 缺口 | 具体内容 | 论证方式 | 位置 |
+| --- | --- | --- | --- |
+| 评估驱动 | 单看原始 F1 会漏掉受扰子集的错误 | 从问题条件定位比较对象 | [[00-inbox/PDFs/2025-WWW-AdvTG__An_Adversarial_Traffic_Generation_Framework_to_Deceive_DL-Based_Malicious_Traffic_Detection_Models.pdf#page=1\|PDF 1]]，分析推断 |
+
+#### 13.4 实验叙事方式
+
+| 实验环节 | 叙事功能 | 与主线的关系 |
+| --- | --- | --- |
+| [[00-inbox/PDFs/2025-WWW-AdvTG__An_Adversarial_Traffic_Generation_Framework_to_Deceive_DL-Based_Malicious_Traffic_Detection_Models.pdf#page=7\|PDF 7]] 表 2 与第 8 页表 4 | 原文观察 | 表 2 报基础集，表 4 另报扩展集。 |
+
+#### 13.5 写作风格与可迁移写法
+
+| 维度 | 本文做法 | 可迁移的写作模式 |
+| --- | --- | --- |
+| 证据组织 | 表 2 与第 8 页表 4 | 先给原始数据基准，再改变评估范围，把扩展集明确定位为外推检查。 |
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

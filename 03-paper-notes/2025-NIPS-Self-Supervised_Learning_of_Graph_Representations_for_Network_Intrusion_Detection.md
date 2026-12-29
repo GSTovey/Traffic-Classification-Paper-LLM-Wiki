@@ -28,6 +28,7 @@ citation_impact: 0.8
 composite_weight: 0.68
 citation_count_scope: "verified DOI or normalized complete titles in vault References; lower bound"
 citation_count_verified: "2026-11-18"
+paper_id: TP-00335
 ---
 
 # Self-Supervised Learning of Graph Representations for Network Intrusion Detection
@@ -155,7 +156,7 @@ COSINT DHOR 第 18–25 页与 GraphIDS 都使用流的上下文。DHOR 比较�
 - 方法　[[05-methods/graph-neural-network]]、[[05-methods/self-supervised-learning]]、[[05-methods/transformer]]。
 - 任务　[[06-tasks/malicious-traffic-detection]]、[[06-tasks/anomaly-detection]]、[[06-tasks/traffic-representation]]。
 - 综述　[[survey-malicious-traffic-detection]]。
-- 对比与相邻资料　[[method-comparison-table]]、[[03-paper-notes/2026-COSINT-北邮时金桥]]、[[2026-USENIX-Tracegram__Framing_Trace-Level_Traffic_Analysis_with_Temporally-Aware_Multiple_Instance_Learning]]。
+- 对比与相邻资料　[[method-comparison-table]]、[[03-paper-notes/2026-COSINT-北邮时金桥]]、[[03-paper-notes/2026-USENIX-Tracegram__Framing_Trace-Level_Traffic_Analysis_with_Temporally-Aware_Multiple_Instance_Learning]]。
 
 ## 10. 证据记录
 
@@ -177,3 +178,11 @@ COSINT DHOR 第 18–25 页与 GraphIDS 都使用流的上下文。DHOR 比较�
 ## 13. 写作叙事与故事线分析
 
 从分离训练与检测的错位提出共享重构目标。消融把可比较的两个因素定义为局部图与批内注意力，并用两类规模的数据展示它们的边际收益。部署讨论进一步拆开前向时间和整条观测链路。
+
+## 2026-12-28　跨论文机制对读
+
+以下为复核建议，比较范围以链接的原表为准。
+
+- **图表征**。本篇 [[00-inbox/PDFs/2025-NIPS-Self-Supervised_Learning_of_Graph_Representations_for_Network_Intrusion_Detection.pdf#page=9|p. 9]] 与 [[03-paper-notes/2026-TIFS-BPF-DAG__Byte-Packet-Flow_Features_Fusion_via_Dynamic_Attributed_Graph_for_Reliable_Encrypted_Traffic_Classification|BPF-DAG]] [[00-inbox/PDFs/2026-TIFS-BPF-DAG__Byte-Packet-Flow_Features_Fusion_via_Dynamic_Attributed_Graph_for_Reliable_Encrypted_Traffic_Classification.pdf#page=11|p. 11]]。版本差异涉及流汇聚和字段。模型内去边消融只解释固定输入版本的贡献。 [[graph-structure]]
+
+[[13-datasets/cse-cic-ids2018|CSE-CIC-IDS2018 与 NetFlow 派生版]] · [[15-features/graph-structure|图结构、邻居与跨集合信息]] · [[09-claims/mechanism-comparisons|机制对读索引]]

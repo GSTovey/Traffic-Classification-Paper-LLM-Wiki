@@ -11,10 +11,10 @@ authors:
   - Shui Yu
   - Qi Li
   - Ke Xu
-year: 2022
+year: 2023
 venue: "IEEE Communications Surveys & Tutorials (COMST)"
 doi: "10.1109/COMST.2022.3208196"
-url: ""
+url: "https://doi.org/10.1109/comst.2022.3208196"
 pdf: "00-inbox/PDFs/2022-COMST-Machine_Learning-Powered_Encrypted_Network_Traffic_Analysis_A_Comprehensive_Survey.pdf"
 mineru_md: "02-parsed-markdown/2022-COMST-Machine_Learning-Powered_Encrypted_Network_Traffic_Analysis_A_Comprehensive_Survey.md"
 status: processed
@@ -26,12 +26,21 @@ dataset: "综述覆盖108篇论文（2007-2021年）"
 code: ""
 relevance: "high"
 created: "2026-05-27"
-updated: "2026-05-27"
+updated: "2026-12-28"
 internal_citation_count: 20
 citation_impact: 1.8
 composite_weight: 0.702
 citation_count_scope: "verified DOI or normalized complete titles in vault References; lower bound"
 citation_count_verified: "2026-11-18"
+citation_status: "published"
+citation_key: "shen2022machine"
+publication_checked: "2026-12-28"
+publication_title: "Machine Learning-Powered Encrypted Network Traffic Analysis: A Comprehensive Survey"
+publication_container: "IEEE Communications Surveys & Tutorials"
+volume: "25"
+issue: "1"
+pages: "791-824"
+paper_id: TP-00009
 ---
 
 # Machine Learning-Powered Encrypted Network Traffic Analysis: A Comprehensive Survey
@@ -68,7 +77,7 @@ citation_count_verified: "2026-11-18"
 | Jing et al. | 2018 | 仅关注DDoS和蠕虫检测 |
 | Velan et al. | 2015 | 主要关注传统机器学习方法 |
 | Rezaei et al. | 2019 | 仅关注深度学习在加密流量分类中的应用 |
-| **本文** | **2022** | **覆盖四大分析目标，包含传统ML和深度学习，系统化工作流程** |
+| **本文** | **2023** | **覆盖四大分析目标，包含传统ML和深度学习，系统化工作流程** |
 
 ## 2. 核心贡献
 
@@ -464,3 +473,7 @@ citation_count_verified: "2026-11-18"
 - 结合本文框架，可按四个分析目标分别深入阅读各子领域最新论文
 - 关注2022年之后的新进展，特别是Foundation Model在流量分析中的应用
 - 注意研究open-world场景和对抗鲁棒性的新方法
+
+## 2026-12-28　出版题录
+
+[IEEE Communications Surveys & Tutorials](https://doi.org/10.1109/comst.2022.3208196)，2023, 25(1), 791–824。

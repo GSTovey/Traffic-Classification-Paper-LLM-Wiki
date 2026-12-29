@@ -1,4 +1,5 @@
 ---
+paper_id: TP-00331
 type: paper
 title_original: "Making the Best of Both Worlds: Universal Perturbations for Live Black-Box Evasion Against NIDS in Encrypted Traffic"
 title_cn: "加密流量入侵检测的实时黑盒通用扰动研究"

@@ -19,6 +19,7 @@ code: unknown
 relevance: high
 created: "2026-05-27"
 updated: "2026-11-20"
+paper_id: TP-00041
 ---
 
 # ByteDance: Let bytes perform brilliantly in multi-view encrypted traffic classification

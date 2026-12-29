@@ -19,6 +19,7 @@ code: "unknown (prompts disclosed in Appendix A.2; raw dataset/code availability
 relevance: medium
 created: "2026-09-29"
 updated: "2026-11-20"
+paper_id: TP-00289
 ---
 
 # Unveiling the Underground Phishing Ecosystem: A 12-Year Longitudinal Study of Deep and Dark Web Forums
@@ -176,7 +177,7 @@ LLM 分类—抽取—人工核验—实体归一化—生命周期映射的管�
 | 章节 | 叙事功能 | 角色 | 关键转折 |
 |---|---|---|---|
 | Introduction | 建立 attacker-centric pre-deployment gap | 问题框定 | 从受害者数据转向供应链 |
-| Background | 统一 phishing product 与 D2Web 术语 | 语境 |
+| Background | 统一 phishing product 与 D2Web 术语 | 语境 | — |
 | Methodology | 论坛筛选→爬取→LLM→归一化→七阶段 | 方法闭环 | 文本变成结构化生态 |
 | RQ1 | 产品类别、阶段和分布 | 生态结构 | Step1 占绝大多数 |
 | RQ2 | 年度趋势、目标服务、作者 | 动态变化 | 2020/2023 与真实事件同向 |
@@ -219,3 +220,28 @@ LLM 分类—抽取—人工核验—实体归一化—生命周期映射的管�
 4. **市场边界**：发帖、报价和免费分享不等于成交、有效性或攻击执行；作者名称掩码也限制个体归因。
 5. **伦理边界**：只收集文本，不下载链接中的凭据/PII/媒体，不参与交易/去匿名化；复现应遵守相同最小化原则。
 6. **复现依赖**：论坛候选和排除日志、ACHE crawler、GPT-4o-mini 版本/提示词、人工归一化词典、30 案例映射和价格清洗规则必须一并保存。
+
+## 2026-12-29　动机与叙事复核
+
+原有分析沿用 [[#13. 写作叙事与故事线分析|13. 写作叙事与故事线分析]]。
+
+### 3.4 问题发现路径（原文复核）
+
+| 阶段 | 内容 | 证据来源 |
+| --- | --- | --- |
+| 现象观察 | 帖子、产品提及和真实事件是不同单位。 | 原文问题背景，[[00-inbox/PDFs/2026-WWW-Unveiling_the_Underground_Phishing_Ecosystem__A_12-Year_Longitudinal_Study_of_Deep_and_Dark_Web_Forums.pdf#page=1\|PDF 1]] |
+| 痛点提炼 | 论坛覆盖与术语变化可能改变长期曲线。 | 分析推断 |
+| 问题转化 | 把抽取误差与年份构成分开检查。 | 据文本分类核验与第 5 页统计重构 |
+| 文献定位 | 不能把产品提及量直接当成现实事件数。 | 分析推断，范围限本研究 |
+
+### 3.5 科学假设形成（原文复核）
+
+| 假设 | 具体内容 | 推导依据 | 验证方式 |
+| --- | --- | --- | --- |
+| 可检验解释 | 阶段差异若稳定，在共同论坛和年份支持下应保留。 | 论坛覆盖与术语变化可能改变长期曲线（分析推断） | 把抽取误差与年份构成分开检查 |
+
+| 假设 | 支撑范围 | 关键证据 | 位置 |
+| --- | --- | --- | --- |
+| 上述解释 | 不能把产品提及量直接当成现实事件数。 | 文本分类的精确率 0.97、召回 0.84 只覆盖人工复核样本。 | [[00-inbox/PDFs/2026-WWW-Unveiling_the_Underground_Phishing_Ecosystem__A_12-Year_Longitudinal_Study_of_Deep_and_Dark_Web_Forums.pdf#page=4\|PDF 4]] 文本分类核验与第 5 页统计 |
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

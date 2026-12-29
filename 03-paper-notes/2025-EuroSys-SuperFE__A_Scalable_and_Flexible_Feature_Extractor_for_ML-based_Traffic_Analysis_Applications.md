@@ -19,6 +19,7 @@ dataset: ["MAWI-IXP", "ENTERPRISE", "CAMPUS", "Kitsune traces", "N-BaIoT traces"
 code: unknown
 created: "2026-08-17"
 updated: "2026-08-17"
+paper_id: TP-00149
 ---
 
 # SuperFE: A Scalable and Flexible Feature Extractor for ML-based Traffic Analysis Applications
@@ -327,20 +328,20 @@ unknown。论文全文（正文、脚注、参考文献）未给出代码/仓库
 
 ### 9.1 相关概念
 
-- [[malicious-traffic-detection]]
-- [[anomaly-detection]]
-- [[traffic-classification]]
+- [[04-concepts/malicious-traffic-detection]]
+- [[04-concepts/anomaly-detection]]
+- [[04-concepts/traffic-classification]]
 
 ### 9.2 相关方法
 
-- [[traffic-classification]]（网站指纹识别、僵尸网络、隐蔽信道、入侵检测四类应用）
-- [[anomaly-detection]]（Kitsune 增量统计 + 自编码器集成范式）
+- [[04-concepts/traffic-classification]]（网站指纹识别、僵尸网络、隐蔽信道、入侵检测四类应用）
+- [[04-concepts/anomaly-detection]]（Kitsune 增量统计 + 自编码器集成范式）
 
 ### 9.3 相关任务
 
-- [[malicious-traffic-detection]]
-- [[anomaly-detection]]
-- [[traffic-classification]]
+- [[06-tasks/malicious-traffic-detection]]
+- [[06-tasks/anomaly-detection]]
+- [[06-tasks/traffic-classification]]
 
 ### 9.4 可更新的综述页面
 

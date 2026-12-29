@@ -22,6 +22,7 @@ updated: "2026-11-20"
 deep_analysis_verified: "2026-11-03"
 deep_analysis_sources: ["03-paper-notes/2025-S&P-Countmamba__A_Generalized_Website_Fingerprinting_Attack_via_Coarse-Grained_Representation_and_Fine-Grained_Prediction.md", "02-parsed-markdown/2025-S&P-Countmamba__A_Generalized_Website_Fingerprinting_Attack_via_Coarse-Grained_Representation_and_Fine-Grained_Prediction.md"]
 evidence_audit: "source-linked; existing numerical claims remain subject to source-location review"
+paper_id: TP-00125
 ---
 
 # COUNTMAMBA: A Generalized Website Fingerprinting Attack via Coarse-Grained Representation and Fine-Grained Prediction
@@ -36,7 +37,7 @@ evidence_audit: "source-linked; existing numerical claims remain subject to sour
 | 机构 | 上海交通大学网络空间安全学院, 东南大学网络空间安全学院 |
 | 年份 | 2025 |
 | 会议/期刊 | IEEE S&P 2025 |
-| 研究方向 | [[website-fingerprinting]], [[encrypted-traffic-analysis]] |
+| 研究方向 | [[04-concepts/website-fingerprinting]], [[encrypted-traffic-analysis]] |
 | 任务类型 | 鲁棒WF攻击, 早期阶段攻击, 多标签WF攻击 |
 | 方法关键词 | [[state-space-model]], 粗粒度表示, 因果CNN, [[traffic-representation-learning]] |
 | 数据集 | DFset, ARESset, TMWFset, k-NNset, Walkie-Talkie |
@@ -445,7 +446,7 @@ COUNTMAMBA范式：**粗粒度表示（时间窗口计数矩阵）→ 细粒度�
 
 ### 9.1 相关概念
 
-- [[website-fingerprinting]] — 网站指纹识别技术
+- [[04-concepts/website-fingerprinting]] — 网站指纹识别技术
 - [[encrypted-traffic-analysis]] — 加密流量分析
 - [[traffic-representation-learning]] — 流量表示学习
 
@@ -457,7 +458,7 @@ COUNTMAMBA范式：**粗粒度表示（时间窗口计数矩阵）→ 细粒度�
 
 ### 9.3 相关任务
 
-- [[website-fingerprinting]] — 鲁棒WF攻击、早期阶段WF攻击、多标签WF攻击
+- [[06-tasks/website-fingerprinting]] — 鲁棒WF攻击、早期阶段WF攻击、多标签WF攻击
 - Tor流量分析
 - 匿名通信流量识别
 
@@ -468,7 +469,7 @@ COUNTMAMBA范式：**粗粒度表示（时间窗口计数矩阵）→ 细粒度�
 
 ### 9.5 可加入的对比表
 
-- [[website-fingerprinting]] 中的WF攻击对比表：加入COUNTMAMBA的三场景SOTA数据
+- [[04-concepts/website-fingerprinting]] 中的WF攻击对比表：加入COUNTMAMBA的三场景SOTA数据
 - [[state-space-model]] 中的SSM应用场景表：加入WF攻击场景
 
 ---
@@ -572,5 +573,5 @@ COUNTMAMBA范式：**粗粒度表示（时间窗口计数矩阵）→ 细粒度�
 - **复核范围**：按 L3 深度分析要求核对方法动机、输入→处理→输出、公式/算法、方法对比、实验设计与指标、局限性、复现条件和迁移价值；详细内容保留在本文 §3–§13。
 - **证据基线**：本文现有分析与 `02-parsed-markdown/2025-S&P-Countmamba__A_Generalized_Website_Fingerprinting_Attack_via_Coarse-Grained_Representation_and_Fine-Grained_Prediction.md` 配对使用；未在 MinerU 原文中明确的内容继续标为“论文未明确说明”，不补造代码、数据划分或额外结果。
 - **证据边界**：本次更新只提升分析等级、补充可追溯入口并同步索引；本文已有数字和作者结论仍以 MinerU 原文定位为准，不自动升级为领域共识。
-- **知识层入口**：[[website-fingerprinting]]、[[encrypted-traffic-analysis]]、[[state-space-model]]、[[traffic-representation-learning]]、[[transformer]]、[[survey-website-fingerprinting]]
+- **知识层入口**：[[04-concepts/website-fingerprinting]]、[[encrypted-traffic-analysis]]、[[state-space-model]]、[[traffic-representation-learning]]、[[transformer]]、[[survey-website-fingerprinting]]
 - **状态**：`status: deep-analyzed`，`reading_level: L3`；如需把单条结论写入 Claims 或研究前沿，须另行完成来源定位、条件核验和反证检查。

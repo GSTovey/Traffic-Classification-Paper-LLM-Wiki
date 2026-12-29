@@ -30,6 +30,7 @@ internal_citation_count: 13
 citation_count_scope: "verified DOI or normalized complete titles in vault References; lower bound"
 citation_count_verified: "2026-11-18"
 citation_update_source: "2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traffic_with_Factorized_Decisions"
+paper_id: TP-00033
 ---
 
 # SoK: Decoding the Enigma of Encrypted Network Traffic Classifiers
@@ -638,3 +639,66 @@ $$b^n = \{p^i \in P \mid t^i - t^{i-1} \leq \Delta t\}$$
 - **证据边界**：本次更新只提升分析等级、补充可追溯入口并同步索引；本文已有数字和作者结论仍以 MinerU 原文定位为准，不自动升级为领域共识。
 - **知识层入口**：论文现有 §9 链接；本次不创建空白页
 - **状态**：`status: deep-analyzed`，`reading_level: L3`；如需把单条结论写入 Claims 或研究前沿，须另行完成来源定位、条件核验和反证检查。
+
+## 2026-12-28　跨论文机制对读
+
+以下为复核建议，比较范围以链接的原表为准。
+
+- **语料组成与模块贡献**。本篇 [[00-inbox/PDFs/2025-S&P-SoK_Decoding_the_Enigma_of_Encrypted_Network_Traffic_Classifiers.pdf#page=9|p. 9]] 与 [[03-paper-notes/2026-TDSC-CryptoFormer__Multi-Currency_Traffic_Classification_Via_Two-Stage_Transformer_Architecture|CryptoFormer]] [[00-inbox/PDFs/2026-TDSC-CryptoFormer__Multi-Currency_Traffic_Classification_Via_Two-Stage_Transformer_Architecture.pdf#page=13|p. 13]]。协议组成调查和混合语料的模块消融回答不同问题。按协议重新分层，明确未知比例。 [[ustc-tfc]]
+
+[[13-datasets/iscx-vpn|ISCX-VPN 2016 的服务、应用和隧道标签]] · [[13-datasets/ustc-tfc|USTC-TFC 2016 的协议组成]] · [[09-claims/mechanism-comparisons|机制对读索引]]
+
+## 2026-12-29　动机与叙事复核
+
+### 3.4 问题发现路径（原文复核）
+
+| 阶段 | 内容 | 证据来源 |
+| --- | --- | --- |
+| 现象观察 | 加密数据集的名字与会话实际组成不一致。 | 原文问题背景，[[00-inbox/PDFs/2025-S&P-SoK_Decoding_the_Enigma_of_Encrypted_Network_Traffic_Classifiers.pdf#page=1\|PDF 1]] |
+| 痛点提炼 | 单看分类分数无法判断输入中哪类字段起作用。 | 分析推断 |
+| 问题转化 | 先查协议组成，再比较保留长度的输入变换。 | 据§5.3.8，另见第 8–9 页图 2重构 |
+| 文献定位 | 只限所测语料和分类器，均值相近不说明逐项完全相同。 | 分析推断，范围限本研究 |
+
+### 3.5 科学假设形成（原文复核）
+
+| 假设 | 具体内容 | 推导依据 | 验证方式 |
+| --- | --- | --- | --- |
+| 可检验解释 | 若依赖载荷内容，保留长度而改变内容应改变模型表现。 | 单看分类分数无法判断输入中哪类字段起作用（分析推断） | 先查协议组成，再比较保留长度的输入变换 |
+
+| 假设 | 支撑范围 | 关键证据 | 位置 |
+| --- | --- | --- | --- |
+| 上述解释 | 只限所测语料和分类器，均值相近不说明逐项完全相同。 | 正文分别汇总 E1、E2、E3，ET-BERT 的平均 accuracy 均约 0.12。 | [[00-inbox/PDFs/2025-S&P-SoK_Decoding_the_Enigma_of_Encrypted_Network_Traffic_Classifiers.pdf#page=13\|PDF 13]] §5.3.8，另见第 8–9 页图 2 |
+
+### 13 写作叙事与故事线分析（原文复核）
+
+#### 13.1 论文主线故事线
+
+加密数据集的名字与会话实际组成不一致。单看分类分数无法判断输入中哪类字段起作用。作者的转折在于先查协议组成，再比较保留长度的输入变换。以下按论证功能归纳，属于分析推断。
+
+#### 13.2 章节叙事功能
+
+| 章节 | 叙事功能 | 承担的角色 | 关键转折点 |
+| --- | --- | --- | --- |
+| 开篇 | 确定问题范围 | 评估驱动 | 加密数据集的名字与会话实际组成不一致 |
+| 方法与论证 | 建立判断标准 | 颠覆型 | 先查协议组成，再比较保留长度的输入变换 |
+| 结果与讨论 | 界定可引用范围 | 检查外推 | 只限所测语料和分类器，均值相近不说明逐项完全相同 |
+
+#### 13.3 Gap 展开方式
+
+| 缺口 | 具体内容 | 论证方式 | 位置 |
+| --- | --- | --- | --- |
+| 评估驱动 | 单看分类分数无法判断输入中哪类字段起作用 | 从问题条件定位比较对象 | [[00-inbox/PDFs/2025-S&P-SoK_Decoding_the_Enigma_of_Encrypted_Network_Traffic_Classifiers.pdf#page=1\|PDF 1]]，分析推断 |
+
+#### 13.4 实验叙事方式
+
+| 实验环节 | 叙事功能 | 与主线的关系 |
+| --- | --- | --- |
+| [[00-inbox/PDFs/2025-S&P-SoK_Decoding_the_Enigma_of_Encrypted_Network_Traffic_Classifiers.pdf#page=13\|PDF 13]] §5.3.8，另见第 8–9 页图 2 | 原文观察 | 正文分别汇总 E1、E2、E3，ET-BERT 的平均 accuracy 均约 0.12。 |
+
+#### 13.5 写作风格与可迁移写法
+
+| 维度 | 本文做法 | 可迁移的写作模式 |
+| --- | --- | --- |
+| 证据组织 | §5.3.8，另见第 8–9 页图 2 | 把数据构成核验放在特征消融之前，先界定模型能看到什么。 |
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

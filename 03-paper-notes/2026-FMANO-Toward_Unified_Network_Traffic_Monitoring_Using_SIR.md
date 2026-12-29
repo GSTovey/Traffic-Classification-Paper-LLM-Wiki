@@ -28,6 +28,7 @@ citation_impact: 0.8
 composite_weight: 0.52
 citation_count_scope: "verified DOI or normalized complete titles in vault References; lower bound"
 citation_count_verified: "2026-11-18"
+paper_id: TP-00342
 ---
 
 # Toward Unified Network Traffic Monitoring Using SIR

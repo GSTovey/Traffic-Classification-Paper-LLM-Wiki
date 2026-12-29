@@ -1,4 +1,5 @@
 ---
+paper_id: TP-00366
 type: paper
 title_original: IPv6 Address Correlation Attacks on Encrypted Traffic via Self-Supervised Contrastive Learning
 title_cn: 自监督对比学习下的 IPv6 临时地址可关联性评估
@@ -49,7 +50,7 @@ updated: '2026-12-08'
 | 发表 | TIFS 2026 · IEEE 接收稿，卷期以正式题录为准 |
 | 研究方向 | IPv6 地址轮换的隐私与可关联性评价 |
 | 方法 | 跨期行为表征与标签效率分析 |
-| 数据 | 作者复用的 IPv6 流量语料 D1–D5，2、492 用户、5、359 有标签地址 |
+| 数据 | 作者复用的 IPv6 流量语料 D1–D5，2,492 用户、5,359 有标签地址 |
 | 产物 | 见 §7 |
 | PDF | [出版版本](https://doi.org/10.1109/tifs.2026.3757544) |
 | 解析稿 | 本地 MinerU 解析（首页题录及摘要，全文证据定位沿用 PDF） |
@@ -155,11 +156,11 @@ SiamHAN、6RIS 等监督关联方法和 AutoGCL 等图对比设置。对照的�
 
 ## 10. 证据记录
 
-| 作者报告 | 实验条件 | 原文位置 | 候选 ID |
+| 作者报告 | 实验条件 | 原文位置 | 证据 ID |
 | --- | --- | --- | --- |
 | 0.9134 / 0.9201 | D5，D1 使用 100 个标注地址适配 | PDF 第 9–10 页，§VI-A–B，Tables V–VI | EV-20261207-0714 |
 
-[[09-claims/proposition-index]] 的 `CLM-0714` 待签审。
+[[09-claims/proposition-index]] 的 `CLM-0714` 已于 2026-12-28 按原文条件签审。[[signoff-20261228|核验依据]]。
 
 ## 11. 原始资料链接
 

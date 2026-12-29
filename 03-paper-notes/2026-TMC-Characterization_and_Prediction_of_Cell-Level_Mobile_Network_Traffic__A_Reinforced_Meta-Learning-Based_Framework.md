@@ -19,6 +19,7 @@ code: unknown
 relevance: low
 created: "2026-09-19"
 updated: "2026-11-20"
+paper_id: TP-00218
 ---
 
 # Characterization and Prediction of Cell-Level Mobile Network Traffic: A Reinforced Meta-Learning-Based Framework
@@ -121,7 +122,7 @@ updated: "2026-11-20"
 |---|---|---|---|---|
 | Step 1 周期化 | 小区 p 的流量序列 l_p[t] | 按 N=168 小时补全为周期信号（式 3） | $\hat{l}_p[t]$ | 显式注入周周期性 |
 | Step 2 FFT 表征 | $\hat{l}_p[t]$ | FFT 得 F′p；阈值 σ = max(F′p)/10 筛出主频分量 Fp | Dim(Fp) | 量化频域特征空间复杂度 |
-| Step 3 结构必要性论证 | p(x)、p(y|d)、p(d) | 用 IB 原理（Lemma 1/Prop 1/Lemma 2/Prop 2）证明结构需随之调整 | 理论依据 | 支撑"调结构"的动机 |
+| Step 3 结构必要性论证 | p(x)、p(y\|d)、p(d) | 用 IB 原理（Lemma 1/Prop 1/Lemma 2/Prop 2）证明结构需随之调整 | 理论依据 | 支撑"调结构"的动机 |
 | Step 4 结构搜索 | 当前结构 Λp | 智能体输出 a = [ε1,…,εθ]（ε∈{−1,0,1}），S_{n+1} = S_n + a | 新结构 | 在受限空间内搜最优结构 |
 | Step 5 训练与奖励 | 新结构 | 训练基学习器，按 MSE 与运行时间给 reward，更新值表 | Q 值更新 | 引导向 P1 目标靠拢 |
 | Step 6 迁移 | 未见小区 | 用已训练元学习器做少量 episode 重训练 | 适应后的结构 | 降低新小区部署成本 |

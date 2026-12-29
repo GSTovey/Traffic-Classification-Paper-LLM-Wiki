@@ -19,6 +19,7 @@ code: unknown
 relevance: high
 created: "2026-08-17"
 updated: "2026-08-17"
+paper_id: TP-00164
 ---
 
 # Shattering Weak Facades: Trustworthy Detection of Encrypted Malicious Traffic via Uncertainty-Aware Fusion
@@ -114,9 +115,9 @@ TrustWI 分两阶段（Fig. 2）：**① 多视图表示学习**——对受损�
 |---|---|---|---|---|
 | Step 1 | 原始流量 | 流级聚合：以 4 元组（src/dst IP、src/dst port）定义流；以 IP 为节点、流为边构建图 G=(V,E,A,H)；H 为节点流统计特征 | 图 G | 图基元（§III-A） |
 | Step 2 | 受损图 G̃ | View-L：T 次扩散传播 H^(t+1) = (1−α)·ÃH^(t) + αH^(0)（式 2），每步重注入原始特征，T=12-20 | 长程语义嵌入 H̄ | 突破浅层 2-3 层限制，跨 >3 跳聚合上下文，防过平滑（§III-B-1） |
-| Step 3 | H̄ | View-S：对每对节点计算余弦相似度 s(H̄_i, H̄_j)；自适应阈值 min(τ(H̄_i,c), τ(H̄_j,c))，c = max(|N_i|, |N_j|)；相似度超阈则补边（式 3） | 增强邻接矩阵 Â | 传播后补边，修复破碎连接且少加错边（§III-B-2） |
+| Step 3 | H̄ | View-S：对每对节点计算余弦相似度 s(H̄_i, H̄_j)；自适应阈值 min(τ(H̄_i,c), τ(H̄_j,c))，c = max(\|N_i\|, \|N_j\|)；相似度超阈则补边（式 3） | 增强邻接矩阵 Â | 传播后补边，修复破碎连接且少加错边（§III-B-2） |
 | Step 4 | Â + H̄ | View-P：对增强图 Â 做 1 步扩散（式 2），再与 View-L 特征拼接 H'' = CONCAT(H̄, H') | 交互视图嵌入 | 建模"增补边→传播动态"的反向影响，轻量无递归依赖（§III-B-3） |
-| Step 5 | 三视图嵌入 | 每个视图经 2 层 MLP 变分网络 f(·) 输出证据向量 e，参数化 Dirichlet 分布 Dir(p|α)，α_k = e_k + 1 | 主观意见 M^(v) = {b^(v), u^(v)} | 证据学习：信念质量 b_k = e_k/S、不确定性 u = K/S（式 6/7） |
+| Step 5 | 三视图嵌入 | 每个视图经 2 层 MLP 变分网络 f(·) 输出证据向量 e，参数化 Dirichlet 分布 Dir(p\|α)，α_k = e_k + 1 | 主观意见 M^(v) = {b^(v), u^(v)} | 证据学习：信念质量 b_k = e_k/S、不确定性 u = K/S（式 6/7） |
 | Step 6 | 三视图意见 | D-S 组合规则融合：M^(F) = M^(L) ⊕ M^(S) ⊕ M^(P)（式 11），冲突量 C 归一化（式 12） | 融合意见 M^(F) | 按不确定性动态加权、显式处理视图冲突 |
 | Step 7 | 标签 + 意见 | 多任务证据损失 L^all = L^(L)+L^(S)+L^(P)+L^(F)（式 13）；每视图损失 = Dirichlet 期望交叉熵（式 8）+ λ_e·KL 正则（式 9，λ_e 从 0.01 每 epoch +0.01 到 1） | 训练好的模型 | 证据放大拟合 + 证据衰减抑制虚假证据 |
 
@@ -135,7 +136,7 @@ TrustWI 分两阶段（Fig. 2）：**① 多视图表示学习**——对受损�
 - **式 (1) 任务定义**：ŷ_t = TrustWI(A, H, v_t | Θ)——半监督设定，N_L 标注节点（N_L ≪ |V|），对未标注目标节点输出预测分布。
 - **定义 1（受损图）**：Ã = A*⊙Ω_A、H̃ = H*⊙Ω_H——Ω_A/Ω_H 为元素级缺失掩码，形式化"破碎结构 + 不完整特征"。
 - **式 (2) View-L 长程传播**：H^(t+1) = (1−α)·ÃH^(t) + αH^(0)。第一项聚合一跳邻居信息；第二项（restart term，权重 α∈(0,1]）每步重注入原始特征矩阵 H^(0)，既保持节点判别性又作为锚点稳定长程信息流——允许深传播（T=12-20）而不 collapse（对照：传统 GNN 2-3 层防过平滑，但弱信息下信息不足）。
-- **式 (3) View-S 补边规则**：Â_ij = 1 当 s(H̄_i, H̄_j) ≥ min(τ(H̄_i,c), τ(H̄_j,c))，否则 Â_ij = A_ij。s 为余弦相似度；τ(H̄_i,c) 为节点 i 与其第 c 个最相似节点的相似度，c = max(|N_i|, |N_j|)（按原图度自适应）——两节点"互为对方的重要近邻"才补边，比固定阈值（c=5/10/20 实验均更差，Table IX）更准。
+- **式 (3) View-S 补边规则**：Â_ij = 1 当 s(H̄_i, H̄_j) ≥ min(τ(H̄_i,c), τ(H̄_j,c))，否则 Â_ij = A_ij。s 为余弦相似度；τ(H̄_i,c) 为节点 i 与其第 c 个最相似节点的相似度，c = max(\|N_i\|, \|N_j\|)（按原图度自适应）——两节点"互为对方的重要近邻"才补边，比固定阈值（c=5/10/20 实验均更差，Table IX）更准。
 - **式 (4)-(7) 证据参数化**：p := Dirichlet(α)，α_k = e_k + 1（e_k 为第 k 类累积证据）；信念 b_k = e_k/S、不确定性 u = K/S，S = Σα_k，约束 u + Σb_k = 1——总证据 S 越小、不确定性越大；零证据（α=1）对应最大不确定性 u=1。
 - **式 (8) 证据交叉熵**：L_i(Θ) = Σ_k y_ik(ψ(S_i) − ψ(α_ik))——对 Dirichlet 期望下的类概率 p_ik = α_ik/S_i 取交叉熵（ψ 为 Digamma 函数），推动正确类别证据累积（evidence amplification）。
 - **式 (9) KL 正则**：L^R(Θ) = KL[Dir(p|α̃) ‖ Dir(p|⟨1,…,1⟩)]——α̃ 为把真值标签对应分量置 1 后的参数；惩罚偏离最大不确定性分布，实现错误样本上的证据衰减（evidence attenuation），抑制虚假证据。
@@ -232,7 +233,7 @@ ACC、Precision (PR)、Recall (RC)、F1、AUC。
 **弱信息主实验（Table II，50% 边删除 + 50% 特征掩码）**：
 
 | 任务/数据集 | 指标 | 本文方法（TrustWI） | 最优对比方法 | 提升 | 说明 |
-|---|---|---|---:|---:|---:|---|
+|---|---|---|---|---|---|
 | TONIoT | ACC / F1 / AUC | 77.17 / 76.93 / **93.72** | PPNP 70.04/68.70/91.34 | +2.38 AUC | 次优 PPNP、MI-GNN 90.68 |
 | DoHBrw | ACC / F1 / AUC | 97.44 / 97.36 / **87.75** | MI-GNN 97.03/97.89/84.80 | +0.96 AUC | F1 略输 MI-GNN（−0.53） |
 | CICIDS | ACC / F1 / AUC | 91.64 / 90.01 / **97.37** | Pro-GNN 90.30/88.15/97.19 | +0.18 AUC | — |
@@ -345,7 +346,7 @@ ACC、Precision (PR)、Recall (RC)、F1、AUC。
 
 ### 9.1 相关概念
 
-- [[malicious-traffic-detection]] - 恶意流量检测（任务主体）
+- [[04-concepts/malicious-traffic-detection]] - 恶意流量检测（任务主体）
 - [[encrypted-traffic-analysis]] - 加密流量分析
 - [[traffic-representation-learning]] - 流量表示学习（节点统计特征聚合）
 - [[graph-neural-network]] - 图神经网络（长程传播、补边）
@@ -360,9 +361,9 @@ ACC、Precision (PR)、Recall (RC)、F1、AUC。
 
 ### 9.3 相关任务
 
-- [[malicious-traffic-detection]] - 恶意流量检测
+- [[06-tasks/malicious-traffic-detection]] - 恶意流量检测
 - [[encrypted-traffic-detection]] - 加密流量检测
-- [[traffic-classification]] - 流量分类（半监督节点分类）
+- [[06-tasks/traffic-classification]] - 流量分类（半监督节点分类）
 - [[traffic-representation]] - 流量表示
 
 ### 9.4 可更新的综述页面

@@ -26,7 +26,7 @@ research_area: ["HTTPS隧道检测", "加密流量分析", "网络安全"]
 task: ["隧道检测", "流量分类"]
 method: ["burst traffic filtering", "multi-dimension voting", "machine learning"]
 created: "2026-05-27"
-updated: "2026-11-20"
+updated: "2026-12-28"
 venue_factor: 0.65
 time_factor: 0.6
 citation_impact: 1.0
@@ -36,6 +36,12 @@ citation_count_scope: "verified normalized-title matches in parsed References; l
 citation_count_verified: "2026-10-21"
 citation_update_source: "2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traffic_with_Factorized_Decisions"
 pages: "474--481"
+citation_status: "published"
+citation_key: "wang2022mtbd"
+publication_checked: "2026-12-28"
+publication_title: "MTBD: HTTPS Tunnel Detection Based on Multi-dimension Traffic Behaviors Decision"
+publication_container: "2022 IEEE 24th Int Conf on High Performance Computing & Communications; 8th Int Conf on Data Science & Systems; 20th Int Conf on Smart City; 8th Int Conf on Dependability in Sensor, Cloud & Big Data Systems & Application (HPCC/DSS/SmartCity/DependSys)"
+paper_id: TP-00011
 ---
 
 # MTBD: HTTPS Tunnel Detection Based on Multi-dimension Traffic Behaviors Decision

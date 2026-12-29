@@ -19,6 +19,7 @@ code: "https://github.com/websitefingerprinting/wfdef"
 relevance: medium
 created: "2026-06-21"
 updated: "2026-06-21"
+paper_id: TP-00118
 ---
 
 # WFDefProxy: Real World Implementation and Evaluation of Website Fingerprinting Defenses
@@ -32,7 +33,7 @@ updated: "2026-06-21"
 | 作者 | Jiajun Gong, Wuqi Zhang, Charles Zhang, Tao Wang |
 | 年份 | 2024（发表于 2023-10-25，TIFS current version 2023-12-07） |
 | 会议/期刊 | IEEE Transactions on Information Forensics and Security (TIFS) 2024 |
-| 研究方向 | [[website-fingerprinting]] 防御实现与评估、[[encrypted-traffic-analysis]] |
+| 研究方向 | [[04-concepts/website-fingerprinting]] 防御实现与评估、[[encrypted-traffic-analysis]] |
 | 任务类型 | WF 防御平台搭建、simulation vs implementation 对比评估 |
 | 方法关键词 | pluggable transport, obfs4proxy 扩展, state machine, soft stop condition, optimistic/pessimistic simulation strategy |
 | 数据集 | Tranco top-100 网站, 100x100 closed-world traces, 90000 open-world non-monitored traces, 多时间段重复采集 |
@@ -256,7 +257,7 @@ Tamaraw 在开世界场景中对所有攻击仍然有效（最佳攻击 DF 仅 1
 
 ### 12.2 与 [[survey-website-fingerprinting]] 的关联
 
-本文填补了 [[website-fingerprinting]] 领域长期缺乏的 defense implementation 评估空白。此前 WF 防御研究主要依赖模拟，本文证明这种做法在多种场景下会产生误导性结论。这对 [[website-fingerprinting-defense]] 的未来研究具有重要的方法论指导意义。
+本文填补了 [[04-concepts/website-fingerprinting]] 领域长期缺乏的 defense implementation 评估空白。此前 WF 防御研究主要依赖模拟，本文证明这种做法在多种场景下会产生误导性结论。这对 [[website-fingerprinting-defense]] 的未来研究具有重要的方法论指导意义。
 
 ### 12.3 对防御设计的启示
 

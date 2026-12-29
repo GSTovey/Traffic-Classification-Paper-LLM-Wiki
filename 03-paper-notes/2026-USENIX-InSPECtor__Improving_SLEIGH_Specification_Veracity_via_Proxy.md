@@ -18,7 +18,15 @@ dataset: ["x86-64", "AArch64", "ARM/Thumb", "RISC-V", "MSP430"]
 code: "https://github.com/Sleigh-InSPECtor;artifact 归档 https://doi.org/10.6084/m9.figshare.32507811.v1(figshare artifact DOI,非论文 DOI)"
 relevance: low
 created: "2026-09-19"
-updated: "2026-10-10"
+updated: "2026-12-28"
+citation_status: "published"
+citation_key: "chesser2026inspector"
+publication_checked: "2026-12-28"
+publication_title: "InSPECtor: Improving SLEIGH Specification Veracity via Proxy"
+publication_container: "35th USENIX Security Symposium (USENIX Security 26)"
+pages: "5193-5212"
+publication_authors: ["Michael Chesser", "Paul Quirk", "Douglas Cooke", "Guy Farrelly", "Surya Nepal", "Damith C. Ranasinghe"]
+paper_id: TP-00231
 ---
 
 # InSPECtor: Improving SLEIGH Processor Specification Veracity via Proxy
@@ -344,3 +352,7 @@ InSPECtor 从处理器规范错误会静默污染反汇编和漏洞分析出发�
 
 - 现有笔记已覆盖 GenSYS/JuxtaPlayer、SMT 操作数求解、五种 ISA 与差异聚合；摘要 38,900 与正文 125 unique bugs 的口径冲突必须保留并回看 PDF。
 - 可向二进制分析/处理器规范验证专题记录；不计入 traffic-* 方法统计。本次未修改共享页面。
+
+## 2026-12-28　出版题录
+
+[35th USENIX Security Symposium (USENIX Security 26)](https://www.usenix.org/conference/usenixsecurity26/presentation/chesser)，2026, 5193–5212。论文集题名采用 SLEIGH Specification，笔记保留研读稿标题。

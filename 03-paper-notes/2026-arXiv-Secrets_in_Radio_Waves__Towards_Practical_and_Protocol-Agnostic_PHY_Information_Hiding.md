@@ -3,7 +3,7 @@ type: paper
 title_original: "Secrets in Radio Waves: Towards Practical and Protocol-Agnostic PHY Information Hiding"
 title_cn: "无线物理层信息隐藏的协议条件与风险"
 authors: ["Guanxiong Shen", "Hailang Jia", "Junqing Zhang", "Linning Peng", "Liquan Chen", "Aiqun Hu", "Jun Luo"]
-year: 2026
+year: 2027
 venue: "TMC"
 doi: "10.1109/tmc.2026.3736788"
 url: "https://doi.org/10.1109/tmc.2026.3736788"
@@ -18,13 +18,19 @@ dataset: ["LoRa 与 BLE 实物原型"]
 code: unknown
 relevance: medium
 created: "2026-09-29"
-updated: "2026-12-08"
+updated: "2026-12-28"
 local_version: "arXiv:2609.23319"
-citation_status: "early_access"
+citation_status: "published"
 citation_key: "unknown2026secrets"
-publication_title: "Secrets in Radio Waves: Towards Practical and Protocol-Agnostic PHY Information Hiding"
+publication_title: "Secrets in Radio Waves: Toward Practical and Protocol-Agnostic PHY Information Hiding"
 publication_container: "IEEE Transactions on Mobile Computing"
 archived_preprint_url: "https://arxiv.org/abs/2609.23319v1"
+publication_checked: "2026-12-28"
+volume: "26"
+issue: "1"
+pages: "228-243"
+publication_authors: ["Guanxiong Shen", "Hailang Jia", "Junqing Zhang", "Linning Peng", "Liquan Chen", "Aiqun Hu", "Jun Luo"]
+paper_id: TP-00298
 ---
 
 # Secrets in Radio Waves: Towards Practical and Protocol-Agnostic PHY Information Hiding
@@ -33,10 +39,10 @@ archived_preprint_url: "https://arxiv.org/abs/2609.23319v1"
 | 项目 | 内容 |
 |---|---|
 | 原文标题 | Secrets in Radio Waves: Towards Practical and Protocol-Agnostic PHY Information Hiding |
-| 年份 | 2026 |
-| 会议/期刊 | arXiv |
-| PDF | [[2026-arXiv-Secrets_in_Radio_Waves__Towards_Practical_and_Protocol-Agnostic_PHY_Information_Hiding.pdf]] |
-| MinerU Markdown | [[2026-arXiv-Secrets_in_Radio_Waves__Towards_Practical_and_Protocol-Agnostic_PHY_Information_Hiding.md]] |
+| 年份 | 2027 |
+| 会议/期刊 | IEEE Transactions on Mobile Computing |
+| PDF | [[00-inbox/PDFs/2026-arXiv-Secrets_in_Radio_Waves__Towards_Practical_and_Protocol-Agnostic_PHY_Information_Hiding.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2026-arXiv-Secrets_in_Radio_Waves__Towards_Practical_and_Protocol-Agnostic_PHY_Information_Hiding]] |
 | 作者 | Guanxiong Shen, Hailang Jia, Junqing Zhang, Linning Peng, Liquan Chen, Aiqun Hu, Jun Luo |
 | DOI | [10.1109/tmc.2026.3736788](https://doi.org/10.1109/tmc.2026.3736788) |
 | 本地原文版本 | arXiv:2609.23319 |
@@ -63,7 +69,7 @@ archived_preprint_url: "https://arxiv.org/abs/2609.23319v1"
 协议泛化的实物证据范围为两种作者原型。不同接收者、环境和传感分辨率应单独研究。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态
@@ -145,3 +151,7 @@ dataset: []
 Guanxiong Shen, Hailang Jia, Junqing Zhang, Linning Peng, Liquan Chen, Aiqun Hu, Jun Luo. Secrets in Radio Waves: Towards Practical and Protocol-Agnostic PHY Information Hiding. IEEE Transactions on Mobile Computing, pp. 1–16, Early Access, 2026. [正式题录](https://doi.org/10.1109/tmc.2026.3736788)
 
 本地研读稿为 [arXiv:2609.23319v1](https://arxiv.org/abs/2609.23319v1)。此笔记的页码、表图与证据位置沿用归档原稿。 旧题录载体标签为 `arXiv`。
+
+## 2026-12-28　出版题录
+
+[IEEE Transactions on Mobile Computing](https://doi.org/10.1109/tmc.2026.3736788)，2027, 26(1), 228–243。2026 年在线首发，现已编入 2027 年第 1 期。正式题名用 Toward，归档稿用 Towards。

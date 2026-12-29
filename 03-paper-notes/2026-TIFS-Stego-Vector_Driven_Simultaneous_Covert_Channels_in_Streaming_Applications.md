@@ -1,4 +1,5 @@
 ---
+paper_id: TP-00323
 type: paper
 title_original: "Stego-Vector Driven Simultaneous Covert Channels in Streaming Applications"
 title_cn: "流式应用中基于隐写向量的同时隐蔽信道研究"

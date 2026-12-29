@@ -19,6 +19,7 @@ dataset: ["HTPA", "HTPA-RD", "HTPA-TS-n", "Pos-n"]
 code: "数据集开源（HTTPS Tunneling Predictive Analysis Dataset，GitHub 提供下载，见论文 Dataset link）；模型代码论文未提供"
 created: "2026-08-17"
 updated: "2026-08-17"
+paper_id: TP-00150
 ---
 
 # Enhanced detection of obfuscated HTTPS tunnel traffic using heterogeneous information network
@@ -233,7 +234,7 @@ ACC、TPR、FPR、AUC（§5.3）。
 ### 6.5 关键实验结果
 
 | 任务/数据集 | 指标 | 本文方法 | 最优对比方法 | 提升 | 说明 |
-|---|---|---|---:|---:|---:|---|
+|---|---|---|---|---|---|
 | HTPA（流级） | ACC / TPR / FPR / AUC | 0.9988 / 1.0000 / 0.0004 / 0.9989 | AppScanner 0.9889 / 0.9643 / 0.0037 / 0.9972 | +0.0099 ACC | 所有隧道服务均被正确识别 |
 | HTPA-RD（填充混淆） | ACC / TPR / FPR / AUC | 0.9984 / 0.9951 / 0.0006 / 0.9998 | CNN-LSTM 0.9554 / 0.9139 / 0.0087 / 0.9758 | +0.0430 ACC | TLSFP 在填充下 FPR 高达 0.5042 |
 | HTPA-TS-1 | ACC / TPR / FPR | 0.9981 / 0.9934 / 0.0011 | CNN-LSTM 0.9620 / 0.9376 / 0.0057 | +0.0361 ACC | |

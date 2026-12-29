@@ -19,6 +19,7 @@ code: unknown
 relevance: high
 created: "2026-09-19"
 updated: "2026-09-19"
+paper_id: TP-00187
 ---
 
 # Odysseus: A Context-Level Pre-training Framework for Out-of-Distribution Encrypted Traffic Classification
@@ -342,10 +343,10 @@ IID 与 OOD 主结果(`Table I`/`Table II`,context 变体):
 
 ### 7.5 对我的研究有什么启发？
 
-- "让模型在训练时看更多、部署时看更少"是提升可部署鲁棒性的通用思路,比单纯堆预训练规模更划算:1.87M 参数即超过 131M 参数的 LLM 基线([[2025-S&P-SoK_Decoding_the_Enigma_of_Encrypted_Network_Traffic_Classifiers]] 指出 SII/捷径特征是加密流量分类的主要伪信号,本文的"上下文替代边缘统计"正是对这一问题的结构化解法)。
+- "让模型在训练时看更多、部署时看更少"是提升可部署鲁棒性的通用思路,比单纯堆预训练规模更划算:1.87M 参数即超过 131M 参数的 LLM 基线([[03-paper-notes/2025-S&P-SoK_Decoding_the_Enigma_of_Encrypted_Network_Traffic_Classifiers]] 指出 SII/捷径特征是加密流量分类的主要伪信号,本文的"上下文替代边缘统计"正是对这一问题的结构化解法)。
 - 论文把"无泄漏评估协议"写进方法章节(切分先于表示构建、只用源域验证选型),这一点值得在自建实验设计中照搬。
-- 与 [[2025-CCS-Training_Robust_Classifiers_for_Classifying_Encrypted_Traffic_under_Dynamic_Network_Conditions]] 同属"动态网络条件下的鲁棒分类"脉络,可对照其扰动管线设计实验。
-- 与 [[2025-TIFS-FG-SAT_Efficient_Flow_Graph_for_Encrypted_Traffic_Classification_Under_Environment_Shifts]] 一样关注环境偏移下的图/关系建模,本文给出"关系结构 + 自监督 + 蒸馏"的另一条实现路线。
+- 与 [[03-paper-notes/2025-CCS-Training_Robust_Classifiers_for_Classifying_Encrypted_Traffic_under_Dynamic_Network_Conditions]] 同属"动态网络条件下的鲁棒分类"脉络,可对照其扰动管线设计实验。
+- 与 [[03-paper-notes/2025-TIFS-FG-SAT_Efficient_Flow_Graph_for_Encrypted_Traffic_Classification_Under_Environment_Shifts]] 一样关注环境偏移下的图/关系建模,本文给出"关系结构 + 自监督 + 蒸馏"的另一条实现路线。
 
 ---
 
@@ -371,7 +372,7 @@ IID 与 OOD 主结果(`Table I`/`Table II`,context 变体):
 ### 9.1 相关概念
 
 - [[encrypted-traffic-analysis]]
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[traffic-representation-learning]]
 
 ### 9.2 相关方法
@@ -383,7 +384,7 @@ IID 与 OOD 主结果(`Table I`/`Table II`,context 变体):
 
 ### 9.3 相关任务
 
-- [[traffic-classification]]
+- [[06-tasks/traffic-classification]]
 - [[encrypted-traffic-detection]]
 - [[app-fingerprinting]]
 
@@ -428,3 +429,11 @@ IID 与 OOD 主结果(`Table I`/`Table II`,context 变体):
 - 增强算子(6 种)与三个损失权重均未做敏感性分析,超参迁移风险未知。
 - In-Type-8 上 context 分支 F1 低于 flow 分支(89.69 vs 90.12)的原因论文未解释,值得作为"蒸馏是否在部分场景反噬"的后续问题。
 - Cross-Type-8 上 ETooL(LLM 指令微调)仍领先 9.40 个 F1 点,僵尸网络家族级偏移的解法仍未定型。
+
+## 2026-12-28　跨论文机制对读
+
+以下为复核建议，比较范围以链接的原表为准。
+
+- **邻居与标签**。本篇 [[00-inbox/PDFs/2026-IWQoS-Odysseus__A_Context-Level_Pre-training_Framework_for_Out-of-Distribution_Encrypted_Traffic_Classification.pdf#page=6|p. 6]] 与 [[03-paper-notes/2026-USENIX-Tracegram__Framing_Trace-Level_Traffic_Analysis_with_Temporally-Aware_Multiple_Instance_Learning|Tracegram]] [[00-inbox/PDFs/2026-USENIX-Tracegram__Framing_Trace-Level_Traffic_Analysis_with_Temporally-Aware_Multiple_Instance_Learning.pdf#page=4|p. 4]]。输入上下文与集合级监督分别改变可见信息和标签粒度。保留过去邻流后重新测，禁止把集合输出当连接真值。 [[multi-flow-context]]
+
+[[15-features/multi-flow-context|多流上下文与活动真值]] · [[09-claims/mechanism-comparisons|机制对读索引]]

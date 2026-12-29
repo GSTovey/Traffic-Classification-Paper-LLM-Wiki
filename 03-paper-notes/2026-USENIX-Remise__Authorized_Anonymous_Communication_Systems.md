@@ -20,6 +20,7 @@ relevance: low
 created: "2026-09-19"
 updated: "2026-11-20"
 pages: "3199--3218"
+paper_id: TP-00235
 ---
 
 # Remise: Authorized Anonymous Communication Systems

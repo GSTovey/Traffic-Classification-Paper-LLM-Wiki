@@ -18,6 +18,7 @@ code: "https://github.com/chenxiang3luo/DCWF"
 relevance: medium
 created: "2026-06-21"
 updated: "2026-06-21"
+paper_id: TP-00126
 ---
 
 # Few-Shot Website Fingerprinting With Distribution Calibration
@@ -331,7 +332,7 @@ Website Fingerprinting (WF) aims to identify users' visited websites from encryp
 
 本文首次系统分析了 WF 中的跨域问题，识别出四个主导因素（时间间隔、TBB 版本、网站重叠、网络位置），并提出 DCWF 方法通过两阶段分布校准和 Circle Loss 网络同时解决跨域和有偏分布问题。实验表明 DCWF 在 1-shot 下即可达到约 86% 准确率（比 SOTA 高约 15%），在闭世界、开世界和防御场景下均表现优越。
 
-**与 [[website-fingerprinting]] 领域的关联**: 本文从跨域迁移角度推进了 WF 攻击研究，特别是在数据稀缺场景下的实用性。
+**与 [[04-concepts/website-fingerprinting]] 领域的关联**: 本文从跨域迁移角度推进了 WF 攻击研究，特别是在数据稀缺场景下的实用性。
 
 **与 [[few-shot-traffic-learning]] 的关联**: DCWF 展示了小样本学习在流量分析中的有效性，特别是在跨域场景下的分布校准方法。
 

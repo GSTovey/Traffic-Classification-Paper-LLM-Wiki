@@ -19,6 +19,7 @@ code: "unknown"
 relevance: high
 created: "2026-09-19"
 updated: "2026-09-19"
+paper_id: TP-00185
 ---
 
 # Few-Packet Traffic Classification under Dynamic Network Conditions
@@ -168,7 +169,7 @@ updated: "2026-09-19"
 - **vs 早期决策类（TaTic、FastFlow、RoNeTC、信息论停止规则）**：它们回答"何时预测"，本文回答"观测不完整/结构不一致时如何保证预测稳定"（§II-A）。
 - **vs 细粒度建模类（FS-Net、ET-BERT、TFE-GNN、MH-Net、RBLJAN、Pcap-Encoder）**：它们增强少包表示但假设观测稳定；本文显式建模部分观测不一致（§II-A）。
 - **vs 结构松弛类（FlowPic、EC-GCN、DigTraffic、MIETT、FG-SAT）**：它们用结构表示降低顺序依赖，但仍假设跨观测存在可学习的结构对应；本文进一步引入"重叠"概念来界定哪些对应是可靠的（§II-B）。
-- **vs 语义不变/分布泛化类（Rosetta、ReCDA、Holmes [[2024-CCS-Robust_and_reliable_early-stage_website_fingerprinting_attacks_via_spatial-temporal_distribution_analysis]]、AN-Net [[2024-WWW-AN-Net__an_Anti-Noise_Network_for_Anonymous_Traffic_Classification]]、MOTA [[2025-IWQoS-MOTA_Mixture_of_Traffic_Agents_for_Robust_Network_Traffic_Classification]]、MetaTraffic）**：这些工作针对跨环境分布漂移；MetaTraffic 明确是跨条件流级漂移，而非少包场景中丢包/乱序造成的部分观测不一致（§II-B）。
+- **vs 语义不变/分布泛化类（Rosetta、ReCDA、Holmes [[03-paper-notes/2024-CCS-Robust_and_reliable_early-stage_website_fingerprinting_attacks_via_spatial-temporal_distribution_analysis]]、AN-Net [[03-paper-notes/2024-WWW-AN-Net__an_Anti-Noise_Network_for_Anonymous_Traffic_Classification]]、MOTA [[03-paper-notes/2025-IWQoS-MOTA_Mixture_of_Traffic_Agents_for_Robust_Network_Traffic_Classification]]、MetaTraffic）**：这些工作针对跨环境分布漂移；MetaTraffic 明确是跨条件流级漂移，而非少包场景中丢包/乱序造成的部分观测不一致（§II-B）。
 
 ### 5.2 创新点分析
 
@@ -220,7 +221,7 @@ updated: "2026-09-19"
 
 ### 6.3 Baseline
 
-少包基线：FS-Net [[2019-INFOCOM-FS-Net__A_Flow_Sequence_Network_For_Encrypted_Traffic_Classification]]、TaTic [[2023-TON-A_Two-Phase_Approach_to_Fast_and_Accurate_Classification_of_Encrypted_Traffic]]、ET-BERT [[2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]]、TFE-GNN。动态扰动场景再纳入 FlowPic [[2019-INFOCOM-FlowPic__Encrypted_Internet_Traffic_Classification_is_as_Easy_as_Image_Recognition]]、MH-Net [[2025-AAAI-Revolutionizing_Encrypted_Traffic_Classification_with_MH-Net__A_Multi-View_Heterogeneous_Graph_Model]]、Rosetta、AN-Net [[2024-WWW-AN-Net__an_Anti-Noise_Network_for_Anonymous_Traffic_Classification]]。相关工作还讨论了 FG-SAT [[2025-TIFS-FG-SAT_Efficient_Flow_Graph_for_Encrypted_Traffic_Classification_Under_Environment_Shifts]]、MIETT [[2025-AAAI-MIETT__Multi-Instance_Encrypted_Traffic_Transformer_for_Encrypted_Traffic_Classification]]、MOTA [[2025-IWQoS-MOTA_Mixture_of_Traffic_Agents_for_Robust_Network_Traffic_Classification]] 与 Qing 等 [[2025-CCS-Training_Robust_Classifiers_for_Classifying_Encrypted_Traffic_under_Dynamic_Network_Conditions]]。
+少包基线：FS-Net [[03-paper-notes/2019-INFOCOM-FS-Net__A_Flow_Sequence_Network_For_Encrypted_Traffic_Classification]]、TaTic [[03-paper-notes/2023-TON-A_Two-Phase_Approach_to_Fast_and_Accurate_Classification_of_Encrypted_Traffic]]、ET-BERT [[03-paper-notes/2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]]、TFE-GNN。动态扰动场景再纳入 FlowPic [[03-paper-notes/2019-INFOCOM-FlowPic__Encrypted_Internet_Traffic_Classification_is_as_Easy_as_Image_Recognition]]、MH-Net [[03-paper-notes/2025-AAAI-Revolutionizing_Encrypted_Traffic_Classification_with_MH-Net__A_Multi-View_Heterogeneous_Graph_Model]]、Rosetta、AN-Net [[03-paper-notes/2024-WWW-AN-Net__an_Anti-Noise_Network_for_Anonymous_Traffic_Classification]]。相关工作还讨论了 FG-SAT [[03-paper-notes/2025-TIFS-FG-SAT_Efficient_Flow_Graph_for_Encrypted_Traffic_Classification_Under_Environment_Shifts]]、MIETT [[03-paper-notes/2025-AAAI-MIETT__Multi-Instance_Encrypted_Traffic_Transformer_for_Encrypted_Traffic_Classification]]、MOTA [[03-paper-notes/2025-IWQoS-MOTA_Mixture_of_Traffic_Agents_for_Robust_Network_Traffic_Classification]] 与 Qing 等 [[03-paper-notes/2025-CCS-Training_Robust_Classifiers_for_Classifying_Encrypted_Traffic_under_Dynamic_Network_Conditions]]。
 
 ### 6.4 评价指标
 
@@ -297,7 +298,7 @@ updated: "2026-09-19"
 1. "只在重叠部分对齐"是一个可复用的**拒绝噪声监督**的设计原则：当监督信号来自两个噪声源的交集时，先做可靠性刻画再对齐；
 2. 门控函数 w(r)=I(r≥τ)·r^γ 把"证据量"直接编码进损失权重，比固定权重更符合部分观测场景——这一形式可直接借用；
 3. 评测协议（Agreement/Mean-JS）提示：鲁棒性论文应报告"同一样本不同扰动下的预测一致性"，而不仅是平均精度；
-4. 与本文库中 Qing 等 [[2025-CCS-Training_Robust_Classifiers_for_Classifying_Encrypted_Traffic_under_Dynamic_Network_Conditions]] 的"动态网络条件鲁棒分类"形成互补：后者面向分布漂移，本文面向部分观测不一致，综述中可作为"动态条件"下的两条不同技术路线对比；
+4. 与本文库中 Qing 等 [[03-paper-notes/2025-CCS-Training_Robust_Classifiers_for_Classifying_Encrypted_Traffic_under_Dynamic_Network_Conditions]] 的"动态网络条件鲁棒分类"形成互补：后者面向分布漂移，本文面向部分观测不一致，综述中可作为"动态条件"下的两条不同技术路线对比；
 5. 本文是"轻量模型（129.7K 参数）超越 ET-BERT 等预训练大模型"的又一例证，为 representation-vs-shallow 前沿提供证据。
 
 ---
@@ -323,7 +324,7 @@ updated: "2026-09-19"
 ### 9.1 相关概念
 
 - [[encrypted-traffic-analysis]]
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[traffic-representation-learning]]
 
 ### 9.2 相关方法
@@ -334,7 +335,7 @@ updated: "2026-09-19"
 
 ### 9.3 相关任务
 
-- [[traffic-classification]]
+- [[06-tasks/traffic-classification]]
 - [[encrypted-traffic-detection]]
 
 ### 9.4 可更新的综述页面
@@ -377,3 +378,11 @@ updated: "2026-09-19"
 - 未做 header/payload 分路消融：字节级 payload 编码是否真的带来增益（对照 SoK 2025 的"payload 无可学习模式"结论）值得单独验证；
 - 3<K<6 的极端少包区间被作者留作未来工作，值得跟进；
 - 与 Frag/FastFlow 等"早期决策"路线结合（何时预测 + 观测一致性）是自然的下一步。
+
+## 2026-12-28　跨论文机制对读
+
+以下为复核建议，比较范围以链接的原表为准。
+
+- **早期观测**。本篇 [[00-inbox/PDFs/2026-IWQoS-Few-Packet_Traffic_Classification_under_Dynamic_Network_Conditions.pdf#page=6|p. 6]] 与 [[03-paper-notes/2024-CCS-Robust_and_reliable_early-stage_website_fingerprinting_attacks_via_spatial-temporal_distribution_analysis|Holmes]] [[00-inbox/PDFs/2024-CCS-Robust_and_reliable_early-stage_website_fingerprinting_attacks_via_spatial-temporal_distribution_analysis.pdf#page=10|p. 10]]。固定包数对动态扰动的稳定性与固定页面进度的风险曲线对应不同时间基准。另报可实现的墙钟等待。 [[prefix-budget]]
+
+[[13-datasets/iscx-tor|ISCX-Tor 的样本单位与时间窗]] · [[14-evaluation-protocols/split-independence|划分单位、预测单位与样本独立性]] · [[14-evaluation-protocols/prefix-budget|有限前缀与提前决策]] · [[16-research-problems/stopping-cost|提前判断能否在同一误报预算下节约实际等待？]] · [[09-claims/mechanism-comparisons|机制对读索引]]

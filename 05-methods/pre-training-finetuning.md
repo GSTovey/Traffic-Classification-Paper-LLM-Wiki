@@ -88,7 +88,7 @@ Pre-training and Fine-tuning（预训练-微调范式）是一种两阶段学习
 | 论文 | 年份 | 使用方式 | 贡献 |
 |---|---:|---|---|
 | ET-BERT (WWW 2022) | 2022 | Encoder-only BERT，MBM + SBP 预训练，packet/flow-level 微调 | 首个面向加密流量设计专属预训练任务的 BERT 模型；提出 Datagram2Token 框架；在 5 个加密流量分类任务上取得 SOTA；通过密码随机性分析提供理论解释 |
-| NetMamba+ (ICNP 2024 / arXiv 2026) | 2026 | Mamba + Flash Attention 骨干，MAE 预训练，LDA 微调 | 首次将 Mamba 引入流量分类；多模态流量表示（stride + size + interval）；LDA loss 处理长尾分布；推理吞吐量比最佳 baseline 高 1.7 倍 |
+| NetMamba+ (TON 2026) | 2026 | Mamba + Flash Attention 骨干，MAE 预训练，LDA 微调 | 首次将 Mamba 引入流量分类；多模态流量表示（stride + size + interval）；LDA loss 处理长尾分布；推理吞吐量比最佳 baseline 高 1.7 倍 |
 | MM4flow (CCS 2025) | 2025 | 双模态 BERT（BERT-bytes + BERT-ps），uni-modal 预训练 + cross-attention 微调 | 首次在 TB 级（77.6 TB）真实流量上预训练；多模态融合（payload byte stream + packet length sequence）；加密隧道网站识别准确率比现有预训练模型提升 84% |
 | MIETT (AAAI 2025) | 2025 | Multi-Instance Transformer，PRPP + FCL 预训练任务 | 提出两个面向流量特性的预训练任务：PRPP（Packet Relative Position Prediction，预测 packet 对的相对位置以捕获时序关系）和 FCL（Flow Contrastive Learning，同 flow 内不同 position 的 packet 为正对进行对比学习以捕获 flow 级别特征）；配合 MFP（Masked Flow Prediction）预训练，在 5 个数据集上达到 SOTA |
 | TraGe (IWQoS 2025) | 2025 | Transformer + Field-level Masking 预训练 | 提出针对流量数据特点的差异化预训练策略：对 header 使用 Field-level Masking（从几何分布 Geo(p) 采样连续长度进行掩码，保持协议字段字节连续性），对 payload 使用 Random Masking（适配非连续字节分布）；引入 Dynamic Masking 防止过拟合；在应用分类上超越 SOTA 6.97% |
@@ -116,10 +116,10 @@ Pre-training and Fine-tuning（预训练-微调范式）是一种两阶段学习
 | MMF (USENIX Security 2026) | 2026 | base meta-training + few-shot meta-fine-tuning 的两阶段元学习范式，微调时对 base 类子采样以匹配 novel support 规模 | 5-shot 场景 Novel P@k 提升超 300%、20-shot 接近 0.8；仅用 3-tab 数据微调在 2–5 tab 混合测试集 AUC 0.9612（与混合 tab 训练差 <0.01）；受监控集 5→35 类时 Novel P@k 稳定约 0.75 |
 | Tracegram (USENIX Security 2026) | 2026 | 两步监督微调：先训练通用 flow encoder，再把 bag 级标签下放到 instance 做任务特定微调（预训练骨干约 2.0×10⁸ 参数） | 微调必要性被量化：KWS F1 从未微调 0.3952 升至 0.9539、UAV 0.8814→0.9751、IDI 0.9313→1.000；未微调时移除 payload 反而提升 KWS（0.3952→0.7940），说明"payload 有用"以正确微调为前提 |
 | CipherSight (arXiv 2026) | 2026 | MRM 掩码记录建模 + 记录-资源监督 P1 预训练，冻结骨干后注入 LoRA 微调；特权语义教师 P2 仅微调期使用、推理丢弃 | 特权监督收益随漂移类型而变：时移下增益几乎全部来自预训练阶段 P1（92.69→92.99 即饱和，加 P2 无额外提升），地理漂移下需两阶段持续监督 + 语义蒸馏才吃满（89.73→91.09、89.04→90.59）；推理为 ciphertext-only、零额外部署开销 |
-| PERO (arXiv 2026) | 2026 | 面向已预训练基础模型的后训练：轻量代理模型预评估样本风险，只对高损失尾部样本（CVaR 式 top-B）做更新 | 把 ET-BERT 在 USTC-TFC 的 F1_0.9 从 MC-CVaR 的 75.73% 提到 87.63%（ERM 仅 31.29%），同时 GPU 显存降 55.1%（26.18→11.75 GB）、每轮 1.568→0.826 s；风险代理只需中等保真度（Pearson/Spearman 约 0.5–0.6） |
+| PERO (CIKM 2026) | 2026 | 面向已预训练基础模型的后训练：轻量代理模型预评估样本风险，只对高损失尾部样本（CVaR 式 top-B）做更新 | 把 ET-BERT 在 USTC-TFC 的 F1_0.9 从 MC-CVaR 的 75.73% 提到 87.63%（ERM 仅 31.29%），同时 GPU 显存降 55.1%（26.18→11.75 GB）、每轮 1.568→0.826 s；风险代理只需中等保真度（Pearson/Spearman 约 0.5–0.6） |
 | Pruned Traffic Trees (arXiv 2026) | 2026 | 三级压缩链：PTT-Full 预训练（协议结构化专家 + 流级 NT-Xent 自监督）→ 字段显著性构造 PTG-D → PTT-Lite 宽压缩 + 流级 logits 蒸馏 | 把压缩单元从权重换成协议树图（PTG），0.186M/0.481M 参数保留 Macro-F1 0.9325/0.9136，有效 GFLOPs 降 98.85%/98.78%、CPU 延迟加速 8.75×/8.46×；CSTNET 上流级 logits 蒸馏把 0.9129 提到 0.9325 |
 | SoK: Flow Label Provenance (arXiv 2026) | 2026 | 把标签证据来源做成可审计的十字段记录，用表示阶梯 R1→R5-256 与免训练上界诊断对已发表评估（含 ET-BERT 等预训练模型）做回检 | 审计 14 个公开基准：仅把标签构造从 access-level 继承改为 per-connection 证据，非第一方会话冲突率即从 0.4197 降至 0.0169（25 倍差）；继承式基准平衡准确率上界 ≤0.7589、对齐式 ≥0.8956 |
-| TDDM-Melatt (arXiv 2026) | 2026 | 外部记忆库 + 竞争门控 LSTM 在匿名化特征上做无捷径预训练，再以类条件扩散模型做长尾数据增强与后训练 | 硬评测（严格流级划分）下 TLS-120class F1 0.681、延迟 <12 ms；类条件扩散是唯一取得统计显著增益的生成式增强（F1 +9.98%/+5.56%），但叠加到 ET-BERT 增益 +1.90%/+14.12%、叠加 YaTC 反降 7.29%/6.61% |
+| TDDM-Melatt (CCS 2026) | 2026 | 外部记忆库 + 竞争门控 LSTM 在匿名化特征上做无捷径预训练，再以类条件扩散模型做长尾数据增强与后训练 | 硬评测（严格流级划分）下 TLS-120class F1 0.681、延迟 <12 ms；类条件扩散是唯一取得统计显著增益的生成式增强（F1 +9.98%/+5.56%），但叠加到 ET-BERT 增益 +1.90%/+14.12%、叠加 YaTC 反降 7.29%/6.61% |
 | The Colossus with Feet of Clay (arXiv 2026) | 2026 | **反例**：在受控配对基准上检验预训练字节级分类器（ET-BERT/YaTC）在 TLS 1.3 混合后量子密钥建立下的跨域可靠性 | "预训练 = 更鲁棒"是可疑的默认假设：五分类器 Non-PQC→Hybrid-PQC 全部退化（YaTC 1.0000→0.3582、ET-BERT 0.9316→0.6255），迁移方向非对称（YaTC 反向 P-N 保持 0.9709），匹配域精度无法预测部署可靠性 |
 
 ## 9. 与其他方法的比较
@@ -169,4 +169,8 @@ Pre-training and Fine-tuning（预训练-微调范式）是一种两阶段学习
 
 ## 2026-12-07　新入库论文
 
-- [[03-paper-notes/2026-TDSC-AURORA-ETC__Lifelong_Encrypted_Traffic_Classification_Through_Self-Supervised_Pretraining_and_AutoML-Guided_Adaptation|AURORA-ETC]]（TDSC 2026）。在 AURORA-ETC Table III 的共享表征纵向对照中，ISCX-VPN 和 ISCX-Tor 于 W24 的 macro-F1 分别为 93.8% 和 89.5%。 PDF 第 13 页，§VI-A，Table III。候选 `EV-20261207-0702`。
+- [[03-paper-notes/2026-TDSC-AURORA-ETC__Lifelong_Encrypted_Traffic_Classification_Through_Self-Supervised_Pretraining_and_AutoML-Guided_Adaptation|AURORA-ETC]]（TDSC 2026）。在 AURORA-ETC Table III 的共享表征纵向对照中，ISCX-VPN 和 ISCX-Tor 于 W24 的 macro-F1 分别为 93.8% 和 89.5%。 PDF 第 13 页，§VI-A，Table III。已核验 `EV-20261207-0702`。
+
+## 关联研究问题与对照
+
+[[14-evaluation-protocols/target-access|跨域时允许使用哪些信息]] · [[15-features/token-coverage|切词与有效字节覆盖]] · [[00-dashboard/research-workbench|研究工作台]]

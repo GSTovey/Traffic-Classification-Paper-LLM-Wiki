@@ -25,6 +25,7 @@ code: "https://github.com/SPIN-UMass/BLANKET"
 relevance: high
 created: "2026-06-14"
 updated: "2026-06-21"
+paper_id: TP-00101
 ---
 
 # Defeating DNN-Based Traffic Analysis Systems in Real-Time With Blind Adversarial Perturbations
@@ -479,10 +480,10 @@ M_T(x, G(z), μ, σ) = x + [G(z) - max(G(z)-μ, 0) - min(G(z)+μ, 0)] / std(G(z)
 
 ### 9.1 相关概念
 
-- [[website-fingerprinting]] — 本文主要防御的攻击类型之一（DF、Var-CNN）
+- [[04-concepts/website-fingerprinting]] — 本文主要防御的攻击类型之一（DF、Var-CNN）
 - [[encrypted-traffic-analysis]] — 本文所处的更广泛研究领域，盲对抗扰动是对抗DNN流量分析的通用框架
-- [[traffic-classification]] — DNN流量分类是本文的攻击目标，盲扰动可击败基于原始流量特征的分类器
-- [[anomaly-detection]] — 非DNN流量分析方法，本文盲对抗扰动仅针对DNN分类器，对非DNN方法无效
+- [[04-concepts/traffic-classification]] — DNN流量分类是本文的攻击目标，盲扰动可击败基于原始流量特征的分类器
+- [[04-concepts/anomaly-detection]] — 非DNN流量分析方法，本文盲对抗扰动仅针对DNN分类器，对非DNN方法无效
 
 ### 9.2 相关方法
 
@@ -492,9 +493,9 @@ M_T(x, G(z), μ, σ) = x + [G(z) - max(G(z)-μ, 0) - min(G(z)+μ, 0)] / std(G(z)
 
 ### 9.3 相关任务
 
-- [[website-fingerprinting]] — 主要防御目标，BLANKET在DF和Var-CNN上实现90%+准确率降低
+- [[06-tasks/website-fingerprinting]] — 主要防御目标，BLANKET在DF和Var-CNN上实现90%+准确率降低
 - [[encrypted-traffic-analysis]] — 更广泛的任务类别，盲对抗扰动框架适用于所有基于DNN的加密流量分析
-- [[traffic-classification]] — 通用流量分类任务，本文方法可推广至其他DNN分类器
+- [[06-tasks/traffic-classification]] — 通用流量分类任务，本文方法可推广至其他DNN分类器
 
 ### 9.4 可更新的综述页面
 
@@ -503,7 +504,7 @@ M_T(x, G(z), μ, σ) = x + [G(z) - max(G(z)-μ, 0) - min(G(z)+μ, 0)] / std(G(z)
 
 ### 9.5 可加入的对比表
 
-- [[website-fingerprinting]] 防御对比表 — 本文BLANKET vs WTF-PAD vs Walkie-Talkie vs Mockingbird
+- [[04-concepts/website-fingerprinting]] 防御对比表 — 本文BLANKET vs WTF-PAD vs Walkie-Talkie vs Mockingbird
 - [[encrypted-traffic-analysis]] 对抗攻击表 — 本文盲对抗扰动 vs 非盲对抗扰动 vs 随机扰动
 
 ---

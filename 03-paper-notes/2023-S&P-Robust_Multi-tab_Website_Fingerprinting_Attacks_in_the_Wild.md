@@ -19,6 +19,7 @@ code: "unknown"
 relevance: high
 created: "2026-06-03"
 updated: "2026-11-20"
+paper_id: TP-00056
 ---
 
 ## §0 基础信息
@@ -345,11 +346,11 @@ N个Trans-WF并行 → Softmax整合 → 多标签分类结果
 
 ### 跨论文关联
 
-- [[2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]] — DF 是 ARES 的重要基线之一，ARES 在多标签场景下显著优于 DF（2标签 F1 0.907 vs 0.710）
-- [[2024-CCS-Robust_and_reliable_early-stage_website_fingerprinting_attacks_via_spatial-temporal_distribution_analysis]] — CCS 2024 WF 工作，与 ARES 同属鲁棒WF攻击方向
-- [[2024-CCS-Towards_fine-grained_webpage_fingerprinting_at_scale]] — CCS 2024 细粒度WF，与 ARES 的大规模评估形成呼应
+- [[03-paper-notes/2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]] — DF 是 ARES 的重要基线之一，ARES 在多标签场景下显著优于 DF（2标签 F1 0.907 vs 0.710）
+- [[03-paper-notes/2024-CCS-Robust_and_reliable_early-stage_website_fingerprinting_attacks_via_spatial-temporal_distribution_analysis]] — CCS 2024 WF 工作，与 ARES 同属鲁棒WF攻击方向
+- [[03-paper-notes/2024-CCS-Towards_fine-grained_webpage_fingerprinting_at_scale]] — CCS 2024 细粒度WF，与 ARES 的大规模评估形成呼应
 
-- [[website-fingerprinting]] - 网站指纹识别技术
+- [[04-concepts/website-fingerprinting]] - 网站指纹识别技术
 - [[encrypted-traffic-analysis]] - 加密流量分析方法
 - [[transformer]] - Transformer模型
 - multi-label-classification - 多标签分类方法
@@ -441,3 +442,11 @@ N个Trans-WF并行 → Softmax整合 → 多标签分类结果
 | 实验组织 | 从闭世界→开世界→防御→动态→概念漂移→真实用户，逐步推向真实场景 | 每个实验对应一个质疑 |
 | 局限性处理 | §VI Discussion 主动讨论极端多标签、训练优化、对抗防御 | 提前回应审稿人质疑 |
 | 数据集贡献 | 强调50万+数据集是"by far the largest" | 数据集本身是重要贡献 |
+
+## 2026-12-28　跨论文机制对读
+
+以下为复核建议，比较范围以链接的原表为准。
+
+- **位置与配对**。本篇 [[00-inbox/PDFs/2023-S&P-Robust_Multi-tab_Website_Fingerprinting_Attacks_in_the_Wild.pdf#page=12|p. 12]] 与 [[03-paper-notes/2026-NDSS-CELLSHIFT__RTT-Aware_Trace_Transduction_for_Real-World_Website_Fingerprinting|CellShift]] [[00-inbox/PDFs/2026-NDSS-CELLSHIFT__RTT-Aware_Trace_Transduction_for_Real-World_Website_Fingerprinting.pdf#page=10|p. 10]]。桥端任务结果没有同次访问的反事实。双侧配对可估计位置差，变换误差仍须与任务效果分开。 [[vantage-pairing]]
+
+[[14-evaluation-protocols/vantage-pairing|观测位置与活动配对]] · [[16-research-problems/vantage-transfer|换观测点造成的损失来自样本消失还是信号改变？]] · [[09-claims/mechanism-comparisons|机制对读索引]]

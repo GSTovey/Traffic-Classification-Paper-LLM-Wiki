@@ -1,0 +1,282 @@
+{
+  "CLM-0001": {
+    "source": "EV-V2-SOK-CIPHERTEXT",
+    "page": 13,
+    "locator": "§5.3.8，E1/E2/E3 的 ET-BERT 平均 accuracy",
+    "review": "与来源相符",
+    "observation": "三项约 0.12。正文跨任务均值与表中单列分开引用，比较只覆盖所测设置。",
+    "original_digest": "660a80a8202992dee173aab2eb934e979885af1b599c89ceb5be95ddeb671361"
+  },
+  "CLM-0002": {
+    "source": "EV-V2-LEAKAGE-THEOREM",
+    "page": 14,
+    "locator": "Thm. 1，续见 p.15 条件 iv–v",
+    "review": "补前提",
+    "observation": "原摘要省略了观测非退化、可区分性传递及命题 1 前提。仅在全文条件同时成立时引用，不能据此推断任何分类器的性能。",
+    "original_digest": "dfcb75175091b50366c88632691f58fdc92e53a25512f012ecaa25671143e497"
+  },
+  "CLM-0003": {
+    "source": "EV-V2-SWEET-SPLIT",
+    "page": 10,
+    "locator": "表 5，ET-BERT × TLS-120 × Frozen × F1，对照 p.9 表 4",
+    "review": "停用",
+    "observation": "停用。旧值来自 VPN-app 未冻结列，详见下方四格复核。",
+    "original_digest": "718ff37566c476849e4ae39aa2235dd8918d9487bd844992ee95c269270f9d41"
+  },
+  "CLM-0004": {
+    "source": "EV-V2-SOK-CORPUS",
+    "page": 9,
+    "locator": "Fig. 2a 与 p.8 正文，VPN’16 / TFC’16",
+    "review": "与来源相符",
+    "observation": "未加密会话比例为 98.9% / 94.7%。须注明 SoK 检查的语料版本，不能套给所有派生任务。",
+    "original_digest": "3b12e33fd0ebf559bf8303e80d95005494e761cfa7454620ad71f0b60015f8cf"
+  },
+  "CLM-0005": {
+    "source": "EV-V2-CRYPTO-CONTENT",
+    "page": 13,
+    "locator": "Fig. 8，18 资产 w/o P",
+    "review": "与来源相符",
+    "observation": "AC 68.38%、F1 68.87%，两项降幅最大。混合协议，无法单独归因于加密字节。",
+    "original_digest": "b73bc5cac3c99a27d71456d674a8a2ec5aa17d76d68f7958d0ee698086827d68"
+  },
+  "CLM-0006": {
+    "source": "EV-V2-IMC-REPLICATION",
+    "page": 9,
+    "locator": "§5.2 及 p.11 §6",
+    "review": "与来源相符",
+    "observation": "作者重新按会话隔离并讨论长度差异。复核只涉及该论文重测的统计特征。",
+    "original_digest": "ea9ad6395d08ab3743c87a43ff5fa8593bd1d30f745a35127abebea8f2fe6356"
+  },
+  "CLM-0007": {
+    "source": "EV-V2-BTR-BLOCK",
+    "page": 4,
+    "locator": "BTRFormer §III-A，另见 p.9",
+    "review": "缺对照",
+    "observation": "16 字节分块比较输入组织，缺同长度随机化与独立采集的联合对照。",
+    "original_digest": "d0af6b8fa507f437175302b9b5fff1aa290b6d11992ed87e179a77ed0bd84777"
+  },
+  "CLM-0101": {
+    "source": "EV-V2-SWEET-BASELINES",
+    "page": 11,
+    "locator": "表 7–8，TLS-120 的 base 与 w/o IP",
+    "review": "与来源相符",
+    "observation": "LightGBM 82.4→40.6，RF 78.0→39.4，冻结 Pcap-Encoder 63.7→13.0。均为按流划分的 macro-F1（%）。",
+    "original_digest": "047862899a45ab09a23a15523a58367110bbac3332fe0ffe6ba374c045980cdc"
+  },
+  "CLM-0102": {
+    "source": "EV-V2-NEST-GATE-CONTROL",
+    "page": 14,
+    "locator": "Fig. 5 与 p.13 配对区间",
+    "review": "与来源相符",
+    "observation": "共用门控 FS-Net / NestTor 为 99.50 / 99.45，差值区间 [−0.36, 0.46] 个百分点。各自端到端为 87.46 / 99.45。区间跨零不证明等效。",
+    "original_digest": "5150433b6d051019da7e7f0198b5557c31fbd60f99e13ff15d0fdde021828c58"
+  },
+  "CLM-0103": {
+    "source": "EV-V2-FLOWSEM-FROZEN",
+    "page": 6,
+    "locator": "FlowSem-MAE 表 2",
+    "review": "缺对照",
+    "observation": "冻结 TLS-120 的 51.3% 是该文内结果。缺同预算、同字段的跨任务浅层对照。",
+    "original_digest": "b08feb6f04293ba3777fd1d2dee0799d7c0a21ac7742d8a5f1f4d81c4c7c5b9f"
+  },
+  "CLM-0104": {
+    "source": "EV-V2-GRAPHIDS-VERSIONS",
+    "page": 9,
+    "locator": "表 3，CSE-CIC-IDS2018，PR-AUC 均值",
+    "review": "与来源相符",
+    "observation": "GraphIDS 和 Anomal-E 在 v3 为 0.8819 / 0.2555，v2 为 0.9201 / 0.9287。两版均值排序变化，未做显著性推断。",
+    "original_digest": "f9e66950cfe1c96fae827f572f15d59bea0c007aa7e651d391abcfa0b0d0843a"
+  },
+  "CLM-0201": {
+    "source": "EV-V2-ETBERT-PRETRAIN",
+    "page": 7,
+    "locator": "表 4，ISCX-VPN-App，packet，F1 列",
+    "review": "与来源相符",
+    "observation": "完整 0.9395，去预训练 0.5638，差 0.3757。保留原论文划分。",
+    "original_digest": "c301a3ad07bb979e81f400b6c38df5917b04d1dbe8aa8d2d2d27d68b21c0d52f"
+  },
+  "CLM-0202": {
+    "source": "EV-V2-HF-SUPERVISED",
+    "page": 8,
+    "locator": "表 III，HF-Transformer，Dataset II，F1",
+    "review": "与来源相符",
+    "observation": "0.9150。限定包头输入和作者监督设置，与其他论文未匹配。",
+    "original_digest": "e7494104ed473e840bb060bd31e41c171a2f15683606bf5a7ac88960f9721c3d"
+  },
+  "CLM-0203": {
+    "source": "EV-V2-GENETC-PRETRAIN",
+    "page": 14,
+    "locator": "表 VII，最右 F1 列，方法说明在 p.11",
+    "review": "补定位",
+    "observation": "原定位漏表页。去预训练后的六行均下降，依表序为 1.02、3.39、0.66、6.86、8.36、1.42 个百分点。",
+    "original_digest": "0abe1c4273fa27e671c968bc4d4a7d8798cd404b3b31d052810b3f2ef045eee2"
+  },
+  "CLM-0204": {
+    "source": "EV-V2-GENETC-PRETRAIN",
+    "page": 14,
+    "locator": "GenETC 表 VII",
+    "review": "缺对照",
+    "observation": "有初始化消融。缺独立采集域、相同标注量与总算力同时匹配的验证。",
+    "original_digest": "488a90fdfa7cd6c71f7dc290166d7cbf4772253a90b9ed0ccff338f8fcb654ed"
+  },
+  "CLM-0301": {
+    "source": "EV-V2-DF-DEFENSES",
+    "page": 11,
+    "locator": "表 3，闭集 DF 列",
+    "review": "与来源相符",
+    "observation": "WTF-PAD 90.7%，对称 W-T 49.7%。p.12 的非对称条件另计。",
+    "original_digest": "7b6caa95198bff96b657e1d6ec268ba434daf57de61183bec2298d842a019766"
+  },
+  "CLM-0302": {
+    "source": "EV-V2-PALETTE-DEFINED",
+    "page": 10,
+    "locator": "表 3，Palette 行，带宽、时间、DF 三列",
+    "review": "与来源相符",
+    "observation": "开销 84% 和 9%，DF accuracy 20.27 ± 0.14%。不跨防御预算排名。",
+    "original_digest": "3fe24d6ab21cd42b5124dc752f776329d6ce0c729be8350cacb803ee03abd897"
+  },
+  "CLM-0303": {
+    "source": "EV-V2-ONLINE-WF",
+    "page": 12,
+    "locator": "Fig. 9 附近正文，top-100",
+    "review": "与来源相符",
+    "observation": "监控 1 / 5 站点时平均 precision 为 0.83 / 0.82。候选集合大小和实际监控数分开。",
+    "original_digest": "469f20b2bc86db7115da217f8bb7699f2d20a7cfe97bc210b572836bd5cde70b"
+  },
+  "CLM-0304": {
+    "source": "EV-V2-WF-REALITY",
+    "page": 13,
+    "locator": "Reality Check 表 3，另见 Aion 表 II",
+    "review": "缺对照",
+    "observation": "真实设置 DF 的 π₁₀ 0.956、召回 0.922 与跨时间适配对应不同协议。缺同时改变防御、基率和时间的同组排序。",
+    "original_digest": "a01ed9a9a7c5844d8565f148b49dc4607086a1f1cc2da6fcbe7846bf6d5f9456"
+  },
+  "CLM-0401": {
+    "source": "EV-V2-MM4FLOW-MODAL",
+    "page": 12,
+    "locator": "表 3，SFT，macro-F1 列",
+    "review": "与来源相符",
+    "observation": "DataCon2021-p2 包长 / 字节 0.8999 / 0.0125，Browser 0.8580 / 0.9903。单视图排序随任务改变。",
+    "original_digest": "efc4584e7e67d56d58b586ab50383d4dbf2a3027543f02ecdf8fe64706f483fa"
+  },
+  "CLM-0402": {
+    "source": "EV-V2-BPFDAG-ABLATION",
+    "page": 11,
+    "locator": "表 VIII 图像复核，AC 列",
+    "review": "与来源相符",
+    "observation": "默认、去 T、去 S、拼接、平均依次 0.9912、0.8440、0.9793、0.9742、0.9587。默认 F1 为 0.9879，须区分列。",
+    "original_digest": "4fab2ed5c78b6572f8c4c773fdf56f1b17eec9db88f61ef70e7b8dc3d3f4872d"
+  },
+  "CLM-0403": {
+    "source": "EV-V2-HYTMTC-FUSION",
+    "page": 11,
+    "locator": "HyTMTC 表 V 及讨论",
+    "review": "缺对照",
+    "observation": "六个可比任务中五个 F1 更高，但骨干与训练也有差异，无法仅归因于融合时机。",
+    "original_digest": "baee58dc7c76b2a66ed440a014a4219b074db7bc3bdc1e0216bae792a1c4293f"
+  },
+  "CLM-0501": {
+    "source": "EV-V2-MET-EMBEDDING",
+    "page": 10,
+    "locator": "表 3 与 p.11 表 4",
+    "review": "与来源相符",
+    "observation": "完整 0.9610，移除 tokenizer 0.8957，BPE 0.8839。序列 1247 / 2847，对应不同对照。",
+    "original_digest": "2462056a4a0208a89a187096f9f34a0930eacb46d420810106361d3316bc40f5"
+  },
+  "CLM-0502": {
+    "source": "EV-V2-TRAFFICFORMER-OVERLAP",
+    "page": 4,
+    "locator": "§3.2.1，例见 p.13",
+    "review": "与来源相符",
+    "observation": "相邻字节重叠组成 bigram 再应用 BPE。输入定义没有独立证明性能收益。",
+    "original_digest": "4d2130bd4049df7c4b30c51ee47fc97a08ec6457ee272f62791ba8fef06c295a"
+  },
+  "CLM-0503": {
+    "source": "EV-V2-PACKETLOOM-PREPROCESSING",
+    "page": 5,
+    "locator": "表 II–III，Service-level",
+    "review": "与来源相符",
+    "observation": "ET-BERT 和 YaTC 比较预处理，表 II 为下游指标，表 III 为实现量。后者不能替代延迟。",
+    "original_digest": "af657e19839fd5bd91e02a850ffca3bca177374c5e30604552b76f09305ae207"
+  },
+  "CLM-0504": {
+    "source": "EV-V2-MET-EMBEDDING",
+    "page": 11,
+    "locator": "MET-LLM 表 4",
+    "review": "缺对照",
+    "observation": "有效字节与 token 预算可能同时变化，缺同预算跨域比较。",
+    "original_digest": "d135bbff55bca71d69be2d45d1b7ff93e194de4342fc33488818d6149e834813"
+  },
+  "CLM-0601": {
+    "source": "EV-V2-NEST-FACTORIZE",
+    "page": 14,
+    "locator": "Fig. 6，方法条件见 p.12",
+    "review": "与来源相符",
+    "observation": "相同 99 维、400 棵树，独立分解 94.12、扁平 86.67、共享多任务 88.11，均为二类 macro-F1（%）。",
+    "original_digest": "d89e50bffcae44c6f2ae16e3b1ca5edb7ff74b66dbfa2605f523fd9bf26cdc13"
+  },
+  "CLM-0602": {
+    "source": "EV-V2-NEST-CONFIRM",
+    "page": 14,
+    "locator": "表 III，Macro-F1 行",
+    "review": "与来源相符",
+    "observation": "2300 条确认流，Original 99.45%、Uniform 99.41%。相同样本上的阈值比较。",
+    "original_digest": "d3aa6c116b54c1d226c726b408acc23043ee33ec0fc50ac8701719080c1e6129"
+  },
+  "CLM-0603": {
+    "source": "EV-V2-NEST-CALIBRATION",
+    "page": 15,
+    "locator": "表 IV，Residual 与校准行",
+    "review": "与来源相符",
+    "observation": "SS、VMess、VLESS 上升，Trojan 97.24→93.60。校准使用目标 Pure Proxy，VLESS 参与过前置审计。",
+    "original_digest": "96d69878d022b9e8fb2b18ba6f6574ee70fe68580c666d9eb64e75a7e7cae097"
+  },
+  "CLM-0604": {
+    "source": "EV-V2-NEST-FROZEN-FPR",
+    "page": 16,
+    "locator": "表 VI，Confirmatory",
+    "review": "与来源相符",
+    "observation": "固定联合阈值，350/11131 误报，894/900 检出，对应 3.14% 与 99.33%。两类样本来源分列。",
+    "original_digest": "ada00f6c9828475e08c7a12e30cb37ac8614ef22007e9f48f2ef2ae4699ad1ad"
+  },
+  "CLM-0605": {
+    "source": "EV-V2-NEST-SWEPT-FPR",
+    "page": 16,
+    "locator": "表 VI，后三行",
+    "review": "与来源相符",
+    "observation": "FP 110、11、1，FPR 0.99%、0.10%、0.01%，TPR 94.44%、86.22%、72.33%。扫分数的描述点。",
+    "original_digest": "a92c4441399b8f4ebcfee0f3c9c89483e92ddbbc5a415e42b5cc4fd820acc194"
+  },
+  "CLM-0606": {
+    "source": "EV-V2-NEST-LATER-RESEGMENT",
+    "page": 15,
+    "locator": "Fig. 8 与 p.16 表 V",
+    "review": "与来源相符",
+    "observation": "512 B 重分段 71.45%，后来 23374 条流 88.50%。避免把两项差异解释为单一时间效应。",
+    "original_digest": "9f9b89d99106cc42d9ed147a624aa9435c10d8bbc192cf86f478aa8e9081a18d"
+  },
+  "CLM-0607": {
+    "source": "EV-V2-COSINT-DHOR",
+    "page": 27,
+    "locator": "幻灯片表 IV，DHOR Overall 和脚注",
+    "review": "与来源相符",
+    "observation": "基率约 1.24×10⁻⁶，precision 81.94%，FPR 1.43×10⁻⁶。四类各 160，微平均后五轮取均值。仅报告级。",
+    "original_digest": "6608649544f390f38fc798ee835abdda566951ae7b234e9da3566baac5da336d"
+  },
+  "CLM-0608": {
+    "source": "EV-V2-COSINT-DHBCORR",
+    "page": 48,
+    "locator": "幻灯片表 2 最右列与 p.49 表 3",
+    "review": "与来源相符",
+    "observation": "每侧 20000 时 P 0.9933、TPR 0.8485、FPR 2.9×10⁻⁷。5 秒吞吐另用每侧 23312、5.4×10⁸ 对及 1.1×10⁸ 对/秒。仅报告级。",
+    "original_digest": "b495cf53621c05d1fdff1a883b74a009692a959d27de7804c3d54aa9df748af4"
+  },
+  "CLM-0609": {
+    "source": "EV-V2-RTT-PROXY-ADJACENT",
+    "page": 10,
+    "locator": "跨层 RTT 地点实验，另参 NestTor 表 VI",
+    "review": "缺对照",
+    "observation": "地点变化、不同负类与冻结阈值分别有相邻证据，缺同一预定规则跨域验证。",
+    "original_digest": "3e7ec5e0081bb3d81b9f4351c0166545476f83506538f603718377b1fbeced6b"
+  }
+}

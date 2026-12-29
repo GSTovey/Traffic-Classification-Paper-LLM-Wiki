@@ -1,5 +1,7 @@
 # Traffic Papers Knowledge Base
 
+[[00-dashboard/research-workbench|研究工作台]] · [[09-claims/evidence-review-20261228|命题复核与停用项]] · [[00-dashboard/iteration-20261228|全库迭代验收]]
+
 这是一个面向网络流量分析、加密流量检测、流量基础模型和少样本流量学习研究的 Obsidian 论文知识库。
 
 本知识库采用三层结构：
@@ -51,7 +53,8 @@
 | `09-claims/` | 命题、证据、关系与历史档案 | 2 个现行入口，另有审核稿与迁移清单 |
 | `10-outputs/` | 草稿、报告、项目申报材料和复现笔记 | — |
 | `11-my-papers/` | 个人研究材料区（隔离于主知识库，详见 [[my-research-thread]]） | 1 个个人研究点（NestTor，已晋升）+ 2 篇背景引用 |
-| `12-research-fronts/` | 研究前沿追踪（签审快照 + 证据链 + 验证指引） | 7 个前沿 + 索引 + 模板 |
+| `12-research-fronts/` | 研究前沿追踪（签审快照 + 证据链 + 验证指引） | 13 个前沿 + 索引 + 模板 |
+| 13–16 | [[research-workbench\|研究工作台]] | 10 个数据集、8 个协议、9 个特征专题、6 个问题 |
 
 ---
 
@@ -60,13 +63,13 @@
 以下概念页已创建：
 
 - [[encrypted-traffic-analysis]] — 加密流量分析综述与核心问题
-- [[traffic-classification]] — 流量分类任务定义与方法演进
+- [[04-concepts/traffic-classification]] — 流量分类任务定义与方法演进
 - [[traffic-representation-learning]] — 流量表征学习的核心范式
 - [[traffic-foundation-model]] — 流量基础模型的设计与训练
 - [[few-shot-traffic-learning]] — 少样本流量学习
-- [[malicious-traffic-detection]] — 恶意流量检测
-- [[anomaly-detection]] — 异常检测
-- [[tunnel-detection]] — 隧道检测
+- [[04-concepts/malicious-traffic-detection]] — 恶意流量检测
+- [[04-concepts/anomaly-detection]] — 异常检测
+- [[04-concepts/tunnel-detection]] — 隧道检测
 - [[04-concepts/website-fingerprinting]] — 网站指纹识别
 - [[website-fingerprinting-defense]] — 网站指纹防御与可比评估
 - [[anonymous-traffic-identification]] — 匿名流量识别
@@ -96,14 +99,14 @@
 
 以下任务页已创建：
 
-- [[traffic-classification]] — 流量分类
-- [[malicious-traffic-detection]] — 恶意流量检测
+- [[06-tasks/traffic-classification]] — 流量分类
+- [[06-tasks/malicious-traffic-detection]] — 恶意流量检测
 - [[04-concepts/website-fingerprinting]] — 网站指纹识别
 - [[website-fingerprinting-defense]] — 网站指纹防御与可比评估
 - [[encrypted-traffic-detection]] — 加密流量检测
 - [[app-fingerprinting]] — 应用指纹识别
-- [[anomaly-detection]] — 异常检测
-- [[tunnel-detection]] — 隧道检测
+- [[06-tasks/anomaly-detection]] — 异常检测
+- [[06-tasks/tunnel-detection]] — 隧道检测
 - [[traffic-representation]] — 流量表征
 - [[network-traffic-measurement]] — 流量测量及资源计量
 
@@ -133,17 +136,17 @@
 
 ## 9. 当前状态
 
-- 369 篇注册论文的笔记、原版 PDF、解析稿和引文已逐项对应。其中 142 篇为 L3/L4，另有 1 份 COSINT 学术报告。
-- 正式研究前沿快照覆盖 7 条前沿。35 条现行命题已按原文范围签审，其中 7 条记为证据不足，2 条仅用于引用 COSINT 报告结果。
+- 369 篇注册论文的笔记、原版 PDF、解析稿和引文已逐项对应。其中 156 篇为 L3/L4，另有 1 份 COSINT 学术报告。
+- 56 条命题有签审记录。45 条按原文范围支持（含 2 条仅限报告），7 条证据不足，4 条已替代。[[signoff-20261228|签审依据]] · [[deep-semantic-review|52 篇笔记语义复核]]。
 - [[quality-check-report#2026-11-20　全库结构与论文笔记补齐|11 月 20 日全库复核记录]] 包含题录、正文、链接和模拟入库的检查结果。
-- 13 个概念页已创建于 `04-concepts/`。
+- 14 个概念页已创建于 `04-concepts/`。
 - 10 个方法页已创建于 `05-methods/`。
 - 9 个任务页已创建于 `06-tasks/`。
 - 5 个综述页已创建于 `07-surveys/`。
 - 5 个对比表已创建于 `08-comparisons/`（含开源注册表和动机/叙事对比）。
 - [[proposition-index|命题索引]] 与 [[contradictions|跨论文关系]] 为现行证据入口。旧文档计数留存于 [[claims-index|历史 Claims]] 和 [[claim-migration-map|迁移清单]]。
-- 9 个研究前沿文件已创建于 `12-research-fronts/`（7 个活跃前沿 + 索引 + 模板）。
-- 参考文献现为 356 条 JSON 与 373 条 BibTeX，全覆盖 369 篇注册论文。未注册的 TrafficSliver 旧记录作为历史引文保留。
+- 13 个前沿均有签审快照，5 个为条件支持，8 个证据不足。
+- 参考文献现为 370 条 JSON 与 387 条 BibTeX，全覆盖 369 篇注册论文。未注册的 TrafficSliver 旧记录作为历史引文保留。
 
 ---
 

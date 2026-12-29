@@ -19,6 +19,7 @@ code: unknown
 relevance: medium
 created: "2026-09-29"
 updated: "2026-11-20"
+paper_id: TP-00264
 ---
 
 # Facing Anomalies Head-On: Network Traffic Anomaly Detection via Uncertainty-Inspired Inter-Sample Differences
@@ -29,8 +30,8 @@ updated: "2026-11-20"
 | 原文标题 | Facing Anomalies Head-On: Network Traffic Anomaly Detection via Uncertainty-Inspired Inter-Sample Differences |
 | 年份 | 2025 |
 | 会议/期刊 | WWW |
-| PDF | [[2025-WWW-Facing_Anomalies_Head-On__Network_Traffic_Anomaly_Detection_via_Uncertainty_Inspired_Inter-Sample_Differences.pdf]] |
-| MinerU Markdown | [[2025-WWW-Facing_Anomalies_Head-On__Network_Traffic_Anomaly_Detection_via_Uncertainty_Inspired_Inter-Sample_Differences.md]] |
+| PDF | [[00-inbox/PDFs/2025-WWW-Facing_Anomalies_Head-On__Network_Traffic_Anomaly_Detection_via_Uncertainty_Inspired_Inter-Sample_Differences.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2025-WWW-Facing_Anomalies_Head-On__Network_Traffic_Anomaly_Detection_via_Uncertainty_Inspired_Inter-Sample_Differences]] |
 | 作者 | Xinglin Lian, Chengtai Cao, Yan Liu, Xovee Xu, Yu Zheng, Fan Zhou |
 | DOI | [10.1145/3696410.3714621](https://doi.org/10.1145/3696410.3714621) |
 
@@ -56,7 +57,7 @@ Network trafic anomaly detection is pivotal in cybersecurity, especially as data
 跨数据集构造是论文的漂移代理。不能从测试标签回选的最优 F1 直接推断部署工作点。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态
@@ -233,3 +234,58 @@ Drifted Anomaly. We assess model’s robustness to anomaly drift by conducting c
 
 
 ```
+
+## 2026-12-29　动机与叙事复核
+
+### 3.4 问题发现路径（原文复核）
+
+| 阶段 | 内容 | 证据来源 |
+| --- | --- | --- |
+| 现象观察 | 正常流量随来源变化。 | 原文问题背景，[[00-inbox/PDFs/2025-WWW-Facing_Anomalies_Head-On__Network_Traffic_Anomaly_Detection_via_Uncertainty_Inspired_Inter-Sample_Differences.pdf#page=1\|PDF 1]] |
+| 痛点提炼 | 训练域和测试域互换可能改变异常分数分布。 | 分析推断 |
+| 问题转化 | 将迁移方向作为比较条件。 | 据跨域 AUC、ACC 和 F1 对照重构 |
+| 文献定位 | 不能将六个方向的平均表现当作某个目标域的结果。 | 分析推断，范围限本研究 |
+
+### 3.5 科学假设形成（原文复核）
+
+| 假设 | 具体内容 | 推导依据 | 验证方式 |
+| --- | --- | --- | --- |
+| 可检验解释 | 若表现与迁移方向无关，双向差应小。 | 训练域和测试域互换可能改变异常分数分布（分析推断） | 将迁移方向作为比较条件 |
+
+| 假设 | 支撑范围 | 关键证据 | 位置 |
+| --- | --- | --- | --- |
+| 上述解释 | 不能将六个方向的平均表现当作某个目标域的结果。 | D→I 和 I→D 的 AUC 分别为 84.10 和 93.70，按表中百分制读取。 | [[00-inbox/PDFs/2025-WWW-Facing_Anomalies_Head-On__Network_Traffic_Anomaly_Detection_via_Uncertainty_Inspired_Inter-Sample_Differences.pdf#page=7\|PDF 7]] 跨域 AUC、ACC 和 F1 对照 |
+
+### 13 写作叙事与故事线分析（原文复核）
+
+#### 13.1 论文主线故事线
+
+正常流量随来源变化。训练域和测试域互换可能改变异常分数分布。作者的转折在于将迁移方向作为比较条件。以下按论证功能归纳，属于分析推断。
+
+#### 13.2 章节叙事功能
+
+| 章节 | 叙事功能 | 承担的角色 | 关键转折点 |
+| --- | --- | --- | --- |
+| 开篇 | 确定问题范围 | 现象驱动 | 正常流量随来源变化 |
+| 方法与论证 | 建立判断标准 | 填补型 | 将迁移方向作为比较条件 |
+| 结果与讨论 | 界定可引用范围 | 检查外推 | 不能将六个方向的平均表现当作某个目标域的结果 |
+
+#### 13.3 Gap 展开方式
+
+| 缺口 | 具体内容 | 论证方式 | 位置 |
+| --- | --- | --- | --- |
+| 现象驱动 | 训练域和测试域互换可能改变异常分数分布 | 从问题条件定位比较对象 | [[00-inbox/PDFs/2025-WWW-Facing_Anomalies_Head-On__Network_Traffic_Anomaly_Detection_via_Uncertainty_Inspired_Inter-Sample_Differences.pdf#page=1\|PDF 1]]，分析推断 |
+
+#### 13.4 实验叙事方式
+
+| 实验环节 | 叙事功能 | 与主线的关系 |
+| --- | --- | --- |
+| [[00-inbox/PDFs/2025-WWW-Facing_Anomalies_Head-On__Network_Traffic_Anomaly_Detection_via_Uncertainty_Inspired_Inter-Sample_Differences.pdf#page=7\|PDF 7]] 跨域 AUC、ACC 和 F1 对照 | 原文观察 | D→I 和 I→D 的 AUC 分别为 84.10 和 93.70，按表中百分制读取。 |
+
+#### 13.5 写作风格与可迁移写法
+
+| 维度 | 本文做法 | 可迁移的写作模式 |
+| --- | --- | --- |
+| 证据组织 | 跨域 AUC、ACC 和 F1 对照 | 先提出不确定性解释，再用双向结果和分开列出的排序、工作点指标检验。 |
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

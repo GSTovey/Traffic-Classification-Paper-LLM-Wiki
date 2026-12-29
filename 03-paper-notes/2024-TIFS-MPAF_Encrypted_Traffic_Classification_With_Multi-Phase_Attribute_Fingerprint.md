@@ -27,6 +27,7 @@ internal_citation_count: 3
 citation_count_scope: "verified normalized-title matches in parsed References; lower bound"
 citation_count_verified: "2026-10-21"
 citation_update_source: "2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traffic_with_Factorized_Decisions"
+paper_id: TP-00116
 ---
 
 ## §0 基础信息
@@ -469,7 +470,7 @@ TLS加密流量 → DNS反向查找 → 域名嵌入 → 域名分类（AWT=0）
 ## §9 知识链接
 
 - [[encrypted-traffic-analysis]] - 加密流量分析技术
-- [[traffic-classification]] - 流量分类方法
+- [[04-concepts/traffic-classification]] - 流量分类方法
 - [[traffic-representation-learning]] - 流量表示学习
 - [[survey-encrypted-traffic-analysis]] - 加密流量分析综述
 - tls-handshake-analysis - TLS握手分析

@@ -4,9 +4,9 @@ title_original: "Pruned Traffic Trees: Native Semantic Compression with a Protoc
 title_cn: "Pruned Traffic Trees:以原生协议结构为压缩单元的三级加密流量分类模型族"
 authors: [Yuantu Luo, Jun Tao, Xiangyu Xu, Linxiao Yu, Kangying Li]
 year: 2026
-venue: "arXiv 2026"
-doi: "unknown"
-url: "https://arxiv.org/abs/2608.21874"
+venue: "arXiv"
+doi: "10.48550/arXiv.2608.21874"
+url: "https://arxiv.org/abs/2608.21874v1"
 pdf: "00-inbox/PDFs/2026-arXiv-Pruned_Traffic_Trees__Native_Semantic_Compression_with_a_Protocol-Structured_Model_Family_for_Encrypted_Traffic_Classification.pdf"
 mineru_md: "02-parsed-markdown/2026-arXiv-Pruned_Traffic_Trees__Native_Semantic_Compression_with_a_Protocol-Structured_Model_Family_for_Encrypted_Traffic_Classification.md"
 status: processed
@@ -18,7 +18,12 @@ dataset: [CSTNET-TLS1.3, CipherSpectrum]
 code: "https://anonymous.4open.science/r/pruned_traffic_trees-D08C"
 relevance: high
 created: "2026-09-19"
-updated: "2026-09-19"
+updated: "2026-12-28"
+citation_status: "preprint"
+citation_key: "luo2026pruned"
+publication_checked: "2026-12-28"
+archived_preprint_url: "https://arxiv.org/abs/2608.21874v1"
+paper_id: TP-00252
 ---
 
 # Pruned Traffic Trees: Native Semantic Compression with a Protocol-Structured Model Family for Encrypted Traffic Classification
@@ -120,7 +125,7 @@ PTT 是一条**三级压缩链**:PTT-Full(完整 PTG 上训练,含稀疏 MoE 与
 | Step 1 PTT-Full 预训练 | 完整 PTG + SII 掩蔽后的包序列 | 协议结构化专家(IP、TCP-core、TCP-option、TLS-record-header、TLS-record-payload,$d_F$=128)+ 多专家融合;流级 NT-Xent 自监督 | PTT-Full 权重与门控值 | 获得高容量分类器与字段显著性来源 |
 | Step 2 字段显著性归一化 | 训练好的门控值 | 在每个专家内部归一化得到 NFS(式 21) | 各专家字段显著性排序 | 提供压缩导向的字段排序准则 |
 | Step 3 Top-K 选择 | NFS 排序 | 每个专家取 Top-$K_e$($K$=5)字段(式 22) | 候选字段集合 $\mathcal{S}_e^K$ | 决定"保留什么证据" |
-| Step 4 TopK+k 闭包 | 选中字段 | 沿父关系向上遍历补全祖先节点,得到层次闭合的最小节点集 $V_e^{core}$;补辅助 sink;重连层级边 | PTG-D($|V_{D,e}|=K_e+k_e+1$) | 决定"证据如何保持连接",复杂度 O(|V_{F,e}|+|E_{F,e}^{hier}|) |
+| Step 4 TopK+k 闭包 | 选中字段 | 沿父关系向上遍历补全祖先节点,得到层次闭合的最小节点集 $V_e^{core}$;补辅助 sink;重连层级边 | PTG-D($\|V_{D,e}\|=K_e+k_e+1$) | 决定"证据如何保持连接",复杂度 O(\|V_{F,e}\|+\|E_{F,e}^{hier}\|) |
 | Step 5 结构对齐投影 | PTT-Full 权重 + PTG-D 拓扑 | 按聚合平方 ℓ2 权重幅值选 top-$d_D$ 通道,跨对齐模块一致切片;按协议字段名匹配保留节点(式 24) | PTT-Distilled 初始化 | 让压缩模型从"正确的子空间"起步 |
 | Step 6 Distilled 有监督适配 | 流级监督 | 交叉熵训练(式 25),保留专家的稀疏调度规则 | PTT-Distilled($K$=5,$d_D$=32) | 适配缩小后的图 |
 | Step 7 Lite 宽压缩 + 蒸馏 | PTG-D 拓扑 + 教师 logits | 进一步降宽至 $d_L$=20;流级 logits 蒸馏(λ_KD=0.10 CSTNET / 0.05 CipherSpectrum) | PTT-Lite | 得到面向 CPU 部署的最优点 |
@@ -329,7 +334,7 @@ CipherSpectrum 上的相对增益最大:PTT-Full 相对 PTGAMoE 提升 0.0707 Ma
 ### 9.1 相关概念
 
 - [[encrypted-traffic-analysis]]
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[traffic-representation-learning]]
 - [[traffic-foundation-model]]
 
@@ -343,7 +348,7 @@ CipherSpectrum 上的相对增益最大:PTT-Full 相对 PTGAMoE 提升 0.0707 Ma
 
 ### 9.3 相关任务
 
-- [[traffic-classification]]
+- [[06-tasks/traffic-classification]]
 - [[encrypted-traffic-detection]]
 
 ### 9.4 可更新的综述页面
@@ -359,17 +364,17 @@ CipherSpectrum 上的相对增益最大:PTT-Full 相对 PTGAMoE 提升 0.0707 Ma
 
 ### 9.6 相关论文笔记（KB 已有）
 
-- [[2026-arXiv-Treat_Traffic_Like_Trees__A_Semantic-Preserving_Hierarchical_Graph-Based_Expert_Framework_for_Encrypted_Traffic_Analysis]]（PTGAMoE，主要对比对象 [12]）
-- [[2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]]（表征学习基线 [17]）
-- [[2023-AAAI-Yet_Another_Traffic_Classifier_a_Masked_Autoencoder_Based_Traffic_Transformer_With_Multi-level_Flow_Representation]]（YaTC，表征学习基线 [8]）
-- [[2025-SIGCOMM-The_Sweet_Danger_of_Sugar_Debunking_Representation_Learning_for_Encrypted_Traffic_Classification]]（评估协议与浅层对比的批评性工作 [14]）
-- [[2025-S&P-SoK_Decoding_the_Enigma_of_Encrypted_Network_Traffic_Classifiers]]（SII 捷径与匿名化评测 [13]）
-- [[2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]]（WF 经典攻击 [4]）
-- [[2023-CCS-Transformer-based_Model_for_Multi-tab_Website_Fingerprinting_Attack]]（多标签页 WF [7]）
-- [[2023-USENIX-Subverting_Website_Fingerprinting_Defenses_with_Robust_Traffic_Representation]]（鲁棒 WF 表征 [9]）
-- [[2025-CCS-Training_with_Only_1.0 ‰_Samples__Malicious_Traffic_Detection_via_Cross-Modality_Feature_Fusion]]（跨模态特征融合 [29]）
-- [[2026-TIFS-Contextual_Masking_Distillation_for_Network_Traffic_Anomaly_Detection]]（蒸馏相关工作 [31]）
-- [[2026-arXiv-TrafficMoE__Heterogeneity-aware_Mixture_of_Experts_for_Encrypted_Traffic_Classification]]（MoE 相关工作 [35]）
+- [[03-paper-notes/2026-arXiv-Treat_Traffic_Like_Trees__A_Semantic-Preserving_Hierarchical_Graph-Based_Expert_Framework_for_Encrypted_Traffic_Analysis]]（PTGAMoE，主要对比对象 [12]）
+- [[03-paper-notes/2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]]（表征学习基线 [17]）
+- [[03-paper-notes/2023-AAAI-Yet_Another_Traffic_Classifier_a_Masked_Autoencoder_Based_Traffic_Transformer_With_Multi-level_Flow_Representation]]（YaTC，表征学习基线 [8]）
+- [[03-paper-notes/2025-SIGCOMM-The_Sweet_Danger_of_Sugar_Debunking_Representation_Learning_for_Encrypted_Traffic_Classification]]（评估协议与浅层对比的批评性工作 [14]）
+- [[03-paper-notes/2025-S&P-SoK_Decoding_the_Enigma_of_Encrypted_Network_Traffic_Classifiers]]（SII 捷径与匿名化评测 [13]）
+- [[03-paper-notes/2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]]（WF 经典攻击 [4]）
+- [[03-paper-notes/2023-CCS-Transformer-based_Model_for_Multi-tab_Website_Fingerprinting_Attack]]（多标签页 WF [7]）
+- [[03-paper-notes/2023-USENIX-Subverting_Website_Fingerprinting_Defenses_with_Robust_Traffic_Representation]]（鲁棒 WF 表征 [9]）
+- [[03-paper-notes/2025-CCS-Training_with_Only_1.0 ‰_Samples__Malicious_Traffic_Detection_via_Cross-Modality_Feature_Fusion]]（跨模态特征融合 [29]）
+- [[03-paper-notes/2026-TIFS-Contextual_Masking_Distillation_for_Network_Traffic_Anomaly_Detection]]（蒸馏相关工作 [31]）
+- [[03-paper-notes/2026-arXiv-TrafficMoE__Heterogeneity-aware_Mixture_of_Experts_for_Encrypted_Traffic_Classification]]（MoE 相关工作 [35]）
 
 ### 9.7 相关研究前沿
 

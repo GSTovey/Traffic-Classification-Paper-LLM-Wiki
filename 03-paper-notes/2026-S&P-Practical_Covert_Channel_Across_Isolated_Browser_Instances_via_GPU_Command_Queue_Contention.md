@@ -19,6 +19,7 @@ code: "https://github.com/HugoLeoLJH/C3F"
 relevance: medium
 created: "2026-09-19"
 updated: "2026-10-10"
+paper_id: TP-00206
 ---
 
 # Practical Covert Channel across Isolated Browser Instances via GPU Command Queue Contention
@@ -287,7 +288,7 @@ C3F 是一个四层框架（Fig. 5）：**Raw Channel Layer** 直接与 GPU 命�
 
 ### 9.1 相关概念
 
-- [[website-fingerprinting]]（弱相关：论文 §2.1 把 WF 列为浏览器侧/隐蔽信道攻击的同类威胁，但本文任务为浏览器隔离实例间隐蔽信道，现有概念页无对应主题）
+- [[04-concepts/website-fingerprinting]]（弱相关：论文 §2.1 把 WF 列为浏览器侧/隐蔽信道攻击的同类威胁，但本文任务为浏览器隔离实例间隐蔽信道，现有概念页无对应主题）
 
 ### 9.2 相关方法
 

@@ -12,7 +12,7 @@ authors:
 year: 2023
 venue: "USENIX Security 2023"
 doi: ""
-url: ""
+url: "https://www.usenix.org/conference/usenixsecurity23/presentation/shen-meng"
 pdf: "00-inbox/PDFs/2023-USENIX-Subverting_Website_Fingerprinting_Defenses_with_Robust_Traffic_Representation.pdf"
 mineru_md: "02-parsed-markdown/2023-USENIX-Subverting_Website_Fingerprinting_Defenses_with_Robust_Traffic_Representation.md"
 status: processed
@@ -24,7 +24,14 @@ dataset: ["作者的无防御及多种防御配置下的 Tor 轨迹"]
 code: "https://github.com/robust-fingerprinting/RF"
 relevance: high
 created: "2026-05-27"
-updated: "2026-11-20"
+updated: "2026-12-28"
+citation_status: "published"
+citation_key: "shen2023subverting"
+publication_checked: "2026-12-28"
+publication_title: "Subverting Website Fingerprinting Defenses with Robust Traffic Representation"
+publication_container: "32nd USENIX Security Symposium (USENIX Security 23)"
+pages: "607-624"
+paper_id: TP-00018
 ---
 
 # Subverting Website Fingerprinting Defenses with Robust Traffic Representation
@@ -427,7 +434,7 @@ RF 的成功揭示了以下流量特征在当前防御策略下本质上难以�
 | Robust Fingerprinting (RF) | 本文提出的鲁棒 WF 攻击方法 |
 | Global Average Pooling (GAP) | 替代全连接层的池化方法，计算每个 feature map 的平均值 |
 | Class Activation Mapping (CAM) | 用于识别 TAM 中对分类贡献最大的区域 |
-| Information Leakage | 衡量特征关于网站标签泄露的信息量，$I(F;C) = H(C) - H(C|F)$ |
+| Information Leakage | 衡量特征关于网站标签泄露的信息量，$I(F;C) = H(C) - H(C\|F)$ |
 | Maximum Mean Discrepancy (MMD) | 衡量两个数据集分布差异的核方法 |
 | Intra-class Distance | 同一网站的原始 trace 和防御后 trace 之间的表示距离 |
 | Packet Padding | 注入 dummy packets 的防御策略 |

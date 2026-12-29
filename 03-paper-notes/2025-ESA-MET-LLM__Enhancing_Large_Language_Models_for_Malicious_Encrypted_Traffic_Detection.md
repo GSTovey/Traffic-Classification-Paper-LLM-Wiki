@@ -3,9 +3,9 @@ type: paper
 title_original: "MET-LLM: Enhancing Large Language Models for Malicious Encrypted Traffic Detection"
 title_cn: "MET-LLM：增强大语言模型的恶意加密流量检测"
 authors: ["Yongjun Huang", "Pengfei Du", "Ruifan Li", "Xiaoyong Li", "Lixiang Li"]
-year: 2025
+year: 2026
 venue: "Expert Systems With Applications"
-doi: "https://doi.org/10.1016/j.eswa.2025.130621"
+doi: "10.1016/j.eswa.2025.130621"
 url: "https://doi.org/10.1016/j.eswa.2025.130621"
 pdf: "00-inbox/PDFs/2025-ESA-MET-LLM__Enhancing_Large_Language_Models_for_Malicious_Encrypted_Traffic_Detection.pdf"
 mineru_md: "02-parsed-markdown/2025-ESA-MET-LLM__Enhancing_Large_Language_Models_for_Malicious_Encrypted_Traffic_Detection.md"
@@ -18,12 +18,21 @@ dataset: ["ISCX Tor 2016", "ISCX VPN 2016", "APP-53 2023", "CSTNET 2023"]
 code: "https://github.com/Superagentsys/MET-LLM"
 relevance: high
 created: "2026-05-27"
-updated: "2026-05-27"
+updated: "2026-12-28"
 internal_citation_count: 1
 citation_impact: 1.0
 composite_weight: 0.65
 citation_count_scope: "verified DOI or normalized complete titles in vault References; lower bound"
 citation_count_verified: "2026-11-18"
+citation_status: "published"
+citation_key: "huang2025met"
+publication_checked: "2026-12-28"
+publication_title: "MET-LLM: Enhancing Large Language Models for Malicious Encrypted Traffic Detection"
+publication_container: "Expert Systems with Applications"
+volume: "303"
+pages: "130621"
+article_number: "130621"
+paper_id: TP-00028
 ---
 
 # MET-LLM: Enhancing Large Language Models for Malicious Encrypted Traffic Detection
@@ -35,7 +44,7 @@ citation_count_verified: "2026-11-18"
 | 原文标题 | MET-LLM: Enhancing Large Language Models for Malicious Encrypted Traffic Detection |
 | 中文标题 | MET-LLM：增强大语言模型的恶意加密流量检测 |
 | 作者 | Yongjun Huang, Pengfei Du, Ruifan Li, Xiaoyong Li, Lixiang Li |
-| 年份 | 2025 |
+| 年份 | 2026 |
 | 会议/期刊 | Expert Systems With Applications |
 | 研究方向 | 加密流量分析、恶意流量检测、大语言模型应用 |
 | 任务类型 | 恶意加密流量的多分类检测 |
@@ -436,3 +445,15 @@ $$\mathcal{R}_{\text{adv}}(P') = \mathbb{E}_{x,\delta}[\text{KL}(f_\theta(T'(x))
 5. **隐私问题**：在加密流量分析中，LLM 是否会无意中学习和泄露用户隐私信息（如浏览模式、通信内容特征）？
 6. **持续学习**：DATA 的快速适应能力是否会带来灾难性遗忘问题？如何在适应新威胁的同时保持对旧威胁的检测能力？
 7. **与其他 LLM 方法的对比**：与 TrafficFormer 等其他 Transformer/LLM 方法相比，MET-LLM 的优势主要来自 tokenizer、预训练还是 DATA？能否进一步解耦各组件的贡献？
+
+## 2026-12-28　出版题录
+
+[Expert Systems with Applications](https://doi.org/10.1016/j.eswa.2025.130621)，2026, 303, 130621。
+
+## 2026-12-28　跨论文机制对读
+
+以下为复核建议，比较范围以链接的原表为准。
+
+- **词表与覆盖**。本篇 [[00-inbox/PDFs/2025-ESA-MET-LLM__Enhancing_Large_Language_Models_for_Malicious_Encrypted_Traffic_Detection.pdf#page=11|p. 11]] 与 [[03-paper-notes/2025-S&P-TrafficFormer_An_Efficient_Pre-trained_Model_for_Traffic_Data|TrafficFormer]] [[00-inbox/PDFs/2025-S&P-TrafficFormer_An_Efficient_Pre-trained_Model_for_Traffic_Data.pdf#page=4|p. 4]]。编码方式和有效长度相关。并列固定字节和固定 token 两种预算，检查截断落在哪些字段。 [[token-coverage]]
+
+[[14-evaluation-protocols/matched-ablation|消融实验的可归因范围]] · [[15-features/token-coverage|切词与有效字节覆盖]] · [[09-claims/mechanism-comparisons|机制对读索引]]

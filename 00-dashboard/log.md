@@ -1428,3 +1428,10 @@ Next steps:
   - [[09-claims/contradictions#2026-12-08　跨论文融合复核|跨论文融合复核]]、[[multimodal-fusion-strategy]]、[[multi-modal-fusion]]、研究地图、三份相关综述、[[paper-registry]] 与两种引文格式。
 - Notes:
   - 引用键及原稿版本保留，2026-12-07 批次的 14 条证据待签审。23 个引文修改条目通过 BibTeX 编译。
+
+## [2026-12-29] review | 文献索引与证据复核
+- Updated:
+  - [[research-workbench|研究工作台]]、[[deep-semantic-review|深读笔记复核]]及 [[signoff-20261228|签审记录]]。
+  - 已同步正式引文与 369 篇论文的稳定编号。公开版沿用先前的文件名，发表年份按题录判断。
+- Notes:
+  - CLM-0801 替代 CLM-0003。13 个前沿均有签审快照。

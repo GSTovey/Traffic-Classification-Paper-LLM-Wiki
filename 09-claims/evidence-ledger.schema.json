@@ -25,6 +25,7 @@
     "source_pdf": {"$ref": "#/$defs/text"},
     "source_sha256": {"$ref": "#/$defs/text"},
     "source_type": {"$ref": "#/$defs/text"},
+    "citation_hold": {"$ref": "#/$defs/known"},
     "recorded_on": {"$ref": "#/$defs/text"},
     "evidence_type": {
       "enum": ["author_claim", "direct_experiment", "ablation", "independent_replication", "cross_paper_synthesis", "formal_result"]

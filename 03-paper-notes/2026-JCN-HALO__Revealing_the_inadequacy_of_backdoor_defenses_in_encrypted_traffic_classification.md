@@ -19,6 +19,7 @@ code: unknown
 relevance: high
 created: "2026-09-19"
 updated: "2026-09-19"
+paper_id: TP-00190
 ---
 
 # HALO: Revealing the inadequacy of backdoor defenses in encrypted traffic classification
@@ -309,7 +310,7 @@ $T=128$；原型数 $K=4$/层、密度选择比例 $\rho=0.3$、微簇数 $K'=\m
 ### 9.1 相关概念
 
 - [[encrypted-traffic-analysis]]
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[traffic-representation-learning]]
 
 ### 9.2 相关方法
@@ -318,7 +319,7 @@ $T=128$；原型数 $K=4$/层、密度选择比例 $\rho=0.3$、微簇数 $K'=\m
 
 ### 9.3 相关任务
 
-- [[traffic-classification]]
+- [[06-tasks/traffic-classification]]
 
 ### 9.4 可更新的综述页面
 

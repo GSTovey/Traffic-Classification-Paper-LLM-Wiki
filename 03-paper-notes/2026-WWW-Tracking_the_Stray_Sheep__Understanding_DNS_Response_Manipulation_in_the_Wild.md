@@ -19,6 +19,7 @@ code: unknown
 relevance: medium
 created: "2026-09-29"
 updated: "2026-11-20"
+paper_id: TP-00288
 ---
 
 # Tracking the Stray Sheep: Understanding DNS Response Manipulation in the Wild
@@ -29,8 +30,8 @@ updated: "2026-11-20"
 | 原文标题 | Tracking the Stray Sheep: Understanding DNS Response Manipulation in the Wild |
 | 年份 | 2026 |
 | 会议/期刊 | WWW |
-| PDF | [[2026-WWW-Tracking_the_Stray_Sheep__Understanding_DNS_Response_Manipulation_in_the_Wild.pdf]] |
-| MinerU Markdown | [[2026-WWW-Tracking_the_Stray_Sheep__Understanding_DNS_Response_Manipulation_in_the_Wild.md]] |
+| PDF | [[00-inbox/PDFs/2026-WWW-Tracking_the_Stray_Sheep__Understanding_DNS_Response_Manipulation_in_the_Wild.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2026-WWW-Tracking_the_Stray_Sheep__Understanding_DNS_Response_Manipulation_in_the_Wild]] |
 | 作者 | Wenhao Wu, Zhaohua Wang, Zihan Li, Qinxin Li, Yiming Xia, Chuan Gao, Guangxing Zhang, Zhenyu Li |
 | DOI | [10.1145/3774904.3792405](https://doi.org/10.1145/3774904.3792405) |
 
@@ -56,7 +57,7 @@ The Domain Name System (DNS) plays a crucial role in modern web applications; ho
 动态 CDN 和同一域名的多个合法地址会影响对照，观察异常与确定干预者需要分开。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态
@@ -84,7 +85,7 @@ The Domain Name System (DNS) plays a crucial role in modern web applications; ho
 
 - **路径采集**：从多个 vantage point 并发向每个 open recursive resolver 查询 NS、CNAME、A，递归直到终止的 A 记录，形成 `Domain → CNAME1 → … → CNAMEk → A`。
 - **图建模**：D 节点表示原始域名，C 表示中间 CNAME，A 表示最终 IP；M 为元数据节点。D/C 关联 authoritative NS 和组织，A 关联 IP 的 ASN/组织，D–C–A 用有向边表达解析链，M 与对应节点双向连接。对同一域名所有 resolver 的路径合并为 (G=(V,E))，正常路径可通过共享 NS/组织/ASN 元数据相互连接，异常路径通常引入不相关 CNAME/A 或缺乏元数据连接。
-- **Path Divergence**：路径 (P_a=(u_1,ldots,u_p))、(P_b=(v_1,ldots,v_q)) 的结构差异为平均双向最短路径 (rac1{pq}sum_{u\in P_a}sum_{v\in P_b}(d_G(u,v)+d_G(v,u)))，同一路径设为 0。终端附近改动因有向距离增大而得到更高差异。
+- **Path Divergence**：路径 (P_a=(u_1,ldots,u_p))、(P_b=(v_1,ldots,v_q)) 的结构差异为平均双向最短路径 (rac1{pq}sum_{u\in P_a}sum_{v\in P_b}(d_G(u,v)+d_G(v,u)))，同一路径设为 0。终端附近改动因有向距离增大而得到更高差异。
 - **加权 IQR 离群**：每条路径 (P_i) 的分数 (S_i=sum_jN_jD(P_i,P_j))，(N_j) 是共享 (P_j) 的 resolver 数。按 (N_i) 加权的 score 分布求 (Q_1,Q_3)，当 (S_i>Q_3+alpha(Q_3-Q_1)) 时标为潜在 manipulation；默认 (alpha=1.5)。该过程依赖“大多数路径正常且操纵占少数”的假设。
 
 ### 3. 规模、采样与验证
@@ -184,3 +185,58 @@ dataset: []
 - 当前分析等级：L2→深度补充；所有未被正文片段直接支持的判断均保留为待核验。
 
 ```
+
+## 2026-12-29　动机与叙事复核
+
+### 3.4 问题发现路径（原文复核）
+
+| 阶段 | 内容 | 证据来源 |
+| --- | --- | --- |
+| 现象观察 | 同域名可以通过多条路径解析。 | 原文问题背景，[[00-inbox/PDFs/2026-WWW-Tracking_the_Stray_Sheep__Understanding_DNS_Response_Manipulation_in_the_Wild.pdf#page=1\|PDF 1]] |
+| 痛点提炼 | 合法调度也会改变响应。 | 分析推断 |
+| 问题转化 | 先界定可比路径，再区分异常与未决。 | 据图 3–4，附录第 11 页表 3重构 |
+| 文献定位 | 不能根据少量可归因个案估计全部差异的发生原因。 | 分析推断，范围限本研究 |
+
+### 3.5 科学假设形成（原文复核）
+
+| 假设 | 具体内容 | 推导依据 | 验证方式 |
+| --- | --- | --- | --- |
+| 可检验解释 | 若部分差异源于正常异质性，独立验证后异常比例会改变。 | 合法调度也会改变响应（分析推断） | 先界定可比路径，再区分异常与未决 |
+
+| 假设 | 支撑范围 | 关键证据 | 位置 |
+| --- | --- | --- | --- |
+| 上述解释 | 不能根据少量可归因个案估计全部差异的发生原因。 | 图 3 展示路径数量，图 4 汇总观测，附录表 3 给出验证案例。 | [[00-inbox/PDFs/2026-WWW-Tracking_the_Stray_Sheep__Understanding_DNS_Response_Manipulation_in_the_Wild.pdf#page=5\|PDF 5]] 图 3–4，附录第 11 页表 3 |
+
+### 13 写作叙事与故事线分析（原文复核）
+
+#### 13.1 论文主线故事线
+
+同域名可以通过多条路径解析。合法调度也会改变响应。作者的转折在于先界定可比路径，再区分异常与未决。以下按论证功能归纳，属于分析推断。
+
+#### 13.2 章节叙事功能
+
+| 章节 | 叙事功能 | 承担的角色 | 关键转折点 |
+| --- | --- | --- | --- |
+| 开篇 | 确定问题范围 | 评估驱动 | 同域名可以通过多条路径解析 |
+| 方法与论证 | 建立判断标准 | 填补型 | 先界定可比路径，再区分异常与未决 |
+| 结果与讨论 | 界定可引用范围 | 检查外推 | 不能根据少量可归因个案估计全部差异的发生原因 |
+
+#### 13.3 Gap 展开方式
+
+| 缺口 | 具体内容 | 论证方式 | 位置 |
+| --- | --- | --- | --- |
+| 评估驱动 | 合法调度也会改变响应 | 从问题条件定位比较对象 | [[00-inbox/PDFs/2026-WWW-Tracking_the_Stray_Sheep__Understanding_DNS_Response_Manipulation_in_the_Wild.pdf#page=1\|PDF 1]]，分析推断 |
+
+#### 13.4 实验叙事方式
+
+| 实验环节 | 叙事功能 | 与主线的关系 |
+| --- | --- | --- |
+| [[00-inbox/PDFs/2026-WWW-Tracking_the_Stray_Sheep__Understanding_DNS_Response_Manipulation_in_the_Wild.pdf#page=5\|PDF 5]] 图 3–4，附录第 11 页表 3 | 原文观察 | 图 3 展示路径数量，图 4 汇总观测，附录表 3 给出验证案例。 |
+
+#### 13.5 写作风格与可迁移写法
+
+| 维度 | 本文做法 | 可迁移的写作模式 |
+| --- | --- | --- |
+| 证据组织 | 图 3–4，附录第 11 页表 3 | 依次列分布、判据和验证材料，给不能裁定的样本保留位置。 |
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

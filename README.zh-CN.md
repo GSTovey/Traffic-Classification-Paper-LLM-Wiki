@@ -2,6 +2,8 @@
 
 [English](./README.md)
 
+公开版保留原文件路径，引用年份按正式题录。全库来源核验与索引再生成依赖本地完整资料。
+
 基于 Obsidian 的**网络流量分类**、**加密流量分析**和**流量基础模型**研究论文知识库。收录 369 篇来自顶级会议/期刊（CCS、S&P、USENIX、NDSS、SIGCOMM、INFOCOM、AAAI、NeurIPS、TIFS、TSC、WWW、KDD 等）的结构化论文笔记，卷期题录年份为 2008–2027 年。
 
 ---
@@ -10,8 +12,10 @@
 
 - **369 篇结构化论文笔记**，中英双语 frontmatter，含方法分析与证据追踪
 - **156 篇深度分析论文**（L3/L4 级），含公式推导、消融实验、跨论文关联
-- **45 个知识页面**（14 概念页、10 方法页、9 任务页、5 综述页、5 对比表及 2 证据索引）
-- **7 个活跃研究前沿**，追踪收敛/分歧研究问题，含证据链和 Auto Research 指引
+- **04–09 层 45 个核心页面**（14 概念页、10 方法页、9 任务页、5 综述页、5 对比表及 2 证据索引）
+- **13 个研究前沿**，均有签审快照，其中 5 个条件支持，8 个证据不足
+- [研究工作台](00-dashboard/research-workbench.md)组织 10 个数据集、8 个评估协议、9 个特征专题和 6 个研究问题
+- [正式命题复核](09-claims/evidence-review-20261228.md)覆盖 35 条签审记录。[最终签审](09-claims/signoff-20261228.md)以 CLM-0801 替代 CLM-0003。[52 篇语义复核](00-dashboard/deep-semantic-review.md)按实际内容定位问题、假设和论证。
 - **跨论文创新点挖掘流程**，串联证据、共同假设、研究空白、反证、可证伪假设和研究排序
 - **分层核验证据**，记录来源、实验条件、作者报告值及已签审的跨论文关系
 - **105 个已确认公开的方法或数据产物**
@@ -34,7 +38,11 @@ Traffic_Papers/
 ├── 08-comparisons/         # 对比表（5 个，含开源注册表）★
 ├── 09-claims/              # 观点与矛盾记录（2 个）★
 ├── 10-outputs/             # 草稿、报告、复现笔记（已 gitignore）
-├── 12-research-fronts/     # 研究前沿追踪（7 个前沿 + 索引 + 模板）★
+├── 12-research-fronts/     # 研究前沿追踪（13 个前沿 + 索引 + 模板）★
+├── 13-datasets/
+├── 14-evaluation-protocols/
+├── 15-features/
+├── 16-research-problems/
 ├── 00-dashboard/           # 阅读队列、研究地图、开放问题
 ├── bibliography.json       # 结构化引文元数据（370 条）
 ├── bibliography.bib        # LaTeX 可用 BibTeX 文件（可直接复制）
@@ -57,7 +65,7 @@ Traffic_Papers/
 
 | 论文 | 会议 | 主题 |
 |------|------|------|
-| [FlowETC](03-paper-notes/2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffic_Classification.md) | TON 2026 | 开放世界流级加密应用识别 |
+| [FlowETC](03-paper-notes/2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffic_Classification.md) | TON 2027 | 开放世界流级加密应用识别 |
 | [AURORA-ETC](03-paper-notes/2026-TDSC-AURORA-ETC__Lifelong_Encrypted_Traffic_Classification_Through_Self-Supervised_Pretraining_and_AutoML-Guided_Adaptation.md) | TDSC 2026 | 漂移条件下的终身加密流量分类 |
 | [RT-MD](03-paper-notes/2026-CCS-RT-MD__Host-Centric_Real-Time_Detection_of_Multi-Domain_DNS_Data_Exfiltration.md) | CCS 2026 | 可见 DNS 查询的主机级数据外泄检测 |
 | [X-EPRINT](03-paper-notes/2026-TON-Learning_Invariant_Website_Fingerprints_Across_Heterogeneous_Encrypted_Proxy_Environments.md) | TON 2026 | 跨浏览器和代理的网站访问识别及隐私评估 |

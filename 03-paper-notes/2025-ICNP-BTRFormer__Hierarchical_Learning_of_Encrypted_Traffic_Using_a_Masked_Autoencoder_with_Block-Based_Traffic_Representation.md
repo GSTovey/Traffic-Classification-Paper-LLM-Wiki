@@ -19,6 +19,7 @@ code: "https://github.com/yyyjn/BTRFormer"
 relevance: high
 created: "2026-09-19"
 updated: "2026-09-19"
+paper_id: TP-00174
 ---
 
 # BTRFormer: Hierarchical Learning of Encrypted Traffic Using a Masked Autoencoder with Block-Based Traffic Representation
@@ -364,9 +365,9 @@ BTRFormer 由三个组件构成（Fig. 1，§III-B）：
 ### 9.1 相关概念
 
 - [[encrypted-traffic-analysis]]
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[traffic-representation-learning]]
-- [[malicious-traffic-detection]]
+- [[04-concepts/malicious-traffic-detection]]
 - [[anonymous-traffic-identification]]（ISCXTor2016 匿名流量分类任务）
 
 ### 9.2 相关方法
@@ -374,17 +375,17 @@ BTRFormer 由三个组件构成（Fig. 1，§III-B）：
 - [[transformer]]
 - [[pre-training-finetuning]]
 - [[self-supervised-learning]]
-- [[2023-AAAI-Yet_Another_Traffic_Classifier_a_Masked_Autoencoder_Based_Traffic_Transformer_With_Multi-level_Flow_Representation]]（YaTC：同为“图像化表征 + MAE 预训练”路线，本文最直接的对照）
-- [[2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]]（ET-BERT：文本式预训练范式，本文的实验对照）
-- [[2020-NDSS-Flowprint__Semi-Supervised_Mobile-App_Fingerprinting_on_Encrypted_Network_Traffic]]（FlowPrint：Table I 中的手工艺特征基线）
-- [[2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]]（DF：Table I 中的深度学习基线）
-- [[2019-INFOCOM-FS-Net__A_Flow_Sequence_Network_For_Encrypted_Traffic_Classification]]（FS-Net：Table I 中的深度学习基线）
-- [[2022-COMST-Machine_Learning-Powered_Encrypted_Network_Traffic_Analysis_A_Comprehensive_Survey]]（论文参考文献 [2] 的综述）
+- [[03-paper-notes/2023-AAAI-Yet_Another_Traffic_Classifier_a_Masked_Autoencoder_Based_Traffic_Transformer_With_Multi-level_Flow_Representation]]（YaTC：同为“图像化表征 + MAE 预训练”路线，本文最直接的对照）
+- [[03-paper-notes/2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]]（ET-BERT：文本式预训练范式，本文的实验对照）
+- [[03-paper-notes/2020-NDSS-Flowprint__Semi-Supervised_Mobile-App_Fingerprinting_on_Encrypted_Network_Traffic]]（FlowPrint：Table I 中的手工艺特征基线）
+- [[03-paper-notes/2018-CCS-Deep_Fingerprinting_Undermining_Website_Fingerprinting_Defenses_with_Deep_Learning]]（DF：Table I 中的深度学习基线）
+- [[03-paper-notes/2019-INFOCOM-FS-Net__A_Flow_Sequence_Network_For_Encrypted_Traffic_Classification]]（FS-Net：Table I 中的深度学习基线）
+- [[03-paper-notes/2022-COMST-Machine_Learning-Powered_Encrypted_Network_Traffic_Analysis_A_Comprehensive_Survey]]（论文参考文献 [2] 的综述）
 
 ### 9.3 相关任务
 
-- [[traffic-classification]]
-- [[malicious-traffic-detection]]
+- [[06-tasks/traffic-classification]]
+- [[06-tasks/malicious-traffic-detection]]
 - [[encrypted-traffic-detection]]
 
 ### 9.4 可更新的综述页面
@@ -429,3 +430,11 @@ BTRFormer 由三个组件构成（Fig. 1，§III-B）：
 4. 三层注意力各自的边际贡献是多少？缺少逐层消融，无法判断哪一层最关键。
 5. 预训练语料由四个数据集直接混合，是否存在跨数据集域差异被掩盖的问题？
 6. 4.32 ms/flow 的推理时延对应什么硬件与批量设置？论文未说明是否含预处理开销。
+
+## 2026-12-28　跨论文机制对读
+
+以下为复核建议，比较范围以链接的原表为准。
+
+- **输入构造与复现**。本篇 [[00-inbox/PDFs/2025-ICNP-BTRFormer__Hierarchical_Learning_of_Encrypted_Traffic_Using_a_Masked_Autoencoder_with_Block-Based_Traffic_Representation.pdf#page=4|p. 4]] 与 [[03-paper-notes/2026-INFOCOM-PacketLoom__A_Unified_Preprocessing_Framework_for_Multi-Modal_Network_Traffic_Analysis|PacketLoom]] [[00-inbox/PDFs/2026-INFOCOM-PacketLoom__A_Unified_Preprocessing_Framework_for_Multi-Modal_Network_Traffic_Analysis.pdf#page=5|p. 5]]。分块布局和预处理工程改变不同环节。复现须记录实际输出张量、原始字节范围和样本留存。 [[token-coverage]]
+
+[[15-features/token-coverage|切词与有效字节覆盖]] · [[09-claims/mechanism-comparisons|机制对读索引]]

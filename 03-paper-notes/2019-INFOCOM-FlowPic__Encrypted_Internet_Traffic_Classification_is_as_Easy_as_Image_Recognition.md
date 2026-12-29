@@ -29,6 +29,7 @@ citation_impact: 1.8
 composite_weight: 0.2925
 citation_count_scope: "verified DOI or normalized complete titles in vault References; lower bound"
 citation_count_verified: "2026-11-18"
+paper_id: TP-00080
 ---
 
 # FlowPic: Encrypted Internet Traffic Classification is as Easy as Image Recognition
@@ -390,7 +391,7 @@ FlowPic 使用最简单的 LeNet-5 风格架构（仅 2 层 Conv），但已实�
 
 ### 跨论文关联
 
-- [[2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]] — ET-BERT 使用完全不同的表示范式（tokenized datagram sequences + Transformer），与 FlowPic 的图像化方法形成对比，代表了流量表示的两个极端
+- [[03-paper-notes/2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]] — ET-BERT 使用完全不同的表示范式（tokenized datagram sequences + Transformer），与 FlowPic 的图像化方法形成对比，代表了流量表示的两个极端
 
 ### 9.1 相关概念
 

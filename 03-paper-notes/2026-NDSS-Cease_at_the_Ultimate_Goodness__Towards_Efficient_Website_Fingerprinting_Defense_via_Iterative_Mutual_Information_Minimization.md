@@ -22,6 +22,7 @@ updated: "2026-11-20"
 deep_analysis_verified: "2026-11-03"
 deep_analysis_sources: ["03-paper-notes/2026-NDSS-Cease_at_the_Ultimate_Goodness__Towards_Efficient_Website_Fingerprinting_Defense_via_Iterative_Mutual_Information_Minimization.md", "02-parsed-markdown/2026-NDSS-Cease_at_the_Ultimate_Goodness__Towards_Efficient_Website_Fingerprinting_Defense_via_Iterative_Mutual_Information_Minimization.md"]
 evidence_audit: "source-linked; existing numerical claims remain subject to source-location review"
+paper_id: TP-00133
 ---
 
 # Cease at the Ultimate Goodness: Towards Efficient Website Fingerprinting Defense via Iterative Mutual Information Minimization
@@ -145,7 +146,7 @@ FRUGAL 的防御框架包含三个核心组件：
 | 1. Traffic Encoding | 原始流量 trace x | 单层 CNN（kernel=stride=K=5）+ Softmax 分类器预训练 | 状态向量 s (维度 d/K) | 降维，缓解维度灾难 |
 | 2. Policy Network | 状态向量 s | 2-layer MLP + Softmax 生成 Q-value 向量 | logits q，选择 top-n 位置 | 确定注入位置 |
 | 3. Action Selection | logits q + 原始流量 x | RandomSample(probs, n) 选择 n 个位置；Poisson 分布采样注入数量 | 修改后流量 x_{t+1} | 执行注入操作 |
-| 4. MI Estimation | 修改后流量 x_{t+1} + 标签 y | CLUB 估计器计算 MI 上界；reward = -log f(y|x) + epsilon * mean(log f(y_j|x)) | reward r_t | 指导策略学习 |
+| 4. MI Estimation | 修改后流量 x_{t+1} + 标签 y | CLUB 估计器计算 MI 上界；reward = -log f(y\|x) + epsilon * mean(log f(y_j\|x)) | reward r_t | 指导策略学习 |
 | 5. Dynamic Feature Elimination | 最近 I 轮的修改流量 | 用交叉熵损失微调分类器 f_phi | 更新后的 MI 估计器 | 消除分布漂移，抵抗对抗训练 |
 | 6. Policy Update | 经验回放 buffer | SAC 算法更新 Actor 和 Critic 网络 | 更新后的策略网络 pi_theta | 优化注入策略 |
 | 7. Online Deployment | 网站标签 k | 从 Dir(c_k) 采样概率 p_k；从 Multi(p_k, m_k) 采样注入向量 x_hat | 实时注入模式 | 在线防御 |
@@ -450,7 +451,7 @@ FRUGAL 在 80% BWO 下对抗训练后 DF ASR 仅 9.42%，而 Palette 为 20.27%�
 
 ### 9.1 相关概念
 
-- [[website-fingerprinting]]
+- [[04-concepts/website-fingerprinting]]
 - [[website-fingerprinting-defense]]
 - [[encrypted-traffic-analysis]]
 - mutual-information
@@ -613,5 +614,5 @@ WF 攻击威胁 Tor 匿名性 --> 现有防御面临三大挑战（攻击模型�
 - **复核范围**：按 L3 深度分析要求核对方法动机、输入→处理→输出、公式/算法、方法对比、实验设计与指标、局限性、复现条件和迁移价值；详细内容保留在本文 §3–§13。
 - **证据基线**：本文现有分析与 `02-parsed-markdown/2026-NDSS-Cease_at_the_Ultimate_Goodness__Towards_Efficient_Website_Fingerprinting_Defense_via_Iterative_Mutual_Information_Minimization.md` 配对使用；未在 MinerU 原文中明确的内容继续标为“论文未明确说明”，不补造代码、数据划分或额外结果。
 - **证据边界**：本次更新只提升分析等级、补充可追溯入口并同步索引；本文已有数字和作者结论仍以 MinerU 原文定位为准，不自动升级为领域共识。
-- **知识层入口**：[[website-fingerprinting]]、[[encrypted-traffic-analysis]]、[[survey-website-fingerprinting]]、[[survey-encrypted-traffic-analysis]]
+- **知识层入口**：[[04-concepts/website-fingerprinting]]、[[encrypted-traffic-analysis]]、[[survey-website-fingerprinting]]、[[survey-encrypted-traffic-analysis]]
 - **状态**：`status: deep-analyzed`，`reading_level: L3`；如需把单条结论写入 Claims 或研究前沿，须另行完成来源定位、条件核验和反证检查。

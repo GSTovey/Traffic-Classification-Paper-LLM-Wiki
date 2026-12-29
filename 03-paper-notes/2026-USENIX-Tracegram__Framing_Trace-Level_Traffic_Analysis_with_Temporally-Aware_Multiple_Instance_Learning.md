@@ -23,6 +23,7 @@ deep_analysis_verified: "2026-11-03"
 deep_analysis_sources: ["03-paper-notes/2026-USENIX-Tracegram__Framing_Trace-Level_Traffic_Analysis_with_Temporally-Aware_Multiple_Instance_Learning.md", "02-parsed-markdown/2026-USENIX-Tracegram__Framing_Trace-Level_Traffic_Analysis_with_Temporally-Aware_Multiple_Instance_Learning.md"]
 evidence_audit: "source-linked; existing numerical claims remain subject to source-location review"
 artifact_doi: "10.5281/zenodo.17978903"
+paper_id: TP-00238
 ---
 
 # Tracegram: Framing Trace-Level Traffic Analysis with Temporally-Aware Multiple Instance Learning
@@ -80,7 +81,7 @@ artifact_doi: "10.5281/zenodo.17978903"
 | 方向 | 代表工作 | 局限 |
 |---|---|---|
 | 包级方法 | DPI、签名、per-packet 特征 | payload 可见时精确，加密与协议演化下退化（§1） |
-| Flow 级深度学习 | [[2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]]、[[2025-S&P-TrafficFormer_An_Efficient_Pre-trained_Model_for_Traffic_Data]]、[[2023-AAAI-Yet_Another_Traffic_Classifier_a_Masked_Autoencoder_Based_Traffic_Transformer_With_Multi-level_Flow_Representation]]、PERT、NetGPT、LENS | 架构假设输入是**单条线性序列**（单 flow），面对多 flow trace 只能退回旧做法，必然丢失跨 flow 上下文；部分工作用预训练任务间接学包序/流内关系，恰恰暴露了线性化多维交互带来的信息损失（§7） |
+| Flow 级深度学习 | [[03-paper-notes/2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]]、[[03-paper-notes/2025-S&P-TrafficFormer_An_Efficient_Pre-trained_Model_for_Traffic_Data]]、[[03-paper-notes/2023-AAAI-Yet_Another_Traffic_Classifier_a_Masked_Autoencoder_Based_Traffic_Transformer_With_Multi-level_Flow_Representation]]、PERT、NetGPT、LENS | 架构假设输入是**单条线性序列**（单 flow），面对多 flow trace 只能退回旧做法，必然丢失跨 flow 上下文；部分工作用预训练任务间接学包序/流内关系，恰恰暴露了线性化多维交互带来的信息损失（§7） |
 | Trace 级启发式方法 | K-Means+RF、Hybrid Attention、RF&CCR-ELM | 依赖启发式聚合或工程化架构，缺乏严格理论支撑，归因能力弱（§7） |
 | GNN / 长序列模型 | GNN（节点=flow/host）、Longformer、LongNet 变体 | GNN 把 flow 当静态节点，难以建模流内细粒度时间演化；长序列模型 O(L²) 或高显存，处理成千上万包的整条 trace 不可行（§7） |
 | 监督粒度 | 现有 trace 级工作 | 通常只有 trace（bag）级标签，缺少 flow 级标签；既有的 trace 级方法多为启发式聚合，无法给出可核验的实例级证据（§1, §2.1 C3） |
@@ -310,7 +311,7 @@ Open Science（§Open Science）：完整实现发布于 Zenodo（脚注 1，DOI
 ### 9.1 相关概念
 
 - [[encrypted-traffic-analysis]] — 加密流量下的 trace 级分析（仅用头部与时序元数据）
-- [[malicious-traffic-detection]] — ISD/DAPT 任务域（僵尸网络、APT 检测）
+- [[04-concepts/malicious-traffic-detection]] — ISD/DAPT 任务域（僵尸网络、APT 检测）
 - [[traffic-representation-learning]] — Trace Fingerprint 表征学习与 t-SNE/UMAP 验证
 
 ### 9.2 相关方法
@@ -320,8 +321,8 @@ Open Science（§Open Science）：完整实现发布于 Zenodo（脚注 1，DOI
 
 ### 9.3 相关任务
 
-- [[traffic-classification]] — trace 级分类（UAV/KWS/IDI）
-- [[malicious-traffic-detection]] — 入侵检测与 APT 归因
+- [[06-tasks/traffic-classification]] — trace 级分类（UAV/KWS/IDI）
+- [[06-tasks/malicious-traffic-detection]] — 入侵检测与 APT 归因
 - [[traffic-representation]] — 解耦的通用 Trace Fingerprint
 
 ### 9.4 可更新的综述页面
@@ -436,5 +437,15 @@ Open Science（§Open Science）：完整实现发布于 Zenodo（脚注 1，DOI
 - **复核范围**：按 L3 深度分析要求核对方法动机、输入→处理→输出、公式/算法、方法对比、实验设计与指标、局限性、复现条件和迁移价值；详细内容保留在本文 §3–§13。
 - **证据基线**：本文现有分析与 `02-parsed-markdown/2026-USENIX-Tracegram__Framing_Trace-Level_Traffic_Analysis_with_Temporally-Aware_Multiple_Instance_Learning.md` 配对使用；未在 MinerU 原文中明确的内容继续标为“论文未明确说明”，不补造代码、数据划分或额外结果。
 - **证据边界**：本次更新只提升分析等级、补充可追溯入口并同步索引；本文已有数字和作者结论仍以 MinerU 原文定位为准，不自动升级为领域共识。
-- **知识层入口**：[[encrypted-traffic-analysis]]、[[malicious-traffic-detection]]、[[traffic-representation-learning]]、[[transformer]]、[[pre-training-finetuning]]、[[traffic-classification]]、[[traffic-representation]]、[[survey-encrypted-traffic-analysis]]、[[survey-malicious-traffic-detection]]、[[method-comparison-table]]
+- **知识层入口**：[[encrypted-traffic-analysis]]、[[04-concepts/malicious-traffic-detection]]、[[traffic-representation-learning]]、[[transformer]]、[[pre-training-finetuning]]、[[04-concepts/traffic-classification]]、[[traffic-representation]]、[[survey-encrypted-traffic-analysis]]、[[survey-malicious-traffic-detection]]、[[method-comparison-table]]
 - **状态**：`status: deep-analyzed`，`reading_level: L3`；如需把单条结论写入 Claims 或研究前沿，须另行完成来源定位、条件核验和反证检查。
+
+## 2026-12-28　跨论文机制对读
+
+以下为复核建议，比较范围以链接的原表为准。
+
+- **邻居与标签**。[[03-paper-notes/2026-IWQoS-Odysseus__A_Context-Level_Pre-training_Framework_for_Out-of-Distribution_Encrypted_Traffic_Classification|Odysseus]] [[00-inbox/PDFs/2026-IWQoS-Odysseus__A_Context-Level_Pre-training_Framework_for_Out-of-Distribution_Encrypted_Traffic_Classification.pdf#page=6|p. 6]] 与 本篇 [[00-inbox/PDFs/2026-USENIX-Tracegram__Framing_Trace-Level_Traffic_Analysis_with_Temporally-Aware_Multiple_Instance_Learning.pdf#page=4|p. 4]]。输入上下文与集合级监督分别改变可见信息和标签粒度。保留过去邻流后重新测，禁止把集合输出当连接真值。 [[multi-flow-context]]
+- **过滤与样本选择**。本篇 [[00-inbox/PDFs/2026-USENIX-Tracegram__Framing_Trace-Level_Traffic_Analysis_with_Temporally-Aware_Multiple_Instance_Learning.pdf#page=11|p. 11]] 与 [[03-paper-notes/2026-TDSC-Is_the_Data_Really_Noisy_Rethinking_Traffic_Filtering_for_Encrypted_Traffic_Classification|TraCare]] [[00-inbox/PDFs/2026-TDSC-Is_the_Data_Really_Noisy_Rethinking_Traffic_Filtering_for_Encrypted_Traffic_Classification.pdf#page=4|p. 4]]。移除输入字段和移除整条流的干预单位不同。把保留率、原始活动数和共同样本分数并列。 [[cohort-retention]]
+- **多流早期判断**。[[03-paper-notes/2026-TIFS-Early-Stage_Detection_of_Encrypted_Malware_Traffic_via_Multi-Flow_Temporal_Graph_Learning|早期恶意流多流图]] [[00-inbox/PDFs/2026-TIFS-Early-Stage_Detection_of_Encrypted_Malware_Traffic_via_Multi-Flow_Temporal_Graph_Learning.pdf#page=3|p. 3]] 与 本篇 [[00-inbox/PDFs/2026-USENIX-Tracegram__Framing_Trace-Level_Traffic_Analysis_with_Temporally-Aware_Multiple_Instance_Learning.pdf#page=4|p. 4]]。截断时能看到的流集合可能不完整。只用截止前可见邻居，按全体活动同时报告覆盖和检出。 [[stopping-cost]]
+
+[[14-evaluation-protocols/cohort-retention|样本过滤、可见性与分母]] · [[15-features/multi-flow-context|多流上下文与活动真值]] · [[16-research-problems/stopping-cost|提前判断能否在同一误报预算下节约实际等待？]] · [[09-claims/mechanism-comparisons|机制对读索引]]

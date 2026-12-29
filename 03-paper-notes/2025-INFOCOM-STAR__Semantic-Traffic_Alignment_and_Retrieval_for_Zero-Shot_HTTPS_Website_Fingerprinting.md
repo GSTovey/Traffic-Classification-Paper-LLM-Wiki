@@ -3,7 +3,7 @@ type: paper
 title_original: "STAR: Semantic-Traffic Alignment and Retrieval for Zero-Shot HTTPS Website Fingerprinting"
 title_cn: "STAR：面向零样本 HTTPS 网站指纹的语义-流量对齐与检索"
 authors: ["Yifei Cheng", "Yujia Zhu", "Baiyang Li", "Xinhao Deng", "Yitong Cai", "Yaochen Ren", "Qingyun Liu"]
-year: 2025
+year: 2026
 venue: "IEEE INFOCOM 2026"
 doi: "10.1109/INFOCOM59046.2026.11571637"
 url: "https://doi.org/10.1109/INFOCOM59046.2026.11571637"
@@ -19,7 +19,16 @@ dataset: ["STAR-200K", "H&W-1600"]
 code: "https://github.com/2654400439/STAR-Website-Fingerprinting"
 relevance: high
 created: "2026-05-27"
-updated: "2026-08-17"
+updated: "2026-12-28"
+citation_status: "published"
+citation_key: "cheng2025star"
+publication_checked: "2026-12-28"
+archived_preprint_url: "https://arxiv.org/abs/2512.17667v1"
+publication_title: "STAR: Semantic-Traffic Alignment and Retrieval for Zero-Shot HTTPS Website Fingerprinting"
+publication_container: "IEEE INFOCOM 2026 - IEEE Conference on Computer Communications"
+pages: "1-10"
+publication_authors: ["Cheng, Yifei", "Zhu, Yujia", "Li, Baiyang", "Deng, Xinhao", "Cai, Yitong", "Ren, Yaochen", "Liu, Qingyun"]
+paper_id: TP-00038
 ---
 
 # STAR: Semantic-Traffic Alignment and Retrieval for Zero-Shot HTTPS Website Fingerprinting
@@ -31,7 +40,7 @@ updated: "2026-08-17"
 | 原文标题 | STAR: Semantic-Traffic Alignment and Retrieval for Zero-Shot HTTPS Website Fingerprinting |
 | 中文标题 | STAR：面向零样本 HTTPS 网站指纹的语义-流量对齐与检索 |
 | 作者 | Yifei Cheng, Yujia Zhu, Baiyang Li, Xinhao Deng, Yitong Cai, Yaochen Ren, Qingyun Liu |
-| 年份 | 2025 |
+| 年份 | 2026 |
 | 会议/期刊 | IEEE INFOCOM 2026 |
 | 研究方向 | 网站指纹、加密流量分析、跨模态学习 |
 | 任务类型 | 零样本 HTTPS 网站指纹识别（zero-shot website fingerprinting） |
@@ -425,7 +434,7 @@ $$\mathrm{Len}(p_i) \approx \mathrm{Len}(\mathrm{Huffman}(uri_i)) + C \times H$$
 | 流量序列长度 | 5000 包（截断或零填充） |
 | 逻辑序列长度 | 80 资源（截断或零填充） |
 | 训练数据混合比例 | STAR-200K : 增强对 : H&W 标注 = 10:3:3 |
-| 增强阈值 | T ~ N(0.3, 0.1) * |R| |
+| 增强阈值 | T ~ N(0.3, 0.1) * \|R\| |
 | 连续特征处理 | 对数缩放 |
 | 分类特征处理 | 可学习嵌入向量 |
 | 布尔特征处理 | 二值整数 |
@@ -662,3 +671,7 @@ STAR 的语义泄漏发现对 WF 防御设计有重要启示。STAR 识别的三
 - **协议侧防御**：可通过强制统一 HTTP 版本或混淆传输层特征破坏协议锚点
 
 这一分析框架与 Palette 等防御方法的目标一致，但 STAR 提供了更精确的攻击面定位，有助于设计更有针对性的防御。
+
+## 2026-12-28　出版题录
+
+[IEEE INFOCOM 2026 - IEEE Conference on Computer Communications](https://doi.org/10.1109/INFOCOM59046.2026.11571637)，2026, 1–10。归档稿为 2025 年预印本，引用采用 INFOCOM 2026 论文集。

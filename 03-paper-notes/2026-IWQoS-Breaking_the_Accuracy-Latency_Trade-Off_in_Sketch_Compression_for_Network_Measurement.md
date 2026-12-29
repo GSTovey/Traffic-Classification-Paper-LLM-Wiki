@@ -19,6 +19,7 @@ code: "unknown（论文未提及开源仓库，仅说明 C++ 实现）"
 relevance: medium
 created: "2026-09-19"
 updated: "2026-11-20"
+paper_id: TP-00182
 ---
 
 # Breaking the Accuracy-Latency Trade-Off in Sketch Compression for Network Measurement
@@ -306,7 +307,7 @@ LightRanger 是测量节点与聚合节点之间的**两阶段协作机制**（`
 
 ### 9.1 相关概念
 
-- [[anomaly-detection]]（最近映射：论文把异常检测/DDoS 缓解列为压缩失真会直接损害的下游运维任务（`§I`、`§II-A`），但本文本身是测量基础设施的压缩机制，白名单无"网络测量/sketch 压缩"概念页；聚合时请勿据此计入 anomaly-detection 主题统计）
+- [[04-concepts/anomaly-detection]]（最近映射：论文把异常检测/DDoS 缓解列为压缩失真会直接损害的下游运维任务（`§I`、`§II-A`），但本文本身是测量基础设施的压缩机制，白名单无"网络测量/sketch 压缩"概念页；聚合时请勿据此计入 anomaly-detection 主题统计）
 
 ### 9.2 相关方法
 
@@ -314,7 +315,7 @@ LightRanger 是测量节点与聚合节点之间的**两阶段协作机制**（`
 
 ### 9.3 相关任务
 
-- [[anomaly-detection]]（同 9.1 的映射说明：压缩保真度服务于异常检测等实时控制回路的下游任务）
+- [[06-tasks/anomaly-detection]]（同 9.1 的映射说明：压缩保真度服务于异常检测等实时控制回路的下游任务）
 
 ### 9.4 可更新的综述页面
 
@@ -327,11 +328,11 @@ LightRanger 是测量节点与聚合节点之间的**两阶段协作机制**（`
 
 ### 9.6 相关论文笔记（KB 已有）
 
-- [[2025-IMC-PipHeap__Approximate_Heap_in_the_Pipeline_Empowering_Network_Measurement]]（同批次的流水线内近似堆；同属"数据平面/测量结构精度-资源权衡"主题，与本篇无引用关系）
-- [[2026-IWQoS-PSM__Timely_and_Resource-Efficient_Sketch_Migration_in_Network_Measurement]]（同会议、同属 sketch 生命周期管理：PSM 管迁移时效，LR 管聚合压缩）
-- [[2025-ICNP-Carrera__Enabling_High-Performance_eBPF-based_Sketches_in_Network_Measurement]]（eBPF 侧 sketch 采集性能，可视为 LR 的采集上游）
-- [[2025-NDSS-SketchFeature__High-Quality_Per-Flow_Feature_Extractor_Towards_Security-Aware_Data_Plane]]（数据平面逐流特征提取，测量数据的另一个下游消费者）
-- [[2025-EuroSys-SuperFE__A_Scalable_and_Flexible_Feature_Extractor_for_ML-based_Traffic_Analysis_Applications]]（ML 流量分析的在线特征提取系统，与 LR 的"上报保真度"问题同链路）
+- [[03-paper-notes/2025-IMC-PipHeap__Approximate_Heap_in_the_Pipeline_Empowering_Network_Measurement]]（同批次的流水线内近似堆；同属"数据平面/测量结构精度-资源权衡"主题，与本篇无引用关系）
+- [[03-paper-notes/2026-IWQoS-PSM__Timely_and_Resource-Efficient_Sketch_Migration_in_Network_Measurement]]（同会议、同属 sketch 生命周期管理：PSM 管迁移时效，LR 管聚合压缩）
+- [[03-paper-notes/2025-ICNP-Carrera__Enabling_High-Performance_eBPF-based_Sketches_in_Network_Measurement]]（eBPF 侧 sketch 采集性能，可视为 LR 的采集上游）
+- [[03-paper-notes/2025-NDSS-SketchFeature__High-Quality_Per-Flow_Feature_Extractor_Towards_Security-Aware_Data_Plane]]（数据平面逐流特征提取，测量数据的另一个下游消费者）
+- [[03-paper-notes/2025-EuroSys-SuperFE__A_Scalable_and_Flexible_Feature_Extractor_for_ML-based_Traffic_Analysis_Applications]]（ML 流量分析的在线特征提取系统，与 LR 的"上报保真度"问题同链路）
 
 ---
 

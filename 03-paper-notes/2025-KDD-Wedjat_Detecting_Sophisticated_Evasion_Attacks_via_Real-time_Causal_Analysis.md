@@ -27,6 +27,7 @@ code: ""
 relevance: high
 created: "2026-06-03"
 updated: "2026-06-03"
+paper_id: TP-00064
 ---
 
 # Wedjat: 基于实时因果分析的高级逃逸攻击检测
@@ -285,8 +286,8 @@ FIA 衡量一个流中异常数据包的比例。如果 FIA > τ_f，则整个�
 
 ### 5.3 与相关工作的差异化
 
-- vs [[2025-USENIX-CertTA__Certified_Robustness_Made_Practical_for_Learning-Based_Traffic_Analysis]]：CertTA 提供认证鲁棒性，但依赖特定的扰动模型；Wedjat 通过因果关系提供结构性鲁棒性
-- vs [[2026-NDSS-A_Hard-Label_Black-Box_Evasion_Attack_against_ML-based_Malicious_Traffic_Detection_Systems]]：该工作展示黑盒逃逸攻击的有效性；Wedjat 的因果方法可能对此类攻击更鲁棒
+- vs [[03-paper-notes/2025-USENIX-CertTA__Certified_Robustness_Made_Practical_for_Learning-Based_Traffic_Analysis]]：CertTA 提供认证鲁棒性，但依赖特定的扰动模型；Wedjat 通过因果关系提供结构性鲁棒性
+- vs [[03-paper-notes/2026-NDSS-A_Hard-Label_Black-Box_Evasion_Attack_against_ML-based_Malicious_Traffic_Detection_Systems]]：该工作展示黑盒逃逸攻击的有效性；Wedjat 的因果方法可能对此类攻击更鲁棒
 
 ### 5.4 对比表：方法设计维度
 
@@ -466,11 +467,11 @@ Wedjat 的核心思想是利用因果网络建模良性数据包交互模式，�
 
 ## 9. 知识链接（Knowledge Links）
 
-- [[malicious-traffic-detection]]：本文的核心任务
+- [[04-concepts/malicious-traffic-detection]]：本文的核心任务
 - [[encrypted-traffic-analysis]]：加密流量分析的背景
-- [[anomaly-detection]]：异常检测的广义框架
+- [[04-concepts/anomaly-detection]]：异常检测的广义框架
 - [[graph-neural-network]]：因果网络与图学习的关系
-- [[tunnel-detection]]：隧道检测的相关任务
+- [[06-tasks/tunnel-detection]]：隧道检测的相关任务
 
 ## 10. 证据记录（Evidence）
 
@@ -558,6 +559,6 @@ Wedjat 的核心思想是利用因果网络建模良性数据包交互模式，�
 
 ### 13.6 跨论文链接
 
-- [[2025-USENIX-CertTA__Certified_Robustness_Made_Practical_for_Learning-Based_Traffic_Analysis]]：同为提升鲁棒性的工作，CertTA 提供认证鲁棒性，Wedjat 提供因果鲁棒性
-- [[2026-NDSS-A_Hard-Label_Black-Box_Evasion_Attack_against_ML-based_Malicious_Traffic_Detection_Systems]]：展示黑盒逃逸攻击的有效性，Wedjat 的因果方法可能对此类攻击更鲁棒
-- [[2025-NIPS-FlowRefiner__A_Robust_Traffic_Classification_Framework_against_Label_Noise]]：处理标签噪声的鲁棒性，Wedjat 处理逃逸攻击的鲁棒性，两者互补
+- [[03-paper-notes/2025-USENIX-CertTA__Certified_Robustness_Made_Practical_for_Learning-Based_Traffic_Analysis]]：同为提升鲁棒性的工作，CertTA 提供认证鲁棒性，Wedjat 提供因果鲁棒性
+- [[03-paper-notes/2026-NDSS-A_Hard-Label_Black-Box_Evasion_Attack_against_ML-based_Malicious_Traffic_Detection_Systems]]：展示黑盒逃逸攻击的有效性，Wedjat 的因果方法可能对此类攻击更鲁棒
+- [[03-paper-notes/2025-NIPS-FlowRefiner__A_Robust_Traffic_Classification_Framework_against_Label_Noise]]：处理标签噪声的鲁棒性，Wedjat 处理逃逸攻击的鲁棒性，两者互补

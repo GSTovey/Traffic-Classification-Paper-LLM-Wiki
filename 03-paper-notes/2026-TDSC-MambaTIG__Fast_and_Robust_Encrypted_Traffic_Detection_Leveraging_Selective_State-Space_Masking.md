@@ -19,6 +19,7 @@ code: unknown
 relevance: high
 created: "2026-09-19"
 updated: "2026-09-19"
+paper_id: TP-00208
 ---
 
 # MambaTIG: Fast and Robust Encrypted Traffic Detection Leveraging Selective State-Space Masking
@@ -372,8 +373,8 @@ Table II（§V-A）：d=512；p=0.7；lr=0.0025；AdamW；batch=64（每批图�
 ### 9.1 相关概念
 
 - [[encrypted-traffic-analysis]]
-- [[malicious-traffic-detection]]
-- [[anomaly-detection]]
+- [[04-concepts/malicious-traffic-detection]]
+- [[04-concepts/anomaly-detection]]
 - [[traffic-representation-learning]]
 
 ### 9.2 相关方法
@@ -386,9 +387,9 @@ Table II（§V-A）：d=512；p=0.7；lr=0.0025；AdamW；batch=64（每批图�
 
 ### 9.3 相关任务
 
-- [[malicious-traffic-detection]]
+- [[06-tasks/malicious-traffic-detection]]
 - [[encrypted-traffic-detection]]
-- [[anomaly-detection]]
+- [[06-tasks/anomaly-detection]]
 
 ### 9.4 可更新的综述页面
 
@@ -403,13 +404,13 @@ Table II（§V-A）：d=512；p=0.7；lr=0.0025；AdamW；batch=64（每批图�
 
 ### 9.6 相关论文笔记（KB 已有）
 
-- [[2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]]（作为 baseline 与"Transformer 重模型"参照）
-- [[2024-ICNP-NetMamba__Efficient_Network_Traffic_Classification_via_Pre-training_Unidirectional_Mamba]]（Mamba 用于流量序列的前作，本文扩展到图）
-- [[2021-TIFS-Accurate_Decentralized_Application_Identification_via_Encrypted_Traffic_Analysis_Using_Graph_Neural_Networks]]（GraphDApp，TIG 构图的直接来源之一）
-- [[2019-INFOCOM-FS-Net__A_Flow_Sequence_Network_For_Encrypted_Traffic_Classification]]（序列建模对照）
-- [[2020-NDSS-Flowprint__Semi-Supervised_Mobile-App_Fingerprinting_on_Encrypted_Network_Traffic]]（无监督/半监督流量指纹前作）
-- [[2023-NDSS-Detecting_unknown_encrypted_malicious_traffic_in_real_time_via_flow_interaction_graph_analysis]]（HyperVision，交互图无监督检测前作）
-- [[2023-ComputerNetworks-Few-shot_encrypted_traffic_classification_via_multi-task_representation_enhanced_meta-learning]]（MetaMRE，少样本/漂移适应同类工作）
+- [[03-paper-notes/2022-WWW-ET-BERT__A_Contextualized_Datagram_Representation_with_Pre-training_Transformers_for_Encrypted_Traffic_Classification]]（作为 baseline 与"Transformer 重模型"参照）
+- [[03-paper-notes/2024-ICNP-NetMamba__Efficient_Network_Traffic_Classification_via_Pre-training_Unidirectional_Mamba]]（Mamba 用于流量序列的前作，本文扩展到图）
+- [[03-paper-notes/2021-TIFS-Accurate_Decentralized_Application_Identification_via_Encrypted_Traffic_Analysis_Using_Graph_Neural_Networks]]（GraphDApp，TIG 构图的直接来源之一）
+- [[03-paper-notes/2019-INFOCOM-FS-Net__A_Flow_Sequence_Network_For_Encrypted_Traffic_Classification]]（序列建模对照）
+- [[03-paper-notes/2020-NDSS-Flowprint__Semi-Supervised_Mobile-App_Fingerprinting_on_Encrypted_Network_Traffic]]（无监督/半监督流量指纹前作）
+- [[03-paper-notes/2023-NDSS-Detecting_unknown_encrypted_malicious_traffic_in_real_time_via_flow_interaction_graph_analysis]]（HyperVision，交互图无监督检测前作）
+- [[03-paper-notes/2023-ComputerNetworks-Few-shot_encrypted_traffic_classification_via_multi-task_representation_enhanced_meta-learning]]（MetaMRE，少样本/漂移适应同类工作）
 
 ---
 

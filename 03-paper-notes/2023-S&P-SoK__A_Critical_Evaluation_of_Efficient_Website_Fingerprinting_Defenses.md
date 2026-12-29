@@ -31,6 +31,7 @@ citation_count_scope: "verified DOI or normalized complete titles in vault Refer
 citation_count_verified: "2026-11-18"
 doi: "10.1109/sp46215.2023.10179289"
 url: "https://doi.org/10.1109/sp46215.2023.10179289"
+paper_id: TP-00109
 ---
 
 # SoK: A Critical Evaluation of Efficient Website Fingerprinting Defenses
@@ -49,7 +50,7 @@ url: "https://doi.org/10.1109/sp46215.2023.10179289"
 | 任务类型 | 防御方案评估、攻防对比分析、Tor隐私保护 |
 | 方法关键词 | 深度学习攻击、信息泄漏分析、闭世界/开世界评估、防御实现可行性、防御分层组合 |
 | 数据集 | BigEnough (95网站 × 200样本), BigEnough-TS, GoodEnough (50网站) |
-| 相关知识域 | [[website-fingerprinting]], [[website-fingerprinting-defense]], [[encrypted-traffic-analysis]], [[survey-website-fingerprinting]] |
+| 相关知识域 | [[04-concepts/website-fingerprinting]], [[website-fingerprinting-defense]], [[encrypted-traffic-analysis]], [[survey-website-fingerprinting]] |
 | DOI | [10.1109/sp46215.2023.10179289](https://doi.org/10.1109/sp46215.2023.10179289) |
 
 ---
@@ -364,3 +365,58 @@ Tik-Tok是本研究中最重要的攻击模型，因为它能利用时间信息�
 ### 13.3 与相关领域的关联
 
 本文作为SoK论文，为[[website-fingerprinting-defense]]领域提供了截至2023年最全面的评估基准。其发现直接影响[[encrypted-traffic-analysis]]研究中的防御设计范式——从追求单一最优防御转向防御组合策略。对[[survey-website-fingerprinting]]文献体系的贡献在于建立了评估方法论标准，要求后续防御论文必须包含：(1)利用时间信息的自适应攻击，(2)公平的训练/测试设置，(3)真实网络实现验证。
+
+## 2026-12-29　动机与叙事复核
+
+### 3.4 问题发现路径（原文复核）
+
+| 阶段 | 内容 | 证据来源 |
+| --- | --- | --- |
+| 现象观察 | 识别得分接近的防御可能保留不同残余信息。 | 原文问题背景，[[00-inbox/PDFs/2023-S&P-SoK__A_Critical_Evaluation_of_Efficient_Website_Fingerprinting_Defenses.pdf#page=1\|PDF 1]] |
+| 痛点提炼 | 识别率、信息泄漏与工程成本无法互换。 | 分析推断 |
+| 问题转化 | 在同一评估框架中分层报告三种量。 | 据表 III–IV重构 |
+| 文献定位 | 单特征泄漏不可直接相加为联合泄漏，也不能以带宽代价代替隐私效果。 | 分析推断，范围限本研究 |
+
+### 3.5 科学假设形成（原文复核）
+
+| 假设 | 具体内容 | 推导依据 | 验证方式 |
+| --- | --- | --- | --- |
+| 可检验解释 | 相同预算下仍需独立检查哪些信息被保留。 | 识别率、信息泄漏与工程成本无法互换（分析推断） | 在同一评估框架中分层报告三种量 |
+
+| 假设 | 支撑范围 | 关键证据 | 位置 |
+| --- | --- | --- | --- |
+| 上述解释 | 单特征泄漏不可直接相加为联合泄漏，也不能以带宽代价代替隐私效果。 | 表 III 比较各类特征的泄漏，表 IV 单列防御开销。 | [[00-inbox/PDFs/2023-S&P-SoK__A_Critical_Evaluation_of_Efficient_Website_Fingerprinting_Defenses.pdf#page=11\|PDF 11]] 表 III–IV |
+
+### 13 写作叙事与故事线分析（原文复核）
+
+#### 13.1 论文主线故事线
+
+识别得分接近的防御可能保留不同残余信息。识别率、信息泄漏与工程成本无法互换。作者的转折在于在同一评估框架中分层报告三种量。以下按论证功能归纳，属于分析推断。
+
+#### 13.2 章节叙事功能
+
+| 章节 | 叙事功能 | 承担的角色 | 关键转折点 |
+| --- | --- | --- | --- |
+| 开篇 | 确定问题范围 | 评估驱动 | 识别得分接近的防御可能保留不同残余信息 |
+| 方法与论证 | 建立判断标准 | 统一型 | 在同一评估框架中分层报告三种量 |
+| 结果与讨论 | 界定可引用范围 | 检查外推 | 单特征泄漏不可直接相加为联合泄漏，也不能以带宽代价代替隐私效果 |
+
+#### 13.3 Gap 展开方式
+
+| 缺口 | 具体内容 | 论证方式 | 位置 |
+| --- | --- | --- | --- |
+| 评估驱动 | 识别率、信息泄漏与工程成本无法互换 | 从问题条件定位比较对象 | [[00-inbox/PDFs/2023-S&P-SoK__A_Critical_Evaluation_of_Efficient_Website_Fingerprinting_Defenses.pdf#page=1\|PDF 1]]，分析推断 |
+
+#### 13.4 实验叙事方式
+
+| 实验环节 | 叙事功能 | 与主线的关系 |
+| --- | --- | --- |
+| [[00-inbox/PDFs/2023-S&P-SoK__A_Critical_Evaluation_of_Efficient_Website_Fingerprinting_Defenses.pdf#page=11\|PDF 11]] 表 III–IV | 原文观察 | 表 III 比较各类特征的泄漏，表 IV 单列防御开销。 |
+
+#### 13.5 写作风格与可迁移写法
+
+| 维度 | 本文做法 | 可迁移的写作模式 |
+| --- | --- | --- |
+| 证据组织 | 表 III–IV | 先报告外部任务表现，再把残余信息与代价拆成相邻两表。 |
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

@@ -6,7 +6,7 @@ authors: ["Valerii Radchenkov", "Peter J. Reece", "Stephen P. Bremner", "Nichola
 year: 2026
 venue: arXiv
 doi: "10.48550/arXiv.2609.21353"
-url: "https://doi.org/10.48550/arXiv.2609.21353"
+url: "https://arxiv.org/abs/2609.21353v1"
 pdf: "00-inbox/PDFs/2026-arXiv-Multiplexing_approaches_to_thermoradiative_signatureless_communications.pdf"
 mineru_md: "02-parsed-markdown/2026-arXiv-Multiplexing_approaches_to_thermoradiative_signatureless_communications.md"
 status: processed
@@ -18,7 +18,12 @@ dataset: ["实验室中红外器件与观测设置"]
 code: unknown
 relevance: medium
 created: "2026-09-29"
-updated: "2026-11-20"
+updated: "2026-12-28"
+citation_status: "preprint"
+citation_key: "unknown2026multiplexing"
+publication_checked: "2026-12-28"
+archived_preprint_url: "https://arxiv.org/abs/2609.21353v1"
+paper_id: TP-00296
 ---
 
 # Multiplexing approaches to thermoradiative signatureless communications
@@ -29,8 +34,8 @@ updated: "2026-11-20"
 | 原文标题 | Multiplexing approaches to thermoradiative signatureless communications |
 | 年份 | 2026 |
 | 会议/期刊 | arXiv |
-| PDF | [[2026-arXiv-Multiplexing_approaches_to_thermoradiative_signatureless_communications.pdf]] |
-| MinerU Markdown | [[2026-arXiv-Multiplexing_approaches_to_thermoradiative_signatureless_communications.md]] |
+| PDF | [[00-inbox/PDFs/2026-arXiv-Multiplexing_approaches_to_thermoradiative_signatureless_communications.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2026-arXiv-Multiplexing_approaches_to_thermoradiative_signatureless_communications]] |
 | 作者 | Valerii Radchenkov, Peter J. Reece, Stephen P. Bremner, Nicholas J. Ekins-Daukes, Michael P. Nielsen |
 | DOI | [10.48550/arXiv.2609.21353](https://doi.org/10.48550/arXiv.2609.21353) |
 
@@ -56,7 +61,7 @@ Using mid-infrared emission from semiconductor devices for covert communications
 速率和可观测性依赖实验器件、背景与传感能力。结果为实验室原型证据。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态

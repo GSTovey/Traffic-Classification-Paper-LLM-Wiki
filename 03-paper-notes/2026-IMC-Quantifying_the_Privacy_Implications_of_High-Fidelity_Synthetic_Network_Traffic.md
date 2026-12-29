@@ -19,6 +19,7 @@ code: unknown
 relevance: medium
 created: "2026-09-29"
 updated: "2026-11-20"
+paper_id: TP-00268
 ---
 
 # Quantifying the Privacy Implications of High-Fidelity Synthetic Network Traffic
@@ -29,8 +30,8 @@ updated: "2026-11-20"
 | 原文标题 | Quantifying the Privacy Implications of High-Fidelity Synthetic Network Traffic |
 | 年份 | 2026 |
 | 会议/期刊 | IMC |
-| PDF | [[2026-IMC-Quantifying_the_Privacy_Implications_of_High-Fidelity_Synthetic_Network_Traffic.pdf]] |
-| MinerU Markdown | [[2026-IMC-Quantifying_the_Privacy_Implications_of_High-Fidelity_Synthetic_Network_Traffic.md]] |
+| PDF | [[00-inbox/PDFs/2026-IMC-Quantifying_the_Privacy_Implications_of_High-Fidelity_Synthetic_Network_Traffic.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2026-IMC-Quantifying_the_Privacy_Implications_of_High-Fidelity_Synthetic_Network_Traffic]] |
 | 作者 | Van Tran, Shinan Liu, Tian Li, Nick Feamster |
 | DOI | [10.1145/3777912.3839833](https://doi.org/10.1145/3777912.3839833) |
 
@@ -56,7 +57,7 @@ To address the scarcity and privacy concerns of network trafic data, various gen
 模型、样本、标识定义和指标不同会改变泄露结果。隐私判断需针对实际拟发布生成数据验证。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态

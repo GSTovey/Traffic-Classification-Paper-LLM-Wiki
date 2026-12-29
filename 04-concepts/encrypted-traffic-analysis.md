@@ -59,7 +59,7 @@ updated: "2026-12-07"
 | **Header-Payload 差异化预训练** | 区分 header（连续字节）和 payload（非连续字节），分别采用 Field-level Masking 和 Random Masking 进行差异化预训练 | 充分利用协议结构先验知识；Dynamic Masking 防止过拟合 | 依赖 header/payload 分离的准确性 | TraGe (Lin et al., IWQoS 2025) |
 | **稀疏 MoE + 不确定性感知过滤** | 将 header 和 payload 解耦为双分支，各分支使用稀疏 Mixture-of-Experts 进行模态特定建模，通过不确定性感知过滤抑制高方差表示，条件聚合动态融合跨模态特征 | 从"一刀切"静态建模转向异质性感知动态建模；自适应利用不同流量段的判别特征 | MoE 路由的可解释性有待提升；在极低资源场景下的部署可行性需验证 | TrafficMoE (He et al., arXiv 2026) |
 | **零样本跨模态检索** | 将 WF 重新定义为零样本跨模态检索问题，通过双编码器架构对齐加密流量与网页语义逻辑表示，支持未见过网站的识别 | 无需目标网站流量数据即可识别新网站；天然支持 open-world 场景；可扩展性强 | 依赖浏览器日志采集逻辑模态；单浏览器评估；数据采集成本高 | STAR (Cheng et al., INFOCOM 2026) |
-| **捷径学习检测（模型无关 + 数据驱动）** | 通过统计互信息分析直接在原始二进制流量上检测数据集特定的捷径特征，提出捷径特征分类体系和类别特定验证策略 | 模型无关、数据驱动；不依赖特定分类器或可解释性工具；系统化分类捷径特征类型 | 仅提供检测和缓解框架，未直接提升分类器性能；依赖统计分析的假设条件 | Bias in the Shadows / BiasSeeker (Wang et al., arXiv 2026) |
+| **捷径学习检测（模型无关 + 数据驱动）** | 通过统计互信息分析直接在原始二进制流量上检测数据集特定的捷径特征，提出捷径特征分类体系和类别特定验证策略 | 模型无关、数据驱动；不依赖特定分类器或可解释性工具；系统化分类捷径特征类型 | 仅提供检测和缓解框架，未直接提升分类器性能；依赖统计分析的假设条件 | Bias in the Shadows / BiasSeeker (Wang et al., IWQoS 2026) |
 
 ## 4. 相关方法
 
@@ -161,13 +161,13 @@ updated: "2026-12-07"
 | **Conformal Prediction for Offensive Security** (arXiv 2026) | 2026 | 首次系统性地把共形预测用于攻击侧：PPML 记录重建（CQR + LightGBM，α=0.1 下逐特征 coverage 0.91–1.00）与 Tor WF（DF CNN + split CP，α>0.015 时非监控流量预测集为空集，无需训练 unmonitored 类即可处理开放世界）两个案例研究，并提出四个新攻击方向 | 全文为"initial findings + research directions"性质，尚无一例已用于真实攻击的完整评估 |
 | **Generative AI for Encrypted Traffic Analysis: Synthetic Dataset Generation and Classifier Evaluation** (arXiv 2026) | 2026 | 用 Isolation Forest 伪标签 + 类内 K-means 聚类采样 + 相关性感知调整合成加密流量数据（367,275 条真实记录生成 734,550 条合成记录，相关系数矩阵最大差异 0.016、综合质量分 88.2%），仅用合成数据训练的 XGBoost 在真实数据上达 93.1% | 异常类合成仍是瓶颈（正常类表现好而异常类精度下降、PR 曲线高召回端退化）；只有二分类，未做多类攻击分类；未报告切分比例/随机种子/超参；未做与 GAN/VAE 的生成质量对比，跨数据集迁移未验证 |
 | **Mitigating Proxy-Induced Traffic Drift in Website Fingerprinting via Model-Agnostic Traffic Tailoring** (arXiv 2026) | 2026 | 用少量可解密探针流量提取三类协议结构指纹（BIH 流大小模式/代理握手包序列/BSM 斜率比）并编译成只依赖加密后可观测元数据的裁剪规则，这一 model-agnostic 预处理让 6 个 WF 模型在 6 个未见协议对上 F1 平均 +0.12（相对约 27%）、最大单点 +0.41，最好情形 F1 > 0.96 | 依赖可解密探针流量（受控环境 + 商业代理服务），纯被动攻击场景不适用；只覆盖 VMess/Shadowsocks/Trojan，未评测 VLess/hy2/SSR；假定目标协议已知可识别，且存在一个未分析的反例设定（Shadowsocks→VMess 的 TikTok）；未报告裁剪运行时开销 |
-| **PERO: Efficient Robust Post-Training Foundation Models for Encrypted Traffic Classification** (arXiv 2026) | 2026 | 用轻量代理模型（MLP 770/385/385）预估样本级损失、只对 CVaR 式尾部分数选出的 top-B 样本做后训练，使加密流量基础模型获得尾部鲁棒性：USTC-TFC 上 ET-BERT 的 F1_0.9 从 MC-CVaR 的 75.73% 提升到 87.63%，同时 GPU 显存 26.18 GB→11.75 GB（−55.1%）、每轮 1.568 s→0.826 s | 代理保真度中等（相关系数 0.5–0.6），存在高风险样本漏选的理论风险且未给最坏情况分析；效率优势依赖"小模型推理替代大模型反向"，骨干较小时收益可能收窄；尾部指标依赖 α=0.9 设定，α 敏感性未系统分析 |
+| **PERO: Efficient Robust Post-Training Foundation Models for Encrypted Traffic Classification** (CIKM 2026) | 2026 | 用轻量代理模型（MLP 770/385/385）预估样本级损失、只对 CVaR 式尾部分数选出的 top-B 样本做后训练，使加密流量基础模型获得尾部鲁棒性：USTC-TFC 上 ET-BERT 的 F1_0.9 从 MC-CVaR 的 75.73% 提升到 87.63%，同时 GPU 显存 26.18 GB→11.75 GB（−55.1%）、每轮 1.568 s→0.826 s | 代理保真度中等（相关系数 0.5–0.6），存在高风险样本漏选的理论风险且未给最坏情况分析；效率优势依赖"小模型推理替代大模型反向"，骨干较小时收益可能收窄；尾部指标依赖 α=0.9 设定，α 敏感性未系统分析 |
 | **Pruned Traffic Trees: Native Semantic Compression with a Protocol-Structured Model Family for Encrypted Traffic Classification** (arXiv 2026) | 2026 | 把"协议字段与其层级结构"本身当作压缩对象：用字段显著性选出关键字段、再用 TopK+k 闭包补回必须的协议路径，得到可蒸馏、可极简化的三级模型族——0.186M/0.481M 参数保留 Macro-F1 0.9325/0.9136，有效 GFLOPs 降 98.85%/98.78%、CPU 延迟加速 8.75×/8.46× | 实验仅限 TLS 1.3 两个数据集，协议泛化性未验证；依赖协议解析器，解析失败场景（私有协议、畸形流量）未讨论；Top-K 字段选择对随机种子敏感且无跨种子性能方差；PTT-Full 绝对延迟偏高（316–329 ms/batch）；KD 跨数据集收益不统一 |
 | **SkillWatermark: An Embedded Skill Watermark of Progressive Privacy Inference via Benign Prompts** (arXiv 2026) | 2026 | 在 agent 技能描述中插入良性 prompt 约束词作为水印主动塑形多轮加密流量，被动攻击者据此解码用户私密关键词：多轮 A/B 模式塑形下解码 TPR 98.8%/FPR 8%，单会话 N 轮可区分 2^N 个关键词，且改造后技能全部通过现有 LLM 安全审计——说明流量侧信道塑形不在技能审计的威胁模型内 | 仅适用于可观测网络的在线模型，离线部署无效；用户不用技能、单轮短 prompt 或并发会话（VPN 掩盖端口）时失效；未改造技能的偶发相似流量造成误报；实验为闭环采集，端到端信息恢复率尚待量化 |
 | **SoK: Where Do Flow Labels Come From? Auditing Label Provenance in Encrypted Traffic Benchmarks** (arXiv 2026) | 2026 | 把"标签证据从哪来"做成可审计的十字段记录：仅把标签构造从 access-level 继承改为 per-connection 证据，归一化冲突率即从 0.4197 降到 0.0169（25 倍差），证明标签冲突是标签构造的产物；并给出无需训练的平衡准确率上界——继承式基准 ≤0.7589、对齐式基准 ≥0.8956 | 过滤侧结论来自单一自建语料（单浏览器、单观测点、固定站点清单），作者自陈只"确立机制而非普适常数"；上界依赖可重建的主键，多个数据集不入表；bin 宽按各数据集自身四分位距校准，"+time"列跨行不可比；Table 14 判决受行集不匹配限制 |
-| **TDDM-Melatt: A Decoupled Memory and Diffusion Framework for Generalizable Encrypted Traffic Classification** (arXiv 2026) | 2026 | 用外部记忆库 + 竞争门控 LSTM 在匿名化特征上做无捷径预训练，再用类别级扩散模型补长尾：TDDM 是唯一在 TLS-120class 与 VPN-6class 上取得统计显著增益的生成方法（F1 +9.98%/+5.56%），TLS-120class F1 0.681、延迟 <12 ms，且 MMD 等分布距离指标更优不等价于下游增益 | 增强增益高度任务相关（VPN-16class 与 USTC-20class 上无增益甚至轻微退化）；与其他 backbone 结合可能显著退化（NetMamba −3.46%、YaTC −7.29%）；记忆模块带来 50%–110% 额外开销，逐类训练扩散模型成本随类数线性增长；单类可靠生成需 ≥150 样本；代码与完整超参缺失 |
+| **TDDM-Melatt: A Decoupled Memory and Diffusion Framework for Generalizable Encrypted Traffic Classification** (CCS 2026) | 2026 | 用外部记忆库 + 竞争门控 LSTM 在匿名化特征上做无捷径预训练，再用类别级扩散模型补长尾：TDDM 是唯一在 TLS-120class 与 VPN-6class 上取得统计显著增益的生成方法（F1 +9.98%/+5.56%），TLS-120class F1 0.681、延迟 <12 ms，且 MMD 等分布距离指标更优不等价于下游增益 | 增强增益高度任务相关（VPN-16class 与 USTC-20class 上无增益甚至轻微退化）；与其他 backbone 结合可能显著退化（NetMamba −3.46%、YaTC −7.29%）；记忆模块带来 50%–110% 额外开销，逐类训练扩散模型成本随类数线性增长；单类可靠生成需 ≥150 样本；代码与完整超参缺失 |
 | **The Colossus with Feet of Clay: Debunking Encrypted Traffic Classifiers under PQC Evolution** (arXiv 2026) | 2026 | 在受控配对基准上证明 TLS 1.3 混合后量子密钥建立（X25519MLKEM768，KeyShare 从 32B 增至 1216/1120B）造成的漂移不消灭网站可学习性（匹配域接近），却系统性摧毁跨密码域可靠性（五分类器全退化：YaTC 1.0000→0.3582、ET-BERT 0.9316→0.6255），且迁移方向非对称；包长是最强单侧信道但漂移会侵蚀该优势 | 封闭世界 195 类、单观测点、单客户端，不含开放世界与隧道场景；仅覆盖 Hybrid-PQC 密钥建立一种协议变化，纯 PQC 与后量子认证未实证；未做"攻击者重采集重训练"的自适应闭环实验，"漂移可被重训抹平"只是推断 |
-| **Understanding the Privacy-Preserving Potential of HTTP/2 Against Webpage Fingerprinting** (arXiv 2026) | 2026 | 提出统一评测蓝图 BBQ 并在明文 HTTPS 场景证明 Tor 防御可近似复现但效果强依赖数据集；利用 HTTP/2 原语设计的 H2PC/H2PS 以显著更低开销获得可比子页面隐私（H2PC 保持攻击者 Macro-F1 ≤ 0.70 且较 CL-Tamaraw 降延迟 55–98%，H2PS 仅第一方部署即可让 K* ≥ 13.2）；服务端防御有效性由"泄漏是否集中于单一连接"决定 | 本地重放不等于真实浏览器/CDN 调度，延迟与页内方差绝对值不可外推；封闭世界 100 类，未测开放世界与多标签页；HTTPOS 依赖服务器配合 Range 请求，Server Push 已被 Chrome 弃用；Reddit 的 DNS 泄漏超出应用层防御能力；K* 依赖估计器 |
+| **Understanding the Privacy-Preserving Potential of HTTP/2 Against Webpage Fingerprinting** (CCS 2026) | 2026 | 提出统一评测蓝图 BBQ 并在明文 HTTPS 场景证明 Tor 防御可近似复现但效果强依赖数据集；利用 HTTP/2 原语设计的 H2PC/H2PS 以显著更低开销获得可比子页面隐私（H2PC 保持攻击者 Macro-F1 ≤ 0.70 且较 CL-Tamaraw 降延迟 55–98%，H2PS 仅第一方部署即可让 K* ≥ 13.2）；服务端防御有效性由"泄漏是否集中于单一连接"决定 | 本地重放不等于真实浏览器/CDN 调度，延迟与页内方差绝对值不可外推；封闭世界 100 类，未测开放世界与多标签页；HTTPOS 依赖服务器配合 Range 请求，Server Push 已被 Chrome 弃用；Reddit 的 DNS 泄漏超出应用层防御能力；K* 依赖估计器 |
 
 ## 7. 当前共识
 
@@ -179,11 +179,11 @@ updated: "2026-12-07"
 
 3. **数据集质量是领域最大的系统性问题**：SoK (Wickramasinghe et al., 2025) 实证揭示，ISCXVPN2016 含 98.9% 未加密流量，USTC-TFC2016 含 94.7% 未加密流量，且使用已弃用的 3DES、RC4 等加密算法。大量已发表论文的高准确率实际上是在未加密流量上取得的。
 
-4. **评估方法论存在严重缺陷**：per-packet split（将同一流的数据包随机分散到训练集和测试集）导致严重的数据泄漏；unfrozen encoder 的端到端 fine-tuning 会"摧毁"预训练知识；micro F1-Score 误导性地高估多数类性能。Sweet Danger 证明 ET-BERT 在 TLS-120 上从 per-packet split 的 96.8% F1 暴跌至 per-flow split 的 6.7% F1。
+4. **划分与训练状态**。TLS-120 单包分类按包与按流划分时，ET-BERT 冻结的 macro-F1 为 10.2% 与 6.7%，未冻结为 96.8% 与 21.5%。 [[09-claims/evidence-review-20261228#四格复核|核对表 4–6]]
 
 5. **加密 payload 中是否存在可学习模式仍是开放问题**：SoK 的特征遮蔽实验（E1-E3）表明分类器无法从加密 payload 学习内在模式（准确率仅 0.12），但 ET-BERT 的消融实验显示去除预训练后 F1 下降 37.57%，两种证据相互矛盾。
 
-6. **预训练范式在加密流量分类中的价值尚不确定**：ET-BERT 声称预训练带来巨大提升，但 Sweet Danger 证明其高性能源于 per-packet split 的数据泄漏（移除 SeqNo/AckNo/Timestamp 后准确率从 97.4% 暴跌至 19.5%，随机初始化权重仍达 97.1%）。
+6. **初始化**。TLS-120 按包划分且允许微调时，随机初始化与预训练的准确率为 97.1% 与 97.4%。不能外推到按流留出或其他数据集。
 
 7. **无预训练范式已成为反趋势**：ASNet (Peng et al., 2025) 证明通过无参数词义聚合器（WSA）和类别约束语义分离器（CSS），无需预训练即可在 5 个数据集 7 个任务上达到 SOTA，直接挑战了"预训练是必要的"这一共识。
 
@@ -201,7 +201,7 @@ updated: "2026-12-07"
 
 **支持方**：ET-BERT (Lin et al., 2022) 通过密码随机性分析（NIST 统计测试）证明 AES-GCM、AES-CBC 等密码均未达到完美随机性，因此加密 payload 中存在隐式模式可供学习。ET-BERT 的消融实验显示去除 MBM 预训练任务后 F1 下降 9.33%，去除预训练整体下降 37.57%。
 
-**反对方**：SoK (Wickramasinghe et al., 2025) 的 E1-E3 遮蔽实验一致表明，仅使用加密 payload 时 ET-BERT 准确率仅 0.12，mask 或混淆加密 payload 后准确率不变甚至上升。Sweet Danger (Zhao et al., 2025) 进一步证明，ET-BERT 在 per-flow split + frozen encoder 设置下 TLS-120 F1 仅 6.7%，且随机初始化权重仍达 97.1%，说明预训练知识几乎无贡献。
+**复核范围**。SoK §5.3.8 在三组输入变换中报告 ET-BERT 平均准确率约 0.12。Sweet Danger 表 4–6 检查划分与训练条件，无法从其结果单独推断载荷贡献。
 
 **核心矛盾**：ET-BERT 的高性能究竟是因为预训练学到了有意义的加密 payload 表示，还是因为 per-packet split 的数据泄漏使模型通过 implicit flow ID（SeqNo、AckNo、TCP timestamp）作为 shortcut？
 
@@ -264,27 +264,27 @@ updated: "2026-12-07"
 - [[tokenization-optimal]] — 流量 tokenization 最优方案
 
 
-- [[2026-JCN-SaGNN__Encrypted_traffic_classification_with_semantic-aware_heterogeneous_graph_neural_network]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-JCN-SaGNN__Encrypted_traffic_classification_with_semantic-aware_heterogeneous_graph_neural_network]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-JCN-Towards_adaptive_and_robust_website_fingerprinting_defense_with_multi-agent_deep_reinforcement_learning]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-JCN-Towards_adaptive_and_robust_website_fingerprinting_defense_with_multi-agent_deep_reinforcement_learning]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-JCS-GAN-based_Tor_obfuscated_traffic_identification_on_imbalanced_datasets]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-JCS-GAN-based_Tor_obfuscated_traffic_identification_on_imbalanced_datasets]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-JCS-PacketPatch__Practical_generation_and_deployment_of_adversarial_packets_for_byte-feature-based_encrypted_traffic_classification]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-JCS-PacketPatch__Practical_generation_and_deployment_of_adversarial_packets_for_byte-feature-based_encrypted_traffic_classification]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-JCS-Uncovering_robot_joint-level_controller_actions_from_encrypted_network _traffic__Empirical_attacks_and_information-theoretic_bounds]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-JCS-Uncovering_robot_joint-level_controller_actions_from_encrypted_network _traffic__Empirical_attacks_and_information-theoretic_bounds]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-NSDI-FENIX__Enabling_In-Network_DNN_Inference_with_FPGA-Enhanced_Programmable_Switches]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-NSDI-FENIX__Enabling_In-Network_DNN_Inference_with_FPGA-Enhanced_Programmable_Switches]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-NSDI-SPLIDT__Partitioned_Decision_Trees_for_Scalable_Stateful_Inference_at_Line_Rate]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-NSDI-SPLIDT__Partitioned_Decision_Trees_for_Scalable_Stateful_Inference_at_Line_Rate]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-TDSC-Ultimate_Encrypted_Traffic_Feature_Engineering_HTTPS_Encrypted_Traffic_Classification_Using_Restored_Application_Data_Unit_Length]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-TDSC-Ultimate_Encrypted_Traffic_Feature_Engineering_HTTPS_Encrypted_Traffic_Classification_Using_Restored_Application_Data_Unit_Length]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-TNSM-TunnelEye_An_Explainable_Framework_for_Real-Time_Detection_of_Malicious_DoH_Traffic_in_High-Speed_Backbone_Networks]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-TNSM-TunnelEye_An_Explainable_Framework_for_Real-Time_Detection_of_Malicious_DoH_Traffic_in_High-Speed_Backbone_Networks]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-arXiv-Improving_the_Reliability_of_Anomaly_Detection_for_Encrypted_OPC_UA_Traffic_over_Private_5G]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-arXiv-Improving_the_Reliability_of_Anomaly_Detection_for_Encrypted_OPC_UA_Traffic_over_Private_5G]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-arXiv-Unknown-Traffic_Detection_Calibration_and_Shortcut_Reliance_in_Distilled_Encrypted-Traffic_Classifiers_over_One_Year]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-arXiv-Unknown-Traffic_Detection_Calibration_and_Shortcut_Reliance_in_Distilled_Encrypted-Traffic_Classifiers_over_One_Year]]（2026 批量深度分析；证据需正文复核）
 
 
 新增论文联动（2026-09-29）：Replicability 对“密文随机性缺陷可直接支撑分类”的证据链提出复制性质疑；Ultimate、SaGNN、Less-is-More 分别代表 ADU 长度、语义异构图和 RFC 先验三类可观测侧信道/结构路线。
@@ -302,17 +302,17 @@ updated: "2026-12-07"
 
 | 年份 | 论文 | venue | 笔记 | 关联说明 |
 |---:|---|---|---|---|
-| 2026 | A Unified Oversampling-Based Imbalance Processing Framework for Network Traffic Anomaly Detection | TDSC | [[2026-TDSC-A_Unified_Oversampling-Based_Imbalance_Processing_Framework_for_Network_Traffic_Anomaly_Detection]] | DOI: 10.1109/TDSC.2026.3732576；摘要/正文候选证据待审核 |
-| 2026 | Behavioral Evidence-Based Hierarchical Decision Refinement for Encrypted Malicious Traffic Classification in Decentralized Data Circulation | TDSC | [[2026-TDSC-Behavioral_Evidence-Based_Hierarchical_Decision_Refinement_for_Encrypted_Malicious_Traffic_Classification_in_Decentralized_Data_Circulation]] | DOI: 10.1109/TDSC.2026.3731286；摘要/正文候选证据待审核 |
-| 2026 | GenETC: Dynamic Graph-enhanced Fine-tuning for Encrypted Traffic Classification | TDSC | [[2026-TDSC-GenETC__Dynamic_Graph-enhanced_Fine-tuning_for_Encrypted_Traffic_Classification]] | DOI: 10.1109/TDSC.2026.3741875；摘要/正文候选证据待审核 |
-| 2026 | Generating Adversarial Network Traffic via Multi-Model Guided Adversarial Diffusion | TDSC | [[2026-TDSC-Generating_Adversarial_Network_Traffic_via_Multi-Model_Guided_Adversarial_Diffusion]] | DOI: 10.1109/TDSC.2026.3740103；摘要/正文候选证据待审核 |
-| 2026 | Is the Data Really Noisy? Rethinking Traffic Filtering for Encrypted Traffic Classification | TDSC | [[2026-TDSC-Is_the_Data_Really_Noisy_Rethinking_Traffic_Filtering_for_Encrypted_Traffic_Classification]] | DOI: 10.1109/TDSC.2026.3725472；摘要/正文候选证据待审核 |
-| 2026 | RearView: Secure Two-Stage Malicious Traffic Identification with Dynamic Relationship Awareness | TDSC | [[2026-TDSC-RearView__Secure_Two-Stage_Malicious_Traffic_Identification_with_Dynamic_Relationship_Awareness]] | DOI: 10.1109/TDSC.2026.3720570；摘要/正文候选证据待审核 |
-| 2026 | Two Heads Are Better Than One: Models-to-Model Learning for Encrypted Traffic Analysis | TIFS | [[2026-TIFS-Two_Heads_Are_Better_Than_One__Models-to-Model_Learning_for_Encrypted_Traffic_Analysis]] | DOI: 10.1109/TIFS.2026.3723131；摘要/正文候选证据待审核 |
-| 2026 | Two Heads Are Not Better Than One: Continual Learning From Multiple Models for Encrypted Traffic Analysis | TIFS | [[2026-TIFS-Two_Heads_Are_Not_Better_Than_One__Continual_Learning_From_Multiple_Models_for_Encrypted_Traffic_Analysis]] | DOI: 10.1109/TIFS.2026.3712230；摘要/正文候选证据待审核 |
-| 2026 | Making the Best of Both Worlds: Universal Perturbations for Live Black-Box Evasion Against NIDS in Encrypted Traffic | TON | [[2026-TON-Making_the_Best_of_Both_Worlds__Universal_Perturbations_for_Live_Black-Box_Evasion_Against_NIDS_in_Encrypted_Traffic]] | DOI: 10.1109/TON.2026.3710207；摘要/正文候选证据待审核 |
-| 2026 | SRViT: A Robust Online Encrypted Traffic Classification Based on Vision Transformer | TON | [[2026-TON-SRViT__A_Robust_Online_Encrypted_Traffic_Classification_Based_on_Vision_Transformer]] | DOI: 10.1109/TON.2026.3699540；摘要/正文候选证据待审核 |
-| 2026 | When Pre-Training Meets Contrast Learning: Few-Shot Encrypted Traffic Classification With Novelty Detection | TON | [[2026-TON-When_Pre-Training_Meets_Contrast_Learning__Few-Shot_Encrypted_Traffic_Classification_With_Novelty_Detection]] | DOI: 10.1109/TON.2026.3674624；摘要/正文候选证据待审核 |
+| 2026 | A Unified Oversampling-Based Imbalance Processing Framework for Network Traffic Anomaly Detection | TDSC | [[03-paper-notes/2026-TDSC-A_Unified_Oversampling-Based_Imbalance_Processing_Framework_for_Network_Traffic_Anomaly_Detection]] | DOI: 10.1109/TDSC.2026.3732576；摘要/正文候选证据待审核 |
+| 2026 | Behavioral Evidence-Based Hierarchical Decision Refinement for Encrypted Malicious Traffic Classification in Decentralized Data Circulation | TDSC | [[03-paper-notes/2026-TDSC-Behavioral_Evidence-Based_Hierarchical_Decision_Refinement_for_Encrypted_Malicious_Traffic_Classification_in_Decentralized_Data_Circulation]] | DOI: 10.1109/TDSC.2026.3731286；摘要/正文候选证据待审核 |
+| 2026 | GenETC: Dynamic Graph-enhanced Fine-tuning for Encrypted Traffic Classification | TDSC | [[03-paper-notes/2026-TDSC-GenETC__Dynamic_Graph-enhanced_Fine-tuning_for_Encrypted_Traffic_Classification]] | DOI: 10.1109/TDSC.2026.3741875；摘要/正文候选证据待审核 |
+| 2026 | Generating Adversarial Network Traffic via Multi-Model Guided Adversarial Diffusion | TDSC | [[03-paper-notes/2026-TDSC-Generating_Adversarial_Network_Traffic_via_Multi-Model_Guided_Adversarial_Diffusion]] | DOI: 10.1109/TDSC.2026.3740103；摘要/正文候选证据待审核 |
+| 2026 | Is the Data Really Noisy? Rethinking Traffic Filtering for Encrypted Traffic Classification | TDSC | [[03-paper-notes/2026-TDSC-Is_the_Data_Really_Noisy_Rethinking_Traffic_Filtering_for_Encrypted_Traffic_Classification]] | DOI: 10.1109/TDSC.2026.3725472；摘要/正文候选证据待审核 |
+| 2026 | RearView: Secure Two-Stage Malicious Traffic Identification with Dynamic Relationship Awareness | TDSC | [[03-paper-notes/2026-TDSC-RearView__Secure_Two-Stage_Malicious_Traffic_Identification_with_Dynamic_Relationship_Awareness]] | DOI: 10.1109/TDSC.2026.3720570；摘要/正文候选证据待审核 |
+| 2026 | Two Heads Are Better Than One: Models-to-Model Learning for Encrypted Traffic Analysis | TIFS | [[03-paper-notes/2026-TIFS-Two_Heads_Are_Better_Than_One__Models-to-Model_Learning_for_Encrypted_Traffic_Analysis]] | DOI: 10.1109/TIFS.2026.3723131；摘要/正文候选证据待审核 |
+| 2026 | Two Heads Are Not Better Than One: Continual Learning From Multiple Models for Encrypted Traffic Analysis | TIFS | [[03-paper-notes/2026-TIFS-Two_Heads_Are_Not_Better_Than_One__Continual_Learning_From_Multiple_Models_for_Encrypted_Traffic_Analysis]] | DOI: 10.1109/TIFS.2026.3712230；摘要/正文候选证据待审核 |
+| 2026 | Making the Best of Both Worlds: Universal Perturbations for Live Black-Box Evasion Against NIDS in Encrypted Traffic | TON | [[03-paper-notes/2026-TON-Making_the_Best_of_Both_Worlds__Universal_Perturbations_for_Live_Black-Box_Evasion_Against_NIDS_in_Encrypted_Traffic]] | DOI: 10.1109/TON.2026.3710207；摘要/正文候选证据待审核 |
+| 2026 | SRViT: A Robust Online Encrypted Traffic Classification Based on Vision Transformer | TON | [[03-paper-notes/2026-TON-SRViT__A_Robust_Online_Encrypted_Traffic_Classification_Based_on_Vision_Transformer]] | DOI: 10.1109/TON.2026.3699540；摘要/正文候选证据待审核 |
+| 2026 | When Pre-Training Meets Contrast Learning: Few-Shot Encrypted Traffic Classification With Novelty Detection | TON | [[03-paper-notes/2026-TON-When_Pre-Training_Meets_Contrast_Learning__Few-Shot_Encrypted_Traffic_Classification_With_Novelty_Detection]] | DOI: 10.1109/TON.2026.3674624；摘要/正文候选证据待审核 |
 
 ## 2026-11-17　2026-COSINT-北邮时金桥 学术报告线索
 
@@ -328,7 +328,11 @@ updated: "2026-12-07"
 
 ## 2026-12-07　新入库论文
 
-- [[03-paper-notes/2026-CCS-Brewing_Under_Pressure__More_Realistic_Tor_Flow_Correlation_Considering_Low_FPRs|ESPRESSO]]（CCS 2026）。ESPRESSO 在 GTTCorr-All 的 ROC 上于候选对 FPR 10⁻⁵ 处报告 TPR 0.660（阈值协议）和 0.880（MLP 协议），该测试入口侧为转换轨迹。 PDF 第 9 页，§7.2，Fig. 7(a)。候选 `EV-20261207-0709`。
-- [[03-paper-notes/2026-TDSC-AURORA-ETC__Lifelong_Encrypted_Traffic_Classification_Through_Self-Supervised_Pretraining_and_AutoML-Guided_Adaptation|AURORA-ETC]]（TDSC 2026）。在 AURORA-ETC Table III 的共享表征纵向对照中，ISCX-VPN 和 ISCX-Tor 于 W24 的 macro-F1 分别为 93.8% 和 89.5%。 PDF 第 13 页，§VI-A，Table III。候选 `EV-20261207-0702`。
-- [[03-paper-notes/2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffic_Classification|FlowETC]]（TON 2026）。FlowETC 在 Appsniffer 原始侧流量 Table V 的 F1 为 0.9242，去掉包大小分布或流复用特征分别为 0.9150 和 0.9196。 PDF 第 12 页，§V-D，Table V。候选 `EV-20261207-0701`。
-- [[03-paper-notes/2026-TON-Learning_Invariant_Website_Fingerprints_Across_Heterogeneous_Encrypted_Proxy_Environments|X-EPRINT]]（TON 2026）。X-EPRINT 在 CE-450×6 的目标环境完全留出实验中报告平均 F1 0.783，较该实验最强对照高 16.2%。 PDF 第 13 页，§V-D，Table VI。候选 `EV-20261207-0705`。
+- [[03-paper-notes/2026-CCS-Brewing_Under_Pressure__More_Realistic_Tor_Flow_Correlation_Considering_Low_FPRs|ESPRESSO]]（CCS 2026）。ESPRESSO 在 GTTCorr-All 的 ROC 上于候选对 FPR 10⁻⁵ 处报告 TPR 0.660（阈值协议）和 0.880（MLP 协议），该测试入口侧为转换轨迹。 PDF 第 9 页，§7.2，Fig. 7(a)。已核验 `EV-20261207-0709`。
+- [[03-paper-notes/2026-TDSC-AURORA-ETC__Lifelong_Encrypted_Traffic_Classification_Through_Self-Supervised_Pretraining_and_AutoML-Guided_Adaptation|AURORA-ETC]]（TDSC 2026）。在 AURORA-ETC Table III 的共享表征纵向对照中，ISCX-VPN 和 ISCX-Tor 于 W24 的 macro-F1 分别为 93.8% 和 89.5%。 PDF 第 13 页，§VI-A，Table III。已核验 `EV-20261207-0702`。
+- [[03-paper-notes/2026-TON-FlowETC__Behavioral_Modeling_and_Adaptive_Decision_for_Encrypted_Traffic_Classification|FlowETC]]（TON 2026）。FlowETC 在 Appsniffer 原始侧流量 Table V 的 F1 为 0.9242，去掉包大小分布或流复用特征分别为 0.9150 和 0.9196。 PDF 第 12 页表 V、第 15 页表 VII。已核验 `EV-20261207-0701`。
+- [[03-paper-notes/2026-TON-Learning_Invariant_Website_Fingerprints_Across_Heterogeneous_Encrypted_Proxy_Environments|X-EPRINT]]（TON 2026）。X-EPRINT 在 CE-450×6 的目标环境完全留出实验中报告平均 F1 0.783，较该实验最强对照高 16.2%。 PDF 第 13 页，§V-D，Table VI。已核验 `EV-20261207-0705`。
+
+## 关联研究问题与对照
+
+[[15-features/field-visibility|协议字段与身份线索]] · [[16-research-problems/environment-crossing|隐藏地址后，包长分类是否仍依赖平台？]] · [[13-datasets/cstnet-tls13|CSTNET-TLS 1.3 与 TLS-120]] · [[00-dashboard/research-workbench|研究工作台]]

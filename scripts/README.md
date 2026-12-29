@@ -164,3 +164,29 @@ python3 scripts/research_capability_audit.py audit --all-fronts --write
 2. 维护者更新命题索引的正式区，每行写 `CLM-...`、命题与条件、`claim_state`、关键证据 ID、签审人和日期。使用相同 ID 时保留上一版记录。未找到可用的关键证据可填 `—`，并以证据不足签审。
 3. 更新签审通过的前沿正文及属性。`synthesis_state` 用 `signed`，填 `last_synthesized`、`synthesized_by` 及快照中的命题和证据 ID 列表。研究前沿索引同步状态和日期。旧判断、修改原因、审核记录和证据依据追加到历史。库内快照与命题使用相同 ID 和证据范围。
 4. 重跑 `validate --all-fronts`。程序核对结构、签审记录与来源路径。原文是否支持命题、何时发布由对应的人工审核和签审决定。
+
+## 研究层维护（2026-12-28）
+
+在库根运行。依赖 scripts/requirements.txt 和 Poppler 的 pdftotext。索引按注册行识别论文，不导入学术报告或个人区。
+
+~~~bash
+.venv/bin/python -B scripts/knowledge_index.py --write
+.venv/bin/python -B scripts/research_capability_audit.py audit --all-fronts --write
+.venv/bin/python -B scripts/research_capability_audit.py validate --all-fronts --strict
+.venv/bin/python -B -m unittest discover -s scripts -p 'test_*.py'
+~~~
+
+第一步只为缺少 paper_id 的注册笔记分配新 ID，更新 paper-entities.json 与 paper-catalog、term-index、experiment-register、reading-priorities 的生成区。保留已有 ID，禁止跨论文复用。省略 --write 可查是否过期。新增登记和阅读队列都完成后再运行。纯校验使用第三步，未同步时先检查改名和用户编辑。不要手改生成区或 JSON 派生索引。
+
+- term-aliases.json 按字段记录精确别名。task 与 research_area 分开。长尾描述留在 raw_terms，无法精确对应时按 paper_id 在 topic-supplement.json 添加检索主题。版本未知时不自动归一到某个派生语料。
+- 同名概念和任务用 04-concepts/ 或 06-tasks/。相同主名的论文、PDF 和解析稿分别指向 03-paper-notes/、00-inbox/PDFs/ 和 02-parsed-markdown/。不将临时索引反向写成科学关系。
+- 新证据以本地来源 SHA-256 绑定版本。history 中保留证据原文。暂停引用时给 v2 行加 citation_hold，在原命题和依赖前沿标出暂停及修订入口。恢复需维护者另行签审，保留旧 ID 历史，更新依赖及回归用例。review-20261228.json 固定本轮 35 项记录的原始签审行摘要。
+- 全库审计核对文件、链接目标、ID、队列、来源摘要与派生物同步。Wiki 链接的标题片段、原文语义、实验可比性仍需复核。表格自动复读目前定向覆盖 Sweet Danger 表 4–5，依赖 PDF 文本布局。图像表格应查看页面并留存行列。
+
+### 表格检查
+
+全库检查对以竖线开头的现行 Markdown 表格核对列数。同一表格的表头、对齐行、数据行须等宽。千位逗号属于数值，不能按新列拆分。表内公式和 Wiki 别名的竖线应转义。通用占位段落会在主笔记触发复核。测试包括错列、摘要不符、损坏页码、停用标志丢失、反向引用不一致及链接损坏等情形。
+
+### 2026-12-29 语义复核
+
+deep-semantic-review.json 按稳定 ID 指定已复核的真实章节。维护标题时同步核对正文、原文页与版本。其他深读笔记按标题功能与正文存在性提示漏项。自动检查不能替代科学判断。semantic-checks-20261228.json 保存 25 条获批记录的条件摘要，涉及改动时先核对版本与审核历史，再随授权修订同步。新证据仍按候选规则处理。

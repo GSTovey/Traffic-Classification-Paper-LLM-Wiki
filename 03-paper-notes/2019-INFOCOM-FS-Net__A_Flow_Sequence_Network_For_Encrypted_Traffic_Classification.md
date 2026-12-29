@@ -33,6 +33,7 @@ internal_citation_count: 68
 citation_count_scope: "verified DOI or normalized complete titles in vault References; lower bound"
 citation_count_verified: "2026-11-18"
 citation_update_source: "2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traffic_with_Factorized_Decisions"
+paper_id: TP-00005
 ---
 
 # FS-Net: A Flow Sequence Network For Encrypted Traffic Classification

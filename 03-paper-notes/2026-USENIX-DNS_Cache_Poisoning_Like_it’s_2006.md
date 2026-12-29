@@ -19,6 +19,7 @@ code: "yes (Zenodo artifact stated in paper)"
 relevance: high
 created: "2026-09-29"
 updated: "2026-10-10"
+paper_id: TP-00353
 ---
 
 # DNS Cache Poisoning Like it’s 2006
@@ -29,8 +30,8 @@ updated: "2026-10-10"
 | 原文标题 | THE ADVANCED COMPUTING SYSTEMS ASSOCIATION |
 | 年份 | 2026 |
 | 会议/期刊 | USENIX |
-| PDF | [[2026-USENIX-DNS_Cache_Poisoning_Like_it’s_2006.pdf]] |
-| MinerU Markdown | [[2026-USENIX-DNS_Cache_Poisoning_Like_it’s_2006.md]] |
+| PDF | [[00-inbox/PDFs/2026-USENIX-DNS_Cache_Poisoning_Like_it’s_2006.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2026-USENIX-DNS_Cache_Poisoning_Like_it’s_2006]] |
 
 ## 1. 一句话总结
 > 基于 MinerU 提取结果的待深读论文记录；具体贡献需结合全文核验。
@@ -53,7 +54,7 @@ The Domain Name System (DNS) underpins virtually all Internet services, making t
 - 先核验数据来源、代码状态、划分和指标，再决定复现等级。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态
@@ -216,3 +217,58 @@ ANS 和非 resolver 机器使用 Azure Standard B2s（2 vCPU/4 GiB），目标 r
 
 - 本笔记前部的自动入库、摘要级或待核验段落是入库时的历史快照，按规范保留以避免删除原始记录。
 - 本次新增的深度分析段落、证据记录和局限说明优先；历史段落中的“待深读/待核验”状态不代表当前分析尚未完成。
+
+## 2026-12-29　动机与叙事复核
+
+### 3.4 问题发现路径（原文复核）
+
+| 阶段 | 内容 | 证据来源 |
+| --- | --- | --- |
+| 现象观察 | 解析器负载会改变实验观察到的结果。 | 原文问题背景，[[00-inbox/PDFs/2026-USENIX-DNS_Cache_Poisoning_Like_it’s_2006.pdf#page=2\|PDF 2]] |
+| 痛点提炼 | 一个受控点不代表一般部署的风险。 | 分析推断 |
+| 问题转化 | 按负载与实现条件分组解释结果。 | 据图 3重构 |
+| 文献定位 | 实验室比例不等于生产环境事故率。 | 分析推断，范围限本研究 |
+
+### 3.5 科学假设形成（原文复核）
+
+| 假设 | 具体内容 | 推导依据 | 验证方式 |
+| --- | --- | --- | --- |
+| 可检验解释 | 若结论依赖特定负载，跨环境复核须先对齐负载分布。 | 一个受控点不代表一般部署的风险（分析推断） | 按负载与实现条件分组解释结果 |
+
+| 假设 | 支撑范围 | 关键证据 | 位置 |
+| --- | --- | --- | --- |
+| 上述解释 | 实验室比例不等于生产环境事故率。 | 图 3 将解析器负载作为实验轴。 | [[00-inbox/PDFs/2026-USENIX-DNS_Cache_Poisoning_Like_it’s_2006.pdf#page=13\|PDF 13]] 图 3 |
+
+### 13 写作叙事与故事线分析（原文复核）
+
+#### 13.1 论文主线故事线
+
+解析器负载会改变实验观察到的结果。一个受控点不代表一般部署的风险。作者的转折在于按负载与实现条件分组解释结果。以下按论证功能归纳，属于分析推断。
+
+#### 13.2 章节叙事功能
+
+| 章节 | 叙事功能 | 承担的角色 | 关键转折点 |
+| --- | --- | --- | --- |
+| 开篇 | 确定问题范围 | 评估驱动 | 解析器负载会改变实验观察到的结果 |
+| 方法与论证 | 建立判断标准 | 填补型 | 按负载与实现条件分组解释结果 |
+| 结果与讨论 | 界定可引用范围 | 检查外推 | 实验室比例不等于生产环境事故率 |
+
+#### 13.3 Gap 展开方式
+
+| 缺口 | 具体内容 | 论证方式 | 位置 |
+| --- | --- | --- | --- |
+| 评估驱动 | 一个受控点不代表一般部署的风险 | 从问题条件定位比较对象 | [[00-inbox/PDFs/2026-USENIX-DNS_Cache_Poisoning_Like_it’s_2006.pdf#page=2\|PDF 2]]，分析推断 |
+
+#### 13.4 实验叙事方式
+
+| 实验环节 | 叙事功能 | 与主线的关系 |
+| --- | --- | --- |
+| [[00-inbox/PDFs/2026-USENIX-DNS_Cache_Poisoning_Like_it’s_2006.pdf#page=13\|PDF 13]] 图 3 | 原文观察 | 图 3 将解析器负载作为实验轴。 |
+
+#### 13.5 写作风格与可迁移写法
+
+| 维度 | 本文做法 | 可迁移的写作模式 |
+| --- | --- | --- |
+| 证据组织 | 图 3 | 原 §8.3 的证据链应将实验条件和现实暴露范围分开陈述。 |
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

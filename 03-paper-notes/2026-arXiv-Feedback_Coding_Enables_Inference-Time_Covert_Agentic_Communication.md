@@ -6,7 +6,7 @@ authors: ["Sidong Guo", "Sajani Vithana", "Atefeh Gilani", "Lalitha Sankar", "Ol
 year: 2026
 venue: arXiv
 doi: "10.48550/arXiv.2609.24994"
-url: "https://doi.org/10.48550/arXiv.2609.24994"
+url: "https://arxiv.org/abs/2609.24994v1"
 pdf: "00-inbox/PDFs/2026-arXiv-Feedback_Coding_Enables_Inference-Time_Covert_Agentic_Communication.pdf"
 mineru_md: "02-parsed-markdown/2026-arXiv-Feedback_Coding_Enables_Inference-Time_Covert_Agentic_Communication.md"
 status: processed
@@ -18,7 +18,12 @@ dataset: ["三个开放权重模型的受控生成试验"]
 code: unknown
 relevance: medium
 created: "2026-09-29"
-updated: "2026-11-20"
+updated: "2026-12-28"
+citation_status: "preprint"
+citation_key: "unknown2026feedback"
+publication_checked: "2026-12-28"
+archived_preprint_url: "https://arxiv.org/abs/2609.24994v1"
+paper_id: TP-00294
 ---
 
 # Feedback Coding Enables Inference-Time Covert Agentic Communication
@@ -29,8 +34,8 @@ updated: "2026-11-20"
 | 原文标题 | Feedback Coding Enables Inference-Time Covert Agentic Communication |
 | 年份 | 2026 |
 | 会议/期刊 | arXiv |
-| PDF | [[2026-arXiv-Feedback_Coding_Enables_Inference-Time_Covert_Agentic_Communication.pdf]] |
-| MinerU Markdown | [[2026-arXiv-Feedback_Coding_Enables_Inference-Time_Covert_Agentic_Communication.md]] |
+| PDF | [[00-inbox/PDFs/2026-arXiv-Feedback_Coding_Enables_Inference-Time_Covert_Agentic_Communication.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2026-arXiv-Feedback_Coding_Enables_Inference-Time_Covert_Agentic_Communication]] |
 | 作者 | Sidong Guo, Sajani Vithana, Atefeh Gilani, Lalitha Sankar, Oliver Kosut, Flavio P. Calmon |
 | DOI | [10.48550/arXiv.2609.24994](https://doi.org/10.48550/arXiv.2609.24994) |
 
@@ -56,7 +61,7 @@ As large language models (LLMs) are increasingly used to automate digital intera
 实验使用作者设定的反馈和消息条件。不同服务的监控能力、时延与模型接入约束需要独立测量。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态

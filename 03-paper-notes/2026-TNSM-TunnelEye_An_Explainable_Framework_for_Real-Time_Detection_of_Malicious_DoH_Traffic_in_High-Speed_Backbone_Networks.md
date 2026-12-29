@@ -19,6 +19,7 @@ code: unknown
 relevance: medium
 created: "2026-09-29"
 updated: "2026-11-20"
+paper_id: TP-00278
 ---
 
 # TunnelEye: An Explainable Framework for Real-Time Detection of Malicious DoH Traffic in High-Speed Backbone Networks
@@ -29,8 +30,8 @@ updated: "2026-11-20"
 | 原文标题 | TunnelEye: An Explainable Framework for Real-Time Detection of Malicious DoH Traffic in High-Speed Backbone Networks |
 | 年份 | 2026 |
 | 会议/期刊 | TNSM |
-| PDF | [[2026-TNSM-TunnelEye_An_Explainable_Framework_for_Real-Time_Detection_of_Malicious_DoH_Traffic_in_High-Speed_Backbone_Networks.pdf]] |
-| MinerU Markdown | [[2026-TNSM-TunnelEye_An_Explainable_Framework_for_Real-Time_Detection_of_Malicious_DoH_Traffic_in_High-Speed_Backbone_Networks.md]] |
+| PDF | [[00-inbox/PDFs/2026-TNSM-TunnelEye_An_Explainable_Framework_for_Real-Time_Detection_of_Malicious_DoH_Traffic_in_High-Speed_Backbone_Networks.pdf]] |
+| MinerU Markdown | [[02-parsed-markdown/2026-TNSM-TunnelEye_An_Explainable_Framework_for_Real-Time_Detection_of_Malicious_DoH_Traffic_in_High-Speed_Backbone_Networks]] |
 | 作者 | Jiajia Du, Songtao Liu, Cheng Zhi, Junfan Zhao, Hua Wu, Guang Cheng |
 | DOI | [10.1109/tnsm.2026.3682686](https://doi.org/10.1109/tnsm.2026.3682686) |
 
@@ -56,7 +57,7 @@ updated: "2026-11-20"
 准确率、误报和 Sketch 处理率来自不同评估设置。应保留采样率、背景构造及硬件条件。
 
 ## 6. 知识链接
-- [[traffic-classification]]
+- [[04-concepts/traffic-classification]]
 - [[encrypted-traffic-analysis]]
 
 ## 7. 证据状态
@@ -127,3 +128,12 @@ dataset: []
 
 
 ```
+
+## 2026-12-28　跨论文机制对读
+
+以下为复核建议，比较范围以链接的原表为准。
+
+- **平台与网络条件**。本篇 [[00-inbox/PDFs/2026-TNSM-TunnelEye_An_Explainable_Framework_for_Real-Time_Detection_of_Malicious_DoH_Traffic_in_High-Speed_Backbone_Networks.pdf#page=17|p. 17]] 与 [[03-paper-notes/2026-arXiv-Bias_in_the_Shadows__Explore_Shortcuts_in_Encrypted_Network_Traffic_Classification|Bias in the Shadows]] [[00-inbox/PDFs/2026-arXiv-Bias_in_the_Shadows__Explore_Shortcuts_in_Encrypted_Network_Traffic_Classification.pdf#page=7|p. 7]]。ACK 众数和窗口字段对应不同来源。控制采集平台再改变网络条件，分别对照环境可预测性与错误率。 [[environment-crossing]]
+- **采集设备控制**。[[03-paper-notes/2024-NDSS-On_Precisely_Detecting_Censorship_Circumvention_in_Real-World_Networks|校园同点采集]] [[00-inbox/PDFs/2024-NDSS-On_Precisely_Detecting_Censorship_Circumvention_in_Real-World_Networks.pdf#page=3|p. 3]] 与 本篇 [[00-inbox/PDFs/2026-TNSM-TunnelEye_An_Explainable_Framework_for_Real-Time_Detection_of_Malicious_DoH_Traffic_in_High-Speed_Backbone_Networks.pdf#page=17|p. 17]]。同点镜像能控制部分采集链路，仍须检查爬虫和自然用户的终端差异。设备互换可排查标签绑定。 [[environment-holdout]]
+
+[[13-datasets/cira-doh|CIRA-CIC-DoHBrw-2020 的采集平台]] · [[15-features/packet-size-direction|包长与方向]] · [[16-research-problems/environment-crossing|隐藏地址后，包长分类是否仍依赖平台？]] · [[09-claims/mechanism-comparisons|机制对读索引]]

@@ -22,6 +22,7 @@ code: "https://github.com/XAIseries/LEXNet"
 relevance: high
 created: "2026-05-27"
 updated: "2026-11-20"
+paper_id: TP-00017
 ---
 
 # 0. 元信息
@@ -788,9 +789,9 @@ LEXNet 比 ResNet+Grad-CAM 快约 2.5 倍，模型大小减半，同时保持准
 
 ## 跨论文链接
 
-- **GraphDApp**：[[2021-TIFS-Accurate_Decentralized_Application_Identification_via_Encrypted_Traffic_Analysis_Using_Graph_Neural_Networks]] - GraphDApp使用图结构（TIG）和GNN进行DApp指纹识别，与LEXNet的MTS+CNN方法形成对比
-- **HyperVision**：[[2023-NDSS-Detecting_unknown_encrypted_malicious_traffic_in_real_time_via_flow_interaction_graph_analysis]] - HyperVision使用流交互图进行恶意流量检测，关注无监督检测，与LEXNet的监督分类方法不同
-- **Exosphere**：[[2024-CCS-Detecting_tunneled_flooding_traffic_via_deep_semantic_analysis_of_packet_length_patterns]] - Exosphere使用包长度模式进行隧道洪泛检测，与LEXNet的应用分类任务互补
+- **GraphDApp**：[[03-paper-notes/2021-TIFS-Accurate_Decentralized_Application_Identification_via_Encrypted_Traffic_Analysis_Using_Graph_Neural_Networks]] - GraphDApp使用图结构（TIG）和GNN进行DApp指纹识别，与LEXNet的MTS+CNN方法形成对比
+- **HyperVision**：[[03-paper-notes/2023-NDSS-Detecting_unknown_encrypted_malicious_traffic_in_real_time_via_flow_interaction_graph_analysis]] - HyperVision使用流交互图进行恶意流量检测，关注无监督检测，与LEXNet的监督分类方法不同
+- **Exosphere**：[[03-paper-notes/2024-CCS-Detecting_tunneled_flooding_traffic_via_deep_semantic_analysis_of_packet_length_patterns]] - Exosphere使用包长度模式进行隧道洪泛检测，与LEXNet的应用分类任务互补
 - **ProtoPNet**：LEXNet的直接基础，LEXNet通过LERes和LProto改进其效率和准确率
 - **GhostNet**：LERes Block中线性变换思想的来源
 - **ShuffleNetV2**：LERes Block等宽通道设计原则的来源

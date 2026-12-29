@@ -1,4 +1,5 @@
 ---
+paper_id: TP-00361
 type: paper
 title_original: 'RT-MD: Host-Centric Real-Time Detection of Multi-Domain DNS Data Exfiltration'
 title_cn: RT-MD：以主机为中心的多域名 DNS 数据外泄实时检测
@@ -159,11 +160,11 @@ Rust 检测器源码，GPL-3.0。[作者产物](https://github.com/kxxt/rt-md/tr
 
 ## 10. 证据记录
 
-| 作者报告 | 实验条件 | 原文位置 | 候选 ID |
+| 作者报告 | 实验条件 | 原文位置 | 证据 ID |
 | --- | --- | --- | --- |
 | 0.9474 / 0.0007 | GraphTunnel 混合背景，目标 FPR 0.1% | PDF 第 10 页，§5.3，Table 2 | EV-20261207-0704 |
 
-[[09-claims/proposition-index]] 的 `CLM-0704` 待签审。
+[[09-claims/proposition-index]] 的 `CLM-0704` 已于 2026-12-28 按原文条件签审。[[signoff-20261228|核验依据]]。
 
 ## 11. 原始资料链接
 

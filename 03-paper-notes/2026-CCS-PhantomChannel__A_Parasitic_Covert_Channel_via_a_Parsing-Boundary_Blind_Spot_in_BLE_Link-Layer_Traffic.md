@@ -1,4 +1,5 @@
 ---
+paper_id: TP-00360
 type: paper
 title_original: 'PhantomChannel: A Parasitic Covert Channel via a Parsing-Boundary Blind Spot in BLE Link-Layer Traffic'
 title_cn: PhantomChannel：BLE 链路层的解析观察差与防护评估
@@ -146,11 +147,11 @@ updated: '2026-12-08'
 
 ## 10. 证据记录
 
-| 作者报告 | 实验条件 | 原文位置 | 候选 ID |
+| 作者报告 | 实验条件 | 原文位置 | 证据 ID |
 | --- | --- | --- | --- |
 | 五个对端并按实现和模式分别报告 | 受控 BLE 测试台 | PDF 第 9 页，§6.1–6.2，Tables 1–2 | EV-20261207-0711 |
 
-[[09-claims/proposition-index]] 的 `CLM-0711` 待签审。
+[[09-claims/proposition-index]] 的 `CLM-0711` 已于 2026-12-28 按原文条件签审。[[signoff-20261228|核验依据]]。
 
 ## 11. 原始资料链接
 

@@ -33,6 +33,7 @@ internal_citation_count: 28
 citation_count_scope: "verified normalized-title matches in parsed References; lower bound"
 citation_count_verified: "2026-10-21"
 citation_update_source: "2026-myPaper-TNSM-NestTor_Detecting_Tor-over-Proxy_Traffic_with_Factorized_Decisions"
+paper_id: TP-00106
 ---
 
 # Online Website Fingerprinting: Evaluating Website Fingerprinting Attacks on Tor in the Real World
@@ -358,9 +359,9 @@ $$\mu_w^{new} = \frac{n_w \cdot \mu_w + v}{n_w + 1}$$
 
 ### 9.1 相关概念
 
-- [[website-fingerprinting]]
+- [[04-concepts/website-fingerprinting]]
 - [[encrypted-traffic-analysis]]
-- [[tunnel-detection]]
+- [[04-concepts/tunnel-detection]]
 
 ### 9.2 相关方法
 
@@ -475,3 +476,11 @@ $$\mu_w^{new} = \frac{n_w \cdot \mu_w + v}{n_w + 1}$$
 | 实验组织逻辑 | Phase I→II→III→IV 渐进式，每阶段回答一个子问题 | 逐步深入，每阶段有明确的实验目的 |
 | 局限性讨论方式 | 坦诚讨论隐私约束对实验深度的限制 | 将局限转化为对未来工作的指引 |
 | 最值得借鉴的一句话/一段结构 | "although WF attacks may be possible, it is likely infeasible to carry them out in the real world while monitoring more than a small set of websites" | 谨慎但明确的结论，既承认攻击可行性又限定其实际范围 |
+
+## 2026-12-28　跨论文机制对读
+
+以下为复核建议，比较范围以链接的原表为准。
+
+- **开放世界精度**。本篇 [[00-inbox/PDFs/2022-USENIX-Online_Website_Fingerprinting__Evaluating_Website_Fingerprinting_Attacks_on_Tor_in_the_Real_World.pdf#page=12|p. 12]] 与 [[03-paper-notes/2026-arXiv-Reality_Check_for_Tor_Website_Fingerprinting_in_the_Open_World|Reality Check]] [[00-inbox/PDFs/2026-arXiv-Reality_Check_for_Tor_Website_Fingerprinting_in_the_Open_World.pdf#page=13|p. 13]]。站点数、监控集合和基率定义不同。把 precision 与 π₁₀ 的负类权重统一后才可比较。 [[open-world-budget]]
+
+[[09-claims/mechanism-comparisons|机制对读索引]]

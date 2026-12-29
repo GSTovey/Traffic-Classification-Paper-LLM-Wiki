@@ -194,6 +194,15 @@ def audit_ledger(root: Path, issues: list[dict[str, str]]) -> tuple[list[dict[st
             add_issue(issues, 'blocking', str(CLAIMS), f'{claim_id} 缺少已核验的直接支持证据')
         if claim['state'] == 'contested' and not {'supports', 'challenges'} <= directions:
             add_issue(issues, 'blocking', str(CLAIMS), f'{claim_id} 缺少已核验的相反方向直接证据')
+    for rid, record in by_id.items():
+        if not record.get("citation_hold"):
+            continue
+        claim = claims.get(record["claim_id"])
+        if claim is not None:
+            claim["citation_hold"] = record["citation_hold"]
+        for key, value in claims.items():
+            if rid in value.get("evidence_ids", []) and key != record["claim_id"]:
+                add_issue(issues, "blocking", str(CLAIMS), f"停用证据不得复用 {rid}")
     return records, claims
 
 
@@ -253,10 +262,15 @@ def inspect_fronts(root: Path, claims: dict[str, Any], issues: list[dict[str, st
                 or not nonempty(fm.get('synthesized_by'))):
             add_issue(issues, 'blocking', rel, '正式前沿缺有效状态、签审日期或签审人')
             continue
+        # A signed historical snapshot can retain its citation with a visible hold.
         required = set()
         for claim_id in claim_ids:
             claim = claims.get(claim_id, {})
-            if not claim.get('signed') or claim['reviewed_on'] > signed_on or claim['state'] == 'superseded':
+            if claim.get('citation_hold') and not any(
+                claim_id in line and '暂停引用' in line for line in synth.splitlines()
+            ):
+                add_issue(issues, 'blocking', rel, f'前沿不得将停用命题用作结论 {claim_id}')
+            if (not claim.get('signed') or claim['reviewed_on'] > signed_on or claim['state'] == 'superseded'):
                 add_issue(issues, 'blocking', rel, f'引用失效或未签审的命题：{claim_id}')
             else:
                 required.update(claim['evidence_ids'])
@@ -337,7 +351,7 @@ def registry_stats(root: Path) -> dict[str, int]:
         if not line.startswith('|'):
             continue
         for target in re.findall(r'\[\[([^\]|#]+)', line):
-            name = Path(target).name
+            name = Path(target.rstrip("\\")).name
             registered.add(name if name.endswith('.md') else f'{name}.md')
     stats = dict(papers=0, deep=0, talks=0, concepts=0, methods=0, tasks=0, surveys=0, comparisons=0)
     for name in registered & notes:
@@ -347,6 +361,9 @@ def registry_stats(root: Path) -> dict[str, int]:
             stats['deep'] += fm.get('reading_level') in ('L3', 'L4')
         elif fm.get('type') == 'academic-talk':
             stats['talks'] += 1
+    stats["talks"] = sum(frontmatter(p).get("type") == "academic-talk" for p in (root / "03-paper-notes").glob("*.md"))
+    for folder in ("13-datasets", "14-evaluation-protocols", "15-features", "16-research-problems"):
+        stats[folder[3:].replace("-", "_")] = len(list((root / folder).glob("*.md")))
     for number, key in enumerate(('concepts', 'methods', 'tasks', 'surveys', 'comparisons'), start=4):
         stats[key] = len(list((root / f'{number:02d}-{key}').glob('*.md')))
     return stats

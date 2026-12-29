@@ -27,6 +27,7 @@ citation_impact: 1.5
 composite_weight: 0.975
 citation_count_scope: "verified DOI or normalized complete titles in vault References; lower bound"
 citation_count_verified: "2026-11-18"
+paper_id: TP-00026
 ---
 
 # Swallow: A Transfer-Robust Website Fingerprinting Attack via Consistent Feature Learning
@@ -745,3 +746,58 @@ CIF 动态对齐流量分布 + 自监督学习实现迁移鲁棒的网站指纹�
 - **证据边界**：本次更新只提升分析等级、补充可追溯入口并同步索引；本文已有数字和作者结论仍以 MinerU 原文定位为准，不自动升级为领域共识。
 - **知识层入口**：论文现有 §9 链接；本次不创建空白页
 - **状态**：`status: deep-analyzed`，`reading_level: L3`；如需把单条结论写入 Claims 或研究前沿，须另行完成来源定位、条件核验和反证检查。
+
+## 2026-12-29　动机与叙事复核
+
+### 3.4 问题发现路径（原文复核）
+
+| 阶段 | 内容 | 证据来源 |
+| --- | --- | --- |
+| 现象观察 | 同分布训练掩盖网络与防护变化。 | 原文问题背景，[[00-inbox/PDFs/2025-CCS-Swallow__A_Transfer-Robust_Website_Fingerprinting_Attack_via_Consistent_Feature_Learning.pdf#page=2\|PDF 2]] |
+| 痛点提炼 | 换域时丢失的可能是交互模式，也可能是目标标签。 | 分析推断 |
+| 问题转化 | 用一致交互特征配合增强，按标注量比较迁移。 | 据表 8–9，另见第 14 页表 3重构 |
+| 文献定位 | 在相同目标访问权限下拆开表示和增强，距离缩小不等于任务改善。 | 分析推断，范围限本研究 |
+
+### 3.5 科学假设形成（原文复核）
+
+| 假设 | 具体内容 | 推导依据 | 验证方式 |
+| --- | --- | --- | --- |
+| 可检验解释 | 稳定表示应在相同目标标注预算下仍有增益。 | 换域时丢失的可能是交互模式，也可能是目标标签（分析推断） | 用一致交互特征配合增强，按标注量比较迁移 |
+
+| 假设 | 支撑范围 | 关键证据 | 位置 |
+| --- | --- | --- | --- |
+| 上述解释 | 在相同目标访问权限下拆开表示和增强，距离缩小不等于任务改善。 | 表 3 改变有标签实例数，表 8 比较增强轨迹距离，表 9 分解组件贡献。 | [[00-inbox/PDFs/2025-CCS-Swallow__A_Transfer-Robust_Website_Fingerprinting_Attack_via_Consistent_Feature_Learning.pdf#page=18\|PDF 18]] 表 8–9，另见第 14 页表 3 |
+
+### 13 写作叙事与故事线分析（原文复核）
+
+#### 13.1 论文主线故事线
+
+同分布训练掩盖网络与防护变化。换域时丢失的可能是交互模式，也可能是目标标签。作者的转折在于用一致交互特征配合增强，按标注量比较迁移。以下按论证功能归纳，属于分析推断。
+
+#### 13.2 章节叙事功能
+
+| 章节 | 叙事功能 | 承担的角色 | 关键转折点 |
+| --- | --- | --- | --- |
+| 开篇 | 确定问题范围 | 现象驱动 | 同分布训练掩盖网络与防护变化 |
+| 方法与论证 | 建立判断标准 | 填补型 | 用一致交互特征配合增强，按标注量比较迁移 |
+| 结果与讨论 | 界定可引用范围 | 检查外推 | 在相同目标访问权限下拆开表示和增强，距离缩小不等于任务改善 |
+
+#### 13.3 Gap 展开方式
+
+| 缺口 | 具体内容 | 论证方式 | 位置 |
+| --- | --- | --- | --- |
+| 现象驱动 | 换域时丢失的可能是交互模式，也可能是目标标签 | 从问题条件定位比较对象 | [[00-inbox/PDFs/2025-CCS-Swallow__A_Transfer-Robust_Website_Fingerprinting_Attack_via_Consistent_Feature_Learning.pdf#page=2\|PDF 2]]，分析推断 |
+
+#### 13.4 实验叙事方式
+
+| 实验环节 | 叙事功能 | 与主线的关系 |
+| --- | --- | --- |
+| [[00-inbox/PDFs/2025-CCS-Swallow__A_Transfer-Robust_Website_Fingerprinting_Attack_via_Consistent_Feature_Learning.pdf#page=18\|PDF 18]] 表 8–9，另见第 14 页表 3 | 原文观察 | 表 3 改变有标签实例数，表 8 比较增强轨迹距离，表 9 分解组件贡献。 |
+
+#### 13.5 写作风格与可迁移写法
+
+| 维度 | 本文做法 | 可迁移的写作模式 |
+| --- | --- | --- |
+| 证据组织 | 表 8–9，另见第 14 页表 3 | 先给迁移曲线，再用距离与模块消融分别检验解释和性能。 |
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

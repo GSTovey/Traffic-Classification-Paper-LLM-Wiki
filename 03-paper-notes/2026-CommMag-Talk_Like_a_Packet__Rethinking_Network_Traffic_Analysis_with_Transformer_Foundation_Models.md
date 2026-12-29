@@ -20,6 +20,7 @@ code: unknown
 relevance: high
 created: "2026-05-27"
 updated: "2026-08-17"
+paper_id: TP-00040
 ---
 
 # Talk Like a Packet: Rethinking Network Traffic Analysis with Transformer Foundation Models

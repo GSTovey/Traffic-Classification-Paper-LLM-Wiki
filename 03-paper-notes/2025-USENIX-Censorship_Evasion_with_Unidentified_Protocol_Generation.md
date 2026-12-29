@@ -22,6 +22,7 @@ updated: "2026-11-03"
 deep_analysis_verified: "2026-11-03"
 deep_analysis_sources: ["03-paper-notes/2025-USENIX-Censorship_Evasion_with_Unidentified_Protocol_Generation.md", "02-parsed-markdown/2025-USENIX-Censorship_Evasion_with_Unidentified_Protocol_Generation.md"]
 evidence_audit: "source-linked; existing numerical claims remain subject to source-location review"
+paper_id: TP-00130
 ---
 
 # Censorship Evasion with Unidentified Protocol Generation
@@ -431,11 +432,11 @@ K=已知, M=误识别, U=未识别。UPGen 的 93-100% 流量被 DPI 工具标�
 
 ### 7.7 对我的研究有什么启发？
 
-1. **协议级特征的重要性**：UPGen 证明了协议结构特征（字段类型、位置、顺序）比 payload 内容更重要——这对 [[traffic-classification]] 研究有直接启示
+1. **协议级特征的重要性**：UPGen 证明了协议结构特征（字段类型、位置、顺序）比 payload 内容更重要——这对 [[04-concepts/traffic-classification]] 研究有直接启示
 2. **OOD 泛化是核心挑战**：分类器对训练分布外协议的失败是系统性的，这与 [[encrypted-traffic-analysis]] 中的泛化问题一致
 3. **附带损害量化方法**：UPGen 的 OOD FPR 分析框架可用于评估任何封锁/检测策略的实际代价
 4. **结构化 vs 随机化的权衡**：FEP 的随机化策略已被证明失败，结构化设计提供了新的思路
-5. **DPI 工具的覆盖盲区**：WIDE 数据集分析表明大量真实流量无法被现有 DPI 工具识别，这对 [[tunnel-detection]] 研究有重要参考价值
+5. **DPI 工具的覆盖盲区**：WIDE 数据集分析表明大量真实流量无法被现有 DPI 工具识别，这对 [[04-concepts/tunnel-detection]] 研究有重要参考价值
 6. **可编程协议系统的价值**：Proteus 等 PPS 的灵活性为快速迭代和适应性部署提供了基础设施
 
 ## 8. 总结
@@ -458,8 +459,8 @@ K=已知, M=误识别, U=未识别。UPGen 的 93-100% 流量被 DPI 工具标�
 
 - [[censorship-circumvention]] - 审查规避
 - [[encrypted-traffic-analysis]] - 加密流量分析
-- [[tunnel-detection]] - 隧道检测
-- [[traffic-classification]] - 流量分类
+- [[04-concepts/tunnel-detection]] - 隧道检测
+- [[04-concepts/traffic-classification]] - 流量分类
 - Fully Encrypted Protocol (FEP) - 全加密协议
 - Collateral Damage - 附带损害
 - Programmable Protocol System (PPS) - 可编程协议系统
@@ -550,12 +551,12 @@ K=已知, M=误识别, U=未识别。UPGen 的 93-100% 流量被 DPI 工具标�
 
 ## 13. 与研究组方向的关联
 
-本文与 [[traffic-classification]] 和 [[encrypted-traffic-analysis]] 研究方向的关联：
+本文与 [[04-concepts/traffic-classification]] 和 [[encrypted-traffic-analysis]] 研究方向的关联：
 
 1. **对流量分类器的挑战**：UPGen 生成的 4.2 x 10^22 种协议构成了对现有流量分类器的极端压力测试——分类器必须对训练分布外的协议保持泛化能力
 2. **OOD 泛化的核心问题**：UPGen 的安全论证本质上依赖于分类器的 OOD 泛化失败，这与流量分类领域的泛化挑战一致
 3. **协议指纹识别**：UPGen 的参数空间分析（Table 1）揭示了哪些协议特征具有最高的区分度（子协议模式 8.3 bits，证书 6.5 bits），对协议指纹识别研究有参考价值
-4. **DPI 工具的局限性**：WIDE 数据集分析表明现有 DPI 工具存在大量覆盖盲区，这对 [[tunnel-detection]] 和恶意流量检测研究有重要启示
+4. **DPI 工具的局限性**：WIDE 数据集分析表明现有 DPI 工具存在大量覆盖盲区，这对 [[04-concepts/tunnel-detection]] 和恶意流量检测研究有重要启示
 5. **审查与反审查的军备竞赛**：UPGen 代表了审查规避领域从"模仿已知协议"到"生成未知协议"的范式转变，可能推动审查技术的相应演进
 
 
@@ -564,5 +565,60 @@ K=已知, M=误识别, U=未识别。UPGen 的 93-100% 流量被 DPI 工具标�
 - **复核范围**：按 L3 深度分析要求核对方法动机、输入→处理→输出、公式/算法、方法对比、实验设计与指标、局限性、复现条件和迁移价值；详细内容保留在本文 §3–§13。
 - **证据基线**：本文现有分析与 `02-parsed-markdown/2025-USENIX-Censorship_Evasion_with_Unidentified_Protocol_Generation.md` 配对使用；未在 MinerU 原文中明确的内容继续标为“论文未明确说明”，不补造代码、数据划分或额外结果。
 - **证据边界**：本次更新只提升分析等级、补充可追溯入口并同步索引；本文已有数字和作者结论仍以 MinerU 原文定位为准，不自动升级为领域共识。
-- **知识层入口**：[[traffic-classification]]、[[encrypted-traffic-analysis]]、[[tunnel-detection]]、[[censorship-circumvention]]、[[survey-encrypted-traffic-analysis]]
+- **知识层入口**：[[04-concepts/traffic-classification]]、[[encrypted-traffic-analysis]]、[[04-concepts/tunnel-detection]]、[[censorship-circumvention]]、[[survey-encrypted-traffic-analysis]]
 - **状态**：`status: deep-analyzed`，`reading_level: L3`；如需把单条结论写入 Claims 或研究前沿，须另行完成来源定位、条件核验和反证检查。
+
+## 2026-12-29　动机与叙事复核
+
+### 3.4 问题发现路径（原文复核）
+
+| 阶段 | 内容 | 证据来源 |
+| --- | --- | --- |
+| 现象观察 | 观察者判定范围与背景类型会影响误报代价。 | 原文问题背景，[[00-inbox/PDFs/2025-USENIX-Censorship_Evasion_with_Unidentified_Protocol_Generation.pdf#page=2\|PDF 2]] |
+| 痛点提炼 | 相同名称的误报率未必使用同一种背景。 | 分析推断 |
+| 问题转化 | 分开评估误伤风险和运行开销。 | 据误报率讨论与第 12 页表 7重构 |
+| 文献定位 | 运行成本不能代替部署误伤，单一分类器的表现也不能外推全部环境。 | 分析推断，范围限本研究 |
+
+### 3.5 科学假设形成（原文复核）
+
+| 假设 | 具体内容 | 推导依据 | 验证方式 |
+| --- | --- | --- | --- |
+| 可检验解释 | 若正常流量代价构成限制，应在同背景和同工作点下比较。 | 相同名称的误报率未必使用同一种背景（分析推断） | 分开评估误伤风险和运行开销 |
+
+| 假设 | 支撑范围 | 关键证据 | 位置 |
+| --- | --- | --- | --- |
+| 上述解释 | 运行成本不能代替部署误伤，单一分类器的表现也不能外推全部环境。 | 第 10 页讨论分类器误报，第 12 页表 7 汇总性能基准。 | [[00-inbox/PDFs/2025-USENIX-Censorship_Evasion_with_Unidentified_Protocol_Generation.pdf#page=10\|PDF 10]] 误报率讨论与第 12 页表 7 |
+
+### 13 写作叙事与故事线分析（原文复核）
+
+#### 13.1 论文主线故事线
+
+观察者判定范围与背景类型会影响误报代价。相同名称的误报率未必使用同一种背景。作者的转折在于分开评估误伤风险和运行开销。以下按论证功能归纳，属于分析推断。
+
+#### 13.2 章节叙事功能
+
+| 章节 | 叙事功能 | 承担的角色 | 关键转折点 |
+| --- | --- | --- | --- |
+| 开篇 | 确定问题范围 | 评估驱动 | 观察者判定范围与背景类型会影响误报代价 |
+| 方法与论证 | 建立判断标准 | 填补型 | 分开评估误伤风险和运行开销 |
+| 结果与讨论 | 界定可引用范围 | 检查外推 | 运行成本不能代替部署误伤，单一分类器的表现也不能外推全部环境 |
+
+#### 13.3 Gap 展开方式
+
+| 缺口 | 具体内容 | 论证方式 | 位置 |
+| --- | --- | --- | --- |
+| 评估驱动 | 相同名称的误报率未必使用同一种背景 | 从问题条件定位比较对象 | [[00-inbox/PDFs/2025-USENIX-Censorship_Evasion_with_Unidentified_Protocol_Generation.pdf#page=2\|PDF 2]]，分析推断 |
+
+#### 13.4 实验叙事方式
+
+| 实验环节 | 叙事功能 | 与主线的关系 |
+| --- | --- | --- |
+| [[00-inbox/PDFs/2025-USENIX-Censorship_Evasion_with_Unidentified_Protocol_Generation.pdf#page=10\|PDF 10]] 误报率讨论与第 12 页表 7 | 原文观察 | 第 10 页讨论分类器误报，第 12 页表 7 汇总性能基准。 |
+
+#### 13.5 写作风格与可迁移写法
+
+| 维度 | 本文做法 | 可迁移的写作模式 |
+| --- | --- | --- |
+| 证据组织 | 误报率讨论与第 12 页表 7 | 写作中把观察者假设、误伤分母和性能测量分别落在不同论证环节。 |
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

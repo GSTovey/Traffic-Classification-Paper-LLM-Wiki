@@ -22,6 +22,7 @@ kb_read_only: true
 promoted_to: ""
 created: "2026-06-21"
 updated: "2026-06-21"
+paper_id: TP-00136
 ---
 
 # Lightening the Load: A Cluster-Based Framework for A Lower-Overhead, Provable Website Fingerprinting Defense
@@ -45,7 +46,7 @@ updated: "2026-06-21"
 | 关键词 | website fingerprinting defense, adaptive regularization, k-anonymity, l-diversity, provable security, Tamaraw, clustering, early time-series classification |
 | 数据集 | Sirinam et al. (95 sites x 1000 traces), AWF top 100 (100 sites x 2500 traces), Overdorf et al. onion service (100 sites) |
 | 代码仓库 | https://github.com/khashayarkhaj/Adaptive-Tamaraw |
-| 研究方向 | [[website-fingerprinting-defense]], [[website-fingerprinting]], [[encrypted-traffic-analysis]] |
+| 研究方向 | [[website-fingerprinting-defense]], [[04-concepts/website-fingerprinting]], [[encrypted-traffic-analysis]] |
 | Confidence | high |
 | 晋升状态 | 未晋升 |
 
@@ -83,7 +84,7 @@ updated: "2026-06-21"
 ### 3.1 相关概念
 
 - [[website-fingerprinting-defense]] — 本文核心研究领域，提出一种兼具可证明安全性和实用效率的新型防御方案
-- [[website-fingerprinting]] — 本文所对抗的攻击类型，包括 DF、Tik-Tok、RF、LASERBEAK 等现代深度学习攻击
+- [[04-concepts/website-fingerprinting]] — 本文所对抗的攻击类型，包括 DF、Tik-Tok、RF、LASERBEAK 等现代深度学习攻击
 - [[encrypted-traffic-analysis]] — 流量分析的上位概念，WF 防御是其重要研究方向
 - [[survey-website-fingerprinting]] — WF 领域综述，本文 Table I 提供了防御方法的综合对比
 
@@ -400,3 +401,58 @@ Pr[success] <= 1/delta
 
 - Table V 中 rho_out=0.030, rho_in=0.120 配置下理论上界为 35%，实际攻击最高为 33%（RF），差距较小，需确认是否为配置特例
 - Out-of-training 场景下理论上界（31%）低于 in-training（45%），论文给出的解释（退化为原始 Tamaraw 行为）是否充分
+
+## 2026-12-29　动机与叙事复核
+
+### 3.4 问题发现路径（原文复核）
+
+| 阶段 | 内容 | 证据来源 |
+| --- | --- | --- |
+| 现象观察 | 经验识别率与理论允许的最高值含义不同。 | 原文问题背景，[[00-inbox/PDFs/2026-NDSS-Lightening_the_Load__A_Cluster-Based_Framework_or_A_Lower-Overhead__Provable_Website_Fingerprinting_Defense.pdf#page=1\|PDF 1]] |
+| 痛点提炼 | 单一配置接近上界不能说明处处紧致。 | 分析推断 |
+| 问题转化 | 把匿名集合规模与理论界限放在同一对照中。 | 据表 V 和图 6重构 |
+| 文献定位 | 不能将上界误写为实际准确率，也不能外推到未列配置。 | 分析推断，范围限本研究 |
+
+### 3.5 科学假设形成（原文复核）
+
+| 假设 | 具体内容 | 推导依据 | 验证方式 |
+| --- | --- | --- | --- |
+| 可检验解释 | 在规定的匿名集合和观察者条件内检验实测结果与上界的关系。 | 单一配置接近上界不能说明处处紧致（分析推断） | 把匿名集合规模与理论界限放在同一对照中 |
+
+| 假设 | 支撑范围 | 关键证据 | 位置 |
+| --- | --- | --- | --- |
+| 上述解释 | 不能将上界误写为实际准确率，也不能外推到未列配置。 | 表 V 并列给定配置的实测与上界，图 6 改变集合规模。 | [[00-inbox/PDFs/2026-NDSS-Lightening_the_Load__A_Cluster-Based_Framework_or_A_Lower-Overhead__Provable_Website_Fingerprinting_Defense.pdf#page=13\|PDF 13]] 表 V 和图 6 |
+
+### 13 写作叙事与故事线分析（原文复核）
+
+#### 13.1 论文主线故事线
+
+经验识别率与理论允许的最高值含义不同。单一配置接近上界不能说明处处紧致。作者的转折在于把匿名集合规模与理论界限放在同一对照中。以下按论证功能归纳，属于分析推断。
+
+#### 13.2 章节叙事功能
+
+| 章节 | 叙事功能 | 承担的角色 | 关键转折点 |
+| --- | --- | --- | --- |
+| 开篇 | 确定问题范围 | 评估驱动 | 经验识别率与理论允许的最高值含义不同 |
+| 方法与论证 | 建立判断标准 | 统一型 | 把匿名集合规模与理论界限放在同一对照中 |
+| 结果与讨论 | 界定可引用范围 | 检查外推 | 不能将上界误写为实际准确率，也不能外推到未列配置 |
+
+#### 13.3 Gap 展开方式
+
+| 缺口 | 具体内容 | 论证方式 | 位置 |
+| --- | --- | --- | --- |
+| 评估驱动 | 单一配置接近上界不能说明处处紧致 | 从问题条件定位比较对象 | [[00-inbox/PDFs/2026-NDSS-Lightening_the_Load__A_Cluster-Based_Framework_or_A_Lower-Overhead__Provable_Website_Fingerprinting_Defense.pdf#page=1\|PDF 1]]，分析推断 |
+
+#### 13.4 实验叙事方式
+
+| 实验环节 | 叙事功能 | 与主线的关系 |
+| --- | --- | --- |
+| [[00-inbox/PDFs/2026-NDSS-Lightening_the_Load__A_Cluster-Based_Framework_or_A_Lower-Overhead__Provable_Website_Fingerprinting_Defense.pdf#page=13\|PDF 13]] 表 V 和图 6 | 原文观察 | 表 V 并列给定配置的实测与上界，图 6 改变集合规模。 |
+
+#### 13.5 写作风格与可迁移写法
+
+| 维度 | 本文做法 | 可迁移的写作模式 |
+| --- | --- | --- |
+| 证据组织 | 表 V 和图 6 | 先写保证适用条件，再给实测差距和随配置变化的曲线。 |
+
+[[00-dashboard/deep-semantic-review|本轮语义复核索引]]

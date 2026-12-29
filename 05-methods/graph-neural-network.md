@@ -132,21 +132,21 @@ GNN 在流量分析中的典型流程如下：
 - 如何在缺乏包级标注的情况下，利用半监督或弱监督方法扩展 GNN 在多任务场景中的应用？
 - GNN 在跨平台（如不同区块链、不同加密协议）和跨域（如从实验室到生产网络）场景下的迁移学习能力如何？
 
-- [[2026-JCN-SaGNN__Encrypted_traffic_classification_with_semantic-aware_heterogeneous_graph_neural_network]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-JCN-SaGNN__Encrypted_traffic_classification_with_semantic-aware_heterogeneous_graph_neural_network]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-NSDI-FENIX__Enabling_In-Network_DNN_Inference_with_FPGA-Enhanced_Programmable_Switches]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-NSDI-FENIX__Enabling_In-Network_DNN_Inference_with_FPGA-Enhanced_Programmable_Switches]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-NSDI-Supercharging_Packet-level_Network_Simulation_of_Large_Model_Training_via_Memoization_and_Fast-Forwarding]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-NSDI-Supercharging_Packet-level_Network_Simulation_of_Large_Model_Training_via_Memoization_and_Fast-Forwarding]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-TDSC-Ultimate_Encrypted_Traffic_Feature_Engineering_HTTPS_Encrypted_Traffic_Classification_Using_Restored_Application_Data_Unit_Length]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-TDSC-Ultimate_Encrypted_Traffic_Feature_Engineering_HTTPS_Encrypted_Traffic_Classification_Using_Restored_Application_Data_Unit_Length]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-USENIX-Generating_Precise_Format_Specification_for_Network_Protocols_Through_Adversarial_LLM_Interactions]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-USENIX-Generating_Precise_Format_Specification_for_Network_Protocols_Through_Adversarial_LLM_Interactions]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-WWW-Less_is_More__Simplifying_Network_Traffic_Classification_Leveraging_RFCs]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-WWW-Less_is_More__Simplifying_Network_Traffic_Classification_Leveraging_RFCs]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-arXiv-A_Priority-Aware_Dual-Channel_Feature_Fusion_Method_for_Urban_Rail_Service_Traffic_Classification]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-arXiv-A_Priority-Aware_Dual-Channel_Feature_Fusion_Method_for_Urban_Rail_Service_Traffic_Classification]]（2026 批量深度分析；证据需正文复核）
 
-- [[2026-arXiv-Improving_the_Reliability_of_Anomaly_Detection_for_Encrypted_OPC_UA_Traffic_over_Private_5G]]（2026 批量深度分析；证据需正文复核）
+- [[03-paper-notes/2026-arXiv-Improving_the_Reliability_of_Anomaly_Detection_for_Encrypted_OPC_UA_Traffic_over_Private_5G]]（2026 批量深度分析；证据需正文复核）
 
 
 新增论文联动（2026-09-29）：SaGNN 引入语义感知异构图；其数据与指标尚待原文表格核验。
@@ -164,3 +164,7 @@ GNN 在流量分析中的典型流程如下：
 | 新增论文 | 联动点 | 证据口径与可迁移结论 |
 | --- | --- | --- |
 | [[03-paper-notes/2026-S&P-A_Context_Is_Worth_a_Thousand_Lies__Evading_Intrusion_Detectors_via_Intelligent_Context_Distortion\|Contorter]] | 节点与图的稳健性 | 模型的节点预测与聚合告警可分开受扰。GraphIDS 的 NetFlow 边重构提供同类问题的网络观察版本，比较需按窗口、背景源与告警单位留出。 |
+
+## 关联研究问题与对照
+
+[[15-features/graph-structure|图结构、邻居与跨集合信息]] · [[13-datasets/cse-cic-ids2018|CSE-CIC-IDS2018 与 NetFlow 派生版]] · [[00-dashboard/research-workbench|研究工作台]]

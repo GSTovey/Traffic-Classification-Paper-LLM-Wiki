@@ -36,6 +36,7 @@ citation_impact: 1.8
 composite_weight: 1.53
 citation_count_scope: "verified DOI or normalized complete titles in vault References; lower bound"
 citation_count_verified: "2026-11-18"
+paper_id: TP-00059
 ---
 
 # Holmes: 基于时空分布分析的鲁棒可靠早期网站指纹攻击
@@ -408,8 +409,8 @@ Holmes 的核心思想是利用同一网站早期阶段流量与完整流量之�
 
 ## 9. 知识链接（Knowledge Links）
 
-- [[website-fingerprinting]]：本文的核心任务，通过流量分析识别用户访问的网站
-- [[traffic-classification]]：更广泛的任务类别，网站指纹是其子任务
+- [[04-concepts/website-fingerprinting]]：本文的核心任务，通过流量分析识别用户访问的网站
+- [[04-concepts/traffic-classification]]：更广泛的任务类别，网站指纹是其子任务
 - [[contrastive-learning]]：本文采用监督对比学习方法提取流量相关性
 - [[encrypted-traffic-analysis]]：加密流量分析的背景，WF 是其重要应用
 - [[transformer]]：虽然本文未使用 Transformer，但对比学习方法在 Transformer 中有广泛应用
@@ -500,9 +501,9 @@ Holmes 的核心思想是利用同一网站早期阶段流量与完整流量之�
 
 ## 14. 跨论文链接（Cross-Paper Links）
 
-- [[2024-CCS-Towards_fine-grained_webpage_fingerprinting_at_scale]]：同为 CCS 2024 的 WF 攻击，Oscar 关注细粒度网页识别，Holmes 关注早期阶段识别；两者都使用度量学习/对比学习变换特征空间
-- [[2025-AAAI-MIETT__Multi-Instance_Encrypted_Traffic_Transformer_for_Encrypted_Traffic_Classification]]：MIETT 使用 Transformer + 多实例学习进行加密流量分类，Holmes 使用 CNN + 对比学习；两者都关注流量的层次结构（packet→flow）
-- [[2026-NDSS-A_Hard-Label_Black-Box_Evasion_Attack_against_ML-based_Malicious_Traffic_Detection_Systems]]：NetMasquerade 是逃逸攻击（攻击者视角），Holmes 是 WF 攻击（监控者视角）；两者都关注 ML 流量分析系统的鲁棒性
+- [[03-paper-notes/2024-CCS-Towards_fine-grained_webpage_fingerprinting_at_scale]]：同为 CCS 2024 的 WF 攻击，Oscar 关注细粒度网页识别，Holmes 关注早期阶段识别；两者都使用度量学习/对比学习变换特征空间
+- [[03-paper-notes/2025-AAAI-MIETT__Multi-Instance_Encrypted_Traffic_Transformer_for_Encrypted_Traffic_Classification]]：MIETT 使用 Transformer + 多实例学习进行加密流量分类，Holmes 使用 CNN + 对比学习；两者都关注流量的层次结构（packet→flow）
+- [[03-paper-notes/2026-NDSS-A_Hard-Label_Black-Box_Evasion_Attack_against_ML-based_Malicious_Traffic_Detection_Systems]]：NetMasquerade 是逃逸攻击（攻击者视角），Holmes 是 WF 攻击（监控者视角）；两者都关注 ML 流量分析系统的鲁棒性
 - **方法关联**：Holmes 的 SCL 对比学习 → MIETT 的 FCL 对比学习 → Oscar 的度量学习，三种方法都通过变换特征空间提升分类性能
 - **任务关联**：Holmes（早期 WF）+ Oscar（细粒度 WPF）共同推进 WF 攻击的实用性；NetMasquerade 从攻击者角度揭示 ML 检测系统的脆弱性
 
@@ -512,5 +513,13 @@ Holmes 的核心思想是利用同一网站早期阶段流量与完整流量之�
 - **复核范围**：按 L3 深度分析要求核对方法动机、输入→处理→输出、公式/算法、方法对比、实验设计与指标、局限性、复现条件和迁移价值；详细内容保留在本文 §3–§13。
 - **证据基线**：本文现有分析与 `02-parsed-markdown/2024-CCS-Robust_and_reliable_early-stage_website_fingerprinting_attacks_via_spatial-temporal_distribution_analysis.md` 配对使用；未在 MinerU 原文中明确的内容继续标为“论文未明确说明”，不补造代码、数据划分或额外结果。
 - **证据边界**：本次更新只提升分析等级、补充可追溯入口并同步索引；本文已有数字和作者结论仍以 MinerU 原文定位为准，不自动升级为领域共识。
-- **知识层入口**：[[website-fingerprinting]]、[[traffic-classification]]、[[contrastive-learning]]、[[encrypted-traffic-analysis]]、[[transformer]]
+- **知识层入口**：[[04-concepts/website-fingerprinting]]、[[04-concepts/traffic-classification]]、[[contrastive-learning]]、[[encrypted-traffic-analysis]]、[[transformer]]
 - **状态**：`status: deep-analyzed`，`reading_level: L3`；如需把单条结论写入 Claims 或研究前沿，须另行完成来源定位、条件核验和反证检查。
+
+## 2026-12-28　跨论文机制对读
+
+以下为复核建议，比较范围以链接的原表为准。
+
+- **早期观测**。[[03-paper-notes/2026-IWQoS-Few-Packet_Traffic_Classification_under_Dynamic_Network_Conditions|POC-FPC]] [[00-inbox/PDFs/2026-IWQoS-Few-Packet_Traffic_Classification_under_Dynamic_Network_Conditions.pdf#page=6|p. 6]] 与 本篇 [[00-inbox/PDFs/2024-CCS-Robust_and_reliable_early-stage_website_fingerprinting_attacks_via_spatial-temporal_distribution_analysis.pdf#page=10|p. 10]]。固定包数对动态扰动的稳定性与固定页面进度的风险曲线对应不同时间基准。另报可实现的墙钟等待。 [[prefix-budget]]
+
+[[14-evaluation-protocols/prefix-budget|有限前缀与提前决策]] · [[16-research-problems/stopping-cost|提前判断能否在同一误报预算下节约实际等待？]] · [[09-claims/mechanism-comparisons|机制对读索引]]

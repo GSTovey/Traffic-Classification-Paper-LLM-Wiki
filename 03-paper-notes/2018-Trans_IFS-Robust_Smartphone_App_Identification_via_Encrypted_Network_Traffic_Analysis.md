@@ -24,6 +24,7 @@ task: ["应用识别", "加密流量分类"]
 method: ["machine learning", "reinforcement learning", "side-channel analysis"]
 created: "2026-05-27"
 updated: "2026-05-29"
+paper_id: TP-00004
 ---
 
 # Robust Smartphone App Identification via Encrypted Network Traffic Analysis

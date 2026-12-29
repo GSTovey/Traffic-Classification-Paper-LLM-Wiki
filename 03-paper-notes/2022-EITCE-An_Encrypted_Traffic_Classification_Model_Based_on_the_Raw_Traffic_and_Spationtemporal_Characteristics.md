@@ -29,6 +29,7 @@ tags:
   - GRU
   - encrypted-traffic
   - spatiotemporal-features
+paper_id: TP-00010
 ---
 
 # An Encrypted Traffic Classification Model Based on the Raw Traffic and Spatiotemporal Characteristics

@@ -18,12 +18,16 @@ dataset: ["Cora", "Citeseer", "Pubmed", "Computers", "Photo", "MedQuad", "Financ
 code: "https://anonymous.4open.science/r/SLAC_CCS2026-7FB3"
 relevance: low
 created: "2026-09-19"
-updated: "2026-12-08"
+updated: "2026-12-28"
 citation_status: "published"
 citation_key: "xu2026slac"
 publication_title: "SLAC: Access-Driven CPU-to-GPU Side-channel Attacks via System-Level Cache on Apple Silicon"
 publication_container: "Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security"
 archived_preprint_url: "https://arxiv.org/abs/2608.09075v2"
+publication_checked: "2026-12-28"
+pages: "6091-6105"
+publication_authors: ["Tianhong Xu", "Saion Kumar Roy", "Ruyi Ding", "A. Adam Ding", "Yunsi Fei"]
+paper_id: TP-00254
 ---
 
 # SLAC: Access-Driven CPU-to-GPU Side-channel Attacks via System-Level Cache on Apple Silicon
@@ -36,7 +40,7 @@ archived_preprint_url: "https://arxiv.org/abs/2608.09075v2"
 | 中文标题 | SLAC：Apple Silicon 上经系统级缓存的访问驱动型 CPU-to-GPU 侧信道攻击 |
 | 作者 | Tianhong Xu, Saion K. Roy, Aidong Adam Ding, Yunsi Fei（Northeastern University）、Ruyi Ding（Louisiana State University） |
 | 年份 | 2026 |
-| 会议/期刊 | arXiv 2026（解析稿首页无会议页眉；文中 artifact 声明出现 "CCS open-science policy" 字样，推断为投向 ACM CCS 的稿件） |
+| 会议/期刊 | Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security |
 | 研究方向 | 微架构侧信道攻击（CPU-GPU 异构 SoC 缓存共享，非流量分析主题） |
 | 任务类型 | 侧信道攻击与端到端隐私攻击（GNN 边恢复、LLM 输入/输出恢复） |
 | 方法关键词 | Prime+Probe、SLC 集合索引逆向、碰撞轮廓聚类、CPrime/CProbe、GPrime（GPU 并行 priming）、差分追踪 |
@@ -264,7 +268,7 @@ GNN：Cora、Citeseer、Pubmed、Computers、Photo（GCN 模型，PyTorch + Meta
 
 ### 9.1 相关概念
 
-- [[website-fingerprinting]]（论文 §2.1 指出缓存占用型攻击的典型应用即 website fingerprinting，其引用的 Shusterman 等 TDSC 2020 正是缓存占用通道 WF 工作；本文把粒度从占用提升到集合级，属对同一泄漏面的深化）
+- [[04-concepts/website-fingerprinting]]（论文 §2.1 指出缓存占用型攻击的典型应用即 website fingerprinting，其引用的 Shusterman 等 TDSC 2020 正是缓存占用通道 WF 工作；本文把粒度从占用提升到集合级，属对同一泄漏面的深化）
 
 ### 9.2 相关方法
 
